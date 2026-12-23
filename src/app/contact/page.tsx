@@ -10,8 +10,9 @@ export const metadata: Metadata = {
 
 const contacts = [
   { label: "Email", value: "support@creatego.net", href: "mailto:support@creatego.net", note: "Suport și întrebări generale" },
-  { label: "Europa", value: "+373 68 885 454", href: "tel:+37368885454", note: "Apeluri și WhatsApp" },
-  { label: "SUA și Canada", value: "+1 786 755 8289", href: "tel:+17867558289", note: "Apeluri și WhatsApp" },
+  { label: "Suport tehnic", value: "+373 22 011 332", href: "tel:+37322011332", note: "Asistență tehnică la telefon" },
+  { label: "Vânzări, Europa", value: "+373 69 113 495", href: "tel:+37369113495", note: "Apeluri și WhatsApp" },
+  { label: "Vânzări, SUA și Canada", value: "+1 786 755 8289", href: "tel:+17867558289", note: "Apeluri și WhatsApp" },
 ];
 
 export default function ContactPage() {
@@ -27,7 +28,7 @@ export default function ContactPage() {
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-slate-400 sm:text-lg sm:leading-8">Ai nevoie de suport, vrei o demonstrație sau cauți sistemul potrivit pentru echipa ta? Suntem aici să te ajutăm.</p>
           </div>
 
-          <div className="mt-12 grid gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+          <div className="mt-12 grid gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-5">
             {contacts.map((contact) => (
               <a key={contact.value} href={contact.href} className="group rounded-3xl border border-line bg-surface/55 p-6 backdrop-blur-sm sm:p-7 transition-all hover:-translate-y-1 hover:border-sapphire-400/35">
                 <span className="text-xs font-semibold tracking-[0.2em] text-sapphire-300 uppercase">{contact.label}</span>
