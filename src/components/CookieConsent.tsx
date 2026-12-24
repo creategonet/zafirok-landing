@@ -14,6 +14,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useLanguage } from "./LanguageProvider";
 
 /** Se incrementează când se schimbă textul sau categoriile, ca să recerem alegerea. */
 // 2: la marketing s-a adăugat Google Ads, deci acordul dat doar pentru Meta nu mai ajunge.
@@ -60,6 +61,7 @@ function writeConsent(analytics: boolean, marketing: boolean): ConsentChoice {
 }
 
 export default function CookieConsent() {
+  const { t, href } = useLanguage();
   const [visible, setVisible] = useState(false);
   const [showDetails, setShowDetails] = useState(false);
   const [analytics, setAnalytics] = useState(false);
@@ -97,34 +99,32 @@ export default function CookieConsent() {
           transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
           role="dialog"
           aria-modal="false"
-          aria-label="Setări de confidențialitate"
+          aria-label={t("Setări de confidențialitate")}
           className="fixed inset-x-0 bottom-0 z-50 px-4 pb-4 sm:px-6 sm:pb-6"
         >
           <div className="mx-auto max-w-4xl rounded-2xl border border-line bg-surface/95 p-5 shadow-[0_24px_60px_-20px_rgba(5,6,14,0.9)] backdrop-blur-xl sm:p-6">
             <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between lg:gap-8">
               <div className="max-w-xl">
                 <h2 className="font-display text-base font-semibold text-white">
-                  Cookie-uri și confidențialitate
+                  {t("Cookie-uri și confidențialitate")}
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru
-                  statistici de utilizare și pentru măsurarea campaniilor avem nevoie de
-                  acordul tău. Poți refuza fără să pierzi nimic din site.
+                  {t("Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici de utilizare și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.")}
                 </p>
                 <p className="mt-2 text-sm text-slate-500">
-                  Detalii în{" "}
+                  {t("Detalii în")}{" "}
                   <a
-                    href="/cookies"
+                    href={href("/cookies")}
                     className="text-sapphire-300 underline decoration-sapphire-300/40 underline-offset-4 transition-colors hover:decoration-sapphire-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400"
                   >
-                    Politica de cookie-uri
+                    {t("Politica de cookie-uri")}
                   </a>{" "}
-                  și{" "}
+                  {t("și")}{" "}
                   <a
-                    href="/confidentialitate"
+                    href={href("/confidentialitate")}
                     className="text-sapphire-300 underline decoration-sapphire-300/40 underline-offset-4 transition-colors hover:decoration-sapphire-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400"
                   >
-                    Politica de confidențialitate
+                    {t("Politica de confidențialitate")}
                   </a>
                   .
                 </p>
@@ -136,14 +136,14 @@ export default function CookieConsent() {
                   onClick={() => decide(true, true)}
                   className="rounded-xl bg-sapphire-500 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-sapphire-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
                 >
-                  Accept toate
+                  {t("Accept toate")}
                 </button>
                 <button
                   type="button"
                   onClick={() => decide(false, false)}
                   className="rounded-xl border border-line bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
                 >
-                  Refuz toate
+                  {t("Refuz toate")}
                 </button>
                 <button
                   type="button"
@@ -151,7 +151,7 @@ export default function CookieConsent() {
                   aria-expanded={showDetails}
                   className="rounded-xl px-5 py-2.5 text-sm font-semibold text-slate-400 transition-colors duration-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
                 >
-                  {showDetails ? "Ascunde setările" : "Setări"}
+                  {showDetails ? t("Ascunde setările") : t("Setări")}
                 </button>
               </div>
             </div>
@@ -167,20 +167,20 @@ export default function CookieConsent() {
                 >
                   <div className="mt-5 grid gap-3 border-t border-line pt-5 sm:grid-cols-3">
                     <CategoryRow
-                      title="Strict necesare"
-                      description="Sesiune, preferința de limbă, securitate. Nu pot fi dezactivate."
+                      title={t("Strict necesare")}
+                      description={t("Sesiune, preferința de limbă, securitate. Nu pot fi dezactivate.")}
                       checked
                       locked
                     />
                     <CategoryRow
-                      title="Statistici"
-                      description="Cum e folosit site-ul, în formă agregată."
+                      title={t("Statistici")}
+                      description={t("Cum e folosit site-ul, în formă agregată.")}
                       checked={analytics}
                       onChange={setAnalytics}
                     />
                     <CategoryRow
-                      title="Marketing"
-                      description="Măsurarea campaniilor prin Meta și Google Ads. Implică transfer în SUA."
+                      title={t("Marketing")}
+                      description={t("Măsurarea campaniilor prin Meta și Google Ads. Implică transfer în SUA.")}
                       checked={marketing}
                       onChange={setMarketing}
                     />
@@ -192,7 +192,7 @@ export default function CookieConsent() {
                       onClick={() => decide(analytics, marketing)}
                       className="rounded-xl border border-sapphire-500/40 bg-sapphire-500/10 px-5 py-2.5 text-sm font-semibold text-sapphire-200 transition-colors duration-200 hover:bg-sapphire-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
                     >
-                      Salvează alegerea
+                      {t("Salvează alegerea")}
                     </button>
                   </div>
                 </motion.div>

@@ -10,6 +10,8 @@ import {
   IconHardHat,
   IconWrench,
 } from "./icons";
+import { useLanguage } from "./LanguageProvider";
+import type { SiteText } from "@/lib/translations/site";
 
 const container = {
   hidden: {},
@@ -56,14 +58,14 @@ function OrbitChip({
   );
 }
 
-const constructionAreas = [
+const constructionAreas: { label: SiteText; position: string }[] = [
   { label: "Fațadă", position: "top-[28%] right-0 translate-x-1/2" },
   { label: "Electricitate", position: "bottom-0 right-[8%] translate-y-1/2" },
   { label: "Interior", position: "bottom-0 left-[8%] translate-y-1/2" },
   { label: "Lucrări din beton", position: "top-[28%] left-0 -translate-x-1/2" },
 ];
 
-const factoryAreas = [
+const factoryAreas: { label: SiteText; position: string }[] = [
   { label: "Case modulare", position: "top-0 left-1/2 -translate-x-1/2 -translate-y-1/2" },
   { label: "Mobilă", position: "top-[22%] right-0 translate-x-1/2" },
   { label: "Ferestre", position: "bottom-[12%] right-0 translate-x-1/2" },
@@ -73,11 +75,12 @@ const factoryAreas = [
 ];
 
 function ConstructionCluster() {
+  const { t } = useLanguage();
   return (
     <div className="animate-orbit relative flex items-center justify-center" style={{ animationDuration: "30s" }}>
       <div className="flex items-center gap-2 rounded-xl border border-line bg-surface/95 px-3 py-2 shadow-lg shadow-black/40 backdrop-blur-sm">
         <IconHardHat className="h-4 w-4 text-amber-400" />
-        <span className="text-xs font-semibold whitespace-nowrap text-white">Construcții</span>
+        <span className="text-xs font-semibold whitespace-nowrap text-white">{t("Construcții")}</span>
       </div>
 
       <div className="animate-orbit absolute hidden h-[150px] w-[210px] rounded-[50%] border border-amber-400/15 sm:block" style={{ animationDuration: "18s" }}>
@@ -85,7 +88,7 @@ function ConstructionCluster() {
           <div key={area.label} className={`absolute ${area.position}`}>
             <div className="animate-orbit-reverse" style={{ animationDuration: "18s" }}>
               <span className="block rounded-lg border border-amber-400/20 bg-ink/90 px-2 py-1 text-[0.58rem] font-semibold whitespace-nowrap text-amber-100 shadow-md shadow-black/30 backdrop-blur-sm">
-                {area.label}
+                {t(area.label)}
               </span>
             </div>
           </div>
@@ -96,11 +99,12 @@ function ConstructionCluster() {
 }
 
 function FactoryCluster() {
+  const { t } = useLanguage();
   return (
     <div className="animate-orbit-reverse relative flex items-center justify-center" style={{ animationDuration: "38s" }}>
       <div className="flex items-center gap-2 rounded-xl border border-line bg-surface/95 px-3 py-2 shadow-lg shadow-black/40 backdrop-blur-sm">
         <IconFactory className="h-4 w-4 text-violet-400" />
-        <span className="text-xs font-semibold whitespace-nowrap text-white">Fabrică</span>
+        <span className="text-xs font-semibold whitespace-nowrap text-white">{t("Fabrică")}</span>
       </div>
 
       <div className="animate-orbit-reverse absolute hidden h-[150px] w-[210px] rounded-[50%] border border-violet-400/15 sm:block" style={{ animationDuration: "20s" }}>
@@ -108,7 +112,7 @@ function FactoryCluster() {
           <div key={area.label} className={`absolute ${area.position}`}>
             <div className="animate-orbit" style={{ animationDuration: "20s" }}>
               <span className="block rounded-lg border border-violet-400/20 bg-ink/90 px-2 py-1 text-[0.58rem] font-semibold whitespace-nowrap text-violet-100 shadow-md shadow-black/30 backdrop-blur-sm">
-                {area.label}
+                {t(area.label)}
               </span>
             </div>
           </div>
@@ -119,6 +123,7 @@ function FactoryCluster() {
 }
 
 function OrbitSystem() {
+  const { t } = useLanguage();
   return (
     <div className="relative aspect-square w-[320px] sm:w-[420px] lg:w-[480px]">
       {/* glow */}
@@ -133,7 +138,7 @@ function OrbitSystem() {
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2">
           <OrbitChip
             icon={<IconCalculator className="h-4 w-4" />}
-            label="Contabilitate"
+            label={t("Contabilitate")}
             accent="text-emerald-400"
             duration="38s"
           />
@@ -153,7 +158,7 @@ function OrbitSystem() {
         <div className="absolute top-1/2 left-0 -translate-x-1/2 -translate-y-1/2">
           <OrbitChip
             icon={<IconWrench className="h-4 w-4" />}
-            label="Service auto"
+            label={t("Service auto")}
             accent="text-cyan-400"
             duration="30s"
             reverse
@@ -175,7 +180,7 @@ function OrbitSystem() {
   );
 }
 
-const marqueeItems = [
+const marqueeItems: SiteText[] = [
   "Service auto",
   "Contabilitate",
   "Construcții",
@@ -189,6 +194,7 @@ const marqueeItems = [
 ];
 
 export function Hero() {
+  const { language, t, href } = useLanguage();
   return (
     <section className="relative overflow-hidden pt-28 pb-0 sm:pt-36 lg:pt-40">
       {/* background layers */}
@@ -210,43 +216,38 @@ export function Hero() {
           >
             <span className="animate-pulse-dot h-2 w-2 shrink-0 rounded-full bg-sapphire-400" />
             <span className="text-xs font-medium tracking-wide text-sapphire-200">
-              Suita software care crește odată cu afacerea ta
+              {t("Suita software care crește odată cu afacerea ta")}
             </span>
           </motion.div>
 
           <motion.h1
             variants={item}
-            className="font-display mt-6 text-[2.75rem] leading-[1.05] font-bold tracking-tight text-white min-[380px]:text-5xl md:text-6xl lg:text-7xl"
+            className="font-display mt-6 text-[2.5rem] leading-[1.08] font-bold tracking-tight text-balance text-white min-[380px]:text-[2.75rem] md:text-6xl lg:text-[3.3rem]"
           >
-            Un singur
-            <br />
-            ecosistem.
-            <br />
-            <span className="text-gradient">Toată afacerea ta.</span>
+            {t("CRM și ERP pentru afaceri mici.")}{" "}
+            <span className="text-gradient sm:block">{t("Totul într-un loc.")}</span>
           </motion.h1>
 
           <motion.p
             variants={item}
             className="mt-6 max-w-lg text-base leading-relaxed text-slate-400 sm:text-lg"
           >
-            Sisteme specializate pentru service auto, contabilitate și
-            construcții, cu module care lucrează împreună ca să vezi întreaga
-            afacere dintr-o singură privire.
+            {t("Zafirok este un program online făcut în Moldova: clienții, comenzile, stocul și facturile stau într-un singur loc. Alegi modulul pentru domeniul tău: service auto, producție, servicii, construcții sau firmă de contabilitate.")}
           </motion.p>
 
           <motion.div variants={item} className="mt-9 flex flex-col gap-3 min-[440px]:flex-row min-[440px]:flex-wrap sm:gap-4">
-            <a
-              href="#produse"
+            <Link
+              href={href("/alege-modul")}
               className="group flex items-center justify-center gap-2 rounded-2xl bg-sapphire-500 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-sapphire-600/40 transition-all duration-200 hover:bg-sapphire-400 hover:shadow-sapphire-500/50"
             >
-              Alege produsul
+              {t("Alege produsul")}
               <IconArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
-            </a>
+            </Link>
             <Link
-              href="/contact"
+              href={href("/contact")}
               className="flex items-center justify-center rounded-2xl border border-line bg-surface/60 px-7 py-4 text-sm font-semibold text-slate-200 backdrop-blur-sm transition-colors duration-200 hover:border-sapphire-400/40 hover:text-white"
             >
-              Solicită demo
+              {t("Solicită demo")}
             </Link>
           </motion.div>
 
@@ -255,17 +256,16 @@ export function Hero() {
             className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-slate-500"
           >
             <span>
-              <strong className="font-semibold text-white">4</strong> sisteme
-              integrate
+              <strong className="font-semibold text-white">4</strong> {t("sisteme integrate")}
             </span>
             <span className="hidden h-4 w-px bg-line sm:block" />
             <span>
-              <strong className="font-semibold text-white">99,9%</strong>{" "}
-              uptime
+              <strong className="font-semibold text-white">{language === "en" ? "99.9%" : "99,9%"}</strong>{" "}
+              {t("uptime")}
             </span>
             <span className="hidden h-4 w-px bg-line sm:block" />
             <span>
-              Suport <strong className="font-semibold text-white">dedicat</strong>
+              {t("Suport")} <strong className="font-semibold text-white">{t("dedicat")}</strong>
             </span>
           </motion.div>
         </motion.div>
@@ -300,7 +300,7 @@ export function Hero() {
               key={i}
               className="flex items-center gap-12 text-sm font-medium tracking-[0.2em] text-slate-500 uppercase"
             >
-              {label}
+              {t(label)}
               <span className="h-1 w-1 rounded-full bg-sapphire-500/60" />
             </span>
           ))}

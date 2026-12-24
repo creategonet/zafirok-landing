@@ -2,10 +2,12 @@
 
 import { motion } from "motion/react";
 import { IconChart, IconCloud, IconRefresh, IconShield, IconZap } from "./icons";
+import { useLanguage } from "./LanguageProvider";
+import type { SiteText } from "@/lib/translations/site";
 
-const modules = ["CRM", "Vânzări", "Achiziții", "Stocuri", "Proiecte", "Planificare", "Documente", "AI"];
+const modules: SiteText[] = ["CRM", "Vânzări", "Achiziții", "Stocuri", "Proiecte", "Planificare", "Documente", "AI"];
 
-const platformGroups = [
+const platformGroups: { title: SiteText; icon: typeof IconZap; items: SiteText[] }[] = [
   {
     title: "Istoric și vizibilitate",
     icon: IconRefresh,
@@ -24,6 +26,7 @@ const platformGroups = [
 ];
 
 export function SystemCapabilities() {
+  const { t } = useLanguage();
   return (
     <section className="relative overflow-hidden py-20 sm:py-32">
       <div className="absolute top-1/3 left-1/2 h-[620px] w-[1000px] -translate-x-1/2 rounded-full bg-sapphire-600/10 blur-[180px]" />
@@ -35,12 +38,12 @@ export function SystemCapabilities() {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="mx-auto max-w-3xl text-center"
         >
-          <span className="text-xs font-semibold tracking-[0.3em] text-sapphire-300 uppercase">În interiorul Zafirok</span>
+          <span className="text-xs font-semibold tracking-[0.3em] text-sapphire-300 uppercase">{t("În interiorul Zafirok")}</span>
           <h2 className="font-display mt-4 text-[2rem] leading-tight font-bold tracking-tight text-balance text-white min-[380px]:text-4xl md:text-6xl">
-            Tot ce ai nevoie pentru a conduce <span className="text-gradient">afacerea</span>
+            {t("Tot ce ai nevoie pentru a conduce")} <span className="text-gradient">{t("afacerea")}</span>
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
-            O platformă unică pentru clienți, operațiuni, documente și decizii — configurată după procesele industriei tale.
+            {t("O platformă unică pentru clienți, operațiuni, documente și decizii — configurată după procesele industriei tale.")}
           </p>
         </motion.div>
 
@@ -53,16 +56,16 @@ export function SystemCapabilities() {
         >
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
             <div>
-              <span className="text-xs font-semibold tracking-[0.22em] text-sapphire-300 uppercase">Module operaționale</span>
-              <h3 className="font-display mt-2 text-xl font-bold text-balance text-white sm:text-2xl md:text-3xl">Construiește sistemul potrivit afacerii tale</h3>
+              <span className="text-xs font-semibold tracking-[0.22em] text-sapphire-300 uppercase">{t("Module operaționale")}</span>
+              <h3 className="font-display mt-2 text-xl font-bold text-balance text-white sm:text-2xl md:text-3xl">{t("Construiește sistemul potrivit afacerii tale")}</h3>
             </div>
-            <p className="max-w-md text-sm leading-relaxed text-slate-400">Fiecare modul se activează și se achită separat, dar folosește aceleași date și se conectează cu restul sistemului.</p>
+            <p className="max-w-md text-sm leading-relaxed text-slate-400">{t("Fiecare modul se activează și se achită separat, dar folosește aceleași date și se conectează cu restul sistemului.")}</p>
           </div>
           <div className="mt-6 grid grid-cols-2 gap-2.5 sm:mt-8 sm:grid-cols-4 sm:gap-3 lg:grid-cols-8">
             {modules.map((module, index) => (
               <div key={module} className="group flex min-h-20 flex-col justify-between rounded-2xl border border-line bg-ink/45 p-4 sm:min-h-24 transition-colors hover:border-sapphire-400/40">
                 <span className="font-display text-xs font-bold text-sapphire-400/60">{String(index + 1).padStart(2, "0")}</span>
-                <span className="mt-4 min-w-0 text-sm font-semibold break-words hyphens-auto text-white sm:mt-5">{module}</span>
+                <span className="mt-4 min-w-0 text-sm font-semibold break-words hyphens-auto text-white sm:mt-5">{t(module)}</span>
               </div>
             ))}
           </div>
@@ -81,7 +84,7 @@ export function SystemCapabilities() {
               <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-sapphire-400/20 bg-sapphire-400/10 text-sapphire-300">
                 <group.icon className="h-6 w-6" />
               </div>
-              <h3 className="font-display mt-5 text-xl font-bold text-white sm:mt-6 sm:text-2xl">{group.title}</h3>
+              <h3 className="font-display mt-5 text-xl font-bold text-white sm:mt-6 sm:text-2xl">{t(group.title)}</h3>
               <div className="mt-6 h-px bg-gradient-to-r from-sapphire-400/40 to-transparent sm:mt-7" />
               <ul className="mt-6 space-y-3.5 sm:mt-7 sm:space-y-4">
                 {group.items.map((item) => (
@@ -89,7 +92,7 @@ export function SystemCapabilities() {
                     <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-sapphire-400/25 bg-sapphire-400/10">
                       <span className="h-1.5 w-1.5 rounded-full bg-sapphire-300" />
                     </span>
-                    {item}
+                    {t(item)}
                   </li>
                 ))}
               </ul>
@@ -98,9 +101,9 @@ export function SystemCapabilities() {
         </div>
 
         <div className="mt-4 grid gap-3 sm:mt-6 sm:grid-cols-3">
-          <div className="flex items-center gap-3 rounded-2xl border border-line bg-ink/50 px-5 py-4 text-sm text-slate-300"><IconCloud className="h-5 w-5 shrink-0 text-sapphire-300" /> Cloud pe orice dispozitiv</div>
-          <div className="flex items-center gap-3 rounded-2xl border border-line bg-ink/50 px-5 py-4 text-sm text-slate-300"><IconRefresh className="h-5 w-5 shrink-0 text-sapphire-300" /> Sincronizare în timp real</div>
-          <div className="flex items-center gap-3 rounded-2xl border border-line bg-ink/50 px-5 py-4 text-sm text-slate-300"><IconChart className="h-5 w-5 shrink-0 text-sapphire-300" /> Date pregătite pentru decizii</div>
+          <div className="flex items-center gap-3 rounded-2xl border border-line bg-ink/50 px-5 py-4 text-sm text-slate-300"><IconCloud className="h-5 w-5 shrink-0 text-sapphire-300" /> {t("Cloud pe orice dispozitiv")}</div>
+          <div className="flex items-center gap-3 rounded-2xl border border-line bg-ink/50 px-5 py-4 text-sm text-slate-300"><IconRefresh className="h-5 w-5 shrink-0 text-sapphire-300" /> {t("Sincronizare în timp real")}</div>
+          <div className="flex items-center gap-3 rounded-2xl border border-line bg-ink/50 px-5 py-4 text-sm text-slate-300"><IconChart className="h-5 w-5 shrink-0 text-sapphire-300" /> {t("Date pregătite pentru decizii")}</div>
         </div>
       </div>
     </section>

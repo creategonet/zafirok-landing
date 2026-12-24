@@ -2,8 +2,13 @@
 
 import { motion } from "motion/react";
 import { IconStar } from "./icons";
+import { useLanguage } from "./LanguageProvider";
+import type { Language } from "@/lib/i18n";
+import type { SiteText } from "@/lib/translations/site";
 
-const testimonials = [
+const quoteMarks: Record<Language, [string, string]> = { ro: ["„", "”"], ru: ["«", "»"], en: ["“", "”"] };
+
+const testimonials: { quote: SiteText; name: string; role: SiteText; company: string; initials: string; accent: string }[] = [
   {
     quote:
       "Acum, datorită CRM-ului pentru electricieni și renovări, pot să țin sub control lucrul echipei mele: pe cine plătesc, ce volum face fiecare zilnic și orele de muncă. Înainte țineam totul în minte și aveam un carnețel în care era mereu încurcătură. Trebuia să calculez constant, era greu să țin cont de detaliile mici și nu mai știam cât câștig cu adevărat de pe fiecare obiect. Acum înregistrez toate proiectele în CRM și este atât de ușor să țin evidența, chiar e o plăcere. La început lucram în soft de pe telefon, dar apoi am trecut pe tabletă — îmi place să văd cifrele mai mari. Recomand: este mai simplu decât să ții calculele pe foaie și îți ia mai puțin timp decât să notezi în caiet.",
@@ -34,6 +39,8 @@ const testimonials = [
 ];
 
 export function Testimonials() {
+  const { language, t } = useLanguage();
+  const [openQuote, closeQuote] = quoteMarks[language];
   return (
     <section id="testimoniale" className="relative scroll-mt-28 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
@@ -45,17 +52,17 @@ export function Testimonials() {
           className="mx-auto max-w-2xl text-center"
         >
           <span className="text-xs font-semibold tracking-[0.3em] text-sapphire-300 uppercase">
-            Clienți
+            {t("Clienți")}
           </span>
           <h2 className="font-display mt-4 text-[2rem] leading-tight font-bold tracking-tight text-balance text-white min-[380px]:text-4xl md:text-5xl">
-            Afaceri reale, <span className="text-gradient">rezultate reale</span>
+            {t("Afaceri reale,")} <span className="text-gradient">{t("rezultate reale")}</span>
           </h2>
         </motion.div>
 
         <div className="mt-12 grid gap-4 sm:mt-16 sm:gap-6 lg:grid-cols-3">
-          {testimonials.map((t, i) => (
+          {testimonials.map((testimonial, i) => (
             <motion.figure
-              key={t.name}
+              key={testimonial.name}
               initial={{ opacity: 0, y: 32 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
@@ -72,20 +79,20 @@ export function Testimonials() {
                 ))}
               </div>
               <blockquote className="mt-5 flex-1 text-[0.9375rem] leading-relaxed text-slate-300 sm:text-base">
-                „{t.quote}”
+                {openQuote}{t(testimonial.quote)}{closeQuote}
               </blockquote>
               <figcaption className="mt-7 flex items-center gap-4 border-t border-line pt-6">
                 <span
-                  className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-sm font-bold ${t.accent}`}
+                  className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-sm font-bold ${testimonial.accent}`}
                 >
-                  {t.initials}
+                  {testimonial.initials}
                 </span>
                 <span>
                   <span className="block text-sm font-semibold text-white">
-                    {t.name}
+                    {testimonial.name}
                   </span>
                   <span className="block text-xs text-slate-500">
-                    {t.role} · {t.company}
+                    {t(testimonial.role)} · {testimonial.company}
                   </span>
                 </span>
               </figcaption>

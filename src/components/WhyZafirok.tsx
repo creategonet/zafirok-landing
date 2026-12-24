@@ -10,8 +10,10 @@ import {
   IconShield,
   IconZap,
 } from "./icons";
+import { useLanguage } from "./LanguageProvider";
+import type { SiteText } from "@/lib/translations/site";
 
-const features = [
+const features: { icon: typeof IconZap; title: SiteText; text: SiteText }[] = [
   {
     icon: IconRefresh,
     title: "Date sincronizate",
@@ -44,7 +46,7 @@ const features = [
   },
 ];
 
-const stats = [
+const stats: { value: number; decimals: number; suffix: string; label: SiteText }[] = [
   { value: 4, decimals: 0, suffix: "", label: "sisteme integrate" },
   { value: 500, decimals: 0, suffix: "+", label: "companii active" },
   { value: 99.9, decimals: 1, suffix: "%", label: "uptime garantat" },
@@ -60,8 +62,10 @@ function Counter({
   decimals: number;
   suffix: string;
 }) {
+  const { language } = useLanguage();
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
+  const separator = language === "en" ? "." : ",";
 
   useEffect(() => {
     if (!inView) return;
@@ -70,18 +74,19 @@ function Counter({
       ease: [0.22, 1, 0.36, 1],
       onUpdate: (v) => {
         if (ref.current) {
-          ref.current.textContent =
-            v.toFixed(decimals).replace(".", ",") + suffix;
+          ref.current.textContent = v.toFixed(decimals).replace(".", separator) + suffix;
         }
       },
     });
     return () => controls.stop();
-  }, [inView, value, decimals, suffix]);
+  }, [inView, value, decimals, suffix, separator]);
 
-  return <span ref={ref}>{(0).toFixed(decimals).replace(".", ",")}</span>;
+  // Valoarea finală stă deja în pagină; numărătoarea pornește doar când ajunge pe ecran.
+  return <span ref={ref}>{value.toFixed(decimals).replace(".", separator) + suffix}</span>;
 }
 
 export function WhyZafirok() {
+  const { t } = useLanguage();
   return (
     <section id="ecosistem" className="relative scroll-mt-28 overflow-x-clip py-20 sm:py-28">
       <div className="absolute top-1/3 left-1/2 h-[420px] w-[min(720px,100%)] -translate-x-1/2 rounded-full bg-sapphire-600/10 blur-[140px]" />
@@ -95,16 +100,13 @@ export function WhyZafirok() {
           className="mx-auto max-w-2xl text-center"
         >
           <span className="text-xs font-semibold tracking-[0.3em] text-sapphire-300 uppercase">
-            Ecosistem
+            {t("Ecosistem")}
           </span>
           <h2 className="font-display mt-4 text-[2rem] leading-tight font-bold tracking-tight text-balance text-white min-[380px]:text-4xl md:text-5xl">
-            Alegi ce ai nevoie. <span className="text-gradient">Extinzi când crești.</span>
+            {t("Alegi ce ai nevoie.")} <span className="text-gradient">{t("Extinzi când crești.")}</span>
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-400 sm:text-lg">
-            Zafirok este construit modular: activezi doar funcțiile de care are
-            nevoie afacerea ta și plătești separat pentru fiecare modul. Când
-            adaugi un modul nou, acesta se conectează instant cu datele și
-            procesele pe care le folosești deja.
+            {t("Zafirok este construit modular: activezi doar funcțiile de care are nevoie afacerea ta și plătești separat pentru fiecare modul. Când adaugi un modul nou, acesta se conectează instant cu datele și procesele pe care le folosești deja.")}
           </p>
         </motion.div>
 
@@ -126,10 +128,10 @@ export function WhyZafirok() {
                 <feature.icon className="h-5 w-5" />
               </div>
               <h3 className="font-display mt-5 text-lg font-semibold text-white">
-                {feature.title}
+                {t(feature.title)}
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-slate-400">
-                {feature.text}
+                {t(feature.text)}
               </p>
             </motion.div>
           ))}
@@ -151,7 +153,7 @@ export function WhyZafirok() {
                   suffix={stat.suffix}
                 />
               </div>
-              <div className="mt-2 text-sm text-slate-500">{stat.label}</div>
+              <div className="mt-2 text-sm text-slate-500">{t(stat.label)}</div>
             </div>
           ))}
         </motion.div>

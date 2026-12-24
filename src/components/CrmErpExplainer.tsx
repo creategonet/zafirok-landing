@@ -2,8 +2,10 @@
 
 import { motion } from "motion/react";
 import { IconChart, IconRefresh, IconUsers } from "./icons";
+import { useLanguage } from "./LanguageProvider";
+import type { SiteText } from "@/lib/translations/site";
 
-const layers = [
+const layers: { label: string; title: SiteText; text: SiteText; icon: typeof IconUsers; color: string }[] = [
   {
     label: "CRM",
     title: "Relația cu clientul",
@@ -20,9 +22,10 @@ const layers = [
   },
 ];
 
-const modules = ["Proiecte", "Pontaj", "Devize", "Stocuri", "Facturare", "Rapoarte"];
+const modules: SiteText[] = ["Proiecte", "Pontaj", "Devize", "Stocuri", "Facturare", "Rapoarte"];
 
 export function CrmErpExplainer() {
+  const { t } = useLanguage();
   return (
     <section className="relative py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
@@ -38,16 +41,13 @@ export function CrmErpExplainer() {
               CRM + ERP
             </span>
             <h2 className="font-display mt-4 text-[2rem] leading-tight font-bold tracking-tight text-balance text-white min-[380px]:text-4xl md:text-5xl">
-              Toată afacerea, într-un singur <span className="text-gradient">sistem</span>
+              {t("Toată afacerea, într-un singur")} <span className="text-gradient">{t("sistem")}</span>
             </h2>
             <p className="mt-6 text-base leading-relaxed text-slate-400 sm:text-lg">
-              CRM-ul gestionează relația cu clientul. ERP-ul organizează resursele și
-              operațiunile companiei. Zafirok le conectează prin module independente,
-              pe care le activezi în funcție de nevoile și etapa afacerii tale.
+              {t("CRM-ul gestionează relația cu clientul. ERP-ul organizează resursele și operațiunile companiei. Zafirok le conectează prin module independente, pe care le activezi în funcție de nevoile și etapa afacerii tale.")}
             </p>
             <p className="mt-5 border-l-2 border-sapphire-400/60 pl-5 text-sm leading-relaxed text-slate-300">
-              Nu adaptăm afacerea la un software generic. Construim fluxurile în jurul
-              modului în care lucrează fiecare nișă.
+              {t("Nu adaptăm afacerea la un software generic. Construim fluxurile în jurul modului în care lucrează fiecare nișă.")}
             </p>
           </div>
 
@@ -60,8 +60,8 @@ export function CrmErpExplainer() {
                     <layer.icon className="h-6 w-6" />
                     <span className="font-display text-xl font-bold">{layer.label}</span>
                   </div>
-                  <h3 className="mt-4 font-semibold text-white">{layer.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-400">{layer.text}</p>
+                  <h3 className="mt-4 font-semibold text-white">{t(layer.title)}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-400">{t(layer.text)}</p>
                 </div>
               ))}
             </div>
@@ -72,11 +72,11 @@ export function CrmErpExplainer() {
                 <IconRefresh className="h-5 w-5" />
                 <span className="font-display font-bold">Zafirok Business System</span>
               </div>
-              <p className="mt-2 text-sm text-slate-400">Date conectate · Fluxuri specializate · O singură sursă de adevăr</p>
+              <p className="mt-2 text-sm text-slate-400">{t("Date conectate · Fluxuri specializate · O singură sursă de adevăr")}</p>
               <div className="mt-5 flex flex-wrap justify-center gap-2">
                 {modules.map((module) => (
                   <span key={module} className="rounded-full border border-line bg-ink/50 px-3 py-1.5 text-xs text-slate-300">
-                    {module}
+                    {t(module)}
                   </span>
                 ))}
               </div>

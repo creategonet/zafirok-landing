@@ -1,10 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import CookieConsent from "@/components/CookieConsent";
 import MetaPixel from "@/components/MetaPixel";
 import GoogleTag from "@/components/GoogleTag";
+import { languages } from "@/lib/i18n";
+import { pageLanguage, type LanguageParams } from "@/lib/page-language";
+import { SITE_URL } from "@/lib/seo";
+import { siteStrings } from "@/lib/translate";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -17,10 +21,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Zafirok — Ecosistem CRM & ERP pentru afacerea ta",
-  description:
-    "Sisteme specializate pentru CRM, construcții, fabrici, service auto și contabilitate. De la primul contact cu clientul până la bilanț, totul într-un singur ecosistem.",
+  metadataBase: new URL(SITE_URL),
+  applicationName: "Zafirok",
 };
+
+// Numai cele trei limbi; orice altă adresă primește pagina „nu există”.
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return languages.map((lang) => ({ lang }));
+}
 
 // `viewport-fit=cover` lasă antetul și subsolul să țină cont de notch și de
 // bara de jos a iPhone-ului, prin `env(safe-area-inset-*)`.
@@ -31,18 +41,21 @@ export const viewport: Viewport = {
   themeColor: "#05060e",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+  params,
+}: Readonly<{ children: React.ReactNode } & LanguageParams>) {
+  const language = await pageLanguage(params);
   return (
     <html
-      lang="ro"
+      lang={language}
       className={`${inter.variable} ${spaceGrotesk.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-ink">
-        <LanguageProvider>{children}</LanguageProvider>
+        <LanguageProvider language={language} strings={siteStrings(language)}>
+          {children}
+          <CookieConsent />
+        </LanguageProvider>
         {/*
           Pixelul Meta și eticheta Google se montează doar după consimțământ.
           Variantele <noscript> lipsesc intenționat: s-ar încărca necondiționat
@@ -50,7 +63,6 @@ export default function RootLayout({
         */}
         <MetaPixel />
         <GoogleTag />
-        <CookieConsent />
       </body>
     </html>
   );

@@ -5,8 +5,11 @@ import { motion } from "motion/react";
 import { Logo } from "./Logo";
 import { IconArrowRight } from "./icons";
 import { ConsentSettingsButton } from "./ConsentSettingsButton";
+import { useLanguage } from "./LanguageProvider";
+import { modules } from "@/lib/modules";
 
 export function FinalCTA() {
+  const { language, t, href } = useLanguage();
   return (
     <section id="contact" className="relative scroll-mt-28 px-4 pt-10 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-14 sm:pb-10">
       <motion.div
@@ -24,32 +27,31 @@ export function FinalCTA() {
 
         <div className="relative">
           <h2 className="font-display mx-auto max-w-3xl text-[2rem] leading-tight font-bold tracking-tight text-balance text-white min-[380px]:text-4xl md:text-6xl">
-            Pregătit să-ți vezi afacerea{" "}
-            <span className="text-gradient">dintr-o singură privire?</span>
+            {t("Pregătit să-ți vezi afacerea")}{" "}
+            <span className="text-gradient">{t("dintr-o singură privire?")}</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
-            Programează un demo de 30 de minute. Îți arătăm ecosistemul pe
-            datele tale, nu pe slide-uri.
+            {t("Programează un demo de 30 de minute. Îți arătăm ecosistemul pe datele tale, nu pe slide-uri.")}
           </p>
 
           <div className="mt-10 flex flex-col items-stretch justify-center gap-3 min-[440px]:flex-row min-[440px]:flex-wrap min-[440px]:items-center sm:gap-4">
             <Link
-              href="/produse"
+              href={href("/alege-modul")}
               className="group flex items-center justify-center gap-2 rounded-2xl bg-sapphire-500 px-8 py-4 text-sm font-semibold text-white shadow-lg shadow-sapphire-600/40 transition-all duration-200 hover:bg-sapphire-400 hover:shadow-sapphire-500/50"
             >
-              Alege produsul
+              {t("Alege produsul")}
               <IconArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
             </Link>
             <Link
-              href="/contact"
+              href={href("/contact")}
               className="flex items-center justify-center rounded-2xl border border-line bg-ink/40 px-8 py-4 text-sm font-semibold text-slate-200 backdrop-blur-sm transition-colors duration-200 hover:border-sapphire-400/40 hover:text-white"
             >
-              Solicită demo
+              {t("Solicită demo")}
             </Link>
           </div>
 
           <p className="mt-6 text-sm text-slate-500">
-            Demo gratuit · Fără obligații · Răspundem în aceeași zi
+            {t("Demo gratuit · Fără obligații · Răspundem în aceeași zi")}
           </p>
         </div>
       </motion.div>
@@ -59,65 +61,66 @@ export function FinalCTA() {
           <div className="min-[480px]:col-span-2 md:col-span-1">
             <Logo sublabel="Business Systems" />
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-500">
-              Ecosistem de sisteme software pentru afaceri: CRM, service auto,
-              contabilitate, construcții și fabrici. Un singur
-              partener, toată afacerea acoperită.
+              {t("Ecosistem de sisteme software pentru afaceri: CRM, service auto, contabilitate, construcții și fabrici. Un singur partener, toată afacerea acoperită.")}
             </p>
           </div>
 
-          <nav aria-label="Produse">
+          <nav aria-label={t("Produse")}>
             <h3 className="text-xs font-semibold tracking-[0.25em] text-slate-400 uppercase">
-              Produse
+              {t("Produse")}
             </h3>
             <ul className="mt-3 space-y-0.5 text-sm lg:mt-4 lg:space-y-2.5">
-              {[
-                { name: "Zafirok Factory", href: "https://factory.zafirok.com/" },
-                { name: "Zafirok Construction", href: "https://construction.zafirok.com/" },
-                { name: "Zafirok Auto Service", href: "https://auto.zafirok.com/" },
-                { name: "Zafirok Accounting", href: "https://accounting.zafirok.com/" },
-              ].map((product) => (
-                <li key={product.name}>
+              {Object.values(modules).map((module) => (
+                <li key={module.name}>
                   <a
-                    href={product.href}
-                    target={product.href.startsWith("http") ? "_blank" : undefined}
-                    rel={product.href.startsWith("http") ? "noreferrer" : undefined}
+                    href={module.url[language]}
+                    target="_blank"
+                    rel="noopener"
                     className="inline-flex min-h-10 items-center text-slate-400 transition-colors duration-200 hover:text-white lg:min-h-0"
                   >
-                    {product.name}
+                    {module.name}
                   </a>
                 </li>
               ))}
+              <li>
+                <Link
+                  href={href("/alege-modul")}
+                  className="inline-flex min-h-10 items-center text-slate-400 transition-colors duration-200 hover:text-white lg:min-h-0"
+                >
+                  {t("Ce modul ți se potrivește")}
+                </Link>
+              </li>
             </ul>
           </nav>
 
-          <nav aria-label="Companie">
+          <nav aria-label={t("Companie")}>
             <h3 className="text-xs font-semibold tracking-[0.25em] text-slate-400 uppercase">
-              Companie
+              {t("Companie")}
             </h3>
             <ul className="mt-3 space-y-0.5 text-sm lg:mt-4 lg:space-y-2.5">
               <li>
-                <a
-                  href="#ecosistem"
+                <Link
+                  href={href("/#ecosistem")}
                   className="inline-flex min-h-10 items-center text-slate-400 transition-colors duration-200 hover:text-white lg:min-h-0"
                 >
-                  Ecosistem
-                </a>
+                  {t("Ecosistem")}
+                </Link>
               </li>
               <li>
-                <a
-                  href="/despre"
+                <Link
+                  href={href("/despre")}
                   className="inline-flex min-h-10 items-center text-slate-400 transition-colors duration-200 hover:text-white lg:min-h-0"
                 >
-                  Despre noi
-                </a>
+                  {t("Despre noi")}
+                </Link>
               </li>
               <li>
-                <a
-                  href="#testimoniale"
+                <Link
+                  href={href("/#testimoniale")}
                   className="inline-flex min-h-10 items-center text-slate-400 transition-colors duration-200 hover:text-white lg:min-h-0"
                 >
-                  Clienți
-                </a>
+                  {t("Clienți")}
+                </Link>
               </li>
               <li>
                 <a
@@ -132,19 +135,19 @@ export function FinalCTA() {
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-line py-6 text-xs text-slate-500 sm:mt-12 sm:flex-row sm:py-8">
-          <span>© 2026 Zafirok. Toate drepturile rezervate.</span>
-          <nav aria-label="Informații juridice" className="flex flex-wrap items-center justify-center gap-x-5">
+          <span>{t("© 2026 Zafirok. Toate drepturile rezervate.")}</span>
+          <nav aria-label={t("Informații juridice")} className="flex flex-wrap items-center justify-center gap-x-5">
             <a
-              href="/confidentialitate"
+              href={href("/confidentialitate")}
               className="inline-flex min-h-10 items-center transition-colors duration-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400"
             >
-              Confidențialitate
+              {t("Confidențialitate")}
             </a>
             <a
-              href="/cookies"
+              href={href("/cookies")}
               className="inline-flex min-h-10 items-center transition-colors duration-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400"
             >
-              Cookie-uri
+              {t("Cookie-uri")}
             </a>
             <ConsentSettingsButton className="inline-flex min-h-10 cursor-pointer items-center text-xs text-slate-500 transition-colors duration-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400" />
           </nav>

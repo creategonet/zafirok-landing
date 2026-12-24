@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { Navbar } from "@/components/Navbar";
 import { FinalCTA } from "@/components/FinalCTA";
+import type { Language } from "@/lib/i18n";
+import { translator } from "@/lib/translate";
 
 /**
  * Cadrul comun al paginilor juridice. Ține tipografia documentelor lungi
@@ -8,18 +10,21 @@ import { FinalCTA } from "@/components/FinalCTA";
  * efectele vizuale din paginile de prezentare.
  */
 export function LegalShell({
+  language,
   eyebrow,
   title,
   intro,
   updated,
   children,
 }: {
+  language: Language;
   eyebrow: string;
   title: string;
   intro: string;
   updated: string;
   children: ReactNode;
 }) {
+  const t = translator(language);
   return (
     <>
       <Navbar />
@@ -35,7 +40,7 @@ export function LegalShell({
             </h1>
             <p className="mt-6 text-base leading-relaxed text-slate-400 sm:mt-7 sm:text-lg">{intro}</p>
             <p className="mt-6 border-t border-line pt-6 text-sm text-slate-500">
-              Ultima actualizare: {updated}
+              {t("Ultima actualizare:")} {updated}
             </p>
           </div>
         </section>

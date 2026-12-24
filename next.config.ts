@@ -1,7 +1,50 @@
 import type { NextConfig } from "next";
 
+/** Paginile românești, scrise fără prefixul limbii. */
+const romanianPages = ["produse", "alege-modul", "despre", "contact", "confidentialitate", "cookies"];
+
+type Condition = NonNullable<Awaited<ReturnType<NonNullable<NextConfig["redirects"]>>>[number]["missing"]>[number];
+
+/**
+ * Prima pagină se deschide singură în limba vizitatorului numai când acesta
+ * intră din afara site-ului. Cine apasă pe siglă sau pe „RO” rămâne unde a ales,
+ * iar roboții de căutare primesc exact adresa cerută.
+ */
+const notAFirstVisit: Condition[] = [
+  { type: "header", key: "sec-fetch-site", value: "same-origin" },
+  { type: "header", key: "user-agent", value: ".*([Bb]ot|[Cc]rawler|[Ss]pider|externalhit|[Pp]review).*" },
+];
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: { globalNotFound: true },
+  async redirects() {
+    return [
+      { source: "/ro", destination: "/", permanent: true },
+      { source: "/ro/:page+", destination: "/:page+", permanent: true },
+      ...["ru", "en"].flatMap((language) => [
+        {
+          source: "/",
+          destination: `/${language}`,
+          permanent: false,
+          has: [{ type: "cookie" as const, key: "zafirok_language", value: language }],
+          missing: notAFirstVisit,
+        },
+        {
+          source: "/",
+          destination: `/${language}`,
+          permanent: false,
+          has: [{ type: "header" as const, key: "accept-language", value: `${language}.*` }],
+          missing: [{ type: "cookie" as const, key: "zafirok_language" }, ...notAFirstVisit],
+        },
+      ]),
+    ];
+  },
+  async rewrites() {
+    return [
+      { source: "/", destination: "/ro" },
+      { source: `/:page(${romanianPages.join("|")})`, destination: "/ro/:page" },
+    ];
+  },
 };
 
 export default nextConfig;
