@@ -13,23 +13,6 @@ import {
 import { useLanguage } from "./LanguageProvider";
 import type { SiteText } from "@/lib/translations/site";
 
-const container = {
-  hidden: {},
-  show: {
-    transition: { staggerChildren: 0.12, delayChildren: 0.15 },
-  },
-};
-
-const item = {
-  hidden: { opacity: 0, y: 28, filter: "blur(8px)" },
-  show: {
-    opacity: 1,
-    y: 0,
-    filter: "blur(0px)",
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] as const },
-  },
-};
-
 function OrbitChip({
   icon,
   label,
@@ -209,33 +192,30 @@ export function Hero() {
       />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-5 sm:gap-12 sm:px-6 lg:grid-cols-2 lg:gap-8">
-        <motion.div variants={container} initial="hidden" animate="show" className="min-w-0">
-          <motion.div
-            variants={item}
-            className="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface/60 px-4 py-2 backdrop-blur-sm"
-          >
+        {/*
+          Textul principal e vizibil din prima afișare, fără să aștepte
+          scripturile: intrarea mișcă doar poziția, nu și opacitatea. Un text
+          ascuns până pornește JavaScript apare târziu pe telefoanele lente și
+          strică viteza măsurată de Google (Largest Contentful Paint).
+        */}
+        <div className="animate-rise min-w-0">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface/60 px-4 py-2 backdrop-blur-sm">
             <span className="animate-pulse-dot h-2 w-2 shrink-0 rounded-full bg-sapphire-400" />
             <span className="text-xs font-medium tracking-wide text-sapphire-200">
               {t("Suita software care crește odată cu afacerea ta")}
             </span>
-          </motion.div>
+          </div>
 
-          <motion.h1
-            variants={item}
-            className="font-display mt-6 text-[2.5rem] leading-[1.08] font-bold tracking-tight text-balance text-white min-[380px]:text-[2.75rem] md:text-6xl lg:text-[3.3rem]"
-          >
+          <h1 className="font-display mt-6 text-[2.5rem] leading-[1.08] font-bold tracking-tight text-balance text-white min-[380px]:text-[2.75rem] md:text-6xl lg:text-[3.3rem]">
             {t("CRM și ERP pentru afaceri mici.")}{" "}
             <span className="text-gradient sm:block">{t("Totul într-un loc.")}</span>
-          </motion.h1>
+          </h1>
 
-          <motion.p
-            variants={item}
-            className="mt-6 max-w-lg text-base leading-relaxed text-slate-400 sm:text-lg"
-          >
+          <p className="mt-6 max-w-lg text-base leading-relaxed text-slate-400 sm:text-lg">
             {t("Zafirok este un program online făcut în Moldova: clienții, comenzile, stocul și facturile stau într-un singur loc. Alegi modulul pentru domeniul tău: service auto, producție, servicii, construcții sau firmă de contabilitate.")}
-          </motion.p>
+          </p>
 
-          <motion.div variants={item} className="mt-9 flex flex-col gap-3 min-[440px]:flex-row min-[440px]:flex-wrap sm:gap-4">
+          <div className="mt-9 flex flex-col gap-3 min-[440px]:flex-row min-[440px]:flex-wrap sm:gap-4">
             <Link
               href={href("/alege-modul")}
               className="group flex items-center justify-center gap-2 rounded-2xl bg-sapphire-500 px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-sapphire-600/40 transition-all duration-200 hover:bg-sapphire-400 hover:shadow-sapphire-500/50"
@@ -249,12 +229,9 @@ export function Hero() {
             >
               {t("Solicită demo")}
             </Link>
-          </motion.div>
+          </div>
 
-          <motion.div
-            variants={item}
-            className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-slate-500"
-          >
+          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-slate-500">
             <span>
               <strong className="font-semibold text-white">4</strong> {t("sisteme integrate")}
             </span>
@@ -267,8 +244,8 @@ export function Hero() {
             <span>
               {t("Suport")} <strong className="font-semibold text-white">{t("dedicat")}</strong>
             </span>
-          </motion.div>
-        </motion.div>
+          </div>
+        </div>
 
         {/*
           Scena diagramei. Etichetele se rotesc pe cercuri și ies în afara lor cu
