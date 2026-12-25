@@ -63,6 +63,12 @@ export default async function RootLayout({
         */}
         <MetaPixel />
         <GoogleTag />
+        {/*
+          Analytics din CRM-ul CreateGO: numără vizitele fără cookie-uri, iar vizita o
+          înregistrează numai după acordul pentru statistici. Cum funcționează:
+          docs/analytics.md din depozitul CRM-ului.
+        */}
+        <script async src="https://admin.creatego.net/vizite.js" />
       </body>
     </html>
   );

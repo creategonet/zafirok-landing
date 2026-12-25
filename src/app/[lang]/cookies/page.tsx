@@ -53,10 +53,13 @@ export default async function CookiesPage({ params }: LanguageParams) {
 
       <LegalSection number={3} title={t("Statistici")}>
         <p>
-          {t("Ne arată ce pagini sunt citite și unde oamenii se opresc, în formă agregată. Pornesc numai dacă le accepți.")}
+          {t("Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.")}
         </p>
         <p>
-          {t("În acest moment nu rulăm niciun instrument de statistică pe site-ul de prezentare. Dacă adăugăm unul, actualizăm această pagină și îți cerem din nou alegerea, înainte ca instrumentul să pornească.")}
+          {t("Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.")}
+        </p>
+        <p>
+          {t("Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook.")}
         </p>
       </LegalSection>
 

@@ -58,12 +58,20 @@ export default async function PrivacyPage({ params }: LanguageParams) {
               t("12 luni"),
             ],
             [
-              t("Statistici agregate de utilizare"),
-              t("Înțelegerea modului în care e folosit site-ul"),
+              t("Numărul de vizite: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook"),
+              t("Să știm câți oameni intră pe site și de unde. Îi numărăm fără cookie-uri, cu o amprentă făcută din adresa IP și din browser"),
+              <>
+                {t("Interes legitim,")} <strong>{t("art. 6 alin. (1) lit. f)")}</strong>
+              </>,
+              t("Amprenta se șterge la sfârșitul zilei"),
+            ],
+            [
+              t("Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii se ascunde înainte să plece din browser"),
+              t("Să vedem unde se blochează oamenii și să facem site-ul mai ușor de folosit"),
               <>
                 {t("Consimțământ,")} <strong>{t("art. 6 alin. (1) lit. a)")}</strong>
               </>,
-              t("Doar dacă accepți, maximum 14 luni"),
+              t("Doar dacă accepți, 30 de zile. Dacă îți retragi acordul, vizita în curs se șterge pe loc"),
             ],
             [
               t("Identificatori publicitari Meta și Google"),
@@ -84,7 +92,7 @@ export default async function PrivacyPage({ params }: LanguageParams) {
           ]}
         />
         <p>
-          {t("Statisticile și identificatorii publicitari nu pornesc înainte să alegi. Dacă refuzi, site-ul funcționează identic.")}
+          {t("Înregistrarea vizitei și identificatorii publicitari nu pornesc înainte să alegi. Dacă refuzi, site-ul funcționează identic.")}
         </p>
       </LegalSection>
 
@@ -102,6 +110,9 @@ export default async function PrivacyPage({ params }: LanguageParams) {
           <li>
             <strong>Google LLC</strong>{t(", Statele Unite, măsurarea campaniilor, numai cu acordul tău.")}
           </li>
+          <li>
+            <strong>Contabo GmbH</strong>{t(", Germania, serverul din Franța pe care stau numărul de vizite și înregistrările. Le vede doar echipa noastră.")}
+          </li>
         </ul>
         <p>
           {t("Putem transmite date și autorităților, dar numai când o obligație legală ne impune asta și numai în limita cerută.")}
@@ -110,12 +121,12 @@ export default async function PrivacyPage({ params }: LanguageParams) {
 
       <LegalSection number={4} title={t("Transferuri în afara Republicii Moldova")}>
         <p>
-          {t("Furnizorii de mai sus prelucrează date în Statele Unite. Transferul se face în baza")}{" "}
+          {t("Vercel, Meta și Google prelucrează date în Statele Unite. Transferul se face în baza")}{" "}
           <strong>{t("clauzelor contractuale standard")}</strong>{t(", mecanism admis fără autorizare prealabilă de")} <strong>{t("art. 46 alin. (2) lit. c)")}</strong> {t("din Legea nr. 195/2024, iar pentru identificatorii publicitari și în baza consimțământului tău explicit,")}{" "}
           <strong>{t("art. 49 alin. (1) lit. a)")}</strong>.
         </p>
         <p>
-          {t("Documentele și fișierele încărcate în aplicațiile noastre sunt stocate pe servere din")}{" "}
+          {t("Numărul de vizite, înregistrările vizitelor și fișierele încărcate în aplicațiile noastre sunt stocate pe servere din")}{" "}
           <strong>{t("Franța")}</strong>{t(". Fiind în Spațiul Economic European, aceste transferuri nu necesită nicio formalitate suplimentară, conform")} <strong>{t("art. 44 alin. (2)")}</strong>.
         </p>
         <p>

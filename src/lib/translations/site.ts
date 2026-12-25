@@ -105,8 +105,8 @@ export const siteRu = {
     "Настройки конфиденциальности",
   "Cookie-uri și confidențialitate":
     "Файлы cookie и конфиденциальность",
-  "Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici de utilizare și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.":
-    "Мы используем строго необходимые файлы cookie для работы сайта. Для статистики использования и оценки кампаний нам нужно ваше согласие. Вы можете отказаться, ничего не потеряв на сайте.",
+  "Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici, adică înregistrarea vizitei, și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.":
+    "Мы используем строго необходимые файлы cookie для работы сайта. Для статистики, то есть записи визита, и для оценки кампаний нам нужно ваше согласие. Вы можете отказаться, ничего не потеряв на сайте.",
   "Detalii în":
     "Подробнее в",
   "Politica de cookie-uri":
@@ -129,8 +129,8 @@ export const siteRu = {
     "Сессия, выбор языка, безопасность. Их нельзя отключить.",
   "Statistici":
     "Статистика",
-  "Cum e folosit site-ul, în formă agregată.":
-    "Как используется сайт, в агрегированном виде.",
+  "Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii nu se vede, iar înregistrarea se șterge după 30 de zile.":
+    "Запись визита: какие страницы вы открываете, куда нажимаете и как прокручиваете. То, что вы вводите, не видно, а запись удаляется через 30 дней.",
   "Marketing":
     "Маркетинг",
   "Măsurarea campaniilor prin Meta și Google Ads. Implică transfer în SUA.":
@@ -567,8 +567,8 @@ export const siteEn: SiteStrings = {
     "Privacy settings",
   "Cookie-uri și confidențialitate":
     "Cookies and privacy",
-  "Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici de utilizare și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.":
-    "We use strictly necessary cookies to run the site. For usage statistics and campaign measurement we need your consent. You can decline without losing anything on the site.",
+  "Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici, adică înregistrarea vizitei, și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.":
+    "We use strictly necessary cookies to run the site. For statistics, meaning a recording of your visit, and for campaign measurement we need your consent. You can decline without losing anything on the site.",
   "Detalii în":
     "Details in the",
   "Politica de cookie-uri":
@@ -591,8 +591,8 @@ export const siteEn: SiteStrings = {
     "Session, language preference, security. These cannot be turned off.",
   "Statistici":
     "Statistics",
-  "Cum e folosit site-ul, în formă agregată.":
-    "How the site is used, in aggregate form.",
+  "Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii nu se vede, iar înregistrarea se șterge după 30 de zile.":
+    "A recording of your visit: which pages you open, where you click and how you scroll. What you type is hidden, and the recording is deleted after 30 days.",
   "Marketing":
     "Marketing",
   "Măsurarea campaniilor prin Meta și Google Ads. Implică transfer în SUA.":

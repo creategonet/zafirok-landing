@@ -18,7 +18,9 @@ import { useLanguage } from "./LanguageProvider";
 
 /** Se incrementează când se schimbă textul sau categoriile, ca să recerem alegerea. */
 // 2: la marketing s-a adăugat Google Ads, deci acordul dat doar pentru Meta nu mai ajunge.
-export const CONSENT_VERSION = 2;
+// 3: statisticile înseamnă înregistrarea vizitei. CRM-ul CreateGO cere aceeași versiune
+// (`src/lib/analytics/sites.ts` din depozitul lui).
+export const CONSENT_VERSION = 3;
 const STORAGE_KEY = "zafirok_consent";
 
 export interface ConsentChoice {
@@ -109,7 +111,7 @@ export default function CookieConsent() {
                   {t("Cookie-uri și confidențialitate")}
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  {t("Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici de utilizare și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.")}
+                  {t("Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici, adică înregistrarea vizitei, și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.")}
                 </p>
                 <p className="mt-2 text-sm text-slate-500">
                   {t("Detalii în")}{" "}
@@ -174,7 +176,7 @@ export default function CookieConsent() {
                     />
                     <CategoryRow
                       title={t("Statistici")}
-                      description={t("Cum e folosit site-ul, în formă agregată.")}
+                      description={t("Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii nu se vede, iar înregistrarea se șterge după 30 de zile.")}
                       checked={analytics}
                       onChange={setAnalytics}
                     />

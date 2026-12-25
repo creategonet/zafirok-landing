@@ -63,16 +63,22 @@ export const legalRu = {
     "Строго необходимо для запрошенной услуги",
   "12 luni":
     "12 месяцев",
-  "Statistici agregate de utilizare":
-    "Обобщённая статистика использования",
-  "Înțelegerea modului în care e folosit site-ul":
-    "Понимание того, как используется сайт",
+  "Numărul de vizite: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook":
+    "Число посещений: открытая страница и источник перехода, например Google или Facebook",
+  "Să știm câți oameni intră pe site și de unde. Îi numărăm fără cookie-uri, cu o amprentă făcută din adresa IP și din browser":
+    "Знать, сколько людей заходит на сайт и откуда. Мы считаем их без файлов cookie, по отпечатку из IP-адреса и браузера",
+  "Amprenta se șterge la sfârșitul zilei":
+    "Отпечаток удаляется в конце дня",
+  "Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii se ascunde înainte să plece din browser":
+    "Запись визита: какие страницы вы открываете, куда нажимаете и как прокручиваете. То, что вы вводите, скрывается ещё в браузере, до отправки",
+  "Să vedem unde se blochează oamenii și să facem site-ul mai ușor de folosit":
+    "Видеть, где люди останавливаются, и сделать сайт удобнее",
   "Consimțământ,":
     "Согласие,",
   "art. 6 alin. (1) lit. a)":
     "ст. 6 ч. (1) п. a)",
-  "Doar dacă accepți, maximum 14 luni":
-    "Только с вашего согласия, не более 14 месяцев",
+  "Doar dacă accepți, 30 de zile. Dacă îți retragi acordul, vizita în curs se șterge pe loc":
+    "Только с вашего согласия, 30 дней. Если вы отзовёте согласие, текущий визит удаляется сразу",
   "Identificatori publicitari Meta și Google":
     "Рекламные идентификаторы Meta и Google",
   "Măsurarea campaniilor de promovare":
@@ -89,8 +95,8 @@ export const legalRu = {
     "ст. 6 ч. (1) п. b)",
   "24 de luni de la ultima corespondență":
     "24 месяца с момента последней переписки",
-  "Statisticile și identificatorii publicitari nu pornesc înainte să alegi. Dacă refuzi, site-ul funcționează identic.":
-    "Статистика и рекламные идентификаторы не запускаются, пока вы не сделаете выбор. Если вы откажетесь, сайт работает точно так же.",
+  "Înregistrarea vizitei și identificatorii publicitari nu pornesc înainte să alegi. Dacă refuzi, site-ul funcționează identic.":
+    "Запись визита и рекламные идентификаторы не запускаются до вашего выбора. Если вы откажетесь, сайт работает точно так же.",
   "Cui ajung datele":
     "Кому передаются данные",
   "Nu vindem date și nu le facem publice. Le pot prelucra doar furnizorii de care avem nevoie ca să ținem site-ul în funcțiune:":
@@ -99,12 +105,14 @@ export const legalRu = {
     ", США, хостинг и журналы доступа.",
   ", Statele Unite, măsurarea campaniilor, numai cu acordul tău.":
     ", США, оценка кампаний, только с вашего согласия.",
+  ", Germania, serverul din Franța pe care stau numărul de vizite și înregistrările. Le vede doar echipa noastră.":
+    ", Германия, сервер во Франции, на котором хранятся число посещений и записи. Их видит только наша команда.",
   "Putem transmite date și autorităților, dar numai când o obligație legală ne impune asta și numai în limita cerută.":
     "Мы можем передавать данные и государственным органам, но только если этого требует закон и только в необходимом объёме.",
   "Transferuri în afara Republicii Moldova":
     "Передача данных за пределы Республики Молдова",
-  "Furnizorii de mai sus prelucrează date în Statele Unite. Transferul se face în baza":
-    "Перечисленные поставщики обрабатывают данные в США. Передача осуществляется на основании",
+  "Vercel, Meta și Google prelucrează date în Statele Unite. Transferul se face în baza":
+    "Vercel, Meta и Google обрабатывают данные в США. Передача осуществляется на основании",
   "clauzelor contractuale standard":
     "стандартных договорных положений",
   ", mecanism admis fără autorizare prealabilă de":
@@ -115,8 +123,8 @@ export const legalRu = {
     "Закона № 195/2024, а для рекламных идентификаторов — также на основании вашего явного согласия,",
   "art. 49 alin. (1) lit. a)":
     "ст. 49 ч. (1) п. a)",
-  "Documentele și fișierele încărcate în aplicațiile noastre sunt stocate pe servere din":
-    "Документы и файлы, загруженные в наши приложения, хранятся на серверах во",
+  "Numărul de vizite, înregistrările vizitelor și fișierele încărcate în aplicațiile noastre sunt stocate pe servere din":
+    "Число посещений, записи визитов и файлы, загруженные в наши приложения, хранятся на серверах во",
   "Franța":
     "Франции",
   ". Fiind în Spațiul Economic European, aceste transferuri nu necesită nicio formalitate suplimentară, conform":
@@ -193,10 +201,12 @@ export const legalRu = {
     "Запоминает выбранный вами язык: румынский, русский или английский",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Хранит сам ваш выбор в отношении cookie, чтобы не спрашивать снова",
-  "Ne arată ce pagini sunt citite și unde oamenii se opresc, în formă agregată. Pornesc numai dacă le accepți.":
-    "Они показывают в обобщённом виде, какие страницы читают и где люди останавливаются. Запускаются только с вашего согласия.",
-  "În acest moment nu rulăm niciun instrument de statistică pe site-ul de prezentare. Dacă adăugăm unul, actualizăm această pagină și îți cerem din nou alegerea, înainte ca instrumentul să pornească.":
-    "Сейчас на презентационном сайте не работает ни один инструмент статистики. Если мы его добавим, мы обновим эту страницу и снова спросим ваш выбор до того, как инструмент запустится.",
+  "Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.":
+    "Запись визита, сделанная нашим собственным инструментом: какие страницы вы открываете, куда нажимаете и как прокручиваете. Она показывает, где люди останавливаются, и запускается, только если вы принимаете статистику.",
+  "Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.":
+    "То, что вы вводите, скрывается ещё в браузере, до отправки. В браузере остаётся код визита, пока вы не закроете вкладку. Записи удаляются через 30 дней, а если вы отзовёте согласие, текущий визит удаляется сразу.",
+  "Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook.":
+    "Посещения мы считаем отдельно, без файлов cookie и ничего не сохраняя в браузере: открытая страница и источник перехода, например Google или Facebook.",
   "Pornesc numai cu acordul tău explicit și pot fi oprite oricând.":
     "Запускаются только с вашего явного согласия и могут быть отключены в любой момент.",
   "Furnizor":
@@ -287,16 +297,22 @@ export const legalEn: LegalStrings = {
     "Strictly necessary for the requested service",
   "12 luni":
     "12 months",
-  "Statistici agregate de utilizare":
-    "Aggregated usage statistics",
-  "Înțelegerea modului în care e folosit site-ul":
-    "Understanding how the website is used",
+  "Numărul de vizite: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook":
+    "The number of visits: the page opened and where you came from, for example Google or Facebook",
+  "Să știm câți oameni intră pe site și de unde. Îi numărăm fără cookie-uri, cu o amprentă făcută din adresa IP și din browser":
+    "To know how many people visit the website and from where. We count them without cookies, using a fingerprint made from the IP address and the browser",
+  "Amprenta se șterge la sfârșitul zilei":
+    "The fingerprint is deleted at the end of the day",
+  "Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii se ascunde înainte să plece din browser":
+    "A recording of your visit: which pages you open, where you click and how you scroll. What you type is hidden before anything leaves your browser",
+  "Să vedem unde se blochează oamenii și să facem site-ul mai ușor de folosit":
+    "To see where people get stuck and make the website easier to use",
   "Consimțământ,":
     "Consent,",
   "art. 6 alin. (1) lit. a)":
     "Article 6(1)(a)",
-  "Doar dacă accepți, maximum 14 luni":
-    "Only if you accept, up to 14 months",
+  "Doar dacă accepți, 30 de zile. Dacă îți retragi acordul, vizita în curs se șterge pe loc":
+    "Only if you accept, 30 days. If you withdraw your consent, the current visit is deleted at once",
   "Identificatori publicitari Meta și Google":
     "Meta and Google advertising identifiers",
   "Măsurarea campaniilor de promovare":
@@ -313,8 +329,8 @@ export const legalEn: LegalStrings = {
     "Article 6(1)(b)",
   "24 de luni de la ultima corespondență":
     "24 months from the last correspondence",
-  "Statisticile și identificatorii publicitari nu pornesc înainte să alegi. Dacă refuzi, site-ul funcționează identic.":
-    "Statistics and advertising identifiers do not start before you choose. If you decline, the website works exactly the same.",
+  "Înregistrarea vizitei și identificatorii publicitari nu pornesc înainte să alegi. Dacă refuzi, site-ul funcționează identic.":
+    "The visit recording and advertising identifiers do not start before you choose. If you decline, the website works exactly the same.",
   "Cui ajung datele":
     "Who receives the data",
   "Nu vindem date și nu le facem publice. Le pot prelucra doar furnizorii de care avem nevoie ca să ținem site-ul în funcțiune:":
@@ -323,12 +339,14 @@ export const legalEn: LegalStrings = {
     ", United States, hosting and access logs.",
   ", Statele Unite, măsurarea campaniilor, numai cu acordul tău.":
     ", United States, campaign measurement, only with your consent.",
+  ", Germania, serverul din Franța pe care stau numărul de vizite și înregistrările. Le vede doar echipa noastră.":
+    ", Germany, the server in France that holds the visit counts and the recordings. Only our team can see them.",
   "Putem transmite date și autorităților, dar numai când o obligație legală ne impune asta și numai în limita cerută.":
     "We may also disclose data to public authorities, but only when a legal obligation requires it and only to the extent required.",
   "Transferuri în afara Republicii Moldova":
     "Transfers outside the Republic of Moldova",
-  "Furnizorii de mai sus prelucrează date în Statele Unite. Transferul se face în baza":
-    "The providers above process data in the United States. The transfer is based on",
+  "Vercel, Meta și Google prelucrează date în Statele Unite. Transferul se face în baza":
+    "Vercel, Meta and Google process data in the United States. The transfer is based on",
   "clauzelor contractuale standard":
     "standard contractual clauses",
   ", mecanism admis fără autorizare prealabilă de":
@@ -339,8 +357,8 @@ export const legalEn: LegalStrings = {
     "of Law No. 195/2024, and, for advertising identifiers, also on the basis of your explicit consent,",
   "art. 49 alin. (1) lit. a)":
     "Article 49(1)(a)",
-  "Documentele și fișierele încărcate în aplicațiile noastre sunt stocate pe servere din":
-    "Documents and files uploaded to our applications are stored on servers in",
+  "Numărul de vizite, înregistrările vizitelor și fișierele încărcate în aplicațiile noastre sunt stocate pe servere din":
+    "The visit counts, the visit recordings and the files uploaded to our applications are stored on servers in",
   "Franța":
     "France",
   ". Fiind în Spațiul Economic European, aceste transferuri nu necesită nicio formalitate suplimentară, conform":
@@ -417,10 +435,12 @@ export const legalEn: LegalStrings = {
     "Remembers the language you chose: Romanian, Russian or English",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Stores your cookie choice itself, so we don't ask you again",
-  "Ne arată ce pagini sunt citite și unde oamenii se opresc, în formă agregată. Pornesc numai dacă le accepți.":
-    "They show us which pages are read and where people stop, in aggregated form. They start only if you accept them.",
-  "În acest moment nu rulăm niciun instrument de statistică pe site-ul de prezentare. Dacă adăugăm unul, actualizăm această pagină și îți cerem din nou alegerea, înainte ca instrumentul să pornească.":
-    "At the moment we run no statistics tool on the presentation website. If we add one, we will update this page and ask for your choice again before the tool starts.",
+  "Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.":
+    "A recording of your visit, made with our own tool: which pages you open, where you click and how you scroll. It shows us where people get stuck and starts only if you accept statistics.",
+  "Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.":
+    "What you type is hidden before anything leaves your browser. A visit code stays in your browser until you close the tab. Recordings are deleted after 30 days, and if you withdraw your consent, the current visit is deleted at once.",
+  "Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook.":
+    "We count visits separately, without cookies and without storing anything in your browser: the page opened and where you came from, for example Google or Facebook.",
   "Pornesc numai cu acordul tău explicit și pot fi oprite oricând.":
     "They start only with your explicit consent and can be switched off at any time.",
   "Furnizor":
