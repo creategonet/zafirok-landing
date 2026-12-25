@@ -31,7 +31,7 @@ export function LegalShell({
       <main className="overflow-hidden pt-2">
         <section className="relative px-5 pt-10 pb-14 sm:px-6 sm:pt-16 sm:pb-20">
           <div className="relative mx-auto max-w-3xl">
-            <span className="font-extrabold text-sapphire-600">
+            <span className="font-extrabold text-accent">
               {eyebrow}
             </span>
             <h1 className="mt-5 text-[2rem] leading-tight font-extrabold tracking-[-0.03em] text-balance break-words text-ink min-[380px]:text-4xl md:text-6xl">
@@ -66,7 +66,7 @@ export function LegalSection({
   return (
     <section className="border-t border-line py-10 first:border-t-0 first:pt-0">
       <h2 className="flex gap-3 text-xl font-semibold text-balance text-ink sm:gap-4 md:text-2xl">
-        <span className="pt-0.5 text-base text-sapphire-600 tabular-nums">
+        <span className="pt-0.5 text-base text-accent tabular-nums">
           {String(number).padStart(2, "0")}
         </span>
         {title}

@@ -12,17 +12,17 @@ export const pages = {
     ro: {
       title: "CRM și ERP în Moldova pentru afaceri mici · Zafirok",
       description:
-        "Alege domeniul, modulele și câți angajați ai, iar programul pornește gata setat: clienți, comenzi, finanțe și site web într-un loc. De la 9 $ pe lună.",
+        "Alege doar ce-ți trebuie: site web de la 1 $ pe lună, CRM, comenzi, clienți, finanțe, echipă și depozit. Pornește gata setat pentru domeniul tău.",
     },
     ru: {
       title: "CRM и ERP в Молдове для малого бизнеса · Zafirok",
       description:
-        "Выберите сферу, модули и число сотрудников, и программа запустится уже настроенной: клиенты, заказы, финансы и сайт в одном месте. От $9 в месяц.",
+        "Выберите только нужное: сайт от $1 в месяц, CRM, заказы, клиенты, финансы, команда и склад. Всё сразу настроено под вашу сферу.",
     },
     en: {
       title: "CRM and ERP Software for Small Businesses · Zafirok",
       description:
-        "Pick your field, modules and number of employees and the program starts already set up: clients, orders, finance and website in one place. From $9 a month.",
+        "Pick only what you need: a website from $1 a month, CRM, orders, clients, finances, team and warehouse. It starts already set up for your field.",
     },
   },
   about: {

@@ -14,7 +14,7 @@ export function ConsentSettingsButton({ className }: { className?: string }) {
       onClick={() => window.dispatchEvent(new Event("zafirok:open-consent"))}
       className={
         className ??
-        "rounded-xl border border-line bg-white px-5 py-2.5 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600"
+        "rounded-xl border border-line bg-page px-5 py-2.5 text-sm font-semibold text-ink transition-colors duration-200 hover:bg-page focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       }
     >
       {t("Setări cookie-uri")}

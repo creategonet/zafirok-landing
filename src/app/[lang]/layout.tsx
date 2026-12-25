@@ -9,6 +9,7 @@ import GoogleTag from "@/components/GoogleTag";
 import { languages } from "@/lib/i18n";
 import { pageLanguage, type LanguageParams } from "@/lib/page-language";
 import { SITE_URL } from "@/lib/seo";
+import { THEME_SCRIPT } from "@/lib/theme";
 import { siteStrings } from "@/lib/translate";
 
 // Același font ca în program, cu chirilice pentru rusă.
@@ -32,7 +33,10 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#ffffff",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1124" },
+  ],
 };
 
 export default async function RootLayout({
@@ -44,8 +48,13 @@ export default async function RootLayout({
     <html
       lang={language}
       className={`${manrope.variable} h-full antialiased`}
+      // Versiunea (închisă sau deschisă) o pune scriptul de mai jos, înainte de prima desenare.
+      suppressHydrationWarning
     >
-      <body className="min-h-full bg-white">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
+      <body className="min-h-full bg-page">
         <LanguageProvider language={language} strings={siteStrings(language)}>
           {children}
           <ConfiguratorDialog />

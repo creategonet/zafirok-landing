@@ -6,11 +6,12 @@ import { usePathname } from "next/navigation";
 import { StartButton } from "./configurator/StartButton";
 import { Logo } from "./Logo";
 import { IconMenu, IconX } from "./icons";
+import { ThemeButton } from "./ThemeButton";
 import { rememberLanguage, useLanguage } from "./LanguageProvider";
 import { homeCopy } from "@/lib/home-copy";
 import { languageNames, languages, localizedPath, pathWithoutLanguage } from "@/lib/i18n";
 
-const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600";
+const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 export function Navbar() {
   const { language, t, href } = useLanguage();
@@ -53,20 +54,23 @@ export function Navbar() {
   );
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white pt-[env(safe-area-inset-top)]">
+    <header className="sticky top-0 z-40 border-b border-line bg-page pt-[env(safe-area-inset-top)]">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-5 sm:px-8 md:h-18">
         <Link href={href("/")} aria-label={t("Zafirok, pagina principală")} className={`shrink-0 rounded ${FOCUS}`}>
           <Logo />
         </Link>
         <nav className="hidden items-center gap-7 md:flex" aria-label={t("Meniu principal")}>
           {links.map((link) => (
-            <Link key={link.href} href={href(link.href)} className={`rounded py-2 font-bold text-ink transition-colors hover:text-sapphire-600 ${FOCUS}`}>
+            <Link key={link.href} href={href(link.href)} className={`rounded py-2 font-bold text-ink transition-colors hover:text-accent ${FOCUS}`}>
               {link.label}
             </Link>
           ))}
         </nav>
         <div className="flex items-center gap-2 md:gap-4">
-          <div className="hidden md:block">{languageLinks("h-9 min-w-9 px-2")}</div>
+          <div className="hidden items-center gap-1 md:flex">
+            {languageLinks("h-9 min-w-9 px-2")}
+            <ThemeButton className={`size-10 justify-center ${FOCUS}`} />
+          </div>
           <StartButton onOpen={() => setOpen(false)} className={`inline-flex min-h-11 items-center rounded-xl bg-sapphire-600 px-5 font-bold text-white transition-colors hover:bg-sapphire-700 ${FOCUS}`}>
             {c.start}
           </StartButton>
@@ -92,7 +96,10 @@ export function Navbar() {
               </li>
             ))}
           </ul>
-          <div className="mt-2 border-t border-line pt-3">{languageLinks("h-11 min-w-14 px-3")}</div>
+          <div className="mt-2 flex items-center justify-between gap-3 border-t border-line pt-3">
+            {languageLinks("h-11 min-w-13 px-3")}
+            <ThemeButton named className={`min-h-11 gap-2 px-3 text-sm ${FOCUS}`} />
+          </div>
         </nav>
       ) : null}
     </header>

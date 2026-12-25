@@ -5,7 +5,7 @@ import { homeCopy } from "@/lib/home-copy";
 import { localizedPath, type Language } from "@/lib/i18n";
 import { programs } from "@/lib/programs";
 
-const LINK = "inline-flex min-h-10 items-center rounded transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600";
+const LINK = "inline-flex min-h-10 items-center rounded transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 /** Subsolul. Auto și Construction sunt site-uri aparte: apar numai aici. */
 export function Footer({ language }: { language: Language }) {

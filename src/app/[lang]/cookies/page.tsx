@@ -52,6 +52,11 @@ export default async function CookiesPage({ params }: LanguageParams) {
               t("Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou"),
               t("30 de zile"),
             ],
+            [
+              <code key="theme">zafirok_theme</code>,
+              t("Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului"),
+              t("Până ștergi datele site-ului din browser"),
+            ],
           ]}
         />
       </LegalSection>
@@ -64,7 +69,7 @@ export default async function CookiesPage({ params }: LanguageParams) {
           {t("Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.")}
         </p>
         <p>
-          {t("Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook.")}
+          {t("Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă, locul din care ai venit, de exemplu Google sau Facebook, și ce alegi pe prima pagină: domeniul și modulele.")}
         </p>
       </LegalSection>
 

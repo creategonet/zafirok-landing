@@ -58,7 +58,7 @@ export default async function PrivacyPage({ params }: LanguageParams) {
               t("12 luni"),
             ],
             [
-              t("Numărul de vizite: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook"),
+              t("Numărul de vizite: pagina deschisă, locul din care ai venit, de exemplu Google sau Facebook, și domeniul sau modulele alese pe prima pagină"),
               t("Să știm câți oameni intră pe site și de unde. Îi numărăm fără cookie-uri, cu o amprentă făcută din adresa IP și din browser"),
               <>
                 {t("Interes legitim,")} <strong>{t("art. 6 alin. (1) lit. f)")}</strong>

@@ -91,11 +91,11 @@ export default function CookieConsent() {
 
   if (!visible) return null;
   // Acceptul și refuzul au același aspect: niciunul nu e împins în față.
-  const choice = "min-h-11 cursor-pointer rounded-xl border-2 border-ink px-4 text-sm font-bold text-ink transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600";
-  const link = "font-bold text-sapphire-600 underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600";
+  const choice = "min-h-11 cursor-pointer rounded-xl border-2 border-ink px-4 text-sm font-bold text-ink transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+  const link = "font-bold text-accent underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
   return (
     <div role="dialog" aria-modal="false" aria-label={t("Setări de confidențialitate")} className="fixed inset-x-0 bottom-0 z-50 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6 sm:pb-6">
-      <div className="mx-auto max-h-[calc(100dvh-1.5rem)] max-w-4xl overflow-y-auto rounded-2xl border border-line bg-white p-4 shadow-[0_16px_48px_-12px_rgb(12_18_34/0.35)] sm:p-6">
+      <div className="mx-auto max-h-[calc(100dvh-1.5rem)] max-w-4xl overflow-y-auto rounded-2xl border border-line bg-raised p-4 shadow-[0_16px_48px_-12px_rgb(12_18_34/0.35)] sm:p-6">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
           <div className="max-w-xl text-sm leading-relaxed">
             <h2 className="text-base font-extrabold text-ink">{t("Cookie-uri și confidențialitate")}</h2>
@@ -109,7 +109,7 @@ export default function CookieConsent() {
           <div className="grid shrink-0 grid-cols-2 gap-2 lg:w-72">
             <button type="button" onClick={() => decide(false, false)} className={choice}>{t("Refuz toate")}</button>
             <button type="button" onClick={() => decide(true, true)} className={choice}>{t("Accept toate")}</button>
-            <button type="button" onClick={() => setShowDetails((open) => !open)} aria-expanded={showDetails} className="col-span-2 min-h-10 cursor-pointer rounded-xl text-sm font-bold text-body transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-sapphire-600">
+            <button type="button" onClick={() => setShowDetails((open) => !open)} aria-expanded={showDetails} className="col-span-2 min-h-10 cursor-pointer rounded-xl text-sm font-bold text-body transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-accent">
               {showDetails ? t("Ascunde setările") : t("Setări")}
             </button>
           </div>
@@ -160,7 +160,7 @@ function CategoryRow({
         checked={checked}
         disabled={locked}
         onChange={(event) => onChange?.(event.target.checked)}
-        className="mt-0.5 size-4 shrink-0 accent-sapphire-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600"
+        className="mt-0.5 size-4 shrink-0 accent-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       />
       <span>
         <span className="block text-sm font-medium text-ink">{title}</span>

@@ -171,6 +171,10 @@ export const siteRu = {
     "Закрыть меню",
   "Deschide meniul":
     "Открыть меню",
+  "Versiunea închisă":
+    "Тёмная версия",
+  "Versiunea deschisă":
+    "Светлая версия",
   "Meniu mobil":
     "Мобильное меню",
   "Program pentru firme de contabilitate":
@@ -349,6 +353,10 @@ export const siteEn: SiteStrings = {
     "Close menu",
   "Deschide meniul":
     "Open menu",
+  "Versiunea închisă":
+    "Dark version",
+  "Versiunea deschisă":
+    "Light version",
   "Meniu mobil":
     "Mobile menu",
   "Program pentru firme de contabilitate":

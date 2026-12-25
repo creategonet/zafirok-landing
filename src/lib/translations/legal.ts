@@ -63,8 +63,8 @@ export const legalRu = {
     "Строго необходимо для запрошенной услуги",
   "12 luni":
     "12 месяцев",
-  "Numărul de vizite: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook":
-    "Число посещений: открытая страница и источник перехода, например Google или Facebook",
+  "Numărul de vizite: pagina deschisă, locul din care ai venit, de exemplu Google sau Facebook, și domeniul sau modulele alese pe prima pagină":
+    "Число посещений: открытая страница, источник перехода, например Google или Facebook, и сфера или модули, выбранные на главной",
   "Să știm câți oameni intră pe site și de unde. Îi numărăm fără cookie-uri, cu o amprentă făcută din adresa IP și din browser":
     "Знать, сколько людей заходит на сайт и откуда. Мы считаем их без файлов cookie, по отпечатку из IP-адреса и браузера",
   "Amprenta se șterge la sfârșitul zilei":
@@ -205,12 +205,16 @@ export const legalRu = {
     "Помнит сферу, модули и число сотрудников, выбранные на главной странице, чтобы не выбирать их снова",
   "30 de zile":
     "30 дней",
+  "Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului":
+    "Помнит, какую версию сайта вы выбрали: тёмную или светлую",
+  "Până ștergi datele site-ului din browser":
+    "Пока вы не удалите данные сайта в браузере",
   "Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.":
     "Запись визита, сделанная нашим собственным инструментом: какие страницы вы открываете, куда нажимаете и как прокручиваете. Она показывает, где люди останавливаются, и запускается, только если вы принимаете статистику.",
   "Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.":
     "То, что вы вводите, скрывается ещё в браузере, до отправки. В браузере остаётся код визита, пока вы не закроете вкладку. Записи удаляются через 30 дней, а если вы отзовёте согласие, текущий визит удаляется сразу.",
-  "Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook.":
-    "Посещения мы считаем отдельно, без файлов cookie и ничего не сохраняя в браузере: открытая страница и источник перехода, например Google или Facebook.",
+  "Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă, locul din care ai venit, de exemplu Google sau Facebook, și ce alegi pe prima pagină: domeniul și modulele.":
+    "Посещения мы считаем отдельно, без файлов cookie и ничего не сохраняя в браузере: открытая страница, источник перехода, например Google или Facebook, и что вы выбираете на главной: сферу и модули.",
   "Pornesc numai cu acordul tău explicit și pot fi oprite oricând.":
     "Запускаются только с вашего явного согласия и могут быть отключены в любой момент.",
   "Furnizor":
@@ -301,8 +305,8 @@ export const legalEn: LegalStrings = {
     "Strictly necessary for the requested service",
   "12 luni":
     "12 months",
-  "Numărul de vizite: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook":
-    "The number of visits: the page opened and where you came from, for example Google or Facebook",
+  "Numărul de vizite: pagina deschisă, locul din care ai venit, de exemplu Google sau Facebook, și domeniul sau modulele alese pe prima pagină":
+    "The number of visits: the page opened, where you came from, for example Google or Facebook, and the field or modules picked on the home page",
   "Să știm câți oameni intră pe site și de unde. Îi numărăm fără cookie-uri, cu o amprentă făcută din adresa IP și din browser":
     "To know how many people visit the website and from where. We count them without cookies, using a fingerprint made from the IP address and the browser",
   "Amprenta se șterge la sfârșitul zilei":
@@ -443,12 +447,16 @@ export const legalEn: LegalStrings = {
     "Remembers the field, modules and number of employees chosen on the home page, so you do not choose them again",
   "30 de zile":
     "30 days",
+  "Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului":
+    "Remembers whether you chose the dark or the light version of the site",
+  "Până ștergi datele site-ului din browser":
+    "Until you clear the site data in your browser",
   "Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.":
     "A recording of your visit, made with our own tool: which pages you open, where you click and how you scroll. It shows us where people get stuck and starts only if you accept statistics.",
   "Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.":
     "What you type is hidden before anything leaves your browser. A visit code stays in your browser until you close the tab. Recordings are deleted after 30 days, and if you withdraw your consent, the current visit is deleted at once.",
-  "Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă și locul din care ai venit, de exemplu Google sau Facebook.":
-    "We count visits separately, without cookies and without storing anything in your browser: the page opened and where you came from, for example Google or Facebook.",
+  "Vizitele le numărăm separat, fără cookie-uri și fără să salvăm ceva în browser: pagina deschisă, locul din care ai venit, de exemplu Google sau Facebook, și ce alegi pe prima pagină: domeniul și modulele.":
+    "We count visits separately, without cookies and without storing anything in your browser: the page opened, where you came from, for example Google or Facebook, and what you pick on the home page: the field and the modules.",
   "Pornesc numai cu acordul tău explicit și pot fi oprite oricând.":
     "They start only with your explicit consent and can be switched off at any time.",
   "Furnizor":

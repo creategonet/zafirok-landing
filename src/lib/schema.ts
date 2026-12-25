@@ -1,5 +1,5 @@
 import { languages, type Language } from "./i18n";
-import { ACCOUNTING_PRICE } from "./configurator";
+import { ACCOUNTING_PRICE, PRICE } from "./configurator";
 import { homeCopy } from "./home-copy";
 import { programs } from "./programs";
 import { pages, pageUrl, SITE_URL, type PageId } from "./seo";
@@ -34,7 +34,7 @@ const organization = {
 const software = {
   business: {
     text: { ro: "Program CRM și ERP pentru producție, clinici și servicii", ru: "CRM и ERP для производства, клиник и услуг", en: "CRM and ERP software for production, clinics and services" },
-    offers: [{ price: 9, per: "per month" }],
+    offers: [{ price: PRICE.program, per: "CRM, orders and clients, per month" }, { price: PRICE.siteYear, per: "website, per year" }],
   },
   accounting: {
     text: { ro: "Program pentru firme de contabilitate", ru: "Программа для бухгалтерских фирм", en: "Software for accounting firms" },

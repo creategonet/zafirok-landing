@@ -39,9 +39,9 @@ export default async function AboutPage({ params }: LanguageParams) {
         <section className="relative px-5 pt-10 pb-16 sm:px-6 sm:pt-16 sm:pb-24">
           <div className="relative mx-auto max-w-[76rem]">
             <div className="max-w-4xl">
-              <span className="font-extrabold text-sapphire-600">{t("Despre Zafirok")}</span>
+              <span className="font-extrabold text-accent">{t("Despre Zafirok")}</span>
               <h1 className="mt-5 text-[2.375rem] leading-[1.1] font-extrabold tracking-[-0.03em] text-balance text-ink min-[380px]:text-5xl md:text-7xl md:leading-tight">
-                {t("Software pentru afaceri reale, construit de oameni care le")} <span className="text-sapphire-600">{t("înțeleg.")}</span>
+                {t("Software pentru afaceri reale, construit de oameni care le")} <span className="text-accent">{t("înțeleg.")}</span>
               </h1>
               <p className="mt-6 max-w-3xl text-lg leading-relaxed text-body sm:mt-7 sm:text-xl">
                 {t("Credem că afacerile mici și mijlocii merită sisteme moderne, fără implementări costisitoare, contracte complicate sau procese greu de înțeles.")}
@@ -57,12 +57,12 @@ export default async function AboutPage({ params }: LanguageParams) {
         <section className="px-5 py-16 sm:px-6 sm:py-24">
           <div className="mx-auto grid max-w-[76rem] gap-6 lg:grid-cols-2">
             <article className="rounded-3xl border border-line bg-mist p-6 sm:p-8 md:p-10">
-              <span className="font-extrabold text-sapphire-600">{t("Misiunea noastră")}</span>
+              <span className="font-extrabold text-accent">{t("Misiunea noastră")}</span>
               <h2 className="mt-4 text-2xl font-bold text-balance text-ink sm:text-3xl">{t("Mai puțin haos. Mai mult timp pentru creștere.")}</h2>
               <p className="mt-5 leading-8 text-body">{t("Construim sisteme care ajută antreprenorii să organizeze clienții, echipele, documentele și operațiunile într-un singur mediu. Scopul nostru este simplu: mai puțină muncă administrativă, decizii mai clare și dezvoltare sustenabilă.")}</p>
             </article>
-            <article className="rounded-3xl border border-sapphire-600 bg-sapphire-50 p-6 sm:p-8 md:p-10">
-              <span className="font-extrabold text-sapphire-600">{t("Viziunea noastră")}</span>
+            <article className="rounded-3xl border border-accent bg-sapphire-50 p-6 sm:p-8 md:p-10">
+              <span className="font-extrabold text-accent">{t("Viziunea noastră")}</span>
               <h2 className="mt-4 text-2xl font-bold text-balance text-ink sm:text-3xl">{t("Tehnologie accesibilă, adaptată fiecărei industrii.")}</h2>
               <p className="mt-5 leading-8 text-body">{t("O platformă cloud colaborativă, modulară și ușor de folosit, care crește odată cu afacerea și se adaptează fluxurilor reale din fiecare nișă.")}</p>
             </article>
@@ -72,14 +72,14 @@ export default async function AboutPage({ params }: LanguageParams) {
         <section className="relative px-5 py-16 sm:px-6 sm:py-24">
           <div className="mx-auto grid max-w-[76rem] items-center gap-10 sm:gap-14 lg:grid-cols-[0.85fr_1.15fr]">
             <div>
-              <a href="https://creatego.net" target="_blank" rel="noopener" className="inline-flex min-h-10 items-center font-extrabold text-sapphire-600 transition-colors hover:text-ink">{t("Construit de CreateGo")}</a>
+              <a href="https://creatego.net" target="_blank" rel="noopener" className="inline-flex min-h-10 items-center font-extrabold text-accent transition-colors hover:text-ink">{t("Construit de CreateGo")}</a>
               <h2 className="mt-4 text-[2rem] leading-tight font-bold text-balance text-ink min-[380px]:text-4xl md:text-5xl">{t("Produse software din 2009.")}</h2>
-              <p className="mt-6 text-base leading-7 text-body sm:text-lg sm:leading-8"><a href="https://creatego.net" target="_blank" rel="noopener" className="font-semibold text-sapphire-600 transition-colors hover:text-ink">CreateGo</a> {t("dezvoltă sisteme practice, scalabile și ușor de folosit pentru medii operaționale reale. Zafirok reunește această experiență într-un ecosistem modern pentru gestiunea afacerii.")}</p>
+              <p className="mt-6 text-base leading-7 text-body sm:text-lg sm:leading-8"><a href="https://creatego.net" target="_blank" rel="noopener" className="font-semibold text-accent transition-colors hover:text-ink">CreateGo</a> {t("dezvoltă sisteme practice, scalabile și ușor de folosit pentru medii operaționale reale. Zafirok reunește această experiență într-un ecosistem modern pentru gestiunea afacerii.")}</p>
             </div>
             <div className="grid gap-3 sm:grid-cols-2">
               {expertise.map((item) => (
                 <div key={item} className="flex items-center gap-3 rounded-2xl border border-line bg-mist px-5 py-4 text-sm font-medium text-body">
-                  <IconCheck className="h-4 w-4 shrink-0 text-sapphire-600" />{t(item)}
+                  <IconCheck className="h-4 w-4 shrink-0 text-accent" />{t(item)}
                 </div>
               ))}
             </div>
@@ -89,14 +89,14 @@ export default async function AboutPage({ params }: LanguageParams) {
         <section className="px-5 py-16 sm:px-6 sm:py-24">
           <div className="mx-auto max-w-[76rem]">
             <div className="max-w-3xl">
-              <span className="font-extrabold text-sapphire-600">{t("Cum lucrăm")}</span>
+              <span className="font-extrabold text-accent">{t("Cum lucrăm")}</span>
               <h2 className="mt-4 text-[2rem] leading-tight font-bold text-balance text-ink min-[380px]:text-4xl md:text-5xl">{t("Construim împreună cu antreprenorii.")}</h2>
               <p className="mt-5 text-base leading-7 text-body sm:text-lg sm:leading-8">{t("Ascultăm proprietarii și echipele, înțelegem provocările operaționale și prioritizăm funcțiile după nevoi reale, nu după presupuneri.")}</p>
             </div>
             <div className="mt-10 grid gap-4 sm:mt-12 sm:gap-5 md:grid-cols-2">
               {values.map((value) => (
                 <article key={value.title} className="rounded-3xl border border-line bg-mist p-6 sm:p-7">
-                  <value.icon className="h-6 w-6 text-sapphire-600" />
+                  <value.icon className="h-6 w-6 text-accent" />
                   <h3 className="mt-5 text-xl font-bold text-ink">{t(value.title)}</h3>
                   <p className="mt-3 leading-7 text-body">{t(value.text)}</p>
                 </article>
