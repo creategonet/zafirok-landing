@@ -13,7 +13,6 @@
  */
 
 import { useCallback, useEffect, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useLanguage } from "./LanguageProvider";
 
 /** Se incrementează când se schimbă textul sau categoriile, ca să recerem alegerea. */
@@ -68,7 +67,6 @@ export default function CookieConsent() {
   const [showDetails, setShowDetails] = useState(false);
   const [analytics, setAnalytics] = useState(false);
   const [marketing, setMarketing] = useState(false);
-  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     if (!readConsent()) setVisible(true);
@@ -91,119 +89,50 @@ export default function CookieConsent() {
     setShowDetails(false);
   }, []);
 
+  if (!visible) return null;
+  // Acceptul și refuzul au același aspect: niciunul nu e împins în față.
+  const choice = "min-h-11 cursor-pointer rounded-xl border-2 border-ink px-4 text-sm font-bold text-ink transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600";
+  const link = "font-bold text-sapphire-600 underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600";
   return (
-    <AnimatePresence>
-      {visible && (
-        <motion.div
-          initial={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 24 }}
-          animate={reduceMotion ? { opacity: 1 } : { opacity: 1, y: 0 }}
-          exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: 24 }}
-          transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-          role="dialog"
-          aria-modal="false"
-          aria-label={t("Setări de confidențialitate")}
-          className="fixed inset-x-0 bottom-0 z-50 px-4 pb-4 sm:px-6 sm:pb-6"
-        >
-          <div className="mx-auto max-w-4xl rounded-2xl border border-line bg-surface/95 p-5 shadow-[0_24px_60px_-20px_rgba(5,6,14,0.9)] backdrop-blur-xl sm:p-6">
-            <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between lg:gap-8">
-              <div className="max-w-xl">
-                <h2 className="font-display text-base font-semibold text-white">
-                  {t("Cookie-uri și confidențialitate")}
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  {t("Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici, adică înregistrarea vizitei, și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.")}
-                </p>
-                <p className="mt-2 text-sm text-slate-500">
-                  {t("Detalii în")}{" "}
-                  <a
-                    href={href("/cookies")}
-                    className="text-sapphire-300 underline decoration-sapphire-300/40 underline-offset-4 transition-colors hover:decoration-sapphire-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400"
-                  >
-                    {t("Politica de cookie-uri")}
-                  </a>{" "}
-                  {t("și")}{" "}
-                  <a
-                    href={href("/confidentialitate")}
-                    className="text-sapphire-300 underline decoration-sapphire-300/40 underline-offset-4 transition-colors hover:decoration-sapphire-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-400"
-                  >
-                    {t("Politica de confidențialitate")}
-                  </a>
-                  .
-                </p>
-              </div>
-
-              <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row lg:flex-col xl:flex-row">
-                <button
-                  type="button"
-                  onClick={() => decide(true, true)}
-                  className="rounded-xl bg-sapphire-500 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-sapphire-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
-                >
-                  {t("Accept toate")}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => decide(false, false)}
-                  className="rounded-xl border border-line bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
-                >
-                  {t("Refuz toate")}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setShowDetails((open) => !open)}
-                  aria-expanded={showDetails}
-                  className="rounded-xl px-5 py-2.5 text-sm font-semibold text-slate-400 transition-colors duration-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
-                >
-                  {showDetails ? t("Ascunde setările") : t("Setări")}
-                </button>
-              </div>
-            </div>
-
-            <AnimatePresence initial={false}>
-              {showDetails && (
-                <motion.div
-                  initial={reduceMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
-                  animate={reduceMotion ? { opacity: 1 } : { opacity: 1, height: "auto" }}
-                  exit={reduceMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
-                  transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden"
-                >
-                  <div className="mt-5 grid gap-3 border-t border-line pt-5 sm:grid-cols-3">
-                    <CategoryRow
-                      title={t("Strict necesare")}
-                      description={t("Sesiune, preferința de limbă, securitate. Nu pot fi dezactivate.")}
-                      checked
-                      locked
-                    />
-                    <CategoryRow
-                      title={t("Statistici")}
-                      description={t("Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii nu se vede, iar înregistrarea se șterge după 30 de zile.")}
-                      checked={analytics}
-                      onChange={setAnalytics}
-                    />
-                    <CategoryRow
-                      title={t("Marketing")}
-                      description={t("Măsurarea campaniilor prin Meta și Google Ads. Implică transfer în SUA.")}
-                      checked={marketing}
-                      onChange={setMarketing}
-                    />
-                  </div>
-
-                  <div className="mt-5 flex justify-end">
-                    <button
-                      type="button"
-                      onClick={() => decide(analytics, marketing)}
-                      className="rounded-xl border border-sapphire-500/40 bg-sapphire-500/10 px-5 py-2.5 text-sm font-semibold text-sapphire-200 transition-colors duration-200 hover:bg-sapphire-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
-                    >
-                      {t("Salvează alegerea")}
-                    </button>
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
+    <div role="dialog" aria-modal="false" aria-label={t("Setări de confidențialitate")} className="fixed inset-x-0 bottom-0 z-50 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-6 sm:pb-6">
+      <div className="mx-auto max-h-[calc(100dvh-1.5rem)] max-w-4xl overflow-y-auto rounded-2xl border border-line bg-white p-4 shadow-[0_16px_48px_-12px_rgb(12_18_34/0.35)] sm:p-6">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
+          <div className="max-w-xl text-sm leading-relaxed">
+            <h2 className="text-base font-extrabold text-ink">{t("Cookie-uri și confidențialitate")}</h2>
+            <p className="mt-1">
+              {t("Folosim cookie-uri strict necesare pentru funcționarea site-ului. Pentru statistici, adică înregistrarea vizitei, și pentru măsurarea campaniilor avem nevoie de acordul tău. Poți refuza fără să pierzi nimic din site.")}{" "}
+              {t("Detalii în")}{" "}
+              <a href={href("/cookies")} className={link}>{t("Politica de cookie-uri")}</a> {t("și")}{" "}
+              <a href={href("/confidentialitate")} className={link}>{t("Politica de confidențialitate")}</a>.
+            </p>
           </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+          <div className="grid shrink-0 grid-cols-2 gap-2 lg:w-72">
+            <button type="button" onClick={() => decide(false, false)} className={choice}>{t("Refuz toate")}</button>
+            <button type="button" onClick={() => decide(true, true)} className={choice}>{t("Accept toate")}</button>
+            <button type="button" onClick={() => setShowDetails((open) => !open)} aria-expanded={showDetails} className="col-span-2 min-h-10 cursor-pointer rounded-xl text-sm font-bold text-body transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-sapphire-600">
+              {showDetails ? t("Ascunde setările") : t("Setări")}
+            </button>
+          </div>
+        </div>
+        {showDetails ? (
+          <>
+            <div className="mt-4 grid gap-3 border-t border-line pt-4 sm:grid-cols-3">
+              <CategoryRow title={t("Strict necesare")} description={t("Sesiune, preferința de limbă, securitate. Nu pot fi dezactivate.")} checked locked />
+              <CategoryRow
+                title={t("Statistici")}
+                description={t("Înregistrarea vizitei: ce pagini deschizi, unde apeși și cum derulezi. Ce scrii nu se vede, iar înregistrarea se șterge după 30 de zile.")}
+                checked={analytics}
+                onChange={setAnalytics}
+              />
+              <CategoryRow title={t("Marketing")} description={t("Măsurarea campaniilor prin Meta și Google Ads. Implică transfer în SUA.")} checked={marketing} onChange={setMarketing} />
+            </div>
+            <div className="mt-4 flex justify-end">
+              <button type="button" onClick={() => decide(analytics, marketing)} className={choice}>{t("Salvează alegerea")}</button>
+            </div>
+          </>
+        ) : null}
+      </div>
+    </div>
   );
 }
 
@@ -223,7 +152,7 @@ function CategoryRow({
   return (
     <label
       className={`flex gap-3 rounded-xl border border-line p-3.5 ${
-        locked ? "opacity-60" : "cursor-pointer transition-colors duration-200 hover:bg-white/[0.03]"
+        locked ? "opacity-60" : "cursor-pointer transition-colors duration-200 hover:bg-mist"
       }`}
     >
       <input
@@ -231,11 +160,11 @@ function CategoryRow({
         checked={checked}
         disabled={locked}
         onChange={(event) => onChange?.(event.target.checked)}
-        className="mt-0.5 size-4 shrink-0 accent-sapphire-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-300"
+        className="mt-0.5 size-4 shrink-0 accent-sapphire-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sapphire-600"
       />
       <span>
-        <span className="block text-sm font-medium text-white">{title}</span>
-        <span className="mt-1 block text-xs leading-relaxed text-slate-500">{description}</span>
+        <span className="block text-sm font-medium text-ink">{title}</span>
+        <span className="mt-1 block text-xs leading-relaxed text-body">{description}</span>
       </span>
     </label>
   );

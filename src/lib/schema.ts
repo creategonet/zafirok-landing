@@ -1,6 +1,7 @@
 import { languages, type Language } from "./i18n";
-import { guideQuestions } from "./module-guide";
-import { modules, type ModuleId } from "./modules";
+import { ACCOUNTING_PRICE } from "./configurator";
+import { homeCopy } from "./home-copy";
+import { programs } from "./programs";
 import { pages, pageUrl, SITE_URL, type PageId } from "./seo";
 
 const ORGANIZATION = `${SITE_URL}/#organization`;
@@ -29,39 +30,34 @@ const organization = {
   ],
 };
 
-const softwareNames: Record<ModuleId, Record<Language, string>> = {
-  business: { ro: "Program CRM și ERP pentru producție, clinici și servicii", ru: "CRM и ERP для производства, клиник и услуг", en: "CRM and ERP software for production, clinics and services" },
-  construction: { ro: "Program pentru firme de construcții", ru: "Программа для строительных фирм", en: "Software for construction companies" },
-  auto: { ro: "Program CRM pentru service auto", ru: "CRM для автосервиса", en: "Auto repair shop software" },
-  accounting: { ro: "Program pentru firme de contabilitate", ru: "Программа для бухгалтерских фирм", en: "Software for accounting firms" },
-};
-
-function software(id: ModuleId, language: Language) {
-  const { name, url, monthlyUsd } = modules[id];
-  return {
-    "@type": "SoftwareApplication",
-    name,
-    description: softwareNames[id][language],
-    url: url[language],
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "Web browser",
-    publisher: { "@id": ORGANIZATION },
-    offers: monthlyUsd.map(({ amount, per }) => ({
-      "@type": "Offer",
-      price: amount,
-      priceCurrency: "USD",
-      description: per === "month" ? "per month" : `per ${per}, per month`,
-    })),
-  };
-}
+/** Programele promovate pe site, cu prețul de pornire care se vede în pagină. */
+const software = {
+  business: {
+    text: { ro: "Program CRM și ERP pentru producție, clinici și servicii", ru: "CRM и ERP для производства, клиник и услуг", en: "CRM and ERP software for production, clinics and services" },
+    offers: [{ price: 9, per: "per month" }],
+  },
+  accounting: {
+    text: { ro: "Program pentru firme de contabilitate", ru: "Программа для бухгалтерских фирм", en: "Software for accounting firms" },
+    offers: [{ price: ACCOUNTING_PRICE.user, per: "per user, per month" }, { price: ACCOUNTING_PRICE.company, per: "per company, per month" }],
+  },
+} as const;
 
 function programList(language: Language) {
   return {
     "@type": "ItemList",
-    itemListElement: (Object.keys(modules) as ModuleId[]).map((id, index) => ({
+    itemListElement: (["business", "accounting"] as const).map((id, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      item: software(id, language),
+      item: {
+        "@type": "SoftwareApplication",
+        name: programs[id].name,
+        description: software[id].text[language],
+        url: programs[id].url[language],
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web browser",
+        publisher: { "@id": ORGANIZATION },
+        offers: software[id].offers.map(({ price, per }) => ({ "@type": "Offer", price, priceCurrency: "USD", description: per })),
+      },
     })),
   };
 }
@@ -85,19 +81,18 @@ function webPage(page: PageId, language: Language, type = "WebPage") {
 export function pageSchema(page: PageId, language: Language): object {
   const site = { "@type": "WebSite", "@id": WEBSITE, name: "Zafirok", url: `${SITE_URL}/`, inLanguage: [...languages], publisher: { "@id": ORGANIZATION } };
   const graph: object[] = [organization, site];
-  if (page === "home" || page === "products" || page === "guide") graph.push(webPage(page, language), programList(language));
-  if (page === "about") graph.push(webPage(page, language, "AboutPage"));
-  if (page === "contact") graph.push(webPage(page, language, "ContactPage"));
-  if (page === "guide") {
-    graph.push({
+  if (page === "home") {
+    graph.push(webPage(page, language), programList(language), {
       "@type": "FAQPage",
       inLanguage: language,
-      mainEntity: guideQuestions.map(({ question, answer }) => ({
+      mainEntity: homeCopy[language].questions.items.map(([question, answer]) => ({
         "@type": "Question",
-        name: question[language],
-        acceptedAnswer: { "@type": "Answer", text: answer[language] },
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
       })),
     });
   }
+  if (page === "about") graph.push(webPage(page, language, "AboutPage"));
+  if (page === "contact") graph.push(webPage(page, language, "ContactPage"));
   return { "@context": "https://schema.org", "@graph": graph };
 }

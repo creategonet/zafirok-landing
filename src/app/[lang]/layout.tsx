@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "../globals.css";
 import { LanguageProvider } from "@/components/LanguageProvider";
+import { ConfiguratorDialog } from "@/components/configurator/ConfiguratorDialog";
 import CookieConsent from "@/components/CookieConsent";
 import MetaPixel from "@/components/MetaPixel";
 import GoogleTag from "@/components/GoogleTag";
@@ -10,15 +11,8 @@ import { pageLanguage, type LanguageParams } from "@/lib/page-language";
 import { SITE_URL } from "@/lib/seo";
 import { siteStrings } from "@/lib/translate";
 
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin", "latin-ext"],
-});
-
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
-  subsets: ["latin", "latin-ext"],
-});
+// Același font ca în program, cu chirilice pentru rusă.
+const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin", "latin-ext", "cyrillic"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -38,7 +32,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#05060e",
+  themeColor: "#ffffff",
 };
 
 export default async function RootLayout({
@@ -49,11 +43,12 @@ export default async function RootLayout({
   return (
     <html
       lang={language}
-      className={`${inter.variable} ${spaceGrotesk.variable} h-full antialiased`}
+      className={`${manrope.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-ink">
+      <body className="min-h-full bg-white">
         <LanguageProvider language={language} strings={siteStrings(language)}>
           {children}
+          <ConfiguratorDialog />
           <CookieConsent />
         </LanguageProvider>
         {/*

@@ -1,78 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #05060e;
-  --color-surface: #0a0e1e;
-  --color-line: #93b0ff1f;
-  --color-sapphire-200: #b7c8ff;
+  /* Site luminos: hârtie albă, text aproape negru, un singur albastru. */
+  --color-ink: #0c1222;
+  --color-body: #465068;
+  --color-mist: #f3f5f9;
+  --color-line: #dfe4ee;
+  --color-sapphire-50: #eef1ff;
   --color-sapphire-300: #93b0ff;
-  --color-sapphire-400: #6d8dff;
   --color-sapphire-500: #4b6bf5;
-  --color-sapphire-600: #3a55d6;
-  --color-sapphire-700: #2c41ab;
+  --color-sapphire-600: #3450d8;
+  --color-sapphire-700: #2840b4;
 
-  --font-display: var(--font-space-grotesk);
-  --font-sans: var(--font-inter);
-
-  --animate-rise: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-  @keyframes rise {
-    from {
-      transform: translateY(20px);
-    }
-  }
-
-  --animate-marquee: marquee 36s linear infinite;
-  @keyframes marquee {
-    to {
-      transform: translateX(-50%);
-    }
-  }
-
-  --animate-orbit: orbit 44s linear infinite;
-  @keyframes orbit {
-    to {
-      transform: rotate(360deg);
-    }
-  }
-
-  --animate-orbit-reverse: orbit-reverse 44s linear infinite;
-  @keyframes orbit-reverse {
-    to {
-      transform: rotate(-360deg);
-    }
-  }
-
-  --animate-aurora: aurora 16s ease-in-out infinite alternate;
-  @keyframes aurora {
-    from {
-      transform: translate3d(-6%, -4%, 0) scale(1);
-    }
-    to {
-      transform: translate3d(7%, 6%, 0) scale(1.18);
-    }
-  }
-
-  --animate-float: float 7s ease-in-out infinite;
-  @keyframes float {
-    0%,
-    100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-12px);
-    }
-  }
-
-  --animate-pulse-dot: pulse-dot 2.4s ease-in-out infinite;
-  @keyframes pulse-dot {
-    0%,
-    100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.35;
-    }
-  }
+  /* Fontul programului: trecerea spre factory.zafirok.com nu schimbă literele. */
+  --font-sans: var(--font-manrope);
 }
 
 html {
@@ -87,8 +28,8 @@ body {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
-  background: var(--color-ink);
-  color: #cbd5e1;
+  background: #fff;
+  color: var(--color-body);
   font-family: var(--font-sans), system-ui, sans-serif;
 }
 
@@ -115,20 +56,6 @@ h3 {
   color: #fff;
 }
 
-.text-gradient {
-  background: linear-gradient(100deg, #b7c8ff 0%, #6d8dff 45%, #22d3ee 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.bg-grid {
-  background-image:
-    linear-gradient(to right, #93b0ff12 1px, transparent 1px),
-    linear-gradient(to bottom, #93b0ff12 1px, transparent 1px);
-  background-size: 56px 56px;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -142,19 +69,19 @@ h3 {
 
 /* Tipografia documentelor juridice: text lung, citit o dată, nu scanat. */
 .legal-body a {
-  color: var(--color-sapphire-300);
+  color: var(--color-sapphire-600);
   text-decoration: underline;
-  text-decoration-color: #93b0ff66;
+  text-decoration-color: #3450d866;
   text-underline-offset: 4px;
   transition: text-decoration-color 200ms;
 }
 
 .legal-body a:hover {
-  text-decoration-color: var(--color-sapphire-300);
+  text-decoration-color: var(--color-sapphire-600);
 }
 
 .legal-body a:focus-visible {
-  outline: 2px solid var(--color-sapphire-400);
+  outline: 2px solid var(--color-sapphire-600);
   outline-offset: 3px;
   border-radius: 3px;
 }
@@ -179,22 +106,50 @@ h3 {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--color-sapphire-400);
+  background: var(--color-sapphire-600);
 }
 
 .legal-body strong {
-  color: #e7ecff;
+  color: var(--color-ink);
   font-weight: 600;
 }
 
 /* Marchează vizibil informația pe care încă nu o avem, ca să nu ajungă
    publicată ca și cum ar fi confirmată. */
 .legal-todo {
-  color: #ffd93d;
-  border-bottom: 1px dashed #ffd93d66;
+  color: #9a5b00;
+  border-bottom: 1px dashed #9a5b0066;
 }
 
-/* Space Grotesk nu are litere chirilice: titlurile rusești iau fontul textului. */
-html:lang(ru) {
-  --font-display: var(--font-inter);
+/* Fereastra de alegere: pe telefon tot ecranul, pe calculator în mijloc. */
+dialog.configurator {
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: var(--color-body);
+}
+
+dialog.configurator::backdrop {
+  background: rgb(12 18 34 / 0.55);
+}
+
+@media (min-width: 768px) {
+  dialog.configurator {
+    width: min(58rem, calc(100vw - 3rem));
+    height: auto;
+    max-height: min(46rem, calc(100dvh - 3rem));
+    margin: auto;
+    border-radius: 1.75rem;
+  }
+}
+
+/* Cât e deschisă fereastra, pagina din spate stă pe loc. */
+html:has(dialog.configurator[open]) {
+  overflow: hidden;
 }

@@ -47,6 +47,11 @@ export default async function CookiesPage({ params }: LanguageParams) {
               t("Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar"),
               t("12 luni"),
             ],
+            [
+              <code key="configurator">zafirok_configurator</code>,
+              t("Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou"),
+              t("30 de zile"),
+            ],
           ]}
         />
       </LegalSection>

@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# zafirok.com
 
-## Getting Started
-
-First, run the development server:
+Prima pagină lasă vizitatorul să-și aleagă domeniul, modulele și numărul de angajați, apoi îl trimite la contul nou din Factory (`factory.zafirok.com`) sau, pentru o firmă de contabilitate, din Accounting. Alegerile ajung acolo gata completate.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # http://localhost:3000
+npx tsc --noEmit && npm run lint && npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Site-ul se publică singur pe Vercel după push pe `main`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Configuratorul
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/lib/configurator.ts`: domeniile, modulele, prețul și adresa cu care se deschide contul nou.
+- `src/lib/configurator-store.ts`: alegerile vizitatorului, păstrate 30 de zile în browser (`zafirok_configurator`, trecut și în politica de cookie-uri).
+- `src/components/configurator/`: domeniile, modulele și fereastra.
+- `src/lib/home-copy.ts`: textele primei pagini, în română, rusă și engleză.
 
-## Learn More
+Numele, modulele existente pentru fiecare domeniu și prețurile sunt cele din Factory. Când se schimbă acolo (`lib/signup-setup.ts`, `docs/signup-setup.md`), se schimbă și aici.
 
-To learn more about Next.js, take a look at the following resources:
+Adresele trimise:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Factory: `/setup?type=windows&modules=site,finance&employees=6&lang=ro`
+- Accounting: `/signup?employees=5&companies=40&lang=ro`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+„Schimbă” din programe duce înapoi la `/?type=…&modules=…&employees=…#configurator`, cu fereastra deschisă. În adrese nu se pune nimic personal.
 
-## Deploy on Vercel
+Local, `NEXT_PUBLIC_FACTORY_ORIGIN` și `NEXT_PUBLIC_ACCOUNTING_ORIGIN` duc spre programele pornite pe calculator, iar în Factory `ZAFIROK_SITE_ORIGIN` duce înapoi.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Reguli
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Zafirok Auto Service și Zafirok Construction sunt site-uri aparte: au link numai în subsol.
+- Paginile vechi `/produse` și `/alege-modul` duc la prima pagină.
+- Fotografiile domeniilor stau în `public/domenii`, 720 × 540, webp.

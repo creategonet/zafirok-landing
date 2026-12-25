@@ -201,6 +201,10 @@ export const legalRu = {
     "Запоминает выбранный вами язык: румынский, русский или английский",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Хранит сам ваш выбор в отношении cookie, чтобы не спрашивать снова",
+  "Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
+    "Помнит сферу, модули и число сотрудников, выбранные на главной странице, чтобы не выбирать их снова",
+  "30 de zile":
+    "30 дней",
   "Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.":
     "Запись визита, сделанная нашим собственным инструментом: какие страницы вы открываете, куда нажимаете и как прокручиваете. Она показывает, где люди останавливаются, и запускается, только если вы принимаете статистику.",
   "Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.":
@@ -435,6 +439,10 @@ export const legalEn: LegalStrings = {
     "Remembers the language you chose: Romanian, Russian or English",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Stores your cookie choice itself, so we don't ask you again",
+  "Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
+    "Remembers the field, modules and number of employees chosen on the home page, so you do not choose them again",
+  "30 de zile":
+    "30 days",
   "Înregistrarea vizitei, făcută cu instrumentul nostru: ce pagini deschizi, unde apeși și cum derulezi. Ne arată unde se blochează oamenii și pornește numai dacă accepți statisticile.":
     "A recording of your visit, made with our own tool: which pages you open, where you click and how you scroll. It shows us where people get stuck and starts only if you accept statistics.",
   "Ce scrii se ascunde înainte să plece din browser. În browser rămâne un cod al vizitei, până închizi fila. Înregistrările se șterg după 30 de zile, iar dacă îți retragi acordul, vizita în curs se șterge pe loc.":

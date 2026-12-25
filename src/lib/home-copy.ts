@@ -1,0 +1,272 @@
+import type { Language } from "./i18n";
+
+/** Textele primei pagini și ale ferestrei de configurare, pe limbi. */
+const ro = {
+  nav: { fields: "Domenii", modules: "Module", prices: "Prețuri", contact: "Contact", about: "Despre", start: "Începe" },
+  hero: {
+    title: "Ce afacere ai?",
+    text: "Zafirok ține clienții, comenzile, banii și site-ul firmei într-un singur loc. Alege domeniul și pornești cu totul gata setat.",
+    all: "Toate domeniile",
+  },
+  modules: {
+    title: "Ce vrei să ai în program?",
+    text: "Apasă pe ce te interesează. Restul îl adaugi oricând.",
+    included: "Mereu incluse",
+    includedList: ["Clienți", "Comenzi pe etape", "Echipă și acces pe roluri"],
+    next: "Continuă",
+  },
+  look: {
+    title: "Așa arată",
+    points: [
+      { title: "Pe calculator și pe telefon", text: "Același program în browser și în aplicația pentru iPhone și Android." },
+      { title: "Fiecare vede doar partea lui", text: "Tu hotărăști cine vede banii, clienții și comenzile." },
+      { title: "În trei limbi", text: "Fiecare om din echipă lucrează în română, rusă sau engleză." },
+    ],
+    desktopAlt: "Prima pagină din Zafirok, cu încasări, comenzi și grafic, pe date demonstrative",
+    phoneAlt: "Comenzile pe etape în aplicația de pe telefon, pe date demonstrative",
+  },
+  prices: {
+    title: "Cât costă",
+    text: "Plătești lunar, numai ce folosești. Începi gratuit, fără card.",
+    lines: [
+      ["Programul, cu un administrator", "9 $"],
+      ["Modulul domeniului, la producție, clinici, saloane și imobiliare", "+10 $"],
+      ["Fiecare angajat", "+3 $"],
+      ["Finanțe și salarii", "+5 $"],
+      ["Bancă, e-Factura, livrări: fiecare", "+5 $"],
+      ["Depozit cu peste 10 produse", "de la +5 $"],
+    ],
+    example: "De exemplu, un atelier de mobilă cu 2 angajați și finanțe plătește 30 $ pe lună.",
+    calculate: "Calculează prețul tău",
+    accountingTitle: "Firmă de contabilitate",
+    accountingText: "Are programul ei, Zafirok Accounting: termene, e-Factura și bancă pentru fiecare companie.",
+    accountingLines: [
+      ["Fiecare utilizator", "3 $"],
+      ["Fiecare companie din evidență", "1 $"],
+    ],
+  },
+  clients: {
+    title: "Ce spun clienții",
+    items: [
+      { name: "Valeriu Starciuc", company: "ElectricSigur.com, electricitate și renovări", program: "Zafirok Construction", quote: "Acum înregistrez toate proiectele în CRM și este atât de ușor să țin evidența, chiar e o plăcere. (…) Recomand: este mai simplu decât să ții calculele pe foaie și îți ia mai puțin timp decât să notezi în caiet." },
+      { name: "Irina Istrati", company: "Optim Prime Motors, service auto", program: "Zafirok Auto Service", quote: "Le-am sugerat câteva îmbunătățiri și le-au implementat foarte rapid. Este un sistem digital modern pentru service auto." },
+      { name: "Vitalie Maican", company: "BimmerMD, service auto", program: "Zafirok Auto Service", quote: "Având câteva filiale, s-a dovedit a fi cea mai bună soluție. Este ușor de folosit, iar totul este gândit exact pentru nevoile pe care le avem într-un service auto." },
+    ],
+  },
+  questions: {
+    title: "Întrebări",
+    items: [
+      ["Ce se întâmplă după ce aleg?", "Ajungi la crearea contului cu tot ce ai ales. Scrii emailul și parola, apoi numele firmei și telefonul, iar programul pornește cu domeniul și modulele tale."],
+      ["Cât e gratuit?", "Primele 3 zile, fără card. Perioada crește până la 30 de zile pe măsură ce folosești programul. Banca și e-Factura au câte 3 zile gratuite de la conectare."],
+      ["Pot schimba modulele mai târziu?", "Da. Le pornești și le oprești oricând din setări, iar prețul se schimbă odată cu ele."],
+      ["Ce înseamnă CRM și ERP?", "CRM e partea cu clienții: cine sunt, ce au cerut și ce urmează. ERP e partea cu munca firmei: comenzile, stocul, echipa și banii. În Zafirok le ai pe amândouă."],
+      ["Domeniul meu nu e în listă. Ce fac?", "Alege „Alt domeniu”. Pornești cu clienți, comenzi pe etape și echipă, iar etapele le numești cum vrei."],
+    ],
+  },
+  help: { title: "Nu știi ce să alegi?", text: "Spune-ne cu ce te ocupi și câți oameni ai. Alegem împreună.", call: "Sună la +373 69 113 495" },
+  dialog: {
+    chooseType: "Ce afacere ai?",
+    change: "Schimbă",
+    close: "Închide",
+    employees: "Câți angajați ai, fără tine?",
+    companies: "Câte companii ai în evidență?",
+    less: "Mai puțin",
+    more: "Mai mult",
+    modules: "Ce vrei să folosești?",
+    missing: (names: string) => `Nu există încă pentru domeniul tău: ${names}.`,
+    accountingIncluded: "Ai incluse",
+    accountingList: ["Termene și declarații", "e-Factura și bancă pe companie", "Documente și portal pentru clienți", "Onorarii și încasări"],
+    price: (amount: number) => `${amount} $ pe lună`,
+    after: "după perioada gratuită",
+    warehouse: "Depozitul e gratuit până la 10 produse, apoi de la 5 $.",
+    seo: "Căutările în Google se plătesc separat.",
+    start: "Creează contul",
+  },
+  footer: {
+    text: "Program online pentru firme mici și mijlocii. Făcut de CreateGo, în Moldova.",
+    site: "Zafirok", programs: "Programe", separate: "Site-uri aparte",
+    main: "Zafirok CRM + ERP", rights: "Toate drepturile rezervate.", legal: "Informații juridice",
+    privacy: "Confidențialitate", cookies: "Cookie-uri",
+  },
+};
+export type HomeCopy = typeof ro;
+
+const ru: HomeCopy = {
+  nav: { fields: "Сферы", modules: "Модули", prices: "Цены", contact: "Контакты", about: "О нас", start: "Начать" },
+  hero: {
+    title: "Чем вы занимаетесь?",
+    text: "Zafirok ведёт клиентов, заказы, деньги и сайт компании в одном месте. Выберите сферу и начните с уже настроенной программой.",
+    all: "Все сферы",
+  },
+  modules: {
+    title: "Что вам нужно в программе?",
+    text: "Нажмите на то, что вам интересно. Остальное добавите в любой момент.",
+    included: "Всегда включены",
+    includedList: ["Клиенты", "Заказы по этапам", "Команда и доступ по ролям"],
+    next: "Продолжить",
+  },
+  look: {
+    title: "Как это выглядит",
+    points: [
+      { title: "На компьютере и на телефоне", text: "Одна и та же программа в браузере и в приложении для iPhone и Android." },
+      { title: "Каждый видит только своё", text: "Вы решаете, кто видит деньги, клиентов и заказы." },
+      { title: "На трёх языках", text: "Каждый в команде работает на румынском, русском или английском." },
+    ],
+    desktopAlt: "Главная страница Zafirok с поступлениями, заказами и графиком, на демонстрационных данных",
+    phoneAlt: "Заказы по этапам в приложении на телефоне, на демонстрационных данных",
+  },
+  prices: {
+    title: "Сколько стоит",
+    text: "Оплата помесячная, только за то, чем пользуетесь. Начинаете бесплатно, без карты.",
+    lines: [
+      ["Программа с одним администратором", "$9"],
+      ["Модуль сферы: производство, клиники, салоны и недвижимость", "+$10"],
+      ["Каждый сотрудник", "+$3"],
+      ["Финансы и зарплаты", "+$5"],
+      ["Банк, e-Factura, доставка: каждый модуль", "+$5"],
+      ["Склад, если товаров больше 10", "от +$5"],
+    ],
+    example: "Например, мебельная мастерская с 2 сотрудниками и финансами платит $30 в месяц.",
+    calculate: "Рассчитать свою цену",
+    accountingTitle: "Бухгалтерская фирма",
+    accountingText: "Для неё есть своя программа, Zafirok Accounting: сроки, e-Factura и банк по каждой компании.",
+    accountingLines: [
+      ["Каждый пользователь", "$3"],
+      ["Каждая компания на учёте", "$1"],
+    ],
+  },
+  clients: {
+    title: "Что говорят клиенты",
+    items: [
+      { name: "Valeriu Starciuc", company: "ElectricSigur.com, электрика и ремонт", program: "Zafirok Construction", quote: "Теперь я вношу все проекты в CRM, и вести учёт так легко, что это даже в удовольствие. (…) Рекомендую: это проще, чем считать на листке, и занимает меньше времени, чем записывать в тетрадь." },
+      { name: "Irina Istrati", company: "Optim Prime Motors, автосервис", program: "Zafirok Auto Service", quote: "Я предложила несколько улучшений, и их очень быстро внедрили. Это современная цифровая система для автосервиса." },
+      { name: "Vitalie Maican", company: "BimmerMD, автосервис", program: "Zafirok Auto Service", quote: "У нас несколько филиалов, и это оказалось лучшим решением. Система простая в использовании, и всё продумано именно под задачи автосервиса." },
+    ],
+  },
+  questions: {
+    title: "Вопросы",
+    items: [
+      ["Что будет после выбора?", "Вы попадёте на создание аккаунта со всем, что выбрали. Введёте почту и пароль, затем название фирмы и телефон, и программа откроется с вашей сферой и модулями."],
+      ["Сколько это бесплатно?", "Первые 3 дня, без карты. Срок растёт до 30 дней по мере того, как вы пользуетесь программой. У банка и e-Factura по 3 бесплатных дня с момента подключения."],
+      ["Можно ли потом изменить модули?", "Да. Их можно включать и выключать в настройках в любой момент, и цена меняется вместе с ними."],
+      ["Что такое CRM и ERP?", "CRM — это часть про клиентов: кто они, что просили и что дальше. ERP — часть про работу фирмы: заказы, склад, команда и деньги. В Zafirok есть обе."],
+      ["Моей сферы нет в списке. Что делать?", "Выберите «Другая сфера». Вы начнёте с клиентами, заказами по этапам и командой, а этапы назовёте как удобно."],
+    ],
+  },
+  help: { title: "Не знаете, что выбрать?", text: "Расскажите, чем вы занимаетесь и сколько у вас людей. Выберем вместе.", call: "Позвонить: +373 69 113 495" },
+  dialog: {
+    chooseType: "Чем вы занимаетесь?",
+    change: "Изменить",
+    close: "Закрыть",
+    employees: "Сколько у вас сотрудников, кроме вас?",
+    companies: "Сколько компаний вы ведёте?",
+    less: "Меньше",
+    more: "Больше",
+    modules: "Чем хотите пользоваться?",
+    missing: (names: string) => `Для вашей сферы пока нет: ${names}.`,
+    accountingIncluded: "Уже включено",
+    accountingList: ["Сроки и отчётность", "e-Factura и банк по каждой компании", "Документы и кабинет для клиентов", "Гонорары и оплаты"],
+    price: (amount: number) => `$${amount} в месяц`,
+    after: "после бесплатного периода",
+    warehouse: "Склад бесплатен до 10 товаров, дальше от $5.",
+    seo: "Проверки в Google оплачиваются отдельно.",
+    start: "Создать аккаунт",
+  },
+  footer: {
+    text: "Онлайн-программа для малого и среднего бизнеса. Сделано компанией CreateGo в Молдове.",
+    site: "Zafirok", programs: "Программы", separate: "Отдельные сайты",
+    main: "Zafirok CRM + ERP", rights: "Все права защищены.", legal: "Юридическая информация",
+    privacy: "Конфиденциальность", cookies: "Cookie",
+  },
+};
+
+const en: HomeCopy = {
+  nav: { fields: "Fields", modules: "Modules", prices: "Prices", contact: "Contact", about: "About", start: "Start" },
+  hero: {
+    title: "What's your business?",
+    text: "Zafirok keeps your clients, orders, money and website in one place. Pick your field and start with everything already set up.",
+    all: "All fields",
+  },
+  modules: {
+    title: "What do you want in it?",
+    text: "Tap what interests you. You can add the rest anytime.",
+    included: "Always included",
+    includedList: ["Clients", "Orders by stage", "Team and access by role"],
+    next: "Continue",
+  },
+  look: {
+    title: "What it looks like",
+    points: [
+      { title: "On your computer and phone", text: "The same program in the browser and in the iPhone and Android app." },
+      { title: "Everyone sees only their part", text: "You decide who sees the money, the clients and the orders." },
+      { title: "In three languages", text: "Each person on the team works in Romanian, Russian or English." },
+    ],
+    desktopAlt: "The Zafirok home screen with payments, orders and a chart, on demo data",
+    phoneAlt: "Orders by stage in the phone app, on demo data",
+  },
+  prices: {
+    title: "What it costs",
+    text: "You pay monthly, only for what you use. You start free, with no card.",
+    lines: [
+      ["The program, with one administrator", "$9"],
+      ["Module for your field: production, clinics, salons and real estate", "+$10"],
+      ["Each employee", "+$3"],
+      ["Finance and payroll", "+$5"],
+      ["Bank, e-Factura, deliveries: each", "+$5"],
+      ["Warehouse with more than 10 products", "from +$5"],
+    ],
+    example: "For example, a furniture workshop with 2 employees and finance pays $30 a month.",
+    calculate: "Work out your price",
+    accountingTitle: "Accounting firm",
+    accountingText: "It has its own program, Zafirok Accounting: deadlines, e-Factura and bank for each company.",
+    accountingLines: [
+      ["Each user", "$3"],
+      ["Each company you manage", "$1"],
+    ],
+  },
+  clients: {
+    title: "What clients say",
+    items: [
+      { name: "Valeriu Starciuc", company: "ElectricSigur.com, electrical work and renovation", program: "Zafirok Construction", quote: "Now I record every project in the CRM and keeping track is so easy it's actually a pleasure. (…) I recommend it: it's simpler than doing the maths on paper and takes less time than writing things down in a notebook." },
+      { name: "Irina Istrati", company: "Optim Prime Motors, auto repair", program: "Zafirok Auto Service", quote: "I suggested a few improvements and they implemented them very quickly. It's a modern digital system for auto services." },
+      { name: "Vitalie Maican", company: "BimmerMD, auto repair", program: "Zafirok Auto Service", quote: "With several branches, it turned out to be the best solution. It's easy to use, and everything is designed exactly for the needs we have in an auto service." },
+    ],
+  },
+  questions: {
+    title: "Questions",
+    items: [
+      ["What happens after I choose?", "You land on the sign-up page with everything you chose. You enter your email and password, then the company name and phone, and the program opens with your field and modules."],
+      ["How much is free?", "The first 3 days, with no card. The free period grows up to 30 days as you use the program. Bank and e-Factura each have 3 free days from the moment you connect them."],
+      ["Can I change the modules later?", "Yes. You turn them on and off anytime in settings, and the price changes with them."],
+      ["What do CRM and ERP mean?", "CRM is the client part: who they are, what they asked for and what comes next. ERP is the work part: orders, stock, team and money. Zafirok has both."],
+      ["My field is not on the list. What do I do?", "Pick “Another field”. You start with clients, orders by stage and team, and you name the stages as you like."],
+    ],
+  },
+  help: { title: "Not sure what to pick?", text: "Tell us what you do and how many people you have. We will choose together.", call: "Call +373 69 113 495" },
+  dialog: {
+    chooseType: "What's your business?",
+    change: "Change",
+    close: "Close",
+    employees: "How many employees, besides you?",
+    companies: "How many companies do you manage?",
+    less: "Less",
+    more: "More",
+    modules: "What do you want to use?",
+    missing: (names: string) => `Not available for your field yet: ${names}.`,
+    accountingIncluded: "Included",
+    accountingList: ["Deadlines and tax returns", "e-Factura and bank for each company", "Documents and a client portal", "Fees and payments"],
+    price: (amount: number) => `$${amount} a month`,
+    after: "after the free period",
+    warehouse: "The warehouse is free up to 10 products, then from $5.",
+    seo: "Google checks are paid separately.",
+    start: "Create account",
+  },
+  footer: {
+    text: "Online software for small and medium businesses. Made by CreateGo, in Moldova.",
+    site: "Zafirok", programs: "Programs", separate: "Separate sites",
+    main: "Zafirok CRM + ERP", rights: "All rights reserved.", legal: "Legal information",
+    privacy: "Privacy", cookies: "Cookies",
+  },
+};
+
+export const homeCopy: Record<Language, HomeCopy> = { ro, ru, en };

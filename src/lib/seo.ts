@@ -12,53 +12,17 @@ export const pages = {
     ro: {
       title: "CRM și ERP în Moldova pentru afaceri mici · Zafirok",
       description:
-        "Program online pentru service auto, producție, servicii, construcții și firme de contabilitate: clienți, comenzi, stoc și facturi într-un loc. De la 9 $ pe lună.",
+        "Alege domeniul, modulele și câți angajați ai, iar programul pornește gata setat: clienți, comenzi, finanțe și site web într-un loc. De la 9 $ pe lună.",
     },
     ru: {
       title: "CRM и ERP в Молдове для малого бизнеса · Zafirok",
       description:
-        "Онлайн-программа для автосервиса, производства, услуг, стройки и бухгалтерских фирм: клиенты, заказы, склад и счета в одном месте. От $9 в месяц.",
+        "Выберите сферу, модули и число сотрудников, и программа запустится уже настроенной: клиенты, заказы, финансы и сайт в одном месте. От $9 в месяц.",
     },
     en: {
       title: "CRM and ERP Software for Small Businesses · Zafirok",
       description:
-        "Online software for auto repair, production, services, construction and accounting firms: clients, orders, stock and invoices in one place. From $9 a month.",
-    },
-  },
-  products: {
-    path: "/produse",
-    ro: {
-      title: "Programe pentru service auto, construcții și producție · Zafirok",
-      description:
-        "Vezi cele patru programe Zafirok: CRM + ERP pentru producție și servicii, service auto, construcții și firme de contabilitate, cu funcții și prețuri.",
-    },
-    ru: {
-      title: "Программы для автосервиса, стройки и производства · Zafirok",
-      description:
-        "Четыре программы Zafirok: CRM + ERP для производства и услуг, автосервис, строительство и бухгалтерские фирмы. Функции и цены каждой программы.",
-    },
-    en: {
-      title: "Software for Auto Repair, Construction, Production · Zafirok",
-      description:
-        "The four Zafirok programs: CRM + ERP for production and services, auto repair, construction and accounting firms, with features and prices.",
-    },
-  },
-  guide: {
-    path: "/alege-modul",
-    ro: {
-      title: "Ce program CRM sau ERP ți se potrivește și cât costă · Zafirok",
-      description:
-        "Alege domeniul tău și ajungi direct la programul potrivit. Vezi prețurile pe lună, perioada gratuită și când ai nevoie de CRM, de ERP sau de amândouă.",
-    },
-    ru: {
-      title: "Какая CRM или ERP подойдёт бизнесу и сколько стоит · Zafirok",
-      description:
-        "Выберите свою сферу и сразу откройте подходящую программу. Цены в месяц, бесплатный период и когда нужна CRM, ERP или обе системы вместе.",
-    },
-    en: {
-      title: "Which CRM or ERP Fits Your Business and Its Price · Zafirok",
-      description:
-        "Pick your field and go straight to the program that fits. See monthly prices, the free trial and when you need a CRM, an ERP or both together.",
+        "Pick your field, modules and number of employees and the program starts already set up: clients, orders, finance and website in one place. From $9 a month.",
     },
   },
   about: {

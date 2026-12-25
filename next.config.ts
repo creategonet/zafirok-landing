@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 /** Paginile românești, scrise fără prefixul limbii. */
-const romanianPages = ["produse", "alege-modul", "despre", "contact", "confidentialitate", "cookies"];
+const romanianPages = ["despre", "contact", "confidentialitate", "cookies"];
 
 type Condition = NonNullable<Awaited<ReturnType<NonNullable<NextConfig["redirects"]>>>[number]["missing"]>[number];
 
@@ -21,6 +21,11 @@ const nextConfig: NextConfig = {
     return [
       { source: "/ro", destination: "/", permanent: true },
       { source: "/ro/:page+", destination: "/:page+", permanent: true },
+      // Paginile vechi cu produse: alegerea se face acum direct pe prima pagină.
+      ...["", "/ru", "/en"].flatMap((prefix) => [
+        { source: `${prefix}/produse`, destination: `${prefix || "/"}#module`, permanent: true },
+        { source: `${prefix}/alege-modul`, destination: `${prefix || "/"}#domenii`, permanent: true },
+      ]),
       ...["ru", "en"].flatMap((language) => [
         {
           source: "/",
