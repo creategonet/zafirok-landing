@@ -45,6 +45,7 @@ const ro = {
         lines: [
           ["Site-ul, plătit pe an: 12 $", "1 $ / lună"],
           ["Mai multe pagini", "+1 $"],
+          ["Portofoliu cu proiecte", "+1 $"],
           ["Blog", "+1 $"],
           ["Fiecare limbă în plus", "+1 $"],
           ["Magazin, după numărul de produse", "de la +1 $"],
@@ -161,6 +162,7 @@ const ru: HomeCopy = {
         lines: [
           ["Сайт, оплата за год: $12", "$1 / мес."],
           ["Несколько страниц", "+$1"],
+          ["Портфолио с проектами", "+$1"],
           ["Блог", "+$1"],
           ["Каждый дополнительный язык", "+$1"],
           ["Магазин, по числу товаров", "от +$1"],
@@ -275,6 +277,7 @@ const en: HomeCopy = {
         lines: [
           ["The site, paid yearly: $12", "$1 / month"],
           ["More pages", "+$1"],
+          ["Portfolio with projects", "+$1"],
           ["Blog", "+$1"],
           ["Each extra language", "+$1"],
           ["Shop, by number of products", "from +$1"],
