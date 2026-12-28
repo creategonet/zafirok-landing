@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { EMPTY_SETUP, readSetup, SETUP_PARAMS, setupQuery, toggleModule, type ModuleId, type Setup, type SiteExtra, type SiteKind, type TypeId } from "./configurator";
+import { EMPTY_SETUP, readSetup, SETUP_PARAMS, setupQuery, toggleModule, type ModuleId, type Setup, type TypeId } from "./configurator";
 import { countChoice } from "./count";
 
 /**
@@ -13,8 +13,8 @@ const KEEP_MS = 30 * 24 * 60 * 60 * 1000;
 let state = EMPTY_SETUP;
 const listeners = new Set<() => void>();
 
-function change(next: Partial<Setup>) {
-  state = { ...state, ...next };
+function change(next: Setup) {
+  state = next;
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ setup: setupQuery(state), savedAt: Date.now() }));
   } catch {
@@ -36,27 +36,11 @@ export function useConfigurator(): Setup {
 
 export const configurator = {
   toggleModule(id: ModuleId) {
-    const modules = toggleModule(state, id);
-    if (modules.includes(id)) countChoice(`modul:${id}`);
-    // Echipa înseamnă cel puțin un om pe lângă proprietar.
-    change({ modules, employees: id === "team" && modules.includes("team") ? Math.max(1, state.employees) : state.employees });
+    change(toggleModule(state, id));
+    if (state.includes(id)) countChoice(`modul:${id}`);
   },
-  /** Felul site-ului pornește site-ul; apăsat a doua oară, îl scoate. */
-  chooseSite(siteKind: SiteKind) {
-    const on = state.modules.includes("site");
-    if (on && state.siteKind === siteKind) return change({ modules: toggleModule(state, "site") });
-    countChoice(...(on ? [] : (["modul:site"] as const)), `site:${siteKind}`);
-    change({ siteKind, modules: on ? state.modules : toggleModule(state, "site") });
-  },
-  toggleSiteExtra(id: SiteExtra) {
-    const { siteExtras } = state;
-    const on = !siteExtras.includes(id);
-    if (on) countChoice(`optiune:${id}`);
-    change({ siteExtras: on ? [...siteExtras, id] : siteExtras.filter((other) => other !== id) });
-  },
-  setEmployees: (employees: number) => change({ employees }),
   /** Pleacă spre contul nou cu ce e bifat. */
-  start: () => countChoice(...state.modules.map((id) => `cont:${id}` as const)),
+  start: () => countChoice(...state.map((id) => `cont:${id}` as const)),
   /** Pleacă spre contul nou al unui domeniu, cu modulele lui obișnuite. */
   startField: (type: TypeId) => countChoice(`domeniu:${type}`, type === "accounting" ? "cont:accounting" : "cont:nimic"),
   /** La deschiderea paginii: întâi adresa („Schimbă” din program), apoi ce a rămas de data trecută. */

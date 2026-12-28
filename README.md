@@ -11,7 +11,7 @@ Site-ul se publică singur pe Vercel după push pe `main`.
 
 ## Configuratorul
 
-- `src/lib/configurator.ts`: domeniile, modulele, felurile de site, prețurile și adresele cu care se deschide contul nou.
+- `src/lib/configurator.ts`: domeniile, modulele, prețurile și adresele cu care se deschide contul nou.
 - `src/lib/configurator-store.ts`: ce e bifat în listă, păstrat 30 de zile în browser (`zafirok_configurator`, trecut și în politica de cookie-uri).
 - `src/components/configurator/ModulePicker.tsx`: lista cu prețul lângă fiecare alegere.
 - `src/lib/count.ts`: spune numărătorii din CRM ce se apasă.
@@ -22,11 +22,13 @@ Reguli stabilite de proprietar pe 28 decembrie 2026:
 - Nu mai există fereastră cu întrebări. Un domeniu apăsat duce direct la înregistrare, iar programul pornește modulele lui obișnuite; restul și le alege omul din cont. Firma de contabilitate merge la Accounting, la fel, fără angajați și companii.
 - Lista „Alege ce-ți trebuie” nu ține cont de domeniu: programul costă 9 $, iar contul pornește cu ce e bifat, și dacă e un singur modul.
 
+- Lista are două alegeri mari: „Site web” și „CRM”, care vine cu clienți și comenzi. Sub ele: Finanțe, Depozit, Programări (tot una cu rezervările online) și Poziții în Google. Fără Echipă, felul site-ului, limbi, blog sau domeniu: omul începe cu o pagină și le adaugă din cont.
+
 Reguli stabilite de proprietar pe 25 decembrie 2026:
 
-- În listă stau numai lucruri de bază, cu nume pe care clientul le știe, chiar dacă se repetă (CRM înseamnă și clienți, și comenzi). Fără bancă, e-Factura, email, salarii: pe acestea le găsește după ce intră.
+- În listă stau numai lucruri de bază. Fără bancă, e-Factura, email, salarii: pe acestea le găsește după ce intră.
 - Nimic nu e bifat dinainte: numărăm ce apasă oamenii și hotărâm apoi ce rămâne. Cifrele sunt în admin.creatego.net, Analytics, zafirok.com, „Ce aleg oamenii”. Un modul sau un domeniu nou se adaugă și în `src/lib/analytics/choices.ts` din depozitul CRM-ului.
-- Se poate cumpăra un singur modul: site-ul (12 $ pe an, opțiunile lui 1 $ pe lună fiecare), finanțele sau depozitul. Atunci adresa are `plan=modules`, iar clienții, comenzile și restul apar în cont oprite.
+- Se poate cumpăra un singur modul: site-ul (12 $ pe an), finanțele sau depozitul. Atunci adresa are `plan=modules`, iar clienții, comenzile și restul apar în cont oprite.
 - Un domeniu se cumpără pe crelto.com și se leagă singur de site.
 
 Prețurile sunt cele din Factory (`lib/billing/plans.ts`). Când se schimbă acolo, se schimbă și `PRICE` de aici, și lista din `home-copy.ts`. Modulul plătit al unui domeniu (+10 $) e scris numai în lista de prețuri.
@@ -34,10 +36,10 @@ Prețurile sunt cele din Factory (`lib/billing/plans.ts`). Când se schimbă aco
 Adresele trimise:
 
 - Un domeniu: `/setup?type=windows&lang=ro` în Factory. Fără `modules`, Factory pornește modulele obișnuite ale domeniului.
-- Lista: `/setup?type=other&modules=site,crm,finance,team&site=ecommerce&extras=blog,domain&employees=6&lang=ro`. `employees` apare numai cu Echipa.
+- Lista: `/setup?type=other&modules=site,crm,finance&site=landing&lang=ro`.
 - Firmă de contabilitate: `/signup?lang=ro` în Accounting.
 
-„Schimbă” din programe duce înapoi la `/?type=…&modules=…#configurator`: cu module, la listă, cu ele bifate; fără, la domenii. Domeniul din adresă nu se ține minte. În adrese nu se pune nimic personal.
+„Schimbă” din programe duce înapoi la `/?type=…&modules=…#configurator`: cu module, la listă, cu ele bifate; fără, la domenii. Domeniul din adresă nu se ține minte. Numele scoase din listă (`orders`, `clients`, `team`, `bookings`) se citesc în continuare, ca `crm` și `schedule`. În adrese nu se pune nimic personal.
 
 Local, `NEXT_PUBLIC_FACTORY_ORIGIN` și `NEXT_PUBLIC_ACCOUNTING_ORIGIN` duc spre programele pornite pe calculator, iar în Factory `ZAFIROK_SITE_ORIGIN` duce înapoi.
 

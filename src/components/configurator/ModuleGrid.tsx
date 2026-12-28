@@ -18,7 +18,7 @@ export function ModuleGrid() {
   return (
     <>
       <ModulePicker />
-      {setup.modules.length ? (
+      {setup.length ? (
         <div className="pointer-events-none sticky bottom-0 z-20 flex justify-center pt-4 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
           <a
             href={listUrl(setup, language)}

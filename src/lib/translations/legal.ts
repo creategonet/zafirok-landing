@@ -203,8 +203,8 @@ export const legalRu = {
     "Запоминает выбранный вами язык: румынский, русский или английский",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Хранит сам ваш выбор в отношении cookie, чтобы не спрашивать снова",
-  "Ține minte modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
-    "Помнит модули и число сотрудников, выбранные на главной странице, чтобы не выбирать их снова",
+  "Ține minte modulele alese pe prima pagină, ca să nu le alegi din nou":
+    "Помнит модули, выбранные на главной странице, чтобы не выбирать их снова",
   "30 de zile":
     "30 дней",
   "Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului":
@@ -447,8 +447,8 @@ export const legalEn: LegalStrings = {
     "Remembers the language you chose: Romanian, Russian or English",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Stores your cookie choice itself, so we don't ask you again",
-  "Ține minte modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
-    "Remembers the modules and number of employees chosen on the home page, so you do not choose them again",
+  "Ține minte modulele alese pe prima pagină, ca să nu le alegi din nou":
+    "Remembers the modules chosen on the home page, so you do not choose them again",
   "30 de zile":
     "30 days",
   "Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului":
