@@ -43,6 +43,12 @@ Adresele trimise:
 
 Local, `NEXT_PUBLIC_FACTORY_ORIGIN` și `NEXT_PUBLIC_ACCOUNTING_ORIGIN` duc spre programele pornite pe calculator, iar în Factory `ZAFIROK_SITE_ORIGIN` duce înapoi.
 
+## Cifrele
+
+„Zafirok în cifre” adună numai ce arată deja public celelalte platforme (`src/lib/platform-stats.ts`): Factory, Accounting și Auto prin adresele lor publice, Crelto din prima pagină în engleză. Reguli ale proprietarului, 28 decembrie 2026: în celelalte platforme nu se schimbă nimic pentru cifre, iar pe pagină nu scrie de unde vin. Construction nu arată nicio cifră public, deci nu intră în sumă. Auto și Crelto arată numai ultimele 7 zile, așa că suma pe 30 de zile e mai mică decât cea reală.
+
+Pagina se reface la jumătate de oră. Dacă o platformă nu răspunde sau Crelto își schimbă prima pagină, rămân cifrele de dinainte; la build, secțiunea lipsește până la următoarea încercare. Nu se arată zerouri și niciun total fără o platformă.
+
 ## Primul ecran
 
 `src/components/configurator/Orbit.tsx` ține „Zafirok AI” în mijloc, cu numele domeniilor rotindu-se pe două elipse, în sensuri opuse. Rotirea e numai CSS (`.orbit` din `globals.css`), iar la 3,6 secunde pleacă o rază spre un domeniu și în mijloc apar modulele lui. Un domeniu apăsat duce la contul nou. După orice schimbare de nume sau de mărimi se verifică o rotație întreagă, în română și rusă: numele de pe cele două elipse nu trebuie să se acopere vizibil.

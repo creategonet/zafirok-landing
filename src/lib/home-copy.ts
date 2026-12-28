@@ -24,6 +24,21 @@ const ro = {
     /** Suma de plată: întâi cea lunară, apoi cea anuală. */
     total: ({ month, year }: { month: number; year: number }) => [...(month ? [`${month} $ pe lună`] : []), ...(year ? [`${year} $ pe an`] : [])],
   },
+  stats: {
+    title: "Zafirok în cifre",
+    text: "Se actualizează singure.",
+    last30Days: "în ultimele 30 de zile",
+    last7Days: "în ultimele 7 zile",
+    labels: {
+      companies: "Companii și specialiști",
+      employees: "Angajați",
+      clients: "Clienții companiilor",
+      orders: "Comenzi, lucrări și cereri",
+      orderValueUsd: "Valoarea comenzilor",
+      websites: "Site-uri create",
+    },
+    money: (amount: string) => `${amount} $`,
+  },
   look: {
     title: "Așa arată",
     points: [
@@ -121,6 +136,21 @@ const ru: HomeCopy = {
     next: "Продолжить",
     total: ({ month, year }: { month: number; year: number }) => [...(month ? [`$${month} в месяц`] : []), ...(year ? [`$${year} в год`] : [])],
   },
+  stats: {
+    title: "Zafirok в цифрах",
+    text: "Обновляются сами.",
+    last30Days: "за последние 30 дней",
+    last7Days: "за последние 7 дней",
+    labels: {
+      companies: "Компании и специалисты",
+      employees: "Сотрудники",
+      clients: "Клиенты компаний",
+      orders: "Заказы, работы и заявки",
+      orderValueUsd: "Стоимость заказов",
+      websites: "Создано сайтов",
+    },
+    money: (amount: string) => `$${amount}`,
+  },
   look: {
     title: "Как это выглядит",
     points: [
@@ -216,6 +246,21 @@ const en: HomeCopy = {
     included: "included",
     next: "Continue",
     total: ({ month, year }: { month: number; year: number }) => [...(month ? [`$${month} a month`] : []), ...(year ? [`$${year} a year`] : [])],
+  },
+  stats: {
+    title: "Zafirok in numbers",
+    text: "They update by themselves.",
+    last30Days: "in the last 30 days",
+    last7Days: "in the last 7 days",
+    labels: {
+      companies: "Companies and specialists",
+      employees: "Employees",
+      clients: "Clients of these companies",
+      orders: "Orders, jobs and requests",
+      orderValueUsd: "Value of orders",
+      websites: "Websites created",
+    },
+    money: (amount: string) => `$${amount}`,
   },
   look: {
     title: "What it looks like",

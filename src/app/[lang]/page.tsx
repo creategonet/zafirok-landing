@@ -7,9 +7,14 @@ import { Footer } from "@/components/Footer";
 import { IconArrowRight } from "@/components/icons";
 import { Navbar } from "@/components/Navbar";
 import { PageSchema } from "@/components/PageSchema";
+import { PlatformStats } from "@/components/PlatformStats";
 import { homeCopy } from "@/lib/home-copy";
 import { pageLanguage, type LanguageParams } from "@/lib/page-language";
+import { getPlatformStats } from "@/lib/platform-stats";
 import { pageMetadata } from "@/lib/seo";
+
+/** Cifrele platformelor se reiau la jumătate de oră; restul paginii nu se schimbă între publicări. */
+export const revalidate = 1800;
 
 export async function generateMetadata({ params }: LanguageParams): Promise<Metadata> {
   return pageMetadata("home", await pageLanguage(params));
@@ -27,6 +32,7 @@ const STORES = [
 export default async function Home({ params }: LanguageParams) {
   const language = await pageLanguage(params);
   const c = homeCopy[language];
+  const stats = await getPlatformStats();
   return (
     <>
       <PageSchema page="home" language={language} />
@@ -51,6 +57,16 @@ export default async function Home({ params }: LanguageParams) {
             </div>
           </div>
         </section>
+
+        {stats ? (
+          <section id="cifre" className={`${WRAP} scroll-mt-16 pt-10 md:pt-14`}>
+            <h2 className={H2}>{c.stats.title}</h2>
+            <p className={TEXT}>{c.stats.text}</p>
+            <div className="mt-4 md:mt-6">
+              <PlatformStats stats={stats} language={language} />
+            </div>
+          </section>
+        ) : null}
 
         <section className={`${WRAP} grid gap-6 py-10 md:py-14 lg:grid-cols-[1fr_1.7fr] lg:items-center lg:gap-14`}>
           <div>
