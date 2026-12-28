@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { ModuleGrid } from "@/components/configurator/ModuleGrid";
 import { Orbit } from "@/components/configurator/Orbit";
-import { StartButton } from "@/components/configurator/StartButton";
 import { TypeGrid } from "@/components/configurator/TypeGrid";
 import { Footer } from "@/components/Footer";
 import { IconArrowRight } from "@/components/icons";
@@ -97,10 +96,10 @@ export default async function Home({ params }: LanguageParams) {
                 </section>
               ))}
             </div>
-            <StartButton className={`mt-5 w-full sm:w-auto ${BUTTON}`}>
+            <a href="#module" className={`mt-5 w-full sm:w-auto ${BUTTON}`}>
               {c.prices.calculate}
               <IconArrowRight className="size-5" />
-            </StartButton>
+            </a>
           </div>
         </section>
 

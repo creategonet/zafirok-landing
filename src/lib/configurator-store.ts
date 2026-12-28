@@ -1,105 +1,84 @@
 import { useSyncExternalStore } from "react";
-import { EMPTY_SETUP, readSetup, selectedModules, SETUP_PARAMS, setupQuery, toggleModule, type ModuleId, type Setup, type SiteExtra, type SiteKind, type TypeId, withType } from "./configurator";
+import { EMPTY_SETUP, readSetup, SETUP_PARAMS, setupQuery, toggleModule, type ModuleId, type Setup, type SiteExtra, type SiteKind, type TypeId } from "./configurator";
 import { countChoice } from "./count";
 
 /**
- * O singură configurare pentru toată pagina: domeniile, modulele, butonul din
- * antet și fereastra arată aceleași alegeri. Rămân în browser 30 de zile, ca
- * omul care se întoarce să nu aleagă din nou.
+ * Ce e bifat în lista „Alege ce-ți trebuie”. Rămâne în browser 30 de zile, ca
+ * omul care se întoarce să nu aleagă din nou. Domeniul nu se ține minte: apăsat,
+ * duce direct la contul nou, iar prețurile din listă nu depind de el.
  */
 const STORAGE_KEY = "zafirok_configurator";
 const KEEP_MS = 30 * 24 * 60 * 60 * 1000;
 
-interface State {
-  setup: Setup;
-  open: boolean;
-  /** Fereastra arată lista domeniilor, nu alegerile. */
-  choosingType: boolean;
-}
-const INITIAL: State = { setup: EMPTY_SETUP, open: false, choosingType: false };
-
-let state = INITIAL;
+let state = EMPTY_SETUP;
 const listeners = new Set<() => void>();
 
-function set(next: Partial<State>) {
+function change(next: Partial<Setup>) {
   state = { ...state, ...next };
-  if (next.setup) {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ setup: setupQuery(next.setup), savedAt: Date.now() }));
-    } catch {
-      // Stocare blocată: alegerile rămân până se închide pagina.
-    }
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ setup: setupQuery(state), savedAt: Date.now() }));
+  } catch {
+    // Stocare blocată: alegerile rămân până se închide pagina.
   }
   listeners.forEach((listener) => listener());
 }
-const change = (setup: Partial<Setup>) => set({ setup: { ...state.setup, ...setup } });
 
-export function useConfigurator(): State {
+export function useConfigurator(): Setup {
   return useSyncExternalStore(
     (listener) => {
       listeners.add(listener);
       return () => listeners.delete(listener);
     },
     () => state,
-    () => INITIAL,
+    () => EMPTY_SETUP,
   );
 }
 
 export const configurator = {
-  open: () => set({ open: true, choosingType: state.setup.type === null }),
-  close: () => set({ open: false }),
-  chooseType(type: TypeId) {
-    countChoice(`domeniu:${type}`);
-    set({ setup: withType(state.setup, type), open: true, choosingType: false });
-  },
-  changeType: () => set({ choosingType: true }),
   toggleModule(id: ModuleId) {
-    const { setup } = state;
-    const modules = toggleModule(setup, id);
+    const modules = toggleModule(state, id);
     if (modules.includes(id)) countChoice(`modul:${id}`);
     // Echipa înseamnă cel puțin un om pe lângă proprietar.
-    change({ modules, employees: id === "team" && modules.includes("team") ? Math.max(1, setup.employees) : setup.employees });
+    change({ modules, employees: id === "team" && modules.includes("team") ? Math.max(1, state.employees) : state.employees });
   },
   /** Felul site-ului pornește site-ul; apăsat a doua oară, îl scoate. */
   chooseSite(siteKind: SiteKind) {
-    const { setup } = state;
-    const on = selectedModules(setup).includes("site");
-    if (on && setup.siteKind === siteKind) return change({ modules: toggleModule(setup, "site") });
+    const on = state.modules.includes("site");
+    if (on && state.siteKind === siteKind) return change({ modules: toggleModule(state, "site") });
     countChoice(...(on ? [] : (["modul:site"] as const)), `site:${siteKind}`);
-    change({ siteKind, modules: on ? setup.modules : toggleModule(setup, "site") });
+    change({ siteKind, modules: on ? state.modules : toggleModule(state, "site") });
   },
   toggleSiteExtra(id: SiteExtra) {
-    const { siteExtras } = state.setup;
+    const { siteExtras } = state;
     const on = !siteExtras.includes(id);
     if (on) countChoice(`optiune:${id}`);
     change({ siteExtras: on ? [...siteExtras, id] : siteExtras.filter((other) => other !== id) });
   },
-  /** Pleacă spre contul nou: ce a rămas ales la sfârșit. */
-  start() {
-    const { setup } = state;
-    if (setup.type === "accounting") return countChoice("cont:accounting");
-    const modules = selectedModules(setup);
-    countChoice(...(modules.length ? modules.map((id) => `cont:${id}` as const) : (["cont:nimic"] as const)));
-  },
   setEmployees: (employees: number) => change({ employees }),
-  setCompanies: (companies: number) => change({ companies }),
+  /** Pleacă spre contul nou cu ce e bifat. */
+  start: () => countChoice(...state.modules.map((id) => `cont:${id}` as const)),
+  /** Pleacă spre contul nou al unui domeniu, cu modulele lui obișnuite. */
+  startField: (type: TypeId) => countChoice(`domeniu:${type}`, type === "accounting" ? "cont:accounting" : "cont:nimic"),
   /** La deschiderea paginii: întâi adresa („Schimbă” din program), apoi ce a rămas de data trecută. */
   restore() {
-    const { search, pathname, hash } = window.location;
+    const { search, pathname } = window.location;
+    const rest = new URLSearchParams(search);
     const fromAddress = readSetup(search);
-    if (fromAddress) {
-      set({ setup: fromAddress, open: hash === "#configurator", choosingType: fromAddress.type === null });
-      const rest = new URLSearchParams(search);
+    if (fromAddress || rest.has("type")) {
       for (const name of SETUP_PARAMS) rest.delete(name);
-      window.history.replaceState(window.history.state, "", `${pathname}${rest.size ? `?${rest}` : ""}`);
-      return;
+      // Cine a venit cu module se întoarce la listă, cine a apăsat un domeniu se întoarce la domenii.
+      const section = fromAddress ? "module" : "domenii";
+      window.history.replaceState(window.history.state, "", `${pathname}${rest.size ? `?${rest}` : ""}#${section}`);
+      // Pe loc: o derulare lină pornită la deschiderea paginii se oprește la jumătate.
+      document.getElementById(section)?.scrollIntoView({ behavior: "instant" });
+      if (fromAddress) return change(fromAddress);
     }
     try {
       const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) ?? "null") as { setup?: unknown; savedAt?: unknown } | null;
       if (typeof saved?.setup !== "string" || typeof saved.savedAt !== "number") return;
       if (Date.now() - saved.savedAt > KEEP_MS) return window.localStorage.removeItem(STORAGE_KEY);
       const setup = readSetup(saved.setup);
-      if (setup) set({ setup });
+      if (setup) change(setup);
     } catch {
       // Nimic păstrat sau stocare blocată.
     }

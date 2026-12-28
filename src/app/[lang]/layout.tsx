@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Manrope } from "next/font/google";
 import "../globals.css";
 import { LanguageProvider } from "@/components/LanguageProvider";
-import { ConfiguratorDialog } from "@/components/configurator/ConfiguratorDialog";
 import CookieConsent from "@/components/CookieConsent";
 import MetaPixel from "@/components/MetaPixel";
 import GoogleTag from "@/components/GoogleTag";
@@ -57,7 +56,6 @@ export default async function RootLayout({
       <body className="min-h-full bg-page">
         <LanguageProvider language={language} strings={siteStrings(language)}>
           {children}
-          <ConfiguratorDialog />
           <CookieConsent />
         </LanguageProvider>
         {/*

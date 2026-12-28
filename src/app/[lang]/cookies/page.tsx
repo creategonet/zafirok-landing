@@ -19,7 +19,7 @@ export default async function CookiesPage({ params }: LanguageParams) {
       eyebrow={t("Cookie-uri")}
       title={t("Ce se salvează în browserul tău")}
       intro={t("Site-ul funcționează complet și dacă refuzi tot ce nu e strict necesar. Nu ascundem opțiunea de refuz și nu îți cerem alegerea din nou la fiecare vizită.")}
-      updated={t("25 decembrie 2026")}
+      updated={t("28 decembrie 2026")}
     >
       <LegalSection number={1} title={t("Alegerea ta, oricând")}>
         <p>
@@ -49,7 +49,7 @@ export default async function CookiesPage({ params }: LanguageParams) {
             ],
             [
               <code key="configurator">zafirok_configurator</code>,
-              t("Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou"),
+              t("Ține minte modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou"),
               t("30 de zile"),
             ],
             [

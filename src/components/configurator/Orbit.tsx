@@ -21,8 +21,8 @@ const EVERY = 3600;
  * Primul ecran: „Zafirok AI” în mijloc, iar numele domeniilor se rotesc în jur.
  * Pe rând, câte un domeniu primește o rază, iar în mijloc apare ce are în
  * program. Rotirea e numai CSS (`.orbit` din globals.css) și stă pe loc sub
- * deget sau mouse, la tastatură și cât e deschisă fereastra. Cine a oprit
- * animațiile pe dispozitiv vede desenul fără mișcare.
+ * deget sau mouse și la tastatură. Cine a oprit animațiile pe dispozitiv vede
+ * desenul fără mișcare. Un domeniu apăsat duce direct la contul nou.
  */
 export function Orbit() {
   const { language } = useLanguage();
@@ -36,7 +36,7 @@ export function Orbit() {
     const recent: string[] = [];
     const next = () => {
       const box = stage.current;
-      if (!box || document.hidden || document.querySelector("dialog[open]") || box.querySelector("a:hover, a:focus-visible")) return;
+      if (!box || document.hidden || box.querySelector("a:hover, a:focus-visible")) return;
       if (box.getBoundingClientRect().bottom < 120) return;
       // Numai nume care se văd întregi, altele decât ultimele luminate.
       const seen = [...box.querySelectorAll<HTMLElement>("li[data-type]")].filter((item) => {
@@ -59,7 +59,7 @@ export function Orbit() {
 
   const gets = lit
     ? lit.id === "accounting"
-      ? c.dialog.accountingList.slice(0, 2)
+      ? c.hero.accounting
       : [...FIRST, ...TYPES[lit.id].extras].map((id) => MODULES[id].name[language])
     : null;
 

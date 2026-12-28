@@ -1,6 +1,6 @@
 import type { Language } from "./i18n";
 
-/** Textele primei pagini și ale ferestrei de configurare, pe limbi. */
+/** Textele primei pagini, pe limbi. */
 const ro = {
   nav: { fields: "Domenii", modules: "Module", prices: "Prețuri", contact: "Contact", about: "Despre", start: "Începe" },
   hero: {
@@ -8,6 +8,8 @@ const ro = {
     text: "Clienții, comenzile, banii și site-ul, într-un singur loc.",
     pick: "Alege domeniul și pornești cu totul gata setat.",
     all: "Toate domeniile",
+    /** Ce apare în mijloc la o firmă de contabilitate, care are programul ei. */
+    accounting: ["Termene și declarații", "e-Factura și bancă pe companie"],
   },
   modules: {
     title: "Alege ce-ți trebuie",
@@ -25,6 +27,10 @@ const ro = {
     included: "inclus",
     crelto: "pe crelto.com",
     next: "Continuă",
+    less: "Mai puțin",
+    more: "Mai mult",
+    /** Suma de plată: întâi cea lunară, apoi cea anuală. */
+    total: ({ month, year }: { month: number; year: number }) => [...(month ? [`${month} $ pe lună`] : []), ...(year ? [`${year} $ pe an`] : [])],
   },
   look: {
     title: "Așa arată",
@@ -93,22 +99,6 @@ const ro = {
     ],
   },
   help: { title: "Nu știi ce să alegi?", text: "Spune-ne cu ce te ocupi și câți oameni ai. Alegem împreună.", call: "Sună la +373 69 113 495" },
-  dialog: {
-    chooseType: "Ce afacere ai?",
-    change: "Schimbă",
-    close: "Închide",
-    employees: "Câți angajați ai, fără tine?",
-    companies: "Câte companii ai în evidență?",
-    less: "Mai puțin",
-    more: "Mai mult",
-    accountingIncluded: "Ai incluse",
-    accountingList: ["Termene și declarații", "e-Factura și bancă pe companie", "Documente și portal pentru clienți", "Onorarii și încasări"],
-    /** Sumele de plată: întâi cea lunară, apoi cea anuală. `least`: domeniul nu e ales, deci poate fi mai mult. */
-    price: ({ month, year }: { month: number; year: number }, least = false) => [...(month ? [`${least ? "de la " : ""}${month} $ pe lună`] : []), ...(year ? [`${year} $ pe an`] : [])],
-    after: "după 3 zile gratuite",
-    nothing: "3 zile gratuite, fără card",
-    start: "Creează contul",
-  },
   footer: {
     text: "Program online pentru firme mici și mijlocii. Făcut de CreateGo, în Moldova.",
     site: "Zafirok", programs: "Programe", separate: "Site-uri aparte",
@@ -125,6 +115,7 @@ const ru: HomeCopy = {
     text: "Клиенты, заказы, деньги и сайт в одном месте.",
     pick: "Выберите сферу и начните с уже настроенной программой.",
     all: "Все сферы",
+    accounting: ["Сроки и отчётность", "e-Factura и банк по каждой компании"],
   },
   modules: {
     title: "Выберите, что нужно",
@@ -142,6 +133,9 @@ const ru: HomeCopy = {
     included: "включено",
     crelto: "на crelto.com",
     next: "Продолжить",
+    less: "Меньше",
+    more: "Больше",
+    total: ({ month, year }: { month: number; year: number }) => [...(month ? [`$${month} в месяц`] : []), ...(year ? [`$${year} в год`] : [])],
   },
   look: {
     title: "Как это выглядит",
@@ -210,21 +204,6 @@ const ru: HomeCopy = {
     ],
   },
   help: { title: "Не знаете, что выбрать?", text: "Расскажите, чем вы занимаетесь и сколько у вас людей. Выберем вместе.", call: "Позвонить: +373 69 113 495" },
-  dialog: {
-    chooseType: "Чем вы занимаетесь?",
-    change: "Изменить",
-    close: "Закрыть",
-    employees: "Сколько у вас сотрудников, кроме вас?",
-    companies: "Сколько компаний вы ведёте?",
-    less: "Меньше",
-    more: "Больше",
-    accountingIncluded: "Уже включено",
-    accountingList: ["Сроки и отчётность", "e-Factura и банк по каждой компании", "Документы и кабинет для клиентов", "Гонорары и оплаты"],
-    price: ({ month, year }: { month: number; year: number }, least = false) => [...(month ? [`${least ? "от " : ""}$${month} в месяц`] : []), ...(year ? [`$${year} в год`] : [])],
-    after: "после 3 бесплатных дней",
-    nothing: "3 дня бесплатно, без карты",
-    start: "Создать аккаунт",
-  },
   footer: {
     text: "Онлайн-программа для малого и среднего бизнеса. Сделано компанией CreateGo в Молдове.",
     site: "Zafirok", programs: "Программы", separate: "Отдельные сайты",
@@ -240,6 +219,7 @@ const en: HomeCopy = {
     text: "Clients, orders, money and website in one place.",
     pick: "Pick your field and start with everything already set up.",
     all: "All fields",
+    accounting: ["Deadlines and tax returns", "e-Factura and bank for each company"],
   },
   modules: {
     title: "Pick what you need",
@@ -257,6 +237,9 @@ const en: HomeCopy = {
     included: "included",
     crelto: "on crelto.com",
     next: "Continue",
+    less: "Less",
+    more: "More",
+    total: ({ month, year }: { month: number; year: number }) => [...(month ? [`$${month} a month`] : []), ...(year ? [`$${year} a year`] : [])],
   },
   look: {
     title: "What it looks like",
@@ -325,21 +308,6 @@ const en: HomeCopy = {
     ],
   },
   help: { title: "Not sure what to pick?", text: "Tell us what you do and how many people you have. We will choose together.", call: "Call +373 69 113 495" },
-  dialog: {
-    chooseType: "What's your business?",
-    change: "Change",
-    close: "Close",
-    employees: "How many employees, besides you?",
-    companies: "How many companies do you manage?",
-    less: "Less",
-    more: "More",
-    accountingIncluded: "Included",
-    accountingList: ["Deadlines and tax returns", "e-Factura and bank for each company", "Documents and a client portal", "Fees and payments"],
-    price: ({ month, year }: { month: number; year: number }, least = false) => [...(month ? [`${least ? "from " : ""}$${month} a month`] : []), ...(year ? [`$${year} a year`] : [])],
-    after: "after 3 free days",
-    nothing: "3 free days, no card",
-    start: "Create account",
-  },
   footer: {
     text: "Online software for small and medium businesses. Made by CreateGo, in Moldova.",
     site: "Zafirok", programs: "Programs", separate: "Separate sites",

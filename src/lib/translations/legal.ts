@@ -9,6 +9,8 @@ export const legalRu = {
     "Эта страница относится к презентационному сайту zafirok.com. У каждого приложения Zafirok своя политика, потому что данные в них принадлежат нашим клиентам, а не нам.",
   "25 decembrie 2026":
     "25 декабря 2026 г.",
+  "28 decembrie 2026":
+    "28 декабря 2026 г.",
   "Cine răspunde pentru datele tale":
     "Кто отвечает за ваши данные",
   "Operatorul este":
@@ -201,8 +203,8 @@ export const legalRu = {
     "Запоминает выбранный вами язык: румынский, русский или английский",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Хранит сам ваш выбор в отношении cookie, чтобы не спрашивать снова",
-  "Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
-    "Помнит сферу, модули и число сотрудников, выбранные на главной странице, чтобы не выбирать их снова",
+  "Ține minte modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
+    "Помнит модули и число сотрудников, выбранные на главной странице, чтобы не выбирать их снова",
   "30 de zile":
     "30 дней",
   "Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului":
@@ -251,6 +253,8 @@ export const legalEn: LegalStrings = {
     "This page covers the zafirok.com presentation website. Each Zafirok application has its own policy, because the data there belongs to our customers, not to us.",
   "25 decembrie 2026":
     "25 December 2026",
+  "28 decembrie 2026":
+    "28 December 2026",
   "Cine răspunde pentru datele tale":
     "Who is responsible for your data",
   "Operatorul este":
@@ -443,8 +447,8 @@ export const legalEn: LegalStrings = {
     "Remembers the language you chose: Romanian, Russian or English",
   "Reține chiar alegerea ta privind cookie-urile, ca să nu te întrebăm iar":
     "Stores your cookie choice itself, so we don't ask you again",
-  "Ține minte domeniul, modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
-    "Remembers the field, modules and number of employees chosen on the home page, so you do not choose them again",
+  "Ține minte modulele și numărul de angajați alese pe prima pagină, ca să nu le alegi din nou":
+    "Remembers the modules and number of employees chosen on the home page, so you do not choose them again",
   "30 de zile":
     "30 days",
   "Ține minte dacă ai ales versiunea închisă sau deschisă a site-ului":

@@ -12,7 +12,7 @@ export function Stepper({ label, value, min, max, onChange, c }: { label: string
     <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
       <label htmlFor={id} className="font-bold text-ink">{label}</label>
       <div className="flex items-center gap-1.5">
-        <button type="button" className={BUTTON} aria-label={c.dialog.less} disabled={value <= min} onClick={() => onChange(value - 1)}>−</button>
+        <button type="button" className={BUTTON} aria-label={c.modules.less} disabled={value <= min} onClick={() => onChange(value - 1)}>−</button>
         <input
           id={id}
           type="text"
@@ -23,7 +23,7 @@ export function Stepper({ label, value, min, max, onChange, c }: { label: string
           onChange={(event) => onChange(Math.max(min, Math.min(max, Number(event.target.value.replace(/\D/g, "")))))}
           className="h-11 w-14 rounded-xl border border-line bg-page text-center text-lg font-extrabold text-ink tabular-nums focus:border-accent focus:outline-2 focus:outline-accent"
         />
-        <button type="button" className={BUTTON} aria-label={c.dialog.more} disabled={value >= max} onClick={() => onChange(value + 1)}>+</button>
+        <button type="button" className={BUTTON} aria-label={c.modules.more} disabled={value >= max} onClick={() => onChange(value + 1)}>+</button>
       </div>
     </div>
   );

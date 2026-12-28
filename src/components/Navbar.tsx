@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { StartButton } from "./configurator/StartButton";
 import { Logo } from "./Logo";
 import { IconMenu, IconX } from "./icons";
 import { ThemeButton } from "./ThemeButton";
@@ -71,9 +70,9 @@ export function Navbar() {
             {languageLinks("h-9 min-w-9 px-2")}
             <ThemeButton className={`size-10 justify-center ${FOCUS}`} />
           </div>
-          <StartButton onOpen={() => setOpen(false)} className={`inline-flex min-h-11 items-center rounded-xl bg-sapphire-600 px-5 font-bold text-white transition-colors hover:bg-sapphire-700 ${FOCUS}`}>
+          <Link href={href("/#module")} onClick={() => setOpen(false)} className={`inline-flex min-h-11 items-center rounded-xl bg-sapphire-600 px-5 font-bold text-white transition-colors hover:bg-sapphire-700 ${FOCUS}`}>
             {c.start}
-          </StartButton>
+          </Link>
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}

@@ -4,12 +4,10 @@ import type { ReactNode } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import {
   FREE_PRODUCTS,
+  LISTED,
   MAX_EMPLOYEES,
   MODULES,
-  offeredModules,
   PRICE,
-  programPrice,
-  selectedModules,
   SITE_EXTRAS,
   SITE_KIND_IDS,
   SITE_KINDS,
@@ -50,24 +48,22 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-/** Tot ce se poate alege, cu prețul lângă fiecare. Aceeași listă în pagină și în fereastră. */
+/** Tot ce se poate alege, cu prețul lângă fiecare. Nu ține cont de domeniu: programul are aici prețul pachetului de bază. */
 export function ModulePicker() {
   const { language } = useLanguage();
-  const { setup } = useConfigurator();
+  const setup = useConfigurator();
   const c = homeCopy[language];
-  const chosen = selectedModules(setup);
-  const selected = new Set(chosen);
+  const selected = new Set(setup.modules);
   const site = selected.has("site");
   /** Pachetul de bază se plătește o dată: prețul stă pe primul modul ales din el, iar restul sunt incluse. */
-  const carrier = chosen.find((id) => MODULES[id].kind === "program");
+  const carrier = setup.modules.find((id) => MODULES[id].kind === "program");
 
   const label = (id: ModuleId): string => {
     if (id === "finance") return c.modules.month(PRICE.finance);
-    if (id === "routes") return c.modules.month(PRICE.routes);
     if (id === "team") return c.modules.employee(PRICE.employee);
     if (id === "warehouse") return c.modules.free(FREE_PRODUCTS);
     if (carrier && carrier !== id) return c.modules.included;
-    return (setup.type ? c.modules.month : c.modules.from)(programPrice(setup.type));
+    return c.modules.month(PRICE.program);
   };
 
   return (
@@ -106,7 +102,7 @@ export function ModulePicker() {
 
       <Group title={c.modules.program}>
         <div className="grid grid-cols-2 gap-2 lg:grid-cols-3">
-          {offeredModules(setup.type).filter((id) => id !== "site").map((id) => (
+          {LISTED.filter((id) => id !== "site").map((id) => (
             <Tile key={id} name={MODULES[id].name[language]} price={label(id)} on={selected.has(id)} onClick={() => configurator.toggleModule(id)} />
           ))}
         </div>

@@ -3,9 +3,11 @@ import type { Language } from "./i18n";
 type Text = Record<Language, string>;
 
 /**
- * Configuratorul: tipul afacerii, modulele, felul site-ului și numărul de
- * angajați. Alegerile pleacă spre factory.zafirok.com în adresa `/setup?…`, iar
- * o firmă de contabilitate pleacă spre accounting.zafirok.com/signup.
+ * Două drumuri spre contul nou, fără nicio întrebare între ele:
+ * - un domeniu apăsat pleacă direct, iar Factory îi pornește modulele obișnuite;
+ *   o firmă de contabilitate pleacă spre accounting.zafirok.com/signup;
+ * - lista „Alege ce-ți trebuie” nu ține cont de domeniu și pleacă numai cu ce e bifat.
+ * Alegerile merg spre factory.zafirok.com în adresa `/setup?…`.
  *
  * Perechea acestui tabel stă în depozitul Factory (`lib/signup-setup.ts`), iar
  * prețurile în `lib/billing/plans.ts` de acolo. Un nume nou se adaugă ÎNTÂI în
@@ -15,14 +17,13 @@ const FACTORY = process.env.NEXT_PUBLIC_FACTORY_ORIGIN || "https://factory.zafir
 const ACCOUNTING = process.env.NEXT_PUBLIC_ACCOUNTING_ORIGIN || "https://accounting.zafirok.com";
 
 export const MAX_EMPLOYEES = 500;
-export const MAX_COMPANIES = 5000;
 
 /**
- * Prețurile, în dolari. Aceleași ca în programe. `program` e pachetul de bază, pe
- * lună; `field` modulul domeniului, unde există; `siteYear` site-ul, pe an;
- * `siteOption` fiecare opțiune a site-ului, pe lună.
+ * Prețurile din listă, în dolari. Aceleași ca în programe. `program` e pachetul de
+ * bază, pe lună; `siteYear` site-ul, pe an; `siteOption` fiecare opțiune a
+ * site-ului, pe lună. Modulul plătit al unui domeniu e numai în `home-copy.ts`.
  */
-export const PRICE = { program: 9, field: 10, employee: 3, finance: 5, routes: 5, warehouse: 5, siteYear: 12, siteOption: 1 };
+export const PRICE = { program: 9, employee: 3, finance: 5, siteYear: 12, siteOption: 1 };
 export const ACCOUNTING_PRICE = { user: 3, company: 1 };
 /** Câte produse ține depozitul gratuit. */
 export const FREE_PRODUCTS = 10;
@@ -53,8 +54,8 @@ export const MODULES = {
 export type ModuleId = keyof typeof MODULES;
 export const MODULE_IDS = Object.keys(MODULES) as ModuleId[];
 
-/** Modulele arătate la orice domeniu. */
-export const BASICS: readonly ModuleId[] = ["site", "crm", "orders", "clients", "finance", "team", "warehouse"];
+/** Lista „Alege ce-ți trebuie”, în ordinea din pagină. Celelalte module țin de un domeniu și vin odată cu el. */
+export const LISTED: readonly ModuleId[] = ["site", "crm", "orders", "clients", "finance", "team", "warehouse", "schedule", "bookings", "seo"];
 
 /** Felurile de site. `options` = câte opțiuni plătite lunar are din prima zi; `from` = crește cu numărul de produse. */
 export const SITE_KINDS = {
@@ -77,81 +78,66 @@ export type SiteExtra = keyof typeof SITE_EXTRAS;
 const SITE_EXTRA_IDS = Object.keys(SITE_EXTRAS) as SiteExtra[];
 export const siteExtras = (kind: SiteKind): SiteExtra[] => SITE_EXTRA_IDS.filter((id) => id !== "cards" || kind === "ecommerce" || kind === "rental");
 
-/** `field`: domeniul are în Factory modulul lui, plătit peste pachetul de bază. `extras`: ce mai are nevoie, peste cele de bază. */
-const type = (field: boolean, ro: string, ru: string, en: string, ...extras: ModuleId[]) => ({ field, name: { ro, ru, en }, extras });
+/** `extras`: ce îi e propriu domeniului, arătat pe primul ecran lângă modulele de bază. */
+const type = (ro: string, ru: string, en: string, ...extras: ModuleId[]) => ({ name: { ro, ru, en }, extras });
 
 /** Domeniile, în ordinea din pagină. */
 export const TYPES = {
-  furniture: type(true, "Mobilă la comandă", "Мебель на заказ", "Custom furniture", "production"),
-  construction: type(false, "Construcții și renovări", "Строительство и ремонт", "Construction and renovation", "documents"),
-  auto: type(false, "Service auto", "Автосервис", "Auto repair", "schedule", "bookings"),
-  beauty: type(true, "Salon de frumusețe", "Салон красоты", "Beauty salon", "schedule", "bookings"),
-  windows: type(true, "Ferestre și uși", "Окна и двери", "Windows and doors", "production"),
-  cleaning: type(false, "Curățenie", "Клининг", "Cleaning", "schedule", "bookings"),
-  dental: type(true, "Clinică dentară", "Стоматология", "Dental clinic", "schedule", "bookings"),
-  accounting: type(false, "Firmă de contabilitate", "Бухгалтерская фирма", "Accounting firm"),
-  factory: type(true, "Fabrică, producție", "Фабрика, производство", "Factory, manufacturing", "production"),
-  courses: type(false, "Cursuri și lecții", "Курсы и уроки", "Courses and lessons", "schedule", "bookings"),
-  "real-estate": type(true, "Imobiliare", "Недвижимость", "Real estate", "products", "schedule"),
-  kitchens: type(true, "Bucătării la comandă", "Кухни на заказ", "Custom kitchens", "production"),
-  roofing: type(false, "Acoperișuri și fațade", "Кровля и фасады", "Roofing and facades", "documents"),
-  concrete: type(false, "Betonare și pavaj", "Бетонные работы и брусчатка", "Concrete and paving", "documents"),
-  gates: type(true, "Porți și garduri", "Ворота и заборы", "Gates and fences", "production"),
-  modular: type(true, "Case modulare", "Модульные дома", "Modular houses", "production"),
-  panels: type(true, "Panouri sandwich", "Сэндвич-панели", "Sandwich panels", "production"),
-  equipment: type(true, "Echipamente și montaj", "Оборудование и монтаж", "Equipment and installation", "products"),
-  "auto-glass": type(true, "Geamuri auto", "Автостёкла", "Auto glass", "schedule"),
-  carpets: type(true, "Curățătorie de covoare", "Чистка ковров", "Carpet cleaning", "routes"),
-  clinic: type(true, "Clinică, masaj, recuperare", "Клиника, массаж, реабилитация", "Clinic, massage, recovery", "schedule", "bookings"),
-  "dental-lab": type(true, "Laborator dentar", "Зуботехническая лаборатория", "Dental laboratory", "production"),
-  photo: type(false, "Foto și video", "Фото и видео", "Photo and video", "schedule", "bookings"),
-  web: type(false, "Web și marketing", "Веб и маркетинг", "Web and marketing", "documents"),
-  consulting: type(false, "Consultanță", "Консалтинг", "Consulting", "schedule", "documents"),
-  custom: type(false, "Produse personalizate", "Персонализированные товары", "Personalised products", "products"),
-  kids: type(false, "After-school și ateliere", "Продлёнка и кружки", "After-school and workshops", "schedule", "bookings"),
-  other: type(false, "Alt domeniu", "Другая сфера", "Another field", "schedule", "bookings"),
+  furniture: type("Mobilă la comandă", "Мебель на заказ", "Custom furniture", "production"),
+  construction: type("Construcții și renovări", "Строительство и ремонт", "Construction and renovation", "documents"),
+  auto: type("Service auto", "Автосервис", "Auto repair", "schedule", "bookings"),
+  beauty: type("Salon de frumusețe", "Салон красоты", "Beauty salon", "schedule", "bookings"),
+  windows: type("Ferestre și uși", "Окна и двери", "Windows and doors", "production"),
+  cleaning: type("Curățenie", "Клининг", "Cleaning", "schedule", "bookings"),
+  dental: type("Clinică dentară", "Стоматология", "Dental clinic", "schedule", "bookings"),
+  accounting: type("Firmă de contabilitate", "Бухгалтерская фирма", "Accounting firm"),
+  factory: type("Fabrică, producție", "Фабрика, производство", "Factory, manufacturing", "production"),
+  courses: type("Cursuri și lecții", "Курсы и уроки", "Courses and lessons", "schedule", "bookings"),
+  "real-estate": type("Imobiliare", "Недвижимость", "Real estate", "products", "schedule"),
+  kitchens: type("Bucătării la comandă", "Кухни на заказ", "Custom kitchens", "production"),
+  roofing: type("Acoperișuri și fațade", "Кровля и фасады", "Roofing and facades", "documents"),
+  concrete: type("Betonare și pavaj", "Бетонные работы и брусчатка", "Concrete and paving", "documents"),
+  gates: type("Porți și garduri", "Ворота и заборы", "Gates and fences", "production"),
+  modular: type("Case modulare", "Модульные дома", "Modular houses", "production"),
+  panels: type("Panouri sandwich", "Сэндвич-панели", "Sandwich panels", "production"),
+  equipment: type("Echipamente și montaj", "Оборудование и монтаж", "Equipment and installation", "products"),
+  "auto-glass": type("Geamuri auto", "Автостёкла", "Auto glass", "schedule"),
+  carpets: type("Curățătorie de covoare", "Чистка ковров", "Carpet cleaning", "routes"),
+  clinic: type("Clinică, masaj, recuperare", "Клиника, массаж, реабилитация", "Clinic, massage, recovery", "schedule", "bookings"),
+  "dental-lab": type("Laborator dentar", "Зуботехническая лаборатория", "Dental laboratory", "production"),
+  photo: type("Foto și video", "Фото и видео", "Photo and video", "schedule", "bookings"),
+  web: type("Web și marketing", "Веб и маркетинг", "Web and marketing", "documents"),
+  consulting: type("Consultanță", "Консалтинг", "Consulting", "schedule", "documents"),
+  custom: type("Produse personalizate", "Персонализированные товары", "Personalised products", "products"),
+  kids: type("After-school și ateliere", "Продлёнка и кружки", "After-school and workshops", "schedule", "bookings"),
+  other: type("Alt domeniu", "Другая сфера", "Another field", "schedule", "bookings"),
 } as const satisfies Record<string, ReturnType<typeof type>>;
 export type TypeId = keyof typeof TYPES;
 export const TYPE_IDS = Object.keys(TYPES) as TypeId[];
 
+/** Ce e bifat în listă. */
 export interface Setup {
-  type: TypeId | null;
   modules: ModuleId[];
   siteKind: SiteKind;
   siteExtras: SiteExtra[];
   /** Pe lângă proprietar. */
   employees: number;
-  /** Numai pentru firmele de contabilitate: câte companii țin în evidență. */
-  companies: number;
 }
-export const EMPTY_SETUP: Setup = { type: null, modules: [], siteKind: "landing", siteExtras: [], employees: 0, companies: 1 };
+export const EMPTY_SETUP: Setup = { modules: [], siteKind: "landing", siteExtras: [], employees: 0 };
 
 const known = <T extends string>(table: Record<T, unknown>, value: string | null): value is T => value !== null && Object.hasOwn(table, value);
-const inOrder = (ids: Iterable<ModuleId>): ModuleId[] => {
+const inOrder = (ids: Iterable<string>): ModuleId[] => {
   const chosen = new Set(ids);
-  return MODULE_IDS.filter((id) => chosen.has(id));
+  return LISTED.filter((id) => chosen.has(id));
 };
-
-/** Modulele arătate pentru un domeniu; până îl alege, cele de bază și ce cer cele mai multe domenii. */
-export function offeredModules(typeId: TypeId | null): ModuleId[] {
-  return inOrder([...BASICS, "seo", ...(typeId ? TYPES[typeId].extras : (["schedule", "bookings"] as const))]);
-}
-
-/** Ce a ales omul, dintre cele care există pentru domeniul lui. */
-export function selectedModules({ type: typeId, modules }: Setup): ModuleId[] {
-  const offered = new Set(offeredModules(typeId));
-  return modules.filter((id) => offered.has(id));
-}
 
 const inProgram = (id: ModuleId) => MODULES[id].kind === "program";
 /** Fără niciun modul din pachetul de bază omul cumpără numai modulele alese. */
-export const withProgram = (setup: Setup): boolean => selectedModules(setup).some((id) => MODULES[id].kind !== "alone");
-/** Pachetul de bază, împreună cu modulul domeniului. */
-export const programPrice = (typeId: TypeId | null): number => PRICE.program + (typeId && TYPES[typeId].field ? PRICE.field : 0);
+const withProgram = ({ modules }: Setup): boolean => modules.some((id) => MODULES[id].kind !== "alone");
 
-/** Pornește sau oprește un modul. Echipa și livrările se plătesc peste program, deci îl aduc cu ele și pleacă odată cu el. */
-export function toggleModule(setup: Setup, id: ModuleId): ModuleId[] {
-  const chosen = new Set(selectedModules(setup));
+/** Pornește sau oprește un modul. Echipa se plătește peste program, deci îl aduce cu ea și pleacă odată cu el. */
+export function toggleModule({ modules }: Setup, id: ModuleId): ModuleId[] {
+  const chosen = new Set(modules);
   if (chosen.delete(id)) {
     if (![...chosen].some(inProgram)) for (const other of [...chosen]) if (MODULES[other].kind === "extra") chosen.delete(other);
   } else {
@@ -161,76 +147,66 @@ export function toggleModule(setup: Setup, id: ModuleId): ModuleId[] {
   return inOrder(chosen);
 }
 
-/** Alege domeniul; rămâne tot ce a ales omul înainte și există și la domeniul nou. */
-export function withType(setup: Setup, typeId: TypeId): Setup {
-  return { ...setup, type: typeId };
-}
-
 /** Cât costă site-ul pe lună, socotit cu tot cu anul lui: ce se arată lângă fiecare fel de site. */
 export const siteKindPrice = (kind: SiteKind): number => PRICE.siteYear / 12 + SITE_KINDS[kind].options * PRICE.siteOption;
 
+const chosenExtras = (setup: Setup) => siteExtras(setup.siteKind).filter((id) => setup.siteExtras.includes(id));
+
 /** Cât costă, în dolari, după perioada gratuită: programul și opțiunile pe lună, site-ul pe an. Aceleași sume ca în programe. */
 export function price(setup: Setup): { month: number; year: number } {
-  if (setup.type === "accounting") return { month: (setup.employees + 1) * ACCOUNTING_PRICE.user + setup.companies * ACCOUNTING_PRICE.company, year: 0 };
-  const modules = new Set(selectedModules(setup));
-  const options = siteExtras(setup.siteKind).filter((id) => id !== "domain" && setup.siteExtras.includes(id)).length + SITE_KINDS[setup.siteKind].options;
+  const modules = new Set(setup.modules);
+  const options = chosenExtras(setup).filter((id) => id !== "domain").length + SITE_KINDS[setup.siteKind].options;
   return {
     month:
-      (withProgram(setup) ? programPrice(setup.type) : 0) +
+      (withProgram(setup) ? PRICE.program : 0) +
       (modules.has("team") ? setup.employees * PRICE.employee : 0) +
       (modules.has("finance") ? PRICE.finance : 0) +
-      (modules.has("routes") ? PRICE.routes : 0) +
       (modules.has("site") ? options * PRICE.siteOption : 0),
     year: modules.has("site") ? PRICE.siteYear : 0,
   };
 }
 
-/** Alegerile, ca parametri de adresă. */
-function choices(setup: Setup): string[] {
-  const modules = selectedModules(setup);
-  const extras = siteExtras(setup.siteKind).filter((id) => setup.siteExtras.includes(id));
+/** Alegerile, ca parametri de adresă. Angajații se spun numai când e aleasă Echipa. */
+export function setupQuery(setup: Setup): string {
+  const { modules } = setup;
+  const extras = chosenExtras(setup);
   return [
-    ...(modules.length ? [`modules=${modules.join(",")}`] : []),
+    `modules=${modules.join(",")}`,
     ...(modules.includes("site") ? [`site=${setup.siteKind}`, ...(extras.length ? [`extras=${extras.join(",")}`] : [])] : []),
-    `employees=${setup.type === "accounting" || modules.includes("team") ? setup.employees : 0}`,
-  ];
+    ...(modules.includes("team") ? [`employees=${setup.employees}`] : []),
+  ].join("&");
 }
 
-/** Adresa cu care se deschide contul nou, cu toate alegerile în ea. */
-export function startUrl(setup: Setup, language: Language): string {
-  if (setup.type === "accounting") {
-    return `${ACCOUNTING}/signup?employees=${setup.employees}&companies=${setup.companies}&lang=${language}`;
-  }
-  // `plan=modules`: numai modulele alese, fără pachetul de bază. Fără alegeri, Factory pornește modulele obișnuite ale domeniului.
-  const plan = selectedModules(setup).length && !withProgram(setup) ? ["plan=modules"] : [];
+/** Contul nou al unui domeniu: fără `modules`, Factory pornește modulele lui obișnuite, iar omul le schimbă de acolo. */
+export function fieldUrl(typeId: TypeId, language: Language): string {
+  return typeId === "accounting" ? `${ACCOUNTING}/signup?lang=${language}` : `${FACTORY}/setup?type=${typeId}&lang=${language}`;
+}
+
+/** Contul nou cu exact ce e bifat în listă. Domeniul nu e ales, deci firma pornește pe pachetul de bază, fără modulul plătit al vreunui domeniu. */
+export function listUrl(setup: Setup, language: Language): string {
+  // `plan=modules`: numai modulele alese, fără pachetul de bază.
+  const query = ["type=other", setupQuery(setup), ...(withProgram(setup) ? [] : ["plan=modules"]), `lang=${language}`].join("&");
   // În Factory programările și rezervările online sunt același modul.
-  const query = [`type=${setup.type ?? "other"}`, ...choices(setup), ...plan, `lang=${language}`].join("&");
   return `${FACTORY}/setup?${query.replace("schedule,bookings", "schedule").replace("bookings", "schedule")}`;
 }
 
-const count = (value: string | null, max: number, fallback: number) => (value !== null && /^\d{1,5}$/.test(value) ? Math.min(Number(value), max) : fallback);
 const list = (value: string | null) => (value ?? "").split(",");
 
-/** Parametrii pe care îi citim; `plan` și `lang` vin înapoi din Factory și se ies din adresă. */
+/** Parametrii cu care se întorc „Schimbă” din Factory și Accounting; se scot din adresă după ce au fost citiți. */
 export const SETUP_PARAMS = ["type", "modules", "site", "extras", "employees", "companies", "plan"];
 
-/** Alegerile dintr-o adresă („Schimbă” din Factory și Accounting) sau din browser; `null` când nu spune nimic. */
+/** Ce era bifat, dintr-o adresă („Schimbă”) sau din browser; `null` când nu e nimic din listă. Domeniul nu se citește. */
 export function readSetup(source: string): Setup | null {
   const params = new URLSearchParams(source);
-  const typeId = params.get("type");
   const kind = params.get("site");
-  const modules = inOrder(list(params.get("modules")).filter((id) => known(MODULES, id)));
-  if (!known(TYPES, typeId) && !modules.length) return null;
+  const employees = params.get("employees") ?? "";
+  const modules = inOrder(list(params.get("modules")));
+  if (!modules.length) return null;
   return {
-    type: known(TYPES, typeId) ? typeId : null,
     modules,
     siteKind: known(SITE_KINDS, kind) ? kind : EMPTY_SETUP.siteKind,
     siteExtras: list(params.get("extras")).filter((id) => known(SITE_EXTRAS, id)),
-    employees: count(params.get("employees"), MAX_EMPLOYEES, 0),
-    companies: Math.max(1, count(params.get("companies"), MAX_COMPANIES, 1)),
+    // Echipa înseamnă cel puțin un om pe lângă proprietar.
+    employees: Math.max(modules.includes("team") ? 1 : 0, /^\d{1,5}$/.test(employees) ? Math.min(Number(employees), MAX_EMPLOYEES) : 0),
   };
-}
-
-export function setupQuery(setup: Setup): string {
-  return [...(setup.type ? [`type=${setup.type}`] : []), ...choices(setup), `companies=${setup.companies}`].join("&");
 }

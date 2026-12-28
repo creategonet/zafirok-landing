@@ -150,39 +150,6 @@ h3 {
   color: #f0bd6a;
 }
 
-/* Fereastra de alegere: pe telefon tot ecranul, pe calculator în mijloc. */
-dialog.configurator {
-  inset: 0;
-  width: 100%;
-  max-width: none;
-  height: 100dvh;
-  max-height: none;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: var(--color-page);
-  color: var(--color-body);
-}
-
-dialog.configurator::backdrop {
-  background: rgb(12 18 34 / 0.55);
-}
-
-@media (min-width: 768px) {
-  dialog.configurator {
-    width: min(58rem, calc(100vw - 3rem));
-    height: fit-content;
-    max-height: min(46rem, calc(100dvh - 3rem));
-    margin: auto;
-    border-radius: 1.75rem;
-  }
-}
-
-/* Cât e deschisă fereastra, pagina din spate stă pe loc. */
-html:has(dialog.configurator[open]) {
-  overflow: hidden;
-}
-
 /* Primul ecran: numele domeniilor se rotesc pe două elipse, în sensuri
    opuse, în jurul lui „Zafirok AI”. Pe fiecare elipsă se mișcă un
    singur unghi, din care fiecare nume își află locul, deci textul rămâne drept.
@@ -273,8 +240,7 @@ html:has(dialog.configurator[open]) {
 
 .orbit-stage:has(a:hover) .orbit-ring,
 .orbit-stage:has(a:active) .orbit-ring,
-.orbit-stage:has(:focus-visible) .orbit-ring,
-html:has(dialog.configurator[open]) .orbit-ring {
+.orbit-stage:has(:focus-visible) .orbit-ring {
   animation-play-state: paused;
 }
 
