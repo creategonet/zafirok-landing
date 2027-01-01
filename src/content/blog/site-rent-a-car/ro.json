@@ -31,7 +31,7 @@
       "type": "image",
       "name": "masini-desk",
       "alt": "Lista „Mașini de închiriat” de pe site-ul Kilometru: șapte modele, fiecare cu prețul pe zi, prețul de la 3, 7 și 30 de zile și câte sunt libere azi",
-      "caption": "Site demonstrativ. În listă încap trei trepte de preț; pe cea de la 14 zile clientul o vede pe pagina mașinii."
+      "caption": "Site demonstrativ. În listă încap trei trepte de preț; pe cele de la 14 și 21 de zile clientul le vede pe pagina mașinii."
     },
     {
       "type": "table",
@@ -84,7 +84,7 @@
     {
       "type": "image",
       "name": "masini-produs",
-      "alt": "Pagina „SUV mare 4x4”: 2.000 MDL pe zi, trepte de la 3, 7, 14 și 30 de zile, garanție 12.000 MDL, zilele 11-13 ianuarie alese și totalul 5.400 MDL",
+      "alt": "Pagina „SUV mare 4x4”: 2.000 MDL pe zi, trepte de la 3, 7, 14, 21 și 30 de zile, garanție 12.000 MDL, zilele 11-13 ianuarie alese și totalul 5.400 MDL",
       "caption": "După ce clientul alege 11-13 ianuarie, treapta „3+ zile” se aprinde și totalul apare jos, lângă „Rezervă”."
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "type": "p",
-      "text": "Verifică ziua dinaintea fiecărui prag. La SUV-ul din exemplu, 13 zile costă 20.800 de lei, iar 14 zile costă 20.160: cine mai ia o zi plătește mai puțin. Dacă nu vrei asta, pui 25% în loc de 28% la pragul de 14 zile și ajungi la 21.000 de lei."
+      "text": "Verifică ziua dinaintea fiecărui prag. Cu 20% de la 7 zile și 28% de la 14, SUV-ul din exemplu ar costa 20.800 de lei pentru 13 zile și 20.160 pentru 14: cine mai ia o zi plătește mai puțin. De aceea la 14 zile sunt 25%, adică 21.000 de lei."
     },
     {
       "type": "note",
@@ -212,7 +212,7 @@
       "type": "ul",
       "items": [
         "**Firmă din Moldova:** maib, în lei sau euro. Banca ia [200 de lei la conectare, apoi 1,9%, 2,5% sau 3%](https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce), în funcție de cardul clientului, plus 1 leu la fiecare plată. Pentru cei 5.862 de lei de mai sus, plătiți cu un card de la altă bancă din Moldova, comisionul e de 147,55 lei.",
-        "**Închirieri lungi:** la maib, o plată nu trece de 30.000 de lei fără acordul băncii. Limita e aceeași în [tarifele din 12 august 2026](https://www.maib.md/files/2026/tarife-si-conditii/pj/Tarife-MAIB-necreditare-PJ-in-vigoare-din-12_08_2026%20.pdf) și în [cele din 2 februarie 2027](https://www.maib.md/userfiles/files/2026/tarife-si-conditii/pj/Anexa-nr1-Tarife-MAIB-necreditare-PJ-in-vigoare-din-02_02_2027-1.pdf). SUV-ul închiriat pe 30 de zile costă 37.200 de lei, deci propui transferul bancar.",
+        "**Închirieri lungi:** la maib, o plată nu trece de 30.000 de lei fără acordul băncii. Limita e aceeași în [tarifele din 12 august 2026](https://www.maib.md/files/2026/tarife-si-conditii/pj/Tarife-MAIB-necreditare-PJ-in-vigoare-din-12_08_2026%20.pdf) și în [cele din 2 februarie 2027](https://www.maib.md/userfiles/files/2026/tarife-si-conditii/pj/Anexa-nr1-Tarife-MAIB-necreditare-PJ-in-vigoare-din-02_02_2027-1.pdf). SUV-ul închiriat pe 30 de zile costă 42.000 de lei, deci propui transferul bancar.",
         "**Firmă din România:** Stripe, [1,5% + 1 leu](https://stripe.com/en-ro/payments/pricing) la un card obișnuit din Spațiul Economic European. O firmă din Moldova nu poate folosi Stripe."
       ]
     },

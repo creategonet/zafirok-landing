@@ -227,7 +227,7 @@
       "items": [
         "Citești și rescrii „Politica de confidențialitate” din „Mai multe acțiuni”, „Paginile legale”. Textul primit e scris la modul general; completează-l cu ce faci tu cu datele. Linkul spre ea stă sub butonul formularului.",
         "Dacă îți trebuie o bifă de acord, pornești „Cere acordul înainte de trimitere”. Întreabă un jurist dacă e cazul la tine.",
-        "Ștergi cererile de care nu mai ai nevoie. „Șterge datele” golește numai lista din „Statistici”: emailul și clientul din „Clienți” le ștergi separat, iar în modulul „Site” cererea rămâne scrisă."
+        "Ștergi cererile de care nu mai ai nevoie. „Șterge datele” golește cererea din „Statistici” și o șterge din modulul „Site”, cu tot cu clientul făcut din ea. Clientul cu care ai lucrat deja rămâne, iar emailul îl ștergi separat."
       ]
     },
     {

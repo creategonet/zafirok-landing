@@ -31,7 +31,7 @@
       "type": "image",
       "name": "masini-desk",
       "alt": "“Cars for hire” page on the Kilometru demo site: seven models with a daily price, lower prices from 3, 7 and 30 days and how many are available today",
-      "caption": "A demonstration site. The list has room for three price steps per car. The 14-day step is on the car's own page."
+      "caption": "A demonstration site. The list has room for three price steps per car. The 14-day and 21-day steps are on the car's own page."
     },
     {
       "type": "table",
@@ -84,7 +84,7 @@
     {
       "type": "image",
       "name": "masini-produs",
-      "alt": "“Large 4x4 SUV” page: MDL 2,000 a day, lower prices from 3, 7, 14 and 30 days, a deposit of MDL 12,000, 11 to 13 January selected and a total of MDL 5,400",
+      "alt": "“Large 4x4 SUV” page: MDL 2,000 a day, lower prices from 3, 7, 14, 21 and 30 days, a deposit of MDL 12,000, 11 to 13 January selected and a total of MDL 5,400",
       "caption": "Once the renter picks three days, the “3+ days” step lights up and the total appears beside “Book”."
     },
     {

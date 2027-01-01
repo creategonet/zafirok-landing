@@ -22,7 +22,7 @@
     {
       "type": "image",
       "name": "produs-chirie-telefon",
-      "alt": "Pagina unui rotopercutor pe telefon: 220 MDL pentru o zi, 198 de la 3 zile, 176 de la 7 zile, 154 de la 14 zile și garanție 1.500 MDL",
+      "alt": "Pagina unui rotopercutor pe telefon: 220 MDL pentru o zi, 198 de la 3 zile, 176 de la 7 zile, 165 de la 14 zile și garanție 1.500 MDL",
       "caption": "Prețul scade după numărul de zile. Firma e un exemplu."
     },
     {
@@ -140,7 +140,7 @@
     {
       "type": "note",
       "title": "Verifică ziua dinaintea fiecărei reduceri",
-      "text": "În captura de sus, reducerea de la 14 zile e de 30%. Pentru 13 zile, cu 20% reducere, clientul plătește 2.288 de lei, iar pentru 14 zile, cu 30%, plătește 2.156: mai ia o zi și dă cu 132 de lei mai puțin. Cu 25%, totalul crește cum trebuie, la 2.310 lei. Dacă primele trepte sunt de 10% și 20%, oprește-te la cel mult 25%."
+      "text": "Dacă de la 14 zile ai pune 30%, pentru 13 zile, cu 20% reducere, clientul ar plăti 2.288 de lei, iar pentru 14 zile, cu 30%, 2.156: mai ia o zi și dă cu 132 de lei mai puțin. Cu 25%, ca în captura de sus, totalul crește cum trebuie, la 2.310 lei. Dacă o treaptă iese greșit, Zafirok îți spune chiar când o scrii."
     },
     {
       "type": "h2",
@@ -153,7 +153,7 @@
     {
       "type": "image",
       "name": "reduceri",
-      "alt": "Fila Reduceri: treptele de 10% de la 3 zile, 20% de la 7 și 30% de la 14, două cupoane și trei clienți cu reducere permanentă",
+      "alt": "Fila Reduceri: treptele de 10% de la 3 zile, 20% de la 7 și 25% de la 14, două cupoane și trei clienți cu reducere permanentă",
       "caption": "În stânga sus sunt treptele. Cupoanele și clienții cu reducere se văd separat."
     },
     {

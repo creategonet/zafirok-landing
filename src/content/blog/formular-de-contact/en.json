@@ -227,7 +227,7 @@
       "items": [
         "Read and rewrite your “Privacy Policy” under “More actions”, “Legal pages”. The default text is a starting point. A link to it sits under the form button.",
         "If you need a consent box, turn on “Ask for consent before sending”. Ask a lawyer whether your case calls for one.",
-        "Delete requests you no longer need. “Delete the details” clears the list in “Statistics” only: the email and the card in “Clients” are deleted separately, and the request stays in the “Website” module."
+        "Delete requests you no longer need. “Delete the details” clears the request in “Statistics” and deletes it from the “Website” module, together with the client made from it. A client you have already worked with stays, and the email is deleted separately."
       ]
     },
     {

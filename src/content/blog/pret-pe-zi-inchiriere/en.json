@@ -22,7 +22,7 @@
     {
       "type": "image",
       "name": "produs-chirie-telefon",
-      "alt": "Rental page of a rotary hammer on a phone: $28 for 1 day, $25.20 from 3 days, $22.40 from 7 days, $19.60 from 14 days and a $150 deposit",
+      "alt": "Rental page of a rotary hammer on a phone: $28 for 1 day, $25.20 from 3 days, $22.40 from 7 days, $21 from 14 days and a $150 deposit",
       "caption": "How customers see the rate for each rental length, at an example company."
     },
     {
@@ -140,7 +140,7 @@
     {
       "type": "note",
       "title": "Check the day before each discount",
-      "text": "In the screenshot above, the discount from 14 days is 30%. Thirteen days at 20% off cost $291.20 and fourteen at 30% off cost $274.40, so the customer pays $16.80 less for one day more. At 25% the total keeps rising, to $294. After steps of 10% and 20%, go no higher than 25%."
+      "text": "Suppose the discount from 14 days were 30%. Thirteen days at 20% off cost $291.20 and fourteen at 30% off would cost $274.40, so the customer would pay $16.80 less for one day more. At 25%, as in the screenshot above, the total keeps rising, to $294. If a step works out wrong, Zafirok tells you as you type it."
     },
     {
       "type": "h2",
@@ -153,7 +153,7 @@
     {
       "type": "image",
       "name": "reduceri",
-      "alt": "The Discounts tab: steps of 10% from 3 days, 20% from 7 and 30% from 14, two coupons and three clients with a permanent discount",
+      "alt": "The Discounts tab: steps of 10% from 3 days, 20% from 7 and 25% from 14, two coupons and three clients with a permanent discount",
       "caption": "The steps are at the top left. Coupons and clients with a discount are listed separately."
     },
     {

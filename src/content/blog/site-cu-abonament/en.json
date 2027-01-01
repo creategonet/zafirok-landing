@@ -235,7 +235,7 @@
     {
       "type": "note",
       "title": "Deleting is final",
-      "text": "“Delete site” is in the same menu. Use it only after you have copied everything."
+      "text": "“Delete site” deletes it at once, together with the shop orders and the chats. Use it only after you have copied everything."
     },
     {
       "type": "h2",

@@ -125,7 +125,7 @@
     {
       "type": "image",
       "name": "produs-inchiriat",
-      "alt": "The window of a rotary hammer: photos, name, category, price 28 per day, deposit 150, discounts of 10, 20 and 30% and four ticked extras",
+      "alt": "The window of a rotary hammer: photos, name, category, price 28 per day, deposit 150, discounts of 10, 20 and 25% and four ticked extras",
       "caption": "An example item with its price, deposit, discounts and extras filled in."
     },
     {
@@ -133,7 +133,7 @@
       "items": [
         "**Price:** per day, or “First days together”. A dress could be $90 for the first 3 days and $15 for each extra day.",
         "**Deposit:** customers see it, but it is not part of the total. You take it at pickup and give it back when the item is returned.",
-        "**Discount for longer rentals:** in the screenshot, 10% from 3 days, 20% from 7 and 30% from 14. The customer gets that percentage off the whole rental, from the first day.",
+        "**Discount for longer rentals:** in the screenshot, 10% from 3 days, 20% from 7 and 25% from 14. The customer gets that percentage off the whole rental, from the first day.",
         "**How many you have:** three identical hammers are one item with three units. You enter the number when you add the item and change it later on the item's page, under “Units”.",
         "**Extras:** drill bits, an extension cord, delivery. Tick everything that can be rented with this item."
       ]

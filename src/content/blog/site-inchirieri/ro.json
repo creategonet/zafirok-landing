@@ -121,7 +121,7 @@
     {
       "type": "image",
       "name": "produs-inchiriat",
-      "alt": "Fereastra unui rotopercutor: poze, nume, categorie, preț 220 pe zi, garanție 1.500, reduceri de 10, 20 și 30% și patru accesorii bifate",
+      "alt": "Fereastra unui rotopercutor: poze, nume, categorie, preț 220 pe zi, garanție 1.500, reduceri de 10, 20 și 25% și patru accesorii bifate",
       "caption": "Un produs de exemplu, completat până la capăt."
     },
     {
@@ -129,7 +129,7 @@
       "items": [
         "**Preț:** pe zi sau „Primele zile la un loc”. O rochie poate costa 1.200 de lei pentru primele 3 zile și 200 de lei pentru fiecare zi în plus.",
         "**Garanție:** apare pe site, dar nu intră în total. O iei la predare și o dai înapoi când se întoarce lucrul.",
-        "**Reducere pentru mai multe zile:** în captură e 10% de la 3 zile, 20% de la 7 și 30% de la 14. Reducerea se aplică la toată perioada, cu tot cu primele zile.",
+        "**Reducere pentru mai multe zile:** în captură e 10% de la 3 zile, 20% de la 7 și 25% de la 14. Reducerea se aplică la toată perioada, cu tot cu primele zile.",
         "**Câte bucăți ai:** trei rotopercutoare identice se trec ca un produs cu trei bucăți. Numărul îl scrii când adaugi produsul, iar mai târziu îl schimbi pe pagina lui, la „Bucăți”.",
         "**Accesorii:** burghie, prelungitor, livrare. Bifezi ce se poate lua împreună cu produsul."
       ]

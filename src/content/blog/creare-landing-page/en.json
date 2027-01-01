@@ -251,10 +251,10 @@
         "The company history. One line will do: “Installing since 2016, a team of six.”",
         "“Best price guaranteed” and “number one in town”.",
         "A crossed-out old price you never charged.",
-        "Brands that came with the template. “Polar” has a “Brands and partners” section filled with well-known names. Keep only the ones you work with, or remove the section.",
+        "Brands you do not work with. In “Polar”, the “Brands and partners” section has stand-in names that never appear on the public site. Write only the brands you work with in their place.",
         "Promises that came with the template, such as “We confirm the day and the time today” under the form. They stay only if you work that way.",
-        "Social networks without an address. In the footer settings turn on “Only networks with an address”.",
-        "Sample photos and sample numbers."
+        "Social networks without an address. A new site does not show them. On an older one, turn on “Only networks with an address” in the footer settings.",
+        "Sample photos. Numbers left at “0” do not appear on the site."
       ]
     },
     {
