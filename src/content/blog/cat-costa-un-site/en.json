@@ -1,0 +1,339 @@
+{
+  "slug": "small-business-website-cost",
+  "title": "Small business website cost: every payment in the first year",
+  "seoTitle": "Small business website cost: the first year · Zafirok",
+  "description": "What a small business website costs in year one and over three years: freelancer, agency, builder or Zafirok. Worked examples with a source for each price.",
+  "excerpt": "The quote is only one of the payments. Here are all seven, then the same small company priced four ways, for one year and for three, with a source for each price.",
+  "summary": [
+    "WP Engine's guide puts a freelancer at **$500 to $5,000 or more** and an agency at $5,000 to $15,000 or more, before domain and hosting.",
+    "With a website builder you pay a subscription and a domain, and you do the work.",
+    "In our example the first year comes to $695 with a low-priced freelancer, $144 on Squarespace Basic and $51 on Zafirok, not counting your own hours.",
+    "Before you pay, get the second-year price in writing and check whose name the domain is in."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A small business website costs about $500 to $5,000 if a freelancer builds it and $5,000 to $15,000 if an agency does, according to [WP Engine's guide](https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/). Domain and hosting come on top, every year. If you build it yourself on a website builder, the first year in our example costs between $51 and $144, but you do the work."
+    },
+    {
+      "type": "p",
+      "text": "Below is every payment you can expect, then the first year added up four ways for one small company. All prices come from the companies' own pages, checked on January 1, 2027. Sales tax is not included anywhere, so ask about it before you compare."
+    },
+    {
+      "type": "h2",
+      "text": "What goes into the cost of a website, item by item"
+    },
+    {
+      "type": "p",
+      "text": "There are seven payments: building the site, the domain, hosting, the text, the photos, any extra language, and changes after launch. Some happen once and some come back every year."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Payment",
+        "How often",
+        "Published price"
+      ],
+      "rows": [
+        [
+          "Building the site",
+          "Once",
+          "Freelancer $500 to $5,000+, agency $5,000 to $15,000+. With a builder, your hours"
+        ],
+        [
+          "Domain",
+          "Every year",
+          "$10 to $20"
+        ],
+        [
+          "Hosting",
+          "Every month",
+          "$15 to $40 for managed hosting. Included in a builder's subscription"
+        ],
+        [
+          "Text",
+          "Once",
+          "Written by you, or quoted per page"
+        ],
+        [
+          "Photos",
+          "Once",
+          "Your own, or a photographer's quote"
+        ],
+        [
+          "Another language",
+          "Once or monthly",
+          "Depends on who translates and how many pages"
+        ],
+        [
+          "Changes and upkeep",
+          "Every month or on request",
+          "$0 to $100+ a month"
+        ]
+      ],
+      "caption": "Dollar ranges from WP Engine's guide, updated December 10, 2026. WP Engine sells hosting, so read them as one company's view."
+    },
+    {
+      "type": "h2",
+      "text": "Why the averages you find online disagree"
+    },
+    {
+      "type": "p",
+      "text": "Each guide counts something different. A single average tells you little until you know what is in it."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[WebFX](https://www.webfx.com/web-design/pricing/website-costs/), an agency, gives $100 to $5,000 for a small business site, and $17 to $500 or more a month for a builder.",
+        "[Hostinger](https://www.hostinger.com/tutorials/how-much-small-business-website-cost/), which sells hosting, puts designers at $30 to $80 an hour, or roughly $5,000 to $10,000 a project.",
+        "WP Engine gives freelancers and agencies separate ranges. Read together, they run from $500 to $15,000 or more."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Use these figures to spot a quote that is far outside the range. To decide, add up your own case, as in the next section."
+    },
+    {
+      "type": "h2",
+      "text": "The first year, added up for one company"
+    },
+    {
+      "type": "p",
+      "text": "Our example company installs air conditioners. It wants a few pages in English and Spanish, on its own domain. We count the domain at $15 a year and hosting at $15 a month, both inside the WP Engine ranges."
+    },
+    {
+      "type": "sum",
+      "title": "1. A freelancer at the low end",
+      "rows": [
+        [
+          "Building the site",
+          "$500"
+        ],
+        [
+          "Domain",
+          "$15"
+        ],
+        [
+          "Hosting, 12 months at $15",
+          "$180"
+        ]
+      ],
+      "total": [
+        "First year",
+        "$695"
+      ],
+      "text": "With an agency at the low end, $5,000, the same calculation gives $5,195. Ask whether the text, the photos, the Spanish version and later changes are in the price."
+    },
+    {
+      "type": "sum",
+      "title": "2. A website builder, using Squarespace Basic",
+      "rows": [
+        [
+          "Subscription, $12 a month paid yearly",
+          "$144"
+        ],
+        [
+          "Domain, free in the first year",
+          "$0"
+        ]
+      ],
+      "total": [
+        "First year",
+        "$144"
+      ],
+      "text": "Price from [Squarespace](https://www.squarespace.com/pricing). Paid month by month, Basic is $19. Not counted: your hours, the text, the photos and the translation."
+    },
+    {
+      "type": "sum",
+      "title": "3. Zafirok with extra pages and Spanish",
+      "rows": [
+        [
+          "The site, one year",
+          "$12"
+        ],
+        [
+          "More pages, 12 months at $1",
+          "$12"
+        ],
+        [
+          "Spanish, 12 months at $1",
+          "$12"
+        ],
+        [
+          "Domain",
+          "$15"
+        ]
+      ],
+      "total": [
+        "First year",
+        "$51"
+      ],
+      "text": "Not counted: your hours, the text and the photos. The Spanish version is translated automatically when you publish, and you cannot correct it by hand. The domain is bought on crelto.com or wherever you like, so use the price you see there."
+    },
+    {
+      "type": "image",
+      "name": "zafirok-pret",
+      "alt": "The Website card on zafirok.com: the site paid yearly at $12, then +$1 each for more pages, portfolio, blog, an extra language and card payments",
+      "caption": "Prices on zafirok.com. Amounts with a plus sign are per month, and each option is charged separately."
+    },
+    {
+      "type": "p",
+      "text": "No option starts charging on its own. When you add one, you see today's price and the later price, and after the 3 free days you pay only if you press “Activate”."
+    },
+    {
+      "type": "image",
+      "name": "limba-pret",
+      "alt": "The “Add Spanish?” window with +$1 a month, the first 3 days free and the button “Add, 3 days free”",
+      "caption": "The yearly site price and the monthly option price are shown as two separate amounts."
+    },
+    {
+      "type": "note",
+      "title": "Why a domain belongs in every budget",
+      "text": "Without your own domain, a Zafirok site opens at an address ending in 2-site.com. You can send that link to customers, but it does not show up in Google. To be found in search you need one, which is why it is counted in all the totals above."
+    },
+    {
+      "type": "h2",
+      "text": "What a small business website costs over three years"
+    },
+    {
+      "type": "p",
+      "text": "Three years is a fairer comparison than one. A freelancer or agency is mostly a one-time payment, while a subscription comes back every year."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Route",
+        "Year 1",
+        "Years 2 and 3, each",
+        "Three years"
+      ],
+      "rows": [
+        [
+          "Agency, low end",
+          "$5,195",
+          "$195",
+          "$5,585"
+        ],
+        [
+          "Freelancer, low end",
+          "$695",
+          "$195",
+          "$1,085"
+        ],
+        [
+          "Squarespace Basic",
+          "$144",
+          "$159",
+          "$462"
+        ],
+        [
+          "Zafirok with two options",
+          "$51",
+          "$51",
+          "$153"
+        ]
+      ],
+      "caption": "Our own calculation, with prices from January 1, 2027 kept the same for three years. Tax, text, photos and later changes are not included."
+    },
+    {
+      "type": "p",
+      "text": "Then add your time. If building it yourself takes 12 hours and you value an hour at $40, that is $480 more in year one for the last two rows. A freelancer or an agency would save you some of those hours, but you still gather the facts and photos and check the pages. Use your own numbers here, because this line changes the result more than any other."
+    },
+    {
+      "type": "h2",
+      "text": "Check the renewal price, not the first price"
+    },
+    {
+      "type": "p",
+      "text": "Many plans have a starting price and a higher renewal price. Budget with the second one."
+    },
+    {
+      "type": "p",
+      "text": "Here is a published example. [Hostinger's website builder](https://www.hostinger.com/website-builder) shows $1.99 a month for its Premium plan if you pay for 48 months at once, which is $95.52. It renews at $10.99 a month, or $131.88 for a year. Both numbers are on the page."
+    },
+    {
+      "type": "p",
+      "text": "A domain that was free in the first year also starts to cost money in the second. In Zafirok, the yearly price and the date until which you pay nothing are written under the site's name, in the “Website” module."
+    },
+    {
+      "type": "image",
+      "name": "modul-site-publicat-lista",
+      "alt": "A company's list of two published sites, each with the line “Free until January 4, 2027, then $12.00 a year”",
+      "caption": "Each site has its own year. North Cooling and the dates are made up for the example."
+    },
+    {
+      "type": "h2",
+      "text": "Seven questions to ask before you pay"
+    },
+    {
+      "type": "p",
+      "text": "Get the answers in writing, in the quote or in an email."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "What will I pay in the second year, all together?",
+        "Is tax included?",
+        "Whose name is the domain registered in, and who gets the renewal email?",
+        "Who writes the text and takes the photos? How many pages are included?",
+        "What does a second language cost, and who translates it?",
+        "How many changes do I get after launch, and what is the hourly rate after that?",
+        "What do I take with me if I leave: text, photos, site files, domain?"
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Website cost sheet, one for each quote",
+      "text": "Quote from: [company], date: [date]\n\nONCE\nBuilding the site: [amount]\nText: [amount or “I write it”]\nPhotos: [amount or “I take them”]\nSecond language: [amount]\n\nEVERY YEAR\nDomain: [amount], registered to [my company]\nHosting or subscription: [first year] / [renewal]\nOptions: [amount a month x 12]\nChanges: [amount a month x 12]\n\nMY TIME\n[hours] x [what my hour is worth] = [amount]\n\nFirst year total: [amount]\nThree-year total: [once + 3 x every year]"
+    },
+    {
+      "type": "p",
+      "text": "Fill it in for two or three quotes and put them side by side. If you decide to build it yourself, the steps with screenshots are in [How to create a website for your business](blog:creare-site)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How much does a website cost per month?",
+      "answer": "In the freelancer example, you still pay about $16 a month after the first year, for the domain and hosting. On Zafirok a one-page site is $12 a year, which is $1 a month, plus the domain and any options you activate."
+    },
+    {
+      "question": "How much more does an online store cost?",
+      "answer": "On Zafirok the store is added to the site and starts at $1 a month, depending on how many products you show. Payment companies also take a fee on each card payment. The steps are in [How to create an online store](blog:creare-magazin-online)."
+    },
+    {
+      "question": "Is a one-page website enough to start with?",
+      "answer": "Often it is, if you sell one main service and want calls or requests. You can add pages later. [What is a landing page](blog:landing-page) explains when one page is enough."
+    },
+    {
+      "question": "Can I deduct the cost of a website?",
+      "answer": "Ask your accountant, because it depends on your country and your type of company. Keep the contract, the invoices and proof of payment, including those for the domain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "WP Engine, small business website cost",
+      "url": "https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/"
+    },
+    {
+      "title": "WebFX, website costs",
+      "url": "https://www.webfx.com/web-design/pricing/website-costs/"
+    },
+    {
+      "title": "Hostinger, small business website cost",
+      "url": "https://www.hostinger.com/tutorials/how-much-small-business-website-cost/"
+    },
+    {
+      "title": "Squarespace, pricing",
+      "url": "https://www.squarespace.com/pricing"
+    },
+    {
+      "title": "Hostinger, website builder prices",
+      "url": "https://www.hostinger.com/website-builder"
+    }
+  ],
+  "action": {
+    "title": "See your site before you pay for it",
+    "text": "Sign up, add your text and photos, and look at the result. A draft costs nothing, and the $12 a year starts 3 days after you first publish.",
+    "label": "Create your site"
+  }
+}

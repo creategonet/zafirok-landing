@@ -1,0 +1,319 @@
+{
+  "slug": "site-de-prezentare",
+  "title": "Site de prezentare: ce pagini ai nevoie și ce scrii pe ele",
+  "seoTitle": "Site de prezentare: ce pagini și ce scrii pe ele · Zafirok",
+  "description": "Ce scrii și ce lași afară pe cele cinci pagini ale unui site de prezentare. Cu exemple pentru renovări, clinică și contabil și un șablon „Despre noi”.",
+  "excerpt": "Un site de prezentare răspunde la cinci întrebări, câte una pe pagină. Găsești ce scrii pe fiecare, exemple pentru trei meserii și textul pentru „Despre noi”.",
+  "summary": [
+    "Faci cinci pagini: **Acasă, Servicii și prețuri, Lucrări, Despre noi, Contact**.",
+    "Fiecare pagină răspunde la o singură întrebare a clientului, cu cifre și nume.",
+    "O lucrare se descrie în patru rânduri: cum era, ce ai făcut, cât a durat, cât a costat.",
+    "În Zafirok, site-ul cu pagini și portofoliu costă **36 $ în primul an**, plus domeniul."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un site de prezentare are nevoie de cinci pagini: Acasă, Servicii și prețuri, Lucrări, Despre noi și Contact. Fiecare răspunde la o întrebare a clientului: ce faceți, cât mă costă, puteți dovedi, cine sunteți, cum dau de voi."
+    },
+    {
+      "type": "p",
+      "text": "Pe fiecare pagină scrii lucruri pe care omul le poate verifica: prețuri, termene, lucrări, nume. Dacă ai unul sau două servicii, răspunsurile încap pe o singură pagină și le desparți mai târziu."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "Prima pagină a firmei Clima Nord: meniul cu Servicii, Prețuri, Ce include, Întrebări și Contact, titlul „Aer condiționat montat curat, în aceeași zi” și formularul",
+      "caption": "Firma e un exemplu. Meniul arată din prima la ce întrebări răspunde site-ul."
+    },
+    {
+      "type": "h2",
+      "text": "Ce pagini trebuie să aibă un site de prezentare"
+    },
+    {
+      "type": "p",
+      "text": "Cele cinci pagini din tabel acoperă aproape orice firmă mică de servicii. Le faci în ordinea aceasta și publici când primele trei sunt gata."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Pagina",
+        "Întrebarea clientului",
+        "Ce pui",
+        "Ce lași afară"
+      ],
+      "rows": [
+        [
+          "Acasă",
+          "Ce faceți și e pentru mine?",
+          "Oferta, orașul, un preț „de la”, butonul",
+          "„Bine ați venit pe site-ul nostru”"
+        ],
+        [
+          "Servicii și prețuri",
+          "Cât mă costă?",
+          "Ce intră, cât durează, de la cât",
+          "„Preț la cerere” fără nicio explicație"
+        ],
+        [
+          "Lucrări",
+          "Puteți dovedi?",
+          "Trei până la șase lucrări, cu poze și cifre",
+          "Poze luate de pe internet"
+        ],
+        [
+          "Despre noi",
+          "Cine vine la mine?",
+          "Nume, poze cu oamenii, ani de lucru, ce garantați",
+          "Misiune, viziune, valori"
+        ],
+        [
+          "Contact",
+          "Cum dau de voi?",
+          "Telefon, adresă, program, formular scurt",
+          "Trei numere fără să spui cine răspunde"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii pe fiecare pagină: exemple pentru trei meserii"
+    },
+    {
+      "type": "p",
+      "text": "Aceeași schemă dă texte diferite la un meseriaș, la o clinică și la un contabil. Firmele și cifrele de mai jos sunt inventate; forma propozițiilor o poți copia."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Pagina",
+        "Renovări, Chișinău",
+        "Clinică dentară, Bălți",
+        "Contabil, Iași"
+      ],
+      "rows": [
+        [
+          "Acasă",
+          "„Renovăm apartamente la cheie, în 8-12 săptămâni”",
+          "„Stomatologie pentru familie, cu programare în aceeași săptămână”",
+          "„Contabilitate pentru firme cu până la 20 de angajați”"
+        ],
+        [
+          "Servicii",
+          "„Baie completă, 4-6 m²: de la 60.000 de lei, cu materialele de bază”",
+          "„Consultație cu plan de tratament scris: 300 de lei, 40 de minute”",
+          "„Evidență lunară, până la 50 de documente: 600 de lei românești pe lună”"
+        ],
+        [
+          "Lucrări",
+          "Baia înainte și după, din același loc",
+          "Cabinetul, aparatura, cum decurge o vizită",
+          "Situația unui client, fără nume: ce era, ce s-a schimbat"
+        ],
+        [
+          "Despre noi",
+          "Șeful de echipă și cine vine pe șantier",
+          "Medicii, cu studiile și zilele de lucru",
+          "Cine ține actele și cine răspunde la telefon"
+        ],
+        [
+          "Contact",
+          "„Trimite planul și două poze”",
+          "„Alege ziua, te sunăm pentru oră”",
+          "„Scrie forma firmei și câți angajați ai”"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Acasă"
+    },
+    {
+      "type": "p",
+      "text": "Prima pagină are un titlu, două rânduri de explicație, un buton și câte o bucată scurtă din fiecare pagină următoare. Dacă omul citește numai titlul, trebuie să afle ce faci și unde."
+    },
+    {
+      "type": "h3",
+      "text": "Servicii și prețuri"
+    },
+    {
+      "type": "p",
+      "text": "Pentru fiecare serviciu scrii cinci lucruri: pentru cine e, ce intră, cât durează, de la cât pornește prețul, ce se plătește separat. Dacă oamenii îl caută după nume, cum e „implant dentar”, îi faci o pagină a lui."
+    },
+    {
+      "type": "h3",
+      "text": "Lucrări"
+    },
+    {
+      "type": "p",
+      "text": "Începe cu trei lucrări. La fiecare scrii patru rânduri, ca pozele să nu rămână fără explicație:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cum era:** „Baie din 1984, țevi vechi, cadă care nu mai încăpea.”",
+        "**Ce ai făcut:** „Am schimbat țevile, am pus duș la nivelul podelei și nișă pentru mașina de spălat.”",
+        "**Cât a durat:** „Cinci săptămâni, cu tot cu una în care am așteptat plăcile.”",
+        "**Cât a costat:** „Între 70.000 și 80.000 de lei, cu materiale.”"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "O sumă între două limite îi spune destul cititorului și nu-l deranjează pe clientul la care ai lucrat. Cere-i acordul înainte să pui poze din casa lui. La o clinică, pozele cu pacienți le pui numai cu acordul lor scris."
+    },
+    {
+      "type": "h3",
+      "text": "Despre noi"
+    },
+    {
+      "type": "p",
+      "text": "Omul vrea să știe cine îi intră în casă sau cine îi ține actele. Scrii nume, ani și cifre. Cuvântul „profesionist” lasă-l pe seama clienților, în părerile lor."
+    },
+    {
+      "type": "template",
+      "title": "Textul paginii „Despre noi”",
+      "text": "Suntem [numele firmei] și facem [ce] în [oraș, zonă] din [an].\nFirma e condusă de [nume], care [ce a făcut înainte, câți ani].\nLa tine vine [cine: numele sau rolul], de obicei [câți oameni].\nPână acum am făcut [număr] de [lucrări], ultima în [luna, locul].\nLucrăm cu [unelte, mărci, programe] și avem [atestat, licență, asigurare], nr. [număr].\nGarantăm [ce anume], timp de [perioadă], în scris.\nNu facem [ce refuzați] și îți spunem din prima.\n\n[O poză cu echipa la lucru]"
+    },
+    {
+      "type": "h3",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Pui telefonul, adresa sau zona, programul real și un formular cu trei câmpuri. Adaugi un rând despre ce urmează: „Te sunăm în aceeași zi, până la 19:00.”"
+    },
+    {
+      "type": "h2",
+      "text": "Când e de ajuns un site de prezentare cu o singură pagină"
+    },
+    {
+      "type": "p",
+      "text": "O pagină e suficientă când clientul are o singură nevoie și află tot derulând. Iată un site de felul acesta, întreg."
+    },
+    {
+      "type": "image",
+      "name": "site-public-intreg",
+      "alt": "Site de o pagină, de sus până jos: formular, cifre, șase servicii, trei prețuri, ce include montajul, garanție, întrebări și contact",
+      "caption": "Răspunde la „ce faceți”, „cât costă” și „cum dau de voi”. Lucrările și oamenii lipsesc."
+    },
+    {
+      "type": "p",
+      "text": "Ca să arăți și lucrările, și oamenii, adaugi întâi paginile „Lucrări” și „Despre noi”. Alte semne că o pagină nu-ți mai ajunge găsești în [landing page sau site cu mai multe pagini](blog:landing-page-sau-site)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum adaugi paginile și portofoliul în Zafirok"
+    },
+    {
+      "type": "p",
+      "text": "Pornești „Pagini” și „Portofoliu” din editor, alegi felul paginii și rescrii textele de exemplu. Dacă nu ai încă un site, începe cu [articolul despre cum îl creezi](blog:creare-site)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pornești opțiunile",
+          "text": "Deschizi „Mai multe acțiuni” (cele trei puncte), apoi „Pluginuri”. Pornești „Pagini”, confirmi cu „Adaugă, 3 zile gratuit”, faci la fel cu „Portofoliu” și apeși „Gata”.",
+          "image": {
+            "name": "pluginuri",
+            "alt": "Fereastra „Pluginuri” cu Pagini, Portofoliu și Blog, fiecare cu prețul „+$1 pe lună, primele 3 zile gratuite”",
+            "caption": "Prețul stă lângă fiecare. „Pagini” costă la fel pentru una sau pentru zece."
+          }
+        },
+        {
+          "title": "Adaugi o pagină",
+          "text": "În bara paginilor apeși „Pagină nouă” și scrii numele. La felul paginii alegi „Pagină gata făcută”: acolo sunt „Despre noi”, „Pagina unui serviciu”, „Prețuri”, „Lucrări” și „Contact”, cu secțiunile deja așezate. Celelalte feluri, ca „Despre noi” din imagine, pornesc cu un singur bloc. După alegere pagina se deschide, gata de rescris.",
+          "image": {
+            "name": "pagina-noua",
+            "alt": "Fereastra „Pagină nouă” cu șase șabloane pentru „Despre noi”, printre care „Povestea noastră”, „Misiune și valori” și „Pagină cu copertă”",
+            "caption": "Textele din șabloane sunt generale. Pune peste ele textul cu nume și cifre."
+          }
+        },
+        {
+          "title": "Adaugi o lucrare",
+          "text": "În aceeași bară deschizi „Proiecte” și apeși „Adaugă proiect”. Scrii numele, pui pozele și descrierea, alegi cum arată când se deschide și apeși „Adaugă proiectul”. Încap până la 40 de poze și videoclipuri.",
+          "image": {
+            "name": "portofoliu",
+            "alt": "Fereastra „Proiect nou”: „Apartament cu 3 camere, sectorul Botanica”, trei poze, descrierea montajului și trei feluri de afișare",
+            "caption": "Descrierea spune ce s-a făcut și în cât timp. Lipsesc starea de la început și prețul."
+          }
+        },
+        {
+          "title": "Aranjezi meniul",
+          "text": "Pagina nouă intră singură în meniu. În „Meniul site-ului” schimbi ordinea, cu prețurile și contactul la vedere. Cinci sau șase intrări se citesc ușor; pentru restul faci un „Submeniu”.",
+          "image": {
+            "name": "pagini-meniu",
+            "alt": "Fereastra „Pagini” cu Despre noi, Servicii și Contact, fiecare cu adresa ei, iar deasupra meniul site-ului întins pe două rânduri",
+            "caption": "Meniul din spate are opt linkuri și a trecut pe al doilea rând. E momentul să ascunzi câteva."
+          }
+        },
+        {
+          "title": "Publici",
+          "text": "Întâi ștergi ce a venit cu șablonul și nu e al tău: mărci, păreri, cifre, poze. Apoi apeși „Publică” și deschizi fiecare pagină de pe telefon. Adresa unei pagini publicate rămâne aceeași și dacă îi schimbi numele, așa că alege numele de la început."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă un site de prezentare cu cinci pagini"
+    },
+    {
+      "type": "p",
+      "text": "Făcut de tine în Zafirok, costă 36 $ în primul an, cu pagini și portofoliu pornite tot anul. Domeniul se plătește separat, iar prețul lui depinde de terminație."
+    },
+    {
+      "type": "sum",
+      "title": "Primul an",
+      "rows": [
+        [
+          "Site-ul",
+          "12 $ pe an"
+        ],
+        [
+          "„Pagini”",
+          "1 $ × 12 luni = 12 $"
+        ],
+        [
+          "„Portofoliu”",
+          "1 $ × 12 luni = 12 $"
+        ]
+      ],
+      "total": [
+        "Total, fără domeniu",
+        "36 $"
+      ],
+      "text": "Cele 3 zile gratuite de la început nu sunt scăzute aici. Fără „Portofoliu”, cu lucrările puse ca simple carduri în secțiunea „Lucrări”, rămân 24 $."
+    },
+    {
+      "type": "p",
+      "text": "După zilele gratuite apeși „Activează” la fiecare opțiune pe care o păstrezi. Până atunci nu plătești nimic pentru ea: vizitatorii o văd, dar tu nu o mai poți edita."
+    },
+    {
+      "type": "note",
+      "title": "Domeniul",
+      "text": "Adresa primită la publicare, care se termină în 2-site.com, nu apare în Google. Leagă [un domeniu al tău](blog:domeniu-site) înainte să tipărești cărțile de vizită."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Am nevoie de blog pe un site de prezentare?",
+      "answer": "Numai dacă scrii. Un articol pe lună care răspunde la o întrebare a clienților e util, iar un blog cu ultima postare de acum trei ani face firma să pară închisă."
+    },
+    {
+      "question": "Ce pun la „Lucrări” dacă sunt la început?",
+      "answer": "O lucrare făcută pentru tine sau pentru un prieten (și scrii asta deschis) ori pașii unei lucrări, cu poze. Nu pune lucrările altora."
+    },
+    {
+      "question": "Fac o pagină pentru fiecare oraș?",
+      "answer": "Numai dacă ai ceva diferit de spus despre el: altă adresă, alt program, lucrări făcute acolo. Altfel scrii orașele pe pagina de contact."
+    },
+    {
+      "question": "Cine poate schimba textele?",
+      "answer": "În Zafirok, administratorul firmei, direct pe pagină. După fiecare schimbare apeși din nou „Publică”."
+    }
+  ],
+  "action": {
+    "title": "Începe cu prima pagină",
+    "text": "Scrii ce faci și unde, vezi pagina, apoi adaugi pe rând lucrările și „Despre noi”. Până nu publici, nu plătești nimic.",
+    "label": "Fă site-ul firmei"
+  }
+}

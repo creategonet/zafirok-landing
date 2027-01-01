@@ -1,0 +1,302 @@
+{
+  "slug": "cum-faci-un-landing-page",
+  "title": "Cum faci un landing page: ce pui în fiecare secțiune",
+  "seoTitle": "Creare landing page: ce scrii în fiecare secțiune · Zafirok",
+  "description": "Opt secțiuni, fiecare cu un text slab și unul bun, pașii din editor și un șablon cu toate textele paginii, gata de copiat și completat.",
+  "excerpt": "Un landing page se face întâi pe hârtie, apoi în editor. Găsești câte un text slab și unul bun pentru opt secțiuni, pașii din editor și un șablon de completat.",
+  "summary": [
+    "Un landing page are opt secțiuni: titlu, preț, avantaje, dovadă, pași, întrebări, formular, contact.",
+    "Titlul spune **oferta, pentru cine și unde**. Formularul cere două sau trei lucruri.",
+    "Scrii textele întâi, cu șablonul de mai jos, apoi le pui în editor în șapte pași.",
+    "În Zafirok pagina costă **12 $ pe an**, cu primele 3 zile gratuite după prima publicare."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Când faci un landing page, începi cu textele: opt, scurte, toate despre o singură ofertă. Le așezi pe pagină în ordinea în care întreabă clientul: ce primesc, cât costă, de ce la voi, cine confirmă, cum decurge, ce mă reține, ce fac acum, cum vă găsesc."
+    },
+    {
+      "type": "p",
+      "text": "La fiecare secțiune vezi un text slab și unul bun, scrise pentru o firmă care montează aparate de aer condiționat. Urmează pașii din editorul Zafirok și un șablon cu toată pagina, de copiat. Dacă încă nu știi sigur că îți ajunge o singură pagină, citește întâi [ce este un landing page](blog:landing-page)."
+    },
+    {
+      "type": "image",
+      "name": "landing-editor",
+      "alt": "Landing page al firmei Clima Nord Montaj deschis în editor: titlul, rândul cu prețul, trei bife și formularul „Alege ziua montajului”",
+      "caption": "Pagina la care ajungem. Firma, telefonul și prețurile sunt un exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Ce hotărăști înainte să scrii primul rând"
+    },
+    {
+      "type": "p",
+      "text": "Alegi o ofertă, un tip de client și un singur lucru pe care să-l facă. Scrie-le într-o propoziție, pe care o ții în fața ochilor până la sfârșit: „Vreau ca oamenii cu apartament în Chișinău să-mi lase numărul pentru montajul unui aparat de aer condiționat.”"
+    },
+    {
+      "type": "p",
+      "text": "Orice text care nu ajută propoziția aceasta rămâne pe dinafară, oricât de frumos ar fi."
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii în fiecare secțiune de landing page"
+    },
+    {
+      "type": "p",
+      "text": "În fiecare secțiune scrii un fapt pe care clientul îl poate verifica. Dacă un text s-ar potrivi la fel de bine unei frizerii, e slab."
+    },
+    {
+      "type": "h3",
+      "text": "1. Titlul și rândul de sub el"
+    },
+    {
+      "type": "p",
+      "text": "Titlul spune ce primește omul. Rândul de sub el spune pentru cine e, unde lucrezi și în cât timp."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Bine ai venit! Soluții moderne de climatizare pentru confortul tău.”",
+        "**Bun:** „Aer condiționat montat într-o singură zi.” Dedesubt: „Pentru apartamente din Chișinău. Venim dimineața cu tot ce trebuie, iar până seara ai răcoare în casă.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "2. Prețul"
+    },
+    {
+      "type": "p",
+      "text": "Scrii prețul, ce intră în el și ce se plătește separat. Dacă prețul diferă de la un client la altul, scrii „de la” și de ce depinde."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Prețuri avantajoase. Sună pentru ofertă.”",
+        "**Bun:** „Montaj de la 2.900 de lei, cu 3 metri de traseu, suport și garanție de 2 ani. Fiecare metru în plus costă 250 de lei. Aparatul nu e inclus.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "3. Trei avantaje"
+    },
+    {
+      "type": "p",
+      "text": "Un avantaj bun îl scapă pe client de o grijă: praful, ziua liberă pierdută, prețul care crește la sfârșit. Trei ajung."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Profesionalism, calitate, seriozitate.”",
+        "**Bun:** „Găurim cu aspirator, acoperim mobila și luăm molozul cu noi.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "4. Dovada"
+    },
+    {
+      "type": "p",
+      "text": "O lucrare adevărată, cu poza făcută de tine și cu cifre, convinge mai mult decât o laudă. Merge și părerea unui client, cu numele și acordul lui."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Sute de clienți mulțumiți.”",
+        "**Bun:** „Apartament la Botanica: aparat de 12.000 BTU, traseu de 5 metri, montat în 4 ore. A costat 3.700 de lei.” (3.200 montajul, plus 2 metri a câte 250.)"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "5. Cum decurge"
+    },
+    {
+      "type": "p",
+      "text": "Trei sau patru pași scurți, de la cerere până la sfârșit. Omul vrea să știe ce se întâmplă după ce lasă numărul."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Contactează-ne și ne ocupăm de restul.”",
+        "**Bun:** „1. Trimiți două poze. 2. Îți spunem prețul și ziua. 3. Montăm. 4. Pornim aparatul împreună și primești garanția în scris.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "6. Întrebările"
+    },
+    {
+      "type": "p",
+      "text": "Iei ultimele cinci întrebări auzite la telefon și le scrii cu răspunsul lor. Răspunsul începe cu „da”, „nu” sau cu o cifră."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „De ce să ne alegeți pe noi?”",
+        "**Bun:** „Pot cumpăra aparatul din altă parte? Da. Ne trimiți modelul, iar noi îți spunem ce materiale trebuie la montaj.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "7. Formularul"
+    },
+    {
+      "type": "p",
+      "text": "Ceri numai ce îți trebuie ca să răspunzi: nume, telefon și un detaliu despre lucrare. Pe buton scrii ce primește omul. Îl pui în primul ecran, lângă titlu, și îl repeți la contact."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** opt câmpuri, cu adresă și dată de naștere, și butonul „Trimite”.",
+        "**Bun:** „Nume”, „Telefon”, „Ce aparat ai?” și butonul „Vreau montaj”."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "8. Contactul"
+    },
+    {
+      "type": "p",
+      "text": "Unii nu completează formulare, sună direct. Pui telefonul, zona în care lucrezi și orele la care chiar răspunzi."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Suntem mereu la dispoziția ta.”",
+        "**Bun:** „Sună luni-sâmbătă, 08:00-19:00. Dacă nu răspundem, te sunăm noi în aceeași zi.”"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum pui textele în pagină, pas cu pas"
+    },
+    {
+      "type": "p",
+      "text": "Cu textele scrise, în editor rămân șapte pași. Nimic nu se vede pe internet până la ultimul. Dacă nu ai cont, [ghidul despre crearea site-ului](blog:creare-site) arată înscrierea."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pornești dintr-un șablon",
+          "text": "În modulul „Site” apeși „Creează site-ul”, apoi linkul „Sau pornește dintr-un șablon, cu texte de exemplu, fără AI”. Scrii numele, alegi limba și domeniul de activitate din listă, deschizi un șablon și apeși „Creează site-ul cu acest șablon”. Pentru climatizare e „Polar”.",
+          "image": {
+            "name": "sablon-deschis",
+            "alt": "Șablonul „Polar” deschis, cu previzualizarea paginii, culorile, fontul și butonul „Creează site-ul cu acest șablon”",
+            "caption": "Desenele țin locul pozelor tale. Comutatorul de sus arată șablonul și pe telefon."
+          }
+        },
+        {
+          "title": "Alegi un prim ecran cu formular",
+          "text": "Apeși pe primul ecran al paginii, apoi pe numele designului din bara neagră. Se deschide fereastra „Primul ecran”, unde treci de la un design la altul cu săgețile și vezi fiecare cu textele tale. Apeși „Folosește” la cel potrivit.",
+          "image": {
+            "name": "primul-ecran-formular",
+            "alt": "Fereastra „Primul ecran” cu designul „Foaie peste poză, cu formular”, 4 din 75, și butonul „Folosește”",
+            "caption": "Titlul în stânga, formularul în dreapta. Sunt 75 de designuri, unele fără formular."
+          }
+        },
+        {
+          "title": "Rescrii textele pe loc",
+          "text": "Apeși pe un titlu sau pe un paragraf și scrii peste el. Lipești pe rând textele pregătite. Ce ai schimbat se salvează singur.",
+          "image": {
+            "name": "text-editat",
+            "alt": "Titlul „Cât costă montajul” în timp ce e rescris, cu bara neagră a secțiunii „Prețuri” deasupra și trei prețuri dedesubt",
+            "caption": "Chenarul arată textul în care scrii. Câmpurile cu linie punctată rămân ascunse pe site cât timp sunt goale."
+          }
+        },
+        {
+          "title": "Adaugi, muți și ștergi secțiuni",
+          "text": "Apeși „+” dintre două secțiuni și alegi din listă: „Avantaje”, „Prețuri”, „Cum lucrăm”, „Înainte și după”. Săgețile din bara neagră mută secțiunea mai sus sau mai jos, coșul o șterge.",
+          "image": {
+            "name": "adauga-sectiune",
+            "alt": "Fereastra „Adaugă o secțiune”, cu lista felurilor de secțiuni în stânga și designuri pentru „Avantaje” în dreapta",
+            "caption": "Textele din previzualizări sunt de umplutură. Le înlocuiești cu ale tale."
+          }
+        },
+        {
+          "title": "Scurtezi formularul",
+          "text": "Deschizi „Mai multe acțiuni” (cele trei puncte), apoi „Formularul de contact”. La „Câmpuri” lași obligatorii numele și telefonul și ascunzi emailul. La „Texte” scrii titlul formularului, textul butonului și rândurile de sub el.",
+          "image": {
+            "name": "formular-setari",
+            "alt": "Setările formularului de contact: numele obligatoriu, emailul ascuns, telefonul obligatoriu, iar în dreapta cum arată formularul",
+            "caption": "Setările sunt aceleași pentru toate formularele de pe pagină."
+          }
+        },
+        {
+          "title": "Verifici pagina ca pe telefon",
+          "text": "Apeși iconița telefonului din bara de sus. Titlul trebuie să încapă în trei rânduri, iar formularul să înceapă înainte să derulezi mult. Culorile le schimbi din „Design”, iconița cu paleta.",
+          "image": {
+            "name": "vedere-telefon",
+            "alt": "Editorul cu pagina arătată la lățimea unui telefon: titlul pe trei rânduri, trei bife și începutul formularului",
+            "caption": "Dacă titlul ocupă tot ecranul, scurtează-l."
+          }
+        },
+        {
+          "title": "Publici și încerci pagina ca un client",
+          "text": "Apeși „Publică”, copiezi adresa și o deschizi de pe telefonul tău. Trimiți o cerere de probă și te uiți dacă a ajuns pe email și în modulul „Site”. Apeși și pe numărul de telefon."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce lași pe dinafară"
+    },
+    {
+      "type": "p",
+      "text": "Lași pe dinafară tot ce îl trimite pe om în altă parte sau promite mai mult decât faci."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Alte servicii. Pentru ele faci altă pagină.",
+        "Istoria firmei. Un rând ajunge: „Montăm din 2016, echipă de 6 oameni.”",
+        "„Cel mai bun preț” și „numărul 1 în oraș”.",
+        "Un preț vechi tăiat, dacă nu l-ai cerut niciodată.",
+        "Mărcile venite cu șablonul. „Polar” are o secțiune „Mărci și parteneri” completată cu nume cunoscute. Păstrezi numai mărcile cu care lucrezi, altfel o ștergi.",
+        "Promisiunile venite cu șablonul, cum e „Confirmăm ziua și ora chiar azi” sub formular. Rămân numai dacă așa lucrezi.",
+        "Rețelele sociale fără adresă. În setările subsolului pornești „Doar rețelele cu adresă”.",
+        "Pozele și cifrele de exemplu."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Șablon: textele întregului landing page"
+    },
+    {
+      "type": "p",
+      "text": "Copiază, completează golurile dintre paranteze și șterge ce nu e adevărat la tine."
+    },
+    {
+      "type": "template",
+      "title": "Landing page pentru un serviciu",
+      "text": "TITLU\n[Serviciul] în [termenul sau rezultatul]\n\nSUB TITLU\nPentru [fel de client] din [oraș]. [Cum lucrezi, într-o propoziție]. De la [preț] lei.\n\nTREI BIFE\nDe la [preț] lei\nGata în [timp]\nGaranție [perioadă]\n\nAVANTAJE\n[Grija clientului 1]: [ce faci tu ca să n-o aibă].\n[Grija clientului 2]: [ce faci tu].\n[Grija clientului 3]: [ce faci tu].\n\nPREȚ\n[Varianta]: [preț] lei.\nIntră în preț: [lista].\nSe plătește separat: [ce și cât].\n\nDOVADĂ\n[Locul], [ce ai făcut], [în cât timp], [cât a costat].\n[Poza ta]\n\nCUM DECURGE\n1. Lași numărul și [un detaliu].\n2. Te sunăm [când] și îți spunem prețul.\n3. [Lucrarea].\n4. [Ce primește la sfârșit].\n\nÎNTREBĂRI\n[Întrebare auzită la telefon]? [Da / Nu / cifra], [explicația într-o propoziție].\n\nFORMULAR\nTitlu: [Ce primește omul]\nCâmpuri: Nume, Telefon, [un detaliu]\nButon: Vreau [serviciul]\nSub buton: Te sunăm [când]. Numărul tău rămâne la noi.\n\nCONTACT\nTelefon [număr], [zile și ore]. Lucrăm în [zona]."
+    },
+    {
+      "type": "note",
+      "title": "Despre adresă și Google",
+      "text": "Adresa primită la publicare, care se termină în 2-site.com, e bună pentru postări și mesaje, dar nu apare în Google. Ca să poți fi găsit acolo, legi domeniul tău din „Domeniu”."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Cât de lung trebuie să fie un landing page?",
+      "answer": "Cât să răspundă la întrebările care îl opresc pe client. Pentru un montaj de câteva mii de lei ajung opt secțiuni scurte. Pentru un curs scump sau o renovare întreagă vei avea nevoie de mai multe dovezi și întrebări."
+    },
+    {
+      "question": "Pot scrie textele cu AI?",
+      "answer": "Da, pentru prima variantă. Îi dai faptele: prețul, termenul, zona, garanția. Apoi verifici fiecare cifră, fiindcă pagina vorbește în numele tău."
+    },
+    {
+      "question": "Am nevoie de un fotograf?",
+      "answer": "Nu la început. Câteva poze făcute cu telefonul, la lumina zilei, cu lucrarea ta, sunt mai bune decât o poză frumoasă care nu e a ta. Editorul primește poze până la 30 MB fiecare."
+    },
+    {
+      "question": "Unde văd cererile primite?",
+      "answer": "Pe email și în modulul „Site”, la „Cereri de pe site”. Dacă pornești Pachetul Standard, 9 $ pe lună, ajung și în „Clienți”."
+    }
+  ],
+  "action": {
+    "title": "Ai textele? Pune-le pe pagină",
+    "text": "Alegi un șablon, lipești textele și vezi pagina pe telefon înainte s-o publici. Cât e ciornă, nu te costă nimic.",
+    "label": "Fă-ți landing page-ul"
+  }
+}

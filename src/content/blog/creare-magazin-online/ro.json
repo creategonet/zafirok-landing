@@ -1,0 +1,342 @@
+{
+  "slug": "cum-creezi-un-magazin-online",
+  "title": "Cum creezi un magazin online, de la primul produs la prima comandă",
+  "seoTitle": "Creare magazin online, pas cu pas: produse și comenzi · Zafirok",
+  "description": "Pornești cu 5-10 produse, setezi livrarea și plata, publici și faci singur o comandă de probă. Fiecare pas, cu poze din program, și costul pe primul an.",
+  "excerpt": "Poți porni un magazin online cu 5 produse, un preț de livrare și plata la livrare. Articolul te duce pas cu pas până la comanda de probă, făcută de pe telefonul tău.",
+  "summary": [
+    "Pregătești 5-10 produse cu poze, preț și stoc, un preț de livrare și datele firmei.",
+    "Pornești magazinul dintr-un șablon, pui produsele tale, setezi livrarea și plata, apoi publici.",
+    "Un magazin cu 8 produse costă 12 $ pe an pentru site și 2 $ pe lună pentru magazin.",
+    "Înainte să-l arăți cuiva, faci singur o comandă de pe telefon și verifici unde ajunge."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un magazin online îl poți crea singur dacă ai câteva produse cu poze și preț, un curier, o cale de a primi banii, datele firmei și un program în care să le pui. La început ajung 5 produse și plata la livrare. Cardul, a doua limbă și celelalte produse se adaugă după primele comenzi."
+    },
+    {
+      "type": "p",
+      "text": "La sfârșit trimiți o comandă de probă de pe telefonul tău. Pașii sunt făcuți în Zafirok, iar magazinul din poze, Lut și Foc, e un atelier de ceramică inventat ca exemplu. Cel mai mult durează pozele și descrierile, așa că pregătește-le înainte."
+    },
+    {
+      "type": "image",
+      "name": "vitrina-desk",
+      "alt": "Magazinul Lut și Foc publicat: titlul „Toate piesele”, căutarea, filtrele, categoriile și primele produse cu preț",
+      "caption": "Așa arată la final: produse cu poze mari, categorii, căutare și coș."
+    },
+    {
+      "type": "h2",
+      "text": "Ce hotărăști înainte să deschizi programul?"
+    },
+    {
+      "type": "p",
+      "text": "Răspunde pe hârtie la cinci întrebări. Fiecare răspuns ajunge mai târziu într-un câmp de completat, iar dacă îți lipsește, acolo te oprești."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Întrebarea",
+        "Cu ce începi",
+        "Ce adaugi mai târziu"
+      ],
+      "rows": [
+        [
+          "Ce vinzi?",
+          "5-10 produse pe care le ai în stoc și le poți trimite mâine",
+          "Restul listei, din Excel"
+        ],
+        [
+          "Cum ajung la client?",
+          "Un curier, cu același preț peste tot, și ridicare de la tine",
+          "Livrare gratuită de la o sumă"
+        ],
+        [
+          "Cum primești banii?",
+          "Plata la livrare",
+          "Transfer bancar, apoi card"
+        ],
+        [
+          "Cine răspunde la comenzi?",
+          "O singură persoană, care sună în aceeași zi",
+          "Încă o adresă de email pentru colegi"
+        ],
+        [
+          "Cine vinde?",
+          "Firma ta: numele, adresa și emailul ei",
+          "Contul pentru plata cu cardul"
+        ]
+      ],
+      "caption": "Coloana din mijloc ajunge pentru prima comandă."
+    },
+    {
+      "type": "note",
+      "title": "Despre firmă, în Moldova",
+      "text": "Ca să vinzi produse online trebuie să fii înregistrat, de obicei ca SRL sau ca întreprinzător individual. Statutul de freelancer e numai pentru servicii. Înainte de prima vânzare depui la primărie sau online [notificarea de comerț](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro), care costă 100 de lei. Verificat la 1 ianuarie 2027. În alte țări actele diferă, așa că întreabă contabilul înainte să deschizi."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pornești magazinul?"
+    },
+    {
+      "type": "p",
+      "text": "Cel mai scurt drum e un șablon făcut pentru magazine. Vine cu coșul, categoriile și 8 produse de exemplu, pe care le schimbi cu ale tale."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Îți faci cont pe zafirok.com",
+          "text": "Bifezi numai „Site web” și apeși „Continuă”. Magazinul nu apare în lista de acolo, fiindcă se pornește mai târziu, în site. Înscrierea e arătată pas cu pas în [ghidul despre crearea unui site](blog:creare-site)."
+        },
+        {
+          "title": "Alegi un șablon de magazin",
+          "text": "Apeși „Creează site-ul”, apoi linkul „Sau pornește dintr-un șablon, cu texte de exemplu, fără AI”. Scrii numele, alegi limba, apeși „Continuă”, apoi alegi domeniul „Magazine online”. **Vatră** are poze mari și se potrivește pentru cadouri, ceramică și lucruri făcute de mână. **Palet** arată ca o listă de prețuri și e gândit pentru materiale de construcții. La final apeși „Creează site-ul cu acest șablon”.",
+          "image": {
+            "name": "sabloane-magazin",
+            "alt": "Pasul 2 din 2, „Pornește dintr-un șablon”: domeniul „Magazine online” ales și cele două șabloane, Vatră și Palet",
+            "caption": "Două magazine gata așezate. Apeși pe unul și îl vezi întreg înainte să-l alegi."
+          }
+        },
+        {
+          "title": "Deschizi „Magazin”",
+          "text": "În editor apeși „Mai multe acțiuni”, apoi „Magazin”. Găsești cinci file: Produse, Comenzi, Livrare, Plată și Aspect. Le iei pe rând."
+        },
+        {
+          "title": "Scapi de exemple",
+          "text": "Produsele marcate „Exemplu” nu apar pe site și nu se numără la preț. Deschizi unul, scrii datele tale și îl salvezi, iar din clipa aceea e al tău. Sau apeși „Șterge exemplele” și începi de la zero. Uită-te și pe prima pagină: șterge sau înlocuiește mărcile, recenziile și linkurile spre rețele sociale puse de umplutură."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ai deja un site în Zafirok? Atunci nu mai faci altul. Apeși „Mai multe acțiuni”, „Pluginuri”, pornești comutatorul „Magazin” și confirmi prețul cu „Adaugă, 3 zile gratuit”. Linkul magazinului intră în meniu, iar produsele apar și pe prima pagină."
+    },
+    {
+      "type": "h2",
+      "text": "Cum adaugi primul produs?"
+    },
+    {
+      "type": "p",
+      "text": "Apeși „Adaugă un produs” și completezi o singură fereastră. Pentru fiecare câmp gândește-te ce te-ar întreba omul la telefon."
+    },
+    {
+      "type": "image",
+      "name": "produs-nou",
+      "alt": "Fereastra „Produs nou” completată pentru o carafă: nume, preț 520 MDL, descriere, două poze și categoria „Pentru masă”",
+      "caption": "Prima poză e coperta. Pe ea o vede clientul în listă."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Nume**: ce este și ce mărime are. „Carafă pentru apă, 1,2 l” spune mai mult decât „Carafa Ana”.",
+        "**Preț**: suma pe care o plătește clientul pentru produs. Livrarea se adaugă separat. La „Preț vechi” scrii numai cel mai mic preț cu care ai vândut în ultimele 30 de zile. De la el se calculează reducerea, și [în Moldova](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro), și [în UE](https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-pricing).",
+        "**Descriere**: din ce e făcut, dimensiuni, culoare, îngrijire, ce vine în cutie. Ai loc de 1.500 de semne.",
+        "**Poze**: până la 8. Una cu produsul întreg, una de aproape, una care arată mărimea lângă ceva cunoscut.",
+        "**Stoc**: câte bucăți ai acum. Numărul scade singur la fiecare comandă.",
+        "**Opțiuni**: mărimi sau culori. Fiecare combinație poate avea prețul și stocul ei."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Cantitatea se numără în bucăți întregi, pentru că nu există câmp pentru kilograme sau metri. Dacă vinzi la metru, scrie unitatea în nume: „Panglică de bumbac, 1 m”. Dacă ai deja un tabel cu produse, butonul „Importă” citește fișiere Excel și CSV."
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii la livrare?"
+    },
+    {
+      "type": "p",
+      "text": "Scrii un singur preț de livrare, valabil pentru orice adresă, și, dacă vrei, suma de la care livrarea e gratuită. Cere întâi prețul de la curier pentru cutia ta obișnuită, trimisă aproape și departe, și pune o sumă care le acoperă pe amândouă."
+    },
+    {
+      "type": "image",
+      "name": "magazin-livrare",
+      "alt": "Fila „Livrare”: curier pornit, cost 60 MDL, livrare gratuită de la 1000 MDL, ridicare personală și termen de 1-3 zile lucrătoare",
+      "caption": "Magazinul din exemplu cere 60 de lei pentru livrare și nimic de la 1.000 de lei în sus."
+    },
+    {
+      "type": "p",
+      "text": "Pornește și „Ridicare personală” dacă omul poate veni la tine. Nu există un câmp pentru adresa de ridicare, deci scrie adresa și programul în textul paginii „Livrare”. La „Termen de livrare” pune un interval pe care îl poți respecta și în cea mai aglomerată săptămână. Apasă „Salvează” și aici, și în fila „Plată”."
+    },
+    {
+      "type": "h2",
+      "text": "Cum primești banii?"
+    },
+    {
+      "type": "p",
+      "text": "Pentru primele comenzi ajunge plata la livrare, care e pornită de la început. Verifică întâi moneda: magazinul pornește în lei moldovenești, iar dacă o schimbi mai târziu, cifrele rămân aceleași, fără conversie."
+    },
+    {
+      "type": "image",
+      "name": "magazin-plata",
+      "alt": "Fila „Plată”: moneda MDL, plata la livrare și transferul bancar pornite, cu detaliile pentru transfer completate",
+      "caption": "Contul din poză e un exemplu. Clientul vede detaliile de transfer numai după ce trimite comanda."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Plata la livrare**: omul plătește curierului sau la tine. Întreabă curierul când îți dă banii și cine eliberează bonul.",
+        "**Transfer bancar**: bun pentru firme. Scrii contul, iar când banii ajung apeși tu „Marchează ca plătită” la comandă.",
+        "**Cardul**: merge prin maib, pentru firme din Moldova, sau prin Stripe, pentru firme din România și din alte țări în care lucrează Stripe. Fiecare costă 1 $ pe lună și cere un cont aprobat, deci poate rămâne pentru luna a doua."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce date ale firmei trebuie să apară?"
+    },
+    {
+      "type": "p",
+      "text": "Numele, adresa și emailul firmei. Le scrii la „Mai multe acțiuni”, „Paginile legale”, în „Datele operatorului site-ului”. Fără ele, un site cu magazin nu se publică."
+    },
+    {
+      "type": "p",
+      "text": "Tot acolo sunt patru texte gata scrise: Termeni și condiții, Politica de confidențialitate, Livrare și Retur. Ele sunt un punct de plecare. Citește-le până la capăt. Partea cu lacăt e la fel pe toate site-urile, iar sub ea scrii cum lucrezi tu, cu „Adaugă textul tău”. Codul fiscal îl pui cu „Adaugă o secțiune”, fiindcă nu are un câmp separat."
+    },
+    {
+      "type": "note",
+      "title": "Dacă vinzi consumatorilor din România sau din UE",
+      "text": "Din 19 iunie 2026, pentru produsele la care clientul are dreptul să se răzgândească în 14 zile, magazinul are nevoie pe site de o funcție de retragere din contract, în doi pași ([OUG 18/2026](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF)). Din 27 septembrie 2026 se afișează și [notificarea europeană despre garanția legală](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm). Magazinul Zafirok are pagina „Retur”, dar nu are încă funcția de retragere, iar notificarea o pui tu pe o pagină. Întreabă un jurist cum le acoperi înainte să vinzi acolo. Verificat la 1 ianuarie 2027."
+    },
+    {
+      "type": "h2",
+      "text": "Cum publici și cum faci comanda de probă?"
+    },
+    {
+      "type": "p",
+      "text": "Apeși „Publică”, accepți prețul magazinului cu „Adaugă, 3 zile gratuit”, deschizi adresa pe telefon și cumperi ceva de la tine, ca un client. În previzualizare comanda nu se poate trimite, deci proba se face numai pe site-ul publicat."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Comanzi de pe telefon",
+          "text": "Pui un produs în coș, alegi livrarea și plata, scrii numele, telefonul și adresa ta, bifezi că ai citit condițiile și apeși „Comandă cu obligație de plată”. Lasă și un email, ca să vezi ce confirmare primește clientul.",
+          "image": {
+            "name": "finalizare-telefon",
+            "alt": "Pagina „Finalizează comanda” pe telefon: nume, telefon, adresă, subtotal 590 MDL, livrare 60 MDL și total 650 MDL",
+            "caption": "Clientul nu își face cont. Numele, telefonul și adresa ajung pentru o comandă cu plata la livrare."
+          }
+        },
+        {
+          "title": "Cauți comanda",
+          "text": "Trebuie să fie în două locuri: în editor, la „Magazin”, fila „Comenzi”, și în emailul tău. Dacă emailul n-a venit, apasă „Vezi adresele” în aceeași filă și uită-te și în spam.",
+          "image": {
+            "name": "comenzi",
+            "alt": "Fila „Comenzi” cu patru comenzi, fiecare cu numele clientului, telefonul, produsele, suma și starea ei",
+            "caption": "Comenzile rămân în editorul site-ului. Nu trec singure în modulul „Comenzi” din Zafirok."
+          }
+        },
+        {
+          "title": "Anulezi proba",
+          "text": "Deschizi comanda și apeși „Anulează comanda”. Produsul se întoarce în stoc. Altfel, bucata rămâne scoasă din stoc pentru o comandă care nu există."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Pentru Google îți trebuie domeniul tău",
+      "text": "După publicare primești o adresă care se termină în 2-site.com. E bună pentru probe și pentru mesaje, dar Google nu o arată. Când magazinul e gata, leagă din „Domeniu” un domeniu al tău. Un .com îl poți cumpăra pe crelto.com, cu un cont separat, iar un .md se ia de la nic.md."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă magazinul în primul an?"
+    },
+    {
+      "type": "p",
+      "text": "Site-ul costă 12 $ pe an, iar magazinul se plătește pe lună, după câte produse arăți. Primele 3 zile de la publicare sunt gratuite pentru amândouă. Magazinul se plătește numai după ce apeși „Activează” în modulul „Site”."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: 8 produse, plata la livrare, o singură limbă",
+      "rows": [
+        [
+          "Site-ul, pe un an",
+          "12 $"
+        ],
+        [
+          "Magazinul cu cel mult 25 de produse, 12 luni × 2 $",
+          "24 $"
+        ]
+      ],
+      "total": [
+        "Total pe an, fără domeniu",
+        "36 $"
+      ],
+      "text": "Cu cel mult 5 produse, magazinul costă 1 $ pe lună, deci 24 $ pe an cu tot cu site. Domeniul, ambalajul și curierul se plătesc separat."
+    },
+    {
+      "type": "p",
+      "text": "Dacă nu activezi magazinul după cele 3 zile, el rămâne vizibil și comenzile vin în continuare, dar nu mai poți schimba produsele."
+    },
+    {
+      "type": "h2",
+      "text": "Ce verifici înainte să arăți magazinul cuiva?"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Fiecare produs are poza lui, prețul corect și stocul real. Pe site nu a rămas nimic de umplutură din șablon.",
+        "Ai numărat bucățile cu mâna, măcar la produsele din care ai sub cinci.",
+        "Prețul și termenul de livrare sunt confirmate de curier.",
+        "Paginile „Livrare” și „Retur” spun ce faci tu cu adevărat.",
+        "Comanda de probă a venit în „Comenzi” și pe email, apoi ai anulat-o.",
+        "Un prieten a cumpărat de pe telefonul lui fără să te întrebe nimic.",
+        "Știi cine sună clientul și în cât timp."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce nu face acest magazin?"
+    },
+    {
+      "type": "p",
+      "text": "Nu are coduri de reducere, conturi pentru clienți, facturi și nici legătură cu firmele de curierat. Stocul lui e separat de depozitul din Zafirok. Dacă ai nevoie de prețuri de livrare pe zone sau de sute de comenzi pe zi, alege un program făcut pentru asta. Pentru primele zeci de comenzi pe lună, contează mai mult pozele bune și un telefon dat la timp."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Câte produse îmi trebuie ca să deschid?",
+      "answer": "Nu există un minim. Cu 5-10 produse cu poze bune înveți tot drumul unei comenzi și corectezi repede. Poți ajunge apoi până la 6.400 de produse."
+    },
+    {
+      "question": "Pot vinde în lei și în euro în același timp?",
+      "answer": "Nu. Un magazin are o singură monedă, aceeași pentru toate limbile. Alege-o pe cea în care plătesc cei mai mulți clienți și nu o schimba după ce ai pus prețurile."
+    },
+    {
+      "question": "Cine vede comenzile și cine poate schimba produsele?",
+      "answer": "Administratorul companiei din Zafirok. Ceilalți colegi pot primi comenzile pe email, la cel mult 5 adrese."
+    },
+    {
+      "question": "Pot opri magazinul și păstra site-ul?",
+      "answer": "Da, din „Pluginuri”, cu același comutator. Magazinul dispare imediat de pe site și nu mai primește comenzi, iar produsele și comenzile vechi rămân în editor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Legea 231/2010 cu privire la comerțul interior (notificarea de comerț, prețul vechi la reduceri)",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro"
+    },
+    {
+      "title": "OUG 18/2026, România: funcția de retragere pe site",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    },
+    {
+      "title": "Your Europe: notificarea UE despre garanția legală (în engleză)",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm"
+    },
+    {
+      "title": "Comisia Europeană: notificarea despre garanție, din 27 septembrie 2026 (în engleză)",
+      "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en"
+    },
+    {
+      "title": "Your Europe: prețul vechi la reduceri (în engleză)",
+      "url": "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-pricing"
+    }
+  ],
+  "action": {
+    "title": "Pune primul produs",
+    "text": "Faci contul, alegi un șablon de magazin și adaugi un produs cu poza lui. Cât lucrezi la ciornă nu plătești nimic.",
+    "label": "Creează magazinul"
+  }
+}

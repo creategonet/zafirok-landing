@@ -1,0 +1,302 @@
+{
+  "slug": "how-to-make-a-landing-page",
+  "title": "How to make a landing page: what goes in each section",
+  "seoTitle": "How to make a landing page, section by section · Zafirok",
+  "description": "Eight sections, each with a weak and a good example, the steps in the landing page builder, and a full template to copy and fill in.",
+  "excerpt": "Write the landing page first, then build it. Here are weak and good examples for eight sections, the steps with screenshots, and a template to copy.",
+  "summary": [
+    "A landing page has eight sections: headline, price, benefits, proof, steps, questions, form, contact.",
+    "The headline names **the offer, who it is for and where**. The form asks for two or three things.",
+    "Write the text first with the template below, then put it into the editor in seven steps.",
+    "In Zafirok the page costs **$12 a year**, and the first 3 days after you first publish are free."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Make a landing page on paper first: eight short pieces of text about one offer, in the order a customer would ask. What do I get, what does it cost, why you, can you prove it, how does it work, what could go wrong, what do I do now, how do I reach you?"
+    },
+    {
+      "type": "p",
+      "text": "Each section below has a weak version and a good one, for a company that installs air conditioning. Then come the steps in the Zafirok editor and a template for the whole page. Not sure one page is enough? Start with [what a landing page is](blog:landing-page)."
+    },
+    {
+      "type": "image",
+      "name": "landing-editor",
+      "alt": "The North Cooling Install landing page in the editor: headline, a line with the price, three check marks and the “Pick your installation day” form",
+      "caption": "This is where we end up. The company, the phone number and the prices are an example."
+    },
+    {
+      "type": "h2",
+      "text": "What should you decide before you write a word?"
+    },
+    {
+      "type": "p",
+      "text": "Choose one offer, one kind of customer and one action. Put them in a sentence and keep it in front of you: “I want condo owners in Arlington to leave their number for an AC installation.”"
+    },
+    {
+      "type": "p",
+      "text": "Any text that does not help that sentence stays off the page, however good it sounds."
+    },
+    {
+      "type": "h2",
+      "text": "What goes in each section of a landing page?"
+    },
+    {
+      "type": "p",
+      "text": "Each section needs a fact the customer can check. If the same sentence would suit a hair salon just as well, it is weak."
+    },
+    {
+      "type": "h3",
+      "text": "1. The headline and the line under it"
+    },
+    {
+      "type": "p",
+      "text": "The headline says what people get. The line under it says who it is for, where you work and how long it takes."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Welcome! Modern climate solutions for your comfort.”",
+        "**Good:** “Your air conditioner installed in one day.” Under it: “For homes and condos in Arlington, VA. We arrive in the morning with everything we need, and by evening your home is cool.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "2. The price"
+    },
+    {
+      "type": "p",
+      "text": "Give a number, what it includes and what costs extra. If every job is different, write “from” and say what the price depends on."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Competitive prices. Call for a quote.”",
+        "**Good:** “Installation from $490, with 10 feet of line set, a bracket and a 2-year labor warranty. Each extra foot is $25. The unit itself is not included.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "3. Three benefits"
+    },
+    {
+      "type": "p",
+      "text": "A good benefit takes a worry away: dust in the bedroom, a wasted day off, a bill that grows at the end. Three are enough."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Professionalism, quality, integrity.”",
+        "**Good:** “We drill with a vacuum, cover the furniture and take the debris with us.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "4. Proof"
+    },
+    {
+      "type": "p",
+      "text": "One real job, with your own photo and a few numbers, convinces more than praise. A customer's review works too, with their name and permission."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Hundreds of happy customers.”",
+        "**Good:** “Two-bedroom condo in Clarendon: 12,000 BTU unit, 16 feet of line set, installed in 4 hours. Total $710.” (That is $560 plus 6 extra feet at $25.)"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "5. How it works"
+    },
+    {
+      "type": "p",
+      "text": "Three or four short steps, from the request to the finished job. People want to know what happens once they leave a number."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Contact us and we will take care of the rest.”",
+        "**Good:** “1. Send two photos. 2. We tell you the price and the day. 3. We install. 4. We start it together and you get the warranty in writing.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "6. Questions"
+    },
+    {
+      "type": "p",
+      "text": "Take the last five questions customers asked you and write down the answers. Start each answer with yes, no or a number."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Why choose us?”",
+        "**Good:** “Can I buy the unit somewhere else? Yes. Send us the model and we will tell you which materials the job needs.”"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "7. The form"
+    },
+    {
+      "type": "p",
+      "text": "Ask only for what you need to reply: name, phone and one detail about the job. On the button, write what the person gets. Put the form on the first screen, by the headline, and repeat it next to the contact details."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** eight fields, including street address and date of birth, and a “Submit” button.",
+        "**Good:** “Name”, “Phone”, “Which unit?” and a “Book my installation” button."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "8. Contact details"
+    },
+    {
+      "type": "p",
+      "text": "Some people never fill in forms. They call. Give a phone number, the area you cover and the hours when you really pick up."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “We are always here for you.”",
+        "**Good:** “Call Monday to Saturday, 8 AM to 6 PM. If we miss you, we call back the same day.”"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you build the page in a landing page builder?"
+    },
+    {
+      "type": "p",
+      "text": "Once the text is written, seven steps remain in the editor. Nothing is online until the last one. If you do not have an account yet, our guide on [creating a website](blog:creare-site) shows the sign-up."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Start from a template",
+          "text": "In the Website module press “Create the website”, then the link “Or start from a template with sample texts, without AI”. Enter a name and a language, pick your line of work from the list, open a template and press “Create the site with this template”. For air conditioning it is “Polar”.",
+          "image": {
+            "name": "sablon-deschis",
+            "alt": "The “Polar” template open, with a page preview, its colors and font, and the “Create the site with this template” button",
+            "caption": "The drawings stand in for your photos. The switch at the top shows the template on a phone."
+          }
+        },
+        {
+          "title": "Choose a first screen with a form",
+          "text": "Click the first screen of the page, then the design name in the black bar. The “First screen” window opens. Move through the designs with the arrows, each shown with your own text, and press “Use” on the one you like.",
+          "image": {
+            "name": "primul-ecran-formular",
+            "alt": "The “First screen” window with the design “A sheet over the photo, with form”, 4 of 75, and the “Use” button",
+            "caption": "Headline on the left, form on the right. There are 75 designs, some without a form."
+          }
+        },
+        {
+          "title": "Rewrite the text in place",
+          "text": "Click a headline or a paragraph and type over it. Paste what you prepared, one piece at a time. Changes save automatically.",
+          "image": {
+            "name": "text-editat",
+            "alt": "The headline “What installation costs” being edited, with the black bar of the “Pricing” section above and three prices below",
+            "caption": "The frame marks the text you are editing. Dashed fields stay hidden on the site while they are empty. This is a second example page, so its prices differ."
+          }
+        },
+        {
+          "title": "Add, move and remove sections",
+          "text": "Press “+” between two sections and pick from the list: “Benefits”, “Pricing”, “How we work”, “Before and after”. The arrows in the black bar move a section up or down, and the trash icon removes it.",
+          "image": {
+            "name": "adauga-sectiune",
+            "alt": "The “Add a section” window, with the kinds of sections on the left and designs for “Benefits” on the right",
+            "caption": "The text in the previews is filler. You replace it with yours."
+          }
+        },
+        {
+          "title": "Shorten the form",
+          "text": "Open “More actions” (the three dots), then “Contact form”. Under “Fields” keep name and phone required and hide the email. Under “Texts” write the form title, the button and the lines below it.",
+          "image": {
+            "name": "formular-setari",
+            "alt": "Contact form settings: name required, email hidden, phone required, with a preview of the form on the right",
+            "caption": "The settings are shared by every form on the page."
+          }
+        },
+        {
+          "title": "Check the phone view",
+          "text": "Press the phone icon in the top bar. The headline should fit in three lines, and the form should start without much scrolling. Colors are under “Design”, the palette icon.",
+          "image": {
+            "name": "vedere-telefon",
+            "alt": "The editor showing the page at phone width: a three-line headline, three check marks and the start of the form",
+            "caption": "If the headline fills the screen, cut it down."
+          }
+        },
+        {
+          "title": "Publish and act like a customer",
+          "text": "Press “Publish”, copy the address and open it on your own phone. Send a test request and check that it reached your email and the Website module. Tap the phone number too."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What should you leave off a landing page?"
+    },
+    {
+      "type": "p",
+      "text": "Anything that sends people elsewhere, and any claim a customer has no way to check."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Other services. Give them their own page.",
+        "The company history. One line will do: “Installing since 2016, a team of six.”",
+        "“Best price guaranteed” and “number one in town”.",
+        "A crossed-out old price you never charged.",
+        "Brands that came with the template. “Polar” has a “Brands and partners” section filled with well-known names. Keep only the ones you work with, or remove the section.",
+        "Promises that came with the template, such as “We confirm the day and the time today” under the form. They stay only if you work that way.",
+        "Social networks without an address. In the footer settings turn on “Only networks with an address”.",
+        "Sample photos and sample numbers."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Landing page template: the full text"
+    },
+    {
+      "type": "p",
+      "text": "Copy it, fill in the brackets and cut the lines that do not apply to you."
+    },
+    {
+      "type": "template",
+      "title": "Landing page for one service",
+      "text": "HEADLINE\n[Service] in [time] or [result]\n\nUNDER THE HEADLINE\nFor [kind of customer] in [town]. [How you work, in one sentence]. From $[price].\n\nTHREE CHECK MARKS\nFrom $[price]\nDone in [time]\n[Period] warranty\n\nBENEFITS\n[Customer worry 1]: [what you do so it never happens].\n[Customer worry 2]: [what you do].\n[Customer worry 3]: [what you do].\n\nPRICE\n[Option]: $[price].\nIncluded: [list].\nCosts extra: [what and how much].\n\nPROOF\n[Place], [what you did], [how long it took], [what it cost].\n[Your own photo]\n\nHOW IT WORKS\n1. You leave your number and [one detail].\n2. We call [when] and tell you the price.\n3. [The job].\n4. [What the customer gets at the end].\n\nQUESTIONS\n[A question you hear on the phone]? [Yes / No / a number], [one sentence to explain].\n\nFORM\nTitle: [what the person gets]\nFields: Name, Phone, [one detail]\nButton: Book my [service]\nUnder the button: We call you [when]. Your number stays with us.\n\nCONTACT\nPhone [number], [days and hours]. We work in [area]."
+    },
+    {
+      "type": "note",
+      "title": "About the address and Google",
+      "text": "The address you get when you publish, ending in 2-site.com, is fine for posts and messages, but it does not appear on Google. Before it can be found there, connect your own domain under “Domain”."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long should a landing page be?",
+      "answer": "Long enough to answer what holds the customer back. For a job that costs a few hundred dollars, eight short sections will do. An expensive course or a full renovation needs more proof and more answers."
+    },
+    {
+      "question": "Can AI write the text for me?",
+      "answer": "Yes, as a first draft. Give it the facts: price, timing, area, warranty. Then check every number, because the page speaks for you."
+    },
+    {
+      "question": "Do I need a photographer?",
+      "answer": "Not to start. A few phone photos of your own work, in daylight, are better than a beautiful picture that is not yours. The editor takes photos up to 30 MB each."
+    },
+    {
+      "question": "Where do the requests go?",
+      "answer": "To your email and to the Website module, under “Website requests”. With the Standard Package, $9 a month, they also become entries in “Clients”."
+    }
+  ],
+  "action": {
+    "title": "Text ready? Put it on a page",
+    "text": "Pick a template, paste your text and see the page on a phone before you publish. A draft costs nothing.",
+    "label": "Make your landing page"
+  }
+}

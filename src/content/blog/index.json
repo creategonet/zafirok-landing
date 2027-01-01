@@ -1,0 +1,782 @@
+[
+  {
+    "id": "creare-site",
+    "topic": "site",
+    "publishAt": "2027-01-01T18:00:00+02:00",
+    "cover": "editor-site",
+    "texts": {
+      "ro": {
+        "slug": "cum-creezi-un-site-web",
+        "title": "Cum creezi un site pentru firma ta, pas cu pas",
+        "excerpt": "Ai nevoie de o descriere bună a firmei, de câteva poze și de o după-amiază liberă. Aici sunt toți pașii, de la cont până la domeniul tău, cu capturi din program.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "kak-sozdat-sajt",
+        "title": "Как создать сайт для своей фирмы: пошагово",
+        "excerpt": "Понадобятся хорошее описание фирмы, несколько фотографий и свободные полдня. Показываем каждый шаг, от регистрации до собственного домена.",
+        "minutes": 6
+      },
+      "en": {
+        "slug": "how-to-create-a-website-for-my-business",
+        "title": "How to create a website for your business, step by step",
+        "excerpt": "You need a clear description of your business, a few photos and a free afternoon. Here is every step, from sign-up to your own domain, with screenshots.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "creare-magazin-online",
+    "topic": "magazin",
+    "publishAt": "2027-01-02T09:00:00+02:00",
+    "cover": "vitrina-desk",
+    "texts": {
+      "ro": {
+        "slug": "cum-creezi-un-magazin-online",
+        "title": "Cum creezi un magazin online, de la primul produs la prima comandă",
+        "excerpt": "Poți porni un magazin online cu 5 produse, un preț de livrare și plata la livrare. Articolul te duce pas cu pas până la comanda de probă, făcută de pe telefonul tău.",
+        "minutes": 11
+      },
+      "ru": {
+        "slug": "kak-sozdat-internet-magazin",
+        "title": "Как создать интернет-магазин: от первого товара до первого заказа",
+        "excerpt": "Для старта хватит 5 товаров, одной цены доставки и оплаты при получении. Ведём по шагам, от первого товара до пробного заказа с вашего телефона.",
+        "minutes": 10
+      },
+      "en": {
+        "slug": "how-to-create-an-online-store",
+        "title": "How to create an online store, from first product to first order",
+        "excerpt": "You can open an online store with five products, one shipping price and a simple way to get paid. Here is every step, with screenshots, up to a test order from your own phone.",
+        "minutes": 12
+      }
+    }
+  },
+  {
+    "id": "site-inchirieri",
+    "topic": "inchirieri",
+    "publishAt": "2027-01-03T09:00:00+02:00",
+    "cover": "site-inchirieri-desk",
+    "texts": {
+      "ro": {
+        "slug": "site-de-inchirieri-cu-rezervari",
+        "title": "Site de închirieri cu calendar și rezervări: cum îl faci",
+        "excerpt": "Clientul vede prețul pe zi și zilele libere, alege perioada și trimite rezervarea. Vezi pașii, de la primul produs până la predare, și costul pe un an.",
+        "minutes": 11
+      },
+      "ru": {
+        "slug": "sajt-prokata-s-bronirovaniem",
+        "title": "Сайт проката с календарём и бронированием: как сделать",
+        "excerpt": "Клиент видит цену за день и свободные даты, выбирает срок и отправляет бронь. Рассказываем, как пройти путь от первого товара до первой выдачи и сколько это стоит в год.",
+        "minutes": 9
+      },
+      "en": {
+        "slug": "rental-website-with-booking-calendar",
+        "title": "How to build a rental website with a booking calendar",
+        "excerpt": "Customers see the day rate and the open days, pick their dates and send a booking. Here is every step, from adding the first item to handing it over, and what it costs for a year.",
+        "minutes": 11
+      }
+    }
+  },
+  {
+    "id": "landing-page",
+    "topic": "landing",
+    "publishAt": "2027-01-04T09:00:00+02:00",
+    "cover": "landing-public-desk",
+    "texts": {
+      "ro": {
+        "slug": "ce-este-un-landing-page",
+        "title": "Ce este un landing page și când îți ajunge o singură pagină",
+        "excerpt": "Un landing page e o pagină cu o singură ofertă și un singur lucru de făcut. Vezi unul întreg, bucată cu bucată, și un tabel care îți spune dacă îți ajunge.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "chto-takoe-lending",
+        "title": "Что такое лендинг и когда хватает одной страницы",
+        "excerpt": "У лендинга одно предложение и одно действие. Разбираем целую страницу по блокам и даём таблицу, по которой видно, хватит ли вам одной страницы.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "what-is-a-landing-page",
+        "title": "What is a landing page, and when one page is enough",
+        "excerpt": "A landing page has one offer and asks for one action. See a whole one, part by part, and use the table to check whether one page is enough for your business.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "cat-costa-un-site",
+    "topic": "site",
+    "publishAt": "2027-01-05T09:00:00+02:00",
+    "cover": "zafirok-preturi",
+    "texts": {
+      "ro": {
+        "slug": "cat-costa-un-site",
+        "title": "Cât costă un site: toate plățile din primul an, adunate",
+        "excerpt": "Prețul din ofertă e numai una dintre plăți. Aici sunt toate șapte, apoi trei calcule pentru aceeași firmă mică, pe un an și pe trei ani, cu sursa fiecărui preț.",
+        "minutes": 9
+      },
+      "ru": {
+        "slug": "skolko-stoit-sajt",
+        "title": "Сколько стоит сайт: все платежи первого года",
+        "excerpt": "Цена в предложении студии покрывает только часть расходов. Мы собрали все семь платежей, составили три сметы для одной фирмы и посчитали, сколько сайт стоит в месяц.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "small-business-website-cost",
+        "title": "Small business website cost: every payment in the first year",
+        "excerpt": "The quote is only one of the payments. Here are all seven, then the same small company priced four ways, for one year and for three, with a source for each price.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "cat-costa-un-magazin-online",
+    "topic": "magazin",
+    "publishAt": "2027-01-06T09:00:00+02:00",
+    "cover": "magazin-pret",
+    "texts": {
+      "ro": {
+        "slug": "cat-costa-un-magazin-online",
+        "title": "Cât costă un magazin online: preț de pornire și cost pe lună",
+        "excerpt": "Făcut de tine, un magazin online pornește de la câteva zeci de dolari pe an. La studiourile din Moldova, prețul de pornire e între 450 și 4.000 €. Vezi ce plătești o dată, ce plătești lunar și ce apare la fiecare comandă.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "skolko-stoit-internet-magazin",
+        "title": "Сколько стоит интернет-магазин: запуск и расходы в месяц",
+        "excerpt": "Магазин, собранный своими руками, стоит от нескольких десятков долларов в год, студии в Молдове просят за запуск от 450 до 4 000 €. Разбираем, что платят один раз, что каждый месяц и что с каждого заказа.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "online-store-cost",
+        "title": "How much does an online store cost? Launch and monthly costs",
+        "excerpt": "Build it yourself and an online store can cost from a few dozen dollars a year. Have one custom-built and it runs into thousands. See what you pay once, every month and on every order.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "creare-landing-page",
+    "topic": "landing",
+    "publishAt": "2027-01-07T09:00:00+02:00",
+    "cover": "primul-ecran-formular",
+    "texts": {
+      "ro": {
+        "slug": "cum-faci-un-landing-page",
+        "title": "Cum faci un landing page: ce pui în fiecare secțiune",
+        "excerpt": "Un landing page se face întâi pe hârtie, apoi în editor. Găsești câte un text slab și unul bun pentru opt secțiuni, pașii din editor și un șablon de completat.",
+        "minutes": 9
+      },
+      "ru": {
+        "slug": "kak-sdelat-lending",
+        "title": "Как сделать лендинг: что написать в каждом блоке",
+        "excerpt": "Лендинг сначала пишут, потом собирают. Показываем слабые и хорошие тексты для восьми блоков, семь шагов в редакторе и шаблон, который можно скопировать.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "how-to-make-a-landing-page",
+        "title": "How to make a landing page: what goes in each section",
+        "excerpt": "Write the landing page first, then build it. Here are weak and good examples for eight sections, the steps with screenshots, and a template to copy.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "site-inchiriere-scule-utilaje",
+    "topic": "inchirieri",
+    "publishAt": "2027-01-08T09:00:00+02:00",
+    "cover": "utilaje-desk",
+    "texts": {
+      "ro": {
+        "slug": "site-inchiriere-scule-si-utilaje",
+        "title": "Închiriere de scule și utilaje: site cu preț pe zi și garanție",
+        "excerpt": "Cine caută o sculă de închiriat vrea să știe cât costă pe zi, ce garanție lasă și dacă e liberă. Găsești un tabel completat pentru trei produse obișnuite și o descriere de copiat.",
+        "minutes": 9
+      },
+      "ru": {
+        "slug": "sajt-prokata-instrumenta-i-tehniki",
+        "title": "Прокат инструмента и техники: сайт с ценой за день и залогом",
+        "excerpt": "Кто ищет инструмент напрокат, хочет сразу увидеть цену за день, залог и свободные дни. Разбираем, как написать это для каждой позиции, и даём описание, которое можно скопировать.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "equipment-rental-website",
+        "title": "Tool and equipment rental website: day rates, deposits, calendar",
+        "excerpt": "People looking for a tool want the day rate, the deposit and the days it is available. Here is how to write that for every machine, with a description you can copy.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "site-cu-ai",
+    "topic": "site",
+    "publishAt": "2027-01-09T09:00:00+02:00",
+    "cover": "asistent-ai-cerere",
+    "texts": {
+      "ro": {
+        "slug": "creare-site-cu-ai",
+        "title": "Creare site cu AI: ce îi scrii și ce corectezi după",
+        "excerpt": "AI-ul scrie prima variantă a site-ului, tu aduci faptele. Găsești formula descrierii, cereri gata scrise pentru asistent și zece lucruri de verificat.",
+        "minutes": 9
+      },
+      "ru": {
+        "slug": "sozdat-sajt-s-pomoshchyu-ii",
+        "title": "Сайт с помощью ИИ: что написать и что исправить потом",
+        "excerpt": "ИИ пишет первый вариант сайта, факты сообщаете вы. В статье есть формула описания, готовые просьбы для помощника и десять вещей, которые нужно проверить самому.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "build-a-website-with-ai",
+        "title": "Build a website with AI: what to tell it and what to fix after",
+        "excerpt": "AI writes the first draft of your website and you bring the facts. Here is a description formula, requests you can copy, and ten things to check by hand.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "acte-magazin-online",
+    "topic": "magazin",
+    "publishAt": "2027-01-10T09:00:00+02:00",
+    "cover": "pagini-legale-magazin",
+    "texts": {
+      "ro": {
+        "slug": "acte-necesare-magazin-online",
+        "title": "Ce acte îți trebuie pentru un magazin online în Moldova și România",
+        "excerpt": "Înregistrarea, notificarea de comerț, datele de pe site și patru pagini scrise. Ai lista pentru Moldova și pentru România, cu taxe, articole de lege și locul din magazin unde completezi datele.",
+        "minutes": 10
+      },
+      "ru": {
+        "slug": "dokumenty-dlya-internet-magazina",
+        "title": "Какие документы нужны для интернет-магазина в Молдове",
+        "excerpt": "Регистрация, уведомление о торговле, сведения о продавце и четыре страницы с условиями. Рассказываем по порядку, куда обратиться, сколько заплатить государству и куда вписать каждый текст в магазине.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "online-store-legal-requirements",
+        "title": "Legal requirements for an online store: what to have before you sell",
+        "excerpt": "Register the business if your country asks for it, show who is selling and the full price, and write four pages. Here are the US, UK and EU basics with official links and a checklist.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "landing-page-sau-site",
+    "topic": "landing",
+    "publishAt": "2027-01-11T09:00:00+02:00",
+    "cover": "pagini-meniu",
+    "texts": {
+      "ro": {
+        "slug": "landing-page-sau-site",
+        "title": "Landing page sau site cu mai multe pagini: cum alegi",
+        "excerpt": "Alegi după câte lucruri vinzi și după cum ajung oamenii la tine. Un tabel, cinci meserii și un test scurt te ajută să hotărăști azi.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "lending-ili-mnogostranichnyj-sajt",
+        "title": "Лендинг или многостраничный сайт: как выбрать",
+        "excerpt": "Выбор зависит от того, сколько разных услуг вы продаёте и откуда приходят люди. Таблица, пять примеров и короткий тест помогут решить сегодня.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "landing-page-vs-website",
+        "title": "Landing page vs website: how to choose for a small business",
+        "excerpt": "It comes down to how many different things you sell and how people find you. A table, five examples and a short test help you decide.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "site-rent-a-car",
+    "topic": "inchirieri",
+    "publishAt": "2027-01-12T09:00:00+02:00",
+    "cover": "masini-desk",
+    "texts": {
+      "ro": {
+        "slug": "site-rent-a-car",
+        "title": "Site pentru rent a car: prețuri pe zile, garanție și rezervări",
+        "excerpt": "Clientul vrea să știe cât îl costă zilele lui, ce garanție lasă și dacă mașina e liberă. Găsești aici pașii, un calcul complet, un model de condiții și costul site-ului pe un an.",
+        "minutes": 12
+      },
+      "ru": {
+        "slug": "sajt-dlya-prokata-avto",
+        "title": "Сайт для проката авто: цены по дням, залог и бронирование",
+        "excerpt": "Клиент хочет знать, сколько выйдет за его дни, какой нужен залог и свободна ли машина. Показываем настройку по шагам, считаем неделю проката и расходы на сайт за год, даём образец условий.",
+        "minutes": 10
+      },
+      "en": {
+        "slug": "car-rental-website",
+        "title": "Car rental website: daily prices, deposit and online booking",
+        "excerpt": "Renters want the price for their dates, the deposit and a car that is free. Here are the steps, a sample bill for a three-day booking, terms to copy and the yearly cost.",
+        "minutes": 12
+      }
+    }
+  },
+  {
+    "id": "domeniu-site",
+    "topic": "site",
+    "publishAt": "2027-01-13T09:00:00+02:00",
+    "cover": "domeniu",
+    "texts": {
+      "ro": {
+        "slug": "domeniu-pentru-site",
+        "title": "Domeniu pentru site: cum alegi numele și cum îl legi",
+        "excerpt": "Un domeniu bun se înțelege spus o singură dată la telefon. Vezi cum îl alegi, cât costă pe an și cum îl legi de site, cu poze ale paginilor pe care le deschizi.",
+        "minutes": 10
+      },
+      "ru": {
+        "slug": "domen-dlya-sajta",
+        "title": "Домен для сайта: как выбрать имя и подключить",
+        "excerpt": "Хороший домен понятен с одного раза по телефону. Рассказываем, как его выбрать, сколько он стоит в год и какие две записи подключат его к сайту.",
+        "minutes": 9
+      },
+      "en": {
+        "slug": "domain-name-for-website",
+        "title": "Domain name for your website: how to choose and connect it",
+        "excerpt": "A good domain name survives one phone call. Here is how to pick one, what to check before you pay, and how to connect it to your site, with screenshots.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "plata-cu-cardul",
+    "topic": "magazin",
+    "publishAt": "2027-01-14T09:00:00+02:00",
+    "cover": "plata-carduri",
+    "texts": {
+      "ro": {
+        "slug": "plata-cu-cardul-pe-site",
+        "title": "Plata cu cardul pe site: maib sau Stripe și cum o pornești",
+        "excerpt": "Firma din Moldova alege maib, cea din România alege Stripe. Vezi ce cere fiecare, unde lipești cheile, cât se oprește din fiecare plată și cum faci o probă fără bani.",
+        "minutes": 10
+      },
+      "ru": {
+        "slug": "oplata-kartoj-na-sajte",
+        "title": "Оплата картой на сайте: maib или Stripe, как подключить",
+        "excerpt": "Фирме из Молдовы подходит maib, фирме из Румынии, ЕС, Великобритании или США подходит Stripe. Что они требуют, куда вставить ключи и сколько удержат с каждой оплаты.",
+        "minutes": 9
+      },
+      "en": {
+        "slug": "accept-card-payments-on-website",
+        "title": "Accept card payments on your website: how to set up Stripe or maib",
+        "excerpt": "To take cards on your website you need a business, a payment account and one key pasted into your shop. Here are the steps, the fees with examples, and how to test without real money.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "site-in-google",
+    "topic": "site",
+    "publishAt": "2027-01-15T09:00:00+02:00",
+    "cover": "google-titlu",
+    "texts": {
+      "ro": {
+        "slug": "site-ul-nu-apare-in-google",
+        "title": "De ce nu apare site-ul tău în Google și ce faci",
+        "excerpt": "Scrie în Google site:firma-ta.md și afli într-un minut unde e problema. De acolo mergi pe rând: domeniu, Search Console, titlu, pagini pe servicii și profilul de pe hartă.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "pochemu-sajta-net-v-google",
+        "title": "Почему сайта нет в Google и что делать",
+        "excerpt": "Наберите в Google site:vasha-firma.md, и станет ясно, где проблема. Дальше по порядку: домен, Search Console, заголовок, страницы услуг и профиль на карте.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "website-not-showing-up-on-google",
+        "title": "Why your website is not showing up on Google, and the fix",
+        "excerpt": "Search Google for site:yourbusiness.com and you will know which problem you have. Then work down the list: domain, Search Console, title, service pages and your profile on the map.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "formular-de-contact",
+    "topic": "landing",
+    "publishAt": "2027-01-16T09:00:00+02:00",
+    "cover": "formular-setari",
+    "texts": {
+      "ro": {
+        "slug": "formular-de-contact-site",
+        "title": "Formularul de contact: câte câmpuri pui și unde ajung cererile",
+        "excerpt": "Pentru primul contact sunt de ajuns numele, telefonul și o întrebare despre lucrare. Vezi ce întrebi în meseria ta, unde ajunge cererea și cum răspunzi în aceeași zi.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "forma-zayavki-na-sajte",
+        "title": "Форма заявки на сайте: сколько полей и куда приходят заявки",
+        "excerpt": "Имя, телефон и один вопрос о работе: для первого контакта этого хватает. Разбираем, о чём спросить в вашем деле, куда приходит заявка и как ответить в тот же день.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "website-contact-form",
+        "title": "Contact form for your website: how many fields, and where requests go",
+        "excerpt": "A name, a phone number and one question about the job are enough to start. See what to ask in your trade, where requests go and how to reply the same day.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "pret-pe-zi-inchiriere",
+    "topic": "inchirieri",
+    "publishAt": "2027-01-17T09:00:00+02:00",
+    "cover": "produs-inchiriat",
+    "texts": {
+      "ro": {
+        "slug": "pret-pe-zi-la-inchiriere",
+        "title": "Ce preț pui pe zi la închiriere: calcul pe un exemplu",
+        "excerpt": "Aduni cât te costă scula într-o zi de închiriere, timpul tău la predare și câștigul. Calculul e dus până la capăt pe o sculă și pe o rochie, iar la sfârșit ai o foaie de completat.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "cena-prokata-za-den",
+        "title": "Сколько брать за день проката: расчёт на примере",
+        "excerpt": "Посчитайте, во что вам обходится один день инструмента у клиента, добавьте время на выдачу и прибыль. Разобраны два примера, инструмент и вечернее платье, а для ваших цифр есть заготовка.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "how-to-set-rental-rates",
+        "title": "How to set a daily rental rate: a worked example",
+        "excerpt": "Add up what the tool costs you on a day it is rented, then your time at handover and your profit. Here is the whole calculation, for a tool and for a dress, with a worksheet.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "termeni-livrare-retur",
+    "topic": "magazin",
+    "publishAt": "2027-01-18T09:00:00+02:00",
+    "cover": "pagina-livrare-publica",
+    "texts": {
+      "ro": {
+        "slug": "termeni-si-conditii-magazin-online",
+        "title": "Termeni, livrare și retur: textele unui magazin online",
+        "excerpt": "Modele scurte pentru livrare și retur, gata de completat, cu regulile din Moldova și Uniunea Europeană lângă ele: 14 zile, cine plătește returul și când se întorc banii.",
+        "minutes": 10
+      },
+      "ru": {
+        "slug": "usloviya-dostavki-i-vozvrata",
+        "title": "Условия доставки и возврата: тексты для интернет-магазина",
+        "excerpt": "Образцы политики возврата и доставки с пропусками для ваших данных. Рядом правила из Гражданского кодекса Молдовы: 14 дней на отказ, кто платит за пересылку, когда вернуть деньги.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "online-store-terms-and-return-policy",
+        "title": "Return policy template, shipping policy and terms for your online store",
+        "excerpt": "Two short templates you can copy today, one for shipping and one for returns, with the rules behind them: 14 days in the UK and the EU, and what the FTC and New York ask for.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "firma-in-chatgpt",
+    "topic": "site",
+    "publishAt": "2027-01-19T09:00:00+02:00",
+    "cover": "blog",
+    "texts": {
+      "ro": {
+        "slug": "cum-apare-firma-in-chatgpt",
+        "title": "Cum ajunge firma ta în răspunsurile din ChatGPT și Claude",
+        "excerpt": "ChatGPT și Claude caută pe internet și arată de unde au luat răspunsul. Vezi ce îi trebuie site-ului tău ca să poată fi printre surse și cum verifici în fiecare lună.",
+        "minutes": 9
+      },
+      "ru": {
+        "slug": "kak-popast-v-otvety-chatgpt",
+        "title": "Как попасть в ответы ChatGPT и Claude",
+        "excerpt": "ChatGPT и Claude ищут в интернете и показывают, откуда взяли ответ. Разбираем, что нужно сайту, чтобы стать таким источником, и как проверить это пятью вопросами.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "how-to-show-up-in-chatgpt",
+        "title": "How to show up in ChatGPT and Claude answers",
+        "excerpt": "ChatGPT and Claude search the web and show where an answer came from. See what your site needs to be one of those sources, and how to check it with five questions a month.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "poze-si-descrieri-produse",
+    "topic": "magazin",
+    "publishAt": "2027-01-20T09:00:00+02:00",
+    "cover": "produs-nou",
+    "texts": {
+      "ro": {
+        "slug": "poze-si-descrieri-de-produse",
+        "title": "Poze și descrieri de produse pentru magazin online",
+        "excerpt": "Ce poze faci cu telefonul, cum scrii descrierea unui produs și cum îi dai un nume pe care oamenii îl caută. Cu un model de copiat și unul completat.",
+        "minutes": 7
+      },
+      "ru": {
+        "slug": "foto-i-opisaniya-tovarov",
+        "title": "Фото и описания товаров для интернет-магазина",
+        "excerpt": "Пять кадров на телефон, образец описания и готовый пример для набора керамических мисок. И ещё: как назвать товар, чтобы его нашли, и какую старую цену можно зачеркнуть.",
+        "minutes": 6
+      },
+      "en": {
+        "slug": "product-photos-and-descriptions",
+        "title": "Product photos and descriptions for your online store",
+        "excerpt": "How to photograph products with a phone and how to write product descriptions that answer a buyer's questions. Includes a template, a finished example and naming tips.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "landing-page-reclame",
+    "topic": "landing",
+    "publishAt": "2027-01-21T09:00:00+02:00",
+    "cover": "statistici-surse",
+    "texts": {
+      "ro": {
+        "slug": "landing-page-pentru-reclame",
+        "title": "Landing page pentru reclame Facebook și Google: ce verifici",
+        "excerpt": "Pagina repetă oferta din reclamă și cere un singur lucru. Ai aici 12 verificări, linkurile de pus în anunț și calculul care îți spune dacă reclama merită.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "lending-dlya-reklamy",
+        "title": "Лендинг для рекламы в Facebook и Google: что проверить",
+        "excerpt": "Страница повторяет предложение из объявления и ведёт к одному действию. Здесь 12 проверок, ссылки для объявлений и расчёт, который покажет, окупается ли реклама.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "landing-page-for-ads",
+        "title": "Landing page for Facebook and Google ads: what to check",
+        "excerpt": "The page repeats the offer in the ad and asks for one thing. Here are 12 checks, the links to paste into your ads and the math that tells you if they pay off.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "contract-si-garantie-inchiriere",
+    "topic": "inchirieri",
+    "publishAt": "2027-01-22T09:00:00+02:00",
+    "cover": "termeni-inchiriere",
+    "texts": {
+      "ro": {
+        "slug": "contract-si-garantie-la-inchiriere",
+        "title": "Contract și garanție la închiriere: ce scrii ca să nu pierzi",
+        "excerpt": "În contract treci seria, starea, zilele, garanția și ce se întâmplă la întârziere sau la o pagubă. Ai aici un model de clauze, fișa de predare și un calcul al garanției.",
+        "minutes": 10
+      },
+      "ru": {
+        "slug": "dogovor-prokata-i-zalog",
+        "title": "Договор проката и залог: что записать, чтобы не потерять деньги",
+        "excerpt": "Серийный номер, состояние, дни, залог, опоздание и ущерб: что записать до выдачи. В статье образец договора, акт и расчёт возврата залога.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "rental-agreement-and-deposit",
+        "title": "Rental agreement and deposit: what to put in writing",
+        "excerpt": "Write down the serial number, the condition, the days, the deposit and who pays for damage. You also get an agreement template, a handover checklist and a deposit refund worked out line by line.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "site-de-prezentare",
+    "topic": "site",
+    "publishAt": "2027-01-23T09:00:00+02:00",
+    "cover": "site-public-desk",
+    "texts": {
+      "ro": {
+        "slug": "site-de-prezentare",
+        "title": "Site de prezentare: ce pagini ai nevoie și ce scrii pe ele",
+        "excerpt": "Un site de prezentare răspunde la cinci întrebări, câte una pe pagină. Găsești ce scrii pe fiecare, exemple pentru trei meserii și textul pentru „Despre noi”.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "sajt-vizitka",
+        "title": "Сайт-визитка: какие страницы нужны и что на них написать",
+        "excerpt": "Сайт-визитка отвечает на пять вопросов клиента, по одному на страницу. Что писать на каждой, примеры для трёх профессий и готовый текст для «О нас».",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "small-business-website-pages",
+        "title": "Small business website: which pages you need and what to write",
+        "excerpt": "A small business website answers five customer questions, one per page. See what to write on each, examples for three trades and an “About us” text to fill in.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "import-produse-excel",
+    "topic": "magazin",
+    "publishAt": "2027-01-24T09:00:00+02:00",
+    "cover": "import-verifica",
+    "texts": {
+      "ro": {
+        "slug": "import-produse-din-excel",
+        "title": "Import de produse din Excel sau din alt magazin, pas cu pas",
+        "excerpt": "Ca să începi, îți trebuie un tabel cu nume și preț. Vezi cum pui variantele și pozele, ce înseamnă mesajele de la verificare și ce se pierde când închizi magazinul vechi.",
+        "minutes": 10
+      },
+      "ru": {
+        "slug": "import-tovarov-iz-excel",
+        "title": "Импорт товаров из Excel или другого магазина: пошагово",
+        "excerpt": "Для начала хватит двух столбцов: название и цена. Рассказываем, как добавить варианты и фото, выгрузить товары из Shopify и WooCommerce и отменить неудачный импорт.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "import-products-from-excel",
+        "title": "Import products from Excel, Shopify or WooCommerce",
+        "excerpt": "Export a CSV from your old store, or fill in a sheet with names and prices. Then check what was read, import, and decide what happens to the old product links.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "inchiriere-rochii",
+    "topic": "inchirieri",
+    "publishAt": "2027-01-25T09:00:00+02:00",
+    "cover": "rochii-desk",
+    "texts": {
+      "ro": {
+        "slug": "site-inchiriere-rochii",
+        "title": "Închiriere de rochii: site cu mărimi, zile libere și probă",
+        "excerpt": "Mărimi, preț pe eveniment, zile libere, probă și garanție: cum arăți 20 sau 100 de rochii pe site, fără să promiți aceeași rochie la două nunți.",
+        "minutes": 11
+      },
+      "ru": {
+        "slug": "sajt-prokata-platev",
+        "title": "Прокат платьев: сайт с размерами, свободными днями и примеркой",
+        "excerpt": "Фото, размеры, цена за событие и свободные дни у каждого платья. Как вести прокат на сайте и не пообещать одно платье двум невестам.",
+        "minutes": 9
+      },
+      "en": {
+        "slug": "dress-rental-website",
+        "title": "Dress rental website: sizes, free dates and fittings",
+        "excerpt": "Give every dress its photos, sizes, a price per event and its free dates. See how to rent out 20 or 100 dresses online without promising the same one twice.",
+        "minutes": 11
+      }
+    }
+  },
+  {
+    "id": "site-in-mai-multe-limbi",
+    "topic": "site",
+    "publishAt": "2027-01-26T09:00:00+02:00",
+    "cover": "limbi",
+    "texts": {
+      "ro": {
+        "slug": "site-in-mai-multe-limbi",
+        "title": "Site în română, rusă și engleză: cum îl faci fără texte amestecate",
+        "excerpt": "Un site în mai multe limbi are câte o adresă pentru fiecare limbă și nicio frază rămasă în alta. Vezi cum îl pornești și cum scrii ca traducerea să iasă curată.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "sajt-na-neskolkih-yazykah",
+        "title": "Сайт на нескольких языках: румынский, русский и английский без путаницы",
+        "excerpt": "На хорошем сайте у каждого языка свой адрес, и языки на одной странице не смешиваются. Показываем, как их включить и как писать, чтобы перевод вышел чистым.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "multilingual-website",
+        "title": "Multilingual website: two or three languages done right",
+        "excerpt": "On a good multilingual website each language has its own address and no stray lines from the others. See how to set it up and how to write text that translates cleanly.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "conversie-landing-page",
+    "topic": "landing",
+    "publishAt": "2027-01-27T09:00:00+02:00",
+    "cover": "statistici",
+    "texts": {
+      "ro": {
+        "slug": "rata-de-conversie-landing-page",
+        "title": "Cum știi dacă landing page-ul aduce clienți: cifre simple",
+        "excerpt": "Vizitatori, cereri, apeluri și clienți: din patru numere afli rata de conversie și cât te costă un client. Vezi calculul, ce schimbi întâi și tabelul pe care îl completezi lunar.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "konversiya-lendinga",
+        "title": "Конверсия лендинга: как понять, приносит ли он клиентов",
+        "excerpt": "Посетители, заявки, звонки и клиенты: по четырём числам видно конверсию и цену клиента. Внутри расчёт, подсказка, что менять первым, и таблица на месяц.",
+        "minutes": 6
+      },
+      "en": {
+        "slug": "landing-page-conversion-rate",
+        "title": "Landing page conversion rate: is your page working?",
+        "excerpt": "Visitors, requests, calls and customers: four numbers give you the conversion rate and the cost of one customer. See the math, what to fix first and a table to fill in each month.",
+        "minutes": 8
+      }
+    }
+  },
+  {
+    "id": "comenzi-si-livrare",
+    "topic": "magazin",
+    "publishAt": "2027-01-28T09:00:00+02:00",
+    "cover": "comenzi",
+    "texts": {
+      "ro": {
+        "slug": "comenzi-si-livrare-magazin-online",
+        "title": "A venit o comandă online: livrare, confirmare și stoc",
+        "excerpt": "Suni clientul, confirmi comanda, predai coletul curierului și o marchezi livrată. Găsești aici ce spui la telefon, calculul pentru livrarea gratuită și cum se mișcă stocul.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "zakazy-i-dostavka-internet-magazina",
+        "title": "Пришёл заказ в интернет-магазин: доставка, подтверждение и остатки",
+        "excerpt": "Позвонить, подтвердить, упаковать, отдать курьеру, отметить доставку. Внутри готовый текст звонка, расчёт бесплатной доставки и правило, по которому меняется остаток.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "online-store-orders-and-shipping",
+        "title": "How to ship online orders: confirmation, packing and stock",
+        "excerpt": "Check the item, contact the buyer, confirm, pack, ship, then mark the order delivered and paid. Includes two messages to copy and the math for shipping prices and free shipping.",
+        "minutes": 10
+      }
+    }
+  },
+  {
+    "id": "site-cu-abonament",
+    "topic": "site",
+    "publishAt": "2027-01-29T09:00:00+02:00",
+    "cover": "modul-site-publicat",
+    "texts": {
+      "ro": {
+        "slug": "site-cu-abonament-sau-platit-o-data",
+        "title": "Site cu abonament sau plătit o dată: ce rămâne al tău",
+        "excerpt": "Textele, pozele și domeniul pot rămâne ale tale în ambele variante. Vezi ce se pierde când oprești plata, cât costă să pleci și din ce an iese mai ieftină plata unică.",
+        "minutes": 9
+      },
+      "ru": {
+        "slug": "sajt-v-arendu-ili-razovaya-oplata",
+        "title": "Сайт в аренду или разовая оплата: что остаётся вам",
+        "excerpt": "При аренде вы платите, пока сайт работает, при разовой оплате забираете его, если так записано в договоре. Сравниваем расходы по годам и условия ухода.",
+        "minutes": 8
+      },
+      "en": {
+        "slug": "website-subscription-vs-one-time-payment",
+        "title": "Website subscription or one-time payment: what you keep",
+        "excerpt": "You can keep your domain, words and photos either way. The site itself is another matter. See what happens when the payments stop, and when paying once is cheaper.",
+        "minutes": 9
+      }
+    }
+  },
+  {
+    "id": "site-singur-sau-studio",
+    "topic": "site",
+    "publishAt": "2027-01-30T09:00:00+02:00",
+    "cover": "sabloane-domenii",
+    "texts": {
+      "ro": {
+        "slug": "site-singur-studio-sau-platforma",
+        "title": "Faci site-ul singur, cu un studio sau pe o platformă?",
+        "excerpt": "Un site obișnuit pentru o firmă mică îl poți face pe o platformă în vreo 12 ore de lucru. Alegi un studio când site-ul trebuie legat de alte programe sau când nu ai timp.",
+        "minutes": 8
+      },
+      "ru": {
+        "slug": "sajt-samomu-studiya-ili-konstruktor",
+        "title": "Сделать сайт самому, заказать студии или взять конструктор?",
+        "excerpt": "Обычный сайт небольшой фирмы можно собрать в конструкторе примерно за 12 часов работы. Студия нужна, когда сайт связан с другими программами или у вас нет времени.",
+        "minutes": 7
+      },
+      "en": {
+        "slug": "website-builder-vs-web-designer",
+        "title": "Website builder vs web designer, or do it all yourself?",
+        "excerpt": "An ordinary small business site takes about 12 hours of your time in a website builder. Hire a designer when the site has to work with other software, or when you have no time.",
+        "minutes": 9
+      }
+    }
+  }
+]

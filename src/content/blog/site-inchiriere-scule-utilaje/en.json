@@ -1,0 +1,290 @@
+{
+  "slug": "equipment-rental-website",
+  "title": "Tool and equipment rental website: day rates, deposits, calendar",
+  "seoTitle": "Equipment rental website: rates, deposits, calendar · Zafirok",
+  "description": "What an equipment rental website should say about a hammer, a compactor and a mini excavator, plus extras, deposits and a description template to copy.",
+  "excerpt": "People looking for a tool want the day rate, the deposit and the days it is available. Here is how to write that for every machine, with a description you can copy.",
+  "summary": [
+    "Give every tool its own page, named the way customers search for it, with the size in the name.",
+    "The page shows the day rate, the deposit, the days it is available, what is included and what costs extra.",
+    "Consumables, delivery and an operator go in as extras, each with its own price.",
+    "Example: a mini excavator for 3 days with operator and delivery comes to **$1,975.50**, plus the deposit."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "An equipment rental website needs one page per tool. Before calling, a customer should find six answers on that page: the price per day, the deposit, the days it is available, what the price includes, what costs extra and how the tool gets to the job."
+    },
+    {
+      "type": "p",
+      "text": "Below is what to write for a demolition hammer, a plate compactor and a mini excavator, and where it all goes in Zafirok. For turning rentals on and confirming bookings, see the [guide to building a rental website](blog:site-inchirieri). The companies and prices in the screenshots are examples."
+    },
+    {
+      "type": "image",
+      "name": "site-inchirieri-desk",
+      "alt": "The “Tools for rent” page of Toolyard: the “Choose your dates” button, categories and seven tools with a photo and a day rate, from $18 to $39",
+      "caption": "The list shows the name, photo and day rate. The rest is on each tool's page."
+    },
+    {
+      "type": "h2",
+      "text": "Which pages does an equipment rental website need?"
+    },
+    {
+      "type": "p",
+      "text": "One for every tool, because people search for the tool itself: “mini excavator rental” or “plate compactor rental”, plus the town. A single page called “Equipment” answers none of those searches."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use the customer's word and add the size: “Plate compactor, 200 lb”, “Concrete mixer, 5 cu ft”.",
+        "Put the manufacturer's model number under “Specifications” or “Internal code”. Few people search by it.",
+        "Mention the town in the description, in a normal sentence: “Pick it up at our yard in Dayton”.",
+        "Two sizes at two prices are two items. Three identical machines are one item."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Use your own domain",
+      "text": "Google lists these pages only when the site is on your own domain. The address you get when you publish, ending in 2-site.com, is fine for testing and for links you send to customers yourself. You connect the domain under “More actions”, “Domain”."
+    },
+    {
+      "type": "h2",
+      "text": "What do you write for a hammer, a compactor and a mini excavator?"
+    },
+    {
+      "type": "p",
+      "text": "Say what job it does, give the figures people choose by and explain how to transport it. The table below is an example. Take the exact figures from the manufacturer's sheet and decide for yourself what the price includes."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What to state",
+        "Demolition hammer, 35 lb",
+        "Plate compactor, 200 lb",
+        "Mini excavator, 2 ton"
+      ],
+      "rows": [
+        [
+          "The job",
+          "Breaking concrete, lifting tile and screed",
+          "Compacting gravel and sand under pavers",
+          "Trenches and small footings in tight yards"
+        ],
+        [
+          "Figures people look for",
+          "Impact energy, weight, chisel shank",
+          "Weight, plate width, engine",
+          "Digging depth, width (does it fit the gate?), weight"
+        ],
+        [
+          "Included",
+          "One point chisel, the case",
+          "Rubber mat for pavers",
+          "Two buckets"
+        ],
+        [
+          "Costs extra",
+          "Flat chisel, extension cord, delivery",
+          "Gas, delivery",
+          "Operator, transport, diesel"
+        ],
+        [
+          "How to transport it",
+          "One person, in a car trunk",
+          "Two people and a van or pickup",
+          "On a trailer only"
+        ]
+      ],
+      "caption": "An example for three common rentals."
+    },
+    {
+      "type": "p",
+      "text": "The transport row is the one most easily forgotten. A customer who finds out at your counter that the compactor won't fit in the car has wasted a trip, and you have lost a day's rental."
+    },
+    {
+      "type": "template",
+      "title": "Equipment description to copy",
+      "text": "[Name and size] for rent in [town].\n\nGood for: [two or three jobs, in the customer's words].\nNot for: [the job it can't handle].\n\nIncluded in the price: [what is in the case].\nCharged separately: [consumables, fuel, delivery].\n\nRuns on: [a standard outlet / gas / battery].\nWeighs [lb]. Travels [in a car / in a van / on a trailer].\n\nAt pickup we show you [how to start it, change the chisel, check the oil].\nBring it back [clean / with a full tank] by [time].\n\nNot sure it's the right one? Call [phone] and tell us about the job."
+    },
+    {
+      "type": "h2",
+      "text": "How do you set the day rate, the deposit and the number of units?"
+    },
+    {
+      "type": "p",
+      "text": "The day rate, deposit and discounts are in the item's window, under “Inventory”. The units are on the item's own page, each with its serial number and status."
+    },
+    {
+      "type": "image",
+      "name": "produs-bucati",
+      "alt": "A rotary hammer's page in Inventory: $28 per day, $150 deposit, discounts from 3, 7 and 14 days, a calendar and four units with serial numbers, one in repair",
+      "caption": "The serial number tells you which of the four went out."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**The day rate** is the price of a single day. For longer jobs, add discounts, such as 10% from 3 days.",
+        "**The deposit** is shown on the site but is not added to the total. Pick an amount that customers can afford to leave and that would still help you if the tool came back broken.",
+        "**The serial number** goes under “Units”, copied from the sticker on the machine. If a different machine comes back, you will notice at once.",
+        "**The status** is the one you change to “In repair” when a unit breaks. That unit is no longer offered, while the others stay available."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Explain the deposit before the booking",
+      "text": "Say how much it is, when the customer gets it back and what you can deduct from it. Rules differ by country. In the UK, for instance, the [Competition and Markets Authority's guidance](https://www.gov.uk/government/publications/unfair-contract-terms-cma37) has a sample damage deposit term on page 122: deductions only for damage the owner can show happened during the stay, none for fair wear and tear, and the reasons given to the customer first, with photos where appropriate (checked on January 1, 2027). That sample is for a rented property, but you can write your own terms for tools along the same lines."
+    },
+    {
+      "type": "h2",
+      "text": "What is included in the price, and what is an extra?"
+    },
+    {
+      "type": "p",
+      "text": "If the tool can't work without it, include it. Fuel is the exception: you can charge for it separately, as long as the page says so. Whatever isn't included goes under “Extras”, with “Add extra”, and customers tick what they need while booking."
+    },
+    {
+      "type": "image",
+      "name": "accesorii",
+      "alt": "The list of extras: battery, drill bit set, discs, extension lead, dust bags, drum wash and delivery, with a price per day or per booking and the stock",
+      "caption": "The type under each name decides what happens to the stock."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you hand out",
+        "“Type” to choose",
+        "How it is charged"
+      ],
+      "rows": [
+        [
+          "Extension cord, battery, drill bit set",
+          "Accessory, Battery or Set",
+          "Per day or once; goes back into stock"
+        ],
+        [
+          "Discs, dust bags",
+          "Consumable",
+          "Once; sold, and the stock goes down"
+        ],
+        [
+          "Operator, wash on return",
+          "Service",
+          "Operator per day, wash once"
+        ],
+        [
+          "Drop-off and collection",
+          "Delivery",
+          "Once; the customer also enters an address"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There are no delivery zones. If your price depends on distance, make two extras: “Delivery in town” and “Delivery up to 20 miles”."
+    },
+    {
+      "type": "h2",
+      "text": "How do you list a machine with an operator and transport?"
+    },
+    {
+      "type": "p",
+      "text": "List the machine at its own rate and add the operator and the trailer as extras. The customer ticks them and sees the full price. The screenshot is from a [public demo site](https://demo-utilaje.2-site.com/en) you can open yourself."
+    },
+    {
+      "type": "image",
+      "name": "utilaje-produs",
+      "alt": "Page of a 22 t tracked excavator: five rates by number of days, a deposit, a calendar, specifications and an Operator extra charged per day",
+      "caption": "The demo company's prices are in Moldovan lei (MDL). Your own site shows the currency you choose."
+    },
+    {
+      "type": "sum",
+      "title": "Example with made-up figures: a mini excavator for 3 days",
+      "rows": [
+        [
+          "3 days × $280",
+          "$840"
+        ],
+        [
+          "Operator, 3 days × $350",
+          "$1,050"
+        ],
+        [
+          "Discount from 3 days, 5% of both",
+          "-$94.50"
+        ],
+        [
+          "Trailer transport, once",
+          "$180"
+        ]
+      ],
+      "total": [
+        "The customer pays",
+        "$1,975.50"
+      ],
+      "text": "The discount applies to everything charged per day, so to the operator as well. Transport is charged once, without a discount. The deposit is taken separately and given back."
+    },
+    {
+      "type": "p",
+      "text": "If a machine only goes out with your own operator, put the operator in the day rate and say so in the name: “Truck crane, 50 ton, with operator”. Under “Settings”, “Days” you can ask for bookings at least a day ahead and keep a day free after each rental, for checks and transport."
+    },
+    {
+      "type": "h2",
+      "text": "What belongs in the rental terms?"
+    },
+    {
+      "type": "p",
+      "text": "The rules you already repeat at the counter: ID, deposit, late returns, cleaning, damage. They go under “Settings”, “Terms”, and customers accept them before sending the booking."
+    },
+    {
+      "type": "image",
+      "name": "termeni-inchiriere",
+      "alt": "The “Terms” window with four short rules: photo ID at pickup, the deposit returned, an extra day and the charge for a late return",
+      "caption": "Four short rules customers can read in half a minute."
+    },
+    {
+      "type": "p",
+      "text": "Add who may operate the machine, how much fuel it should come back with and who pays for a broken part. The field holds up to 1,800 characters. The contract you sign at pickup is a separate document, and it is worth having a lawyer read it."
+    },
+    {
+      "type": "h2",
+      "text": "What won't the site do for a rental yard?"
+    },
+    {
+      "type": "p",
+      "text": "It counts whole days only. A tool taken for four hours is charged as one day, and you record engine hours and fuel yourself. Deposits are not charged to a card, the contract does not fill itself in, and customers get no reminder to bring the tool back. In the evening, open the “Today” list under “Bookings” and call whoever is late. The site also lacks the withdrawal function that EU rules have required since June 19, 2026 on sites where consumers enter into contracts they have the right to withdraw from ([Directive 2011/83/EU, article 11a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927), checked on January 1, 2027). Car rental for a set period is outside that right (article 16), but tools are not named there. Talk to a lawyer before you rent to consumers in the EU."
+    }
+  ],
+  "questions": [
+    {
+      "question": "I have 150 tools in a spreadsheet. Do I type them in one by one?",
+      "answer": "No. Under “Inventory”, press “Import” and choose a CSV, Excel or ODS file. To bring the photos in too, put them in a zip file with the table. With 101 to 200 items shown on the site, rentals cost $5 a month."
+    },
+    {
+      "question": "Can small tools and heavy machines share one site?",
+      "answer": "Yes, split into categories. A site has one inventory of up to 500 items, with the same working days and the same terms for all of them."
+    },
+    {
+      "question": "What do I do when a tool comes back broken?",
+      "answer": "Set the unit to “In repair” so nobody else books it, and write what you found in the booking's note. Keep what the damage costs you from the deposit, under the terms the customer accepted. Photos taken at pickup and on return help if you disagree."
+    },
+    {
+      "question": "Can customers book for the same day?",
+      "answer": "Yes, if you allow it. For tools, same-day bookings are on from the start. For heavy machinery, the starting setting is one day's notice. You change it under “Settings”, “Days”."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Competition and Markets Authority (UK): unfair contract terms guidance, CMA37",
+      "url": "https://www.gov.uk/government/publications/unfair-contract-terms-cma37"
+    },
+    {
+      "title": "Directive 2011/83/EU, articles 11a and 16",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Put your first five tools online",
+    "text": "Start from the ready examples for tools or machines, change the names, photos and rates, and look at the page as a customer would.",
+    "label": "Create the rental site"
+  }
+}

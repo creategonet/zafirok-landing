@@ -1,0 +1,290 @@
+{
+  "slug": "ce-este-un-landing-page",
+  "title": "Ce este un landing page și când îți ajunge o singură pagină",
+  "seoTitle": "Landing page: ce este și când îți ajunge o pagină · Zafirok",
+  "description": "Ce înseamnă landing page, din ce părți e făcut și cum alegi între o pagină, un site cu mai multe pagini și un magazin. Cu un exemplu întreg și tabel de decizie.",
+  "excerpt": "Un landing page e o pagină cu o singură ofertă și un singur lucru de făcut. Vezi unul întreg, bucată cu bucată, și un tabel care îți spune dacă îți ajunge.",
+  "summary": [
+    "Un landing page prezintă **o singură ofertă** și cere **un singur lucru**: un telefon, o cerere, o programare.",
+    "Îți ajunge dacă vinzi un serviciu și aduci tu oamenii, din reclame, postări sau mesaje.",
+    "Nu îți ajunge dacă ai multe servicii căutate după nume sau produse cu coș și livrare.",
+    "În Zafirok orice site începe cu o pagină, **12 $ pe an**. Alte pagini adaugi când ai nevoie."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un landing page este o pagină web cu o singură ofertă și un singur lucru de făcut. Omul ajunge pe ea dintr-o reclamă, dintr-o postare sau dintr-un mesaj, citește un minut și decide: sună, lasă numărul sau pleacă. În română i se mai spune pagină de destinație."
+    },
+    {
+      "type": "p",
+      "text": "O singură pagină îți ajunge când vinzi un serviciu și aduci tu vizitatorii. Ai nevoie de un site cu mai multe pagini când oferi lucruri diferite, pe care clienții le caută după nume. Pentru produse cu preț, coș și livrare îți trebuie un magazin."
+    },
+    {
+      "type": "image",
+      "name": "landing-public-desk",
+      "alt": "Landing page al firmei Clima Nord Montaj: titlul „Aer condiționat montat într-o singură zi”, prețul de la 2.900 de lei, trei bife și formularul „Alege ziua montajului”",
+      "caption": "Firma și prețurile sunt un exemplu. Tot ce îi trebuie clientului ca să decidă se vede fără derulare."
+    },
+    {
+      "type": "h2",
+      "text": "Prin ce diferă un landing page de pagina principală a unui site"
+    },
+    {
+      "type": "p",
+      "text": "Pagina principală arată toată firma și trimite omul mai departe. Landing page-ul arată o singură ofertă și îl ține pe ea, cu formularul sau telefonul în față."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Landing page",
+        "Pagina principală"
+      ],
+      "rows": [
+        [
+          "Despre ce vorbește",
+          "O ofertă: montajul aparatului într-o zi",
+          "Firma: montaj, curățare, reparații, echipa"
+        ],
+        [
+          "De unde vine omul",
+          "Dintr-o reclamă, o postare, un cod QR",
+          "Din Google, din recomandări, de pe cartea de vizită"
+        ],
+        [
+          "Unde duce meniul",
+          "La secțiuni din aceeași pagină, iar uneori lipsește",
+          "La alte pagini ale site-ului"
+        ],
+        [
+          "Ce îi ceri",
+          "Un lucru, repetat de două-trei ori",
+          "Mai multe: servicii, lucrări, contact"
+        ],
+        [
+          "Cum știi că merge",
+          "Câți din 100 de vizitatori au lăsat numărul",
+          "Câte cereri vin pe lună, pe toate serviciile"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Din ce părți e făcut un landing page"
+    },
+    {
+      "type": "p",
+      "text": "Un landing page bun răspunde, de sus în jos, la întrebările clientului, în ordinea în care și le pune. Pagina firmei din exemplu are șapte părți:"
+    },
+    {
+      "type": "image",
+      "name": "landing-public-intreg",
+      "alt": "Pagina întreagă Clima Nord Montaj: primul ecran cu formular, trei avantaje, trei prețuri după puterea aparatului, patru pași, cinci întrebări și contactul",
+      "caption": "O singură pagină, de la ofertă la contact. Urmărește ordinea secțiunilor."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Titlul.** Ce primesc? „Aer condiționat montat într-o singură zi”, cu orașul scris deasupra.",
+        "**Formularul.** Ce fac acum? Nume, telefon și „Ce aparat ai?”. Atât.",
+        "**Avantajele.** De ce la voi? Gata într-o zi, preț fix spus înainte, curățenie după lucru.",
+        "**Prețurile.** Cât costă? 2.900, 3.200 și 3.900 de lei, după puterea aparatului, cu ce intră în preț. Scrie și ce se plătește în plus: 250 de lei pentru fiecare metru de traseu peste trei.",
+        "**Pașii.** Cum decurge? De la cerere până la pornirea aparatului, în patru pași.",
+        "**Întrebările.** Ce mă reține? Montați și iarna? Pot cumpăra aparatul din altă parte? Ce garanție primesc?",
+        "**Contactul.** Cum dau de voi? Telefon, adresă, program și același formular încă o dată."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Paginii din exemplu îi lipsește o dovadă. O firmă adevărată ar pune după prețuri două-trei poze cu aparate montate de ea sau păreri ale clienților, cu numele lor și cu acordul lor."
+    },
+    {
+      "type": "h2",
+      "text": "Când îți ajunge un landing page și când ai nevoie de altceva"
+    },
+    {
+      "type": "p",
+      "text": "Uită-te la câte lucruri diferite vinzi și la cum te găsesc oamenii. Dacă vinzi un singur lucru și îl promovezi cu reclame, îți ajunge o pagină. Dacă vinzi multe, iar oamenii le caută pe fiecare după nume, faci un site cu mai multe pagini."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Situația ta",
+        "Ce alegi",
+        "De ce"
+      ],
+      "rows": [
+        [
+          "Un serviciu și reclame pe Facebook sau Google",
+          "Landing page",
+          "Reclama și pagina spun același lucru"
+        ],
+        [
+          "O ofertă cu termen: un curs, o promoție, un meniu de sărbători",
+          "Landing page",
+          "O publici acum și o retragi la sfârșit"
+        ],
+        [
+          "Firmă la început, cu unu până la trei servicii",
+          "Site cu o pagină",
+          "Încap toate, iar paginile se adaugă mai târziu"
+        ],
+        [
+          "Cinci servicii sau mai multe, cu prețuri diferite",
+          "Site cu mai multe pagini",
+          "Fiecare serviciu are textul, prețul și întrebările lui"
+        ],
+        [
+          "Clinică, avocat, construcții de case",
+          "Site cu mai multe pagini",
+          "Clientul vrea să vadă oamenii și lucrările înainte să sune"
+        ],
+        [
+          "Produse cu preț și livrare",
+          "Magazin",
+          "Trebuie coș, livrare și plată"
+        ],
+        [
+          "Scule, mașini sau rochii închiriate cu ziua",
+          "Site de închirieri",
+          "Trebuie calendar cu zilele ocupate"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pentru ultimele două avem ghiduri separate: [cum deschizi un magazin online](blog:creare-magazin-online) și [cum faci un site de închirieri](blog:site-inchirieri)."
+    },
+    {
+      "type": "h2",
+      "text": "Când o singură pagină te încurcă"
+    },
+    {
+      "type": "p",
+      "text": "O pagină nu mai ajunge când începi să pui pe ea lucruri care nu au legătură între ele. Semnele se văd ușor:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Titlul a ajuns să enumere: „Montaj, reparații, electricitate și zugrăveli”.",
+        "Clienții întreabă la telefon lucruri care nu au încăput pe pagină.",
+        "Vrei să fii găsit în Google pentru fiecare serviciu. O pagină poate răspunde bine la o căutare sau două, greu la zece.",
+        "Ai lucrări de arătat, fiecare cu povestea și pozele ei.",
+        "Trimiți pe aceeași pagină reclame pentru oferte diferite, iar unii oameni nu găsesc ce li s-a promis."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce cere Google de la pagina la care duce reclama"
+    },
+    {
+      "type": "p",
+      "text": "Google cere ca pagina să țină promisiunea din reclamă. În [sfaturile pentru pagina de destinație](https://support.google.com/google-ads/answer/6238826) recomandă text original și util, același îndemn ca în reclamă, lucrurile importante sus, contact ușor de găsit și o pagină care merge bine pe telefon."
+    },
+    {
+      "type": "p",
+      "text": "Există și motive de refuz. [Regulile pentru destinația reclamei](https://support.google.com/adspolicy/answer/6368661) numesc, printre altele, pagina care nu funcționează, adresa din reclamă care duce la alt domeniu și pagina greu de parcurs. Ambele pagini Google au fost verificate la 1 ianuarie 2027."
+    },
+    {
+      "type": "image",
+      "name": "landing-public-telefon",
+      "alt": "Același landing page pe telefon: titlul, prețul, cele trei bife și formularul cu nume, telefon și butonul „Vreau montaj”",
+      "caption": "Pe telefon, oferta și formularul încap aproape în întregime pe primul ecran."
+    },
+    {
+      "type": "h2",
+      "text": "Cum știi dacă landing page-ul merge"
+    },
+    {
+      "type": "p",
+      "text": "Împarți numărul de cereri la numărul de vizitatori. Apoi împarți banii dați pe reclamă la cereri și la clienți. Un exemplu cu cifre inventate:"
+    },
+    {
+      "type": "sum",
+      "title": "O lună de reclamă pentru o ofertă de montaj (exemplu)",
+      "rows": [
+        [
+          "Bani dați pe reclamă",
+          "1.000 de lei"
+        ],
+        [
+          "Vizitatori pe pagină",
+          "200"
+        ],
+        [
+          "Cereri primite",
+          "8, adică 4 din 100 de vizitatori"
+        ],
+        [
+          "Costul unei cereri",
+          "1.000 : 8 = 125 de lei"
+        ],
+        [
+          "Montaje făcute din cele 8 cereri",
+          "3"
+        ]
+      ],
+      "total": [
+        "Costul unui client",
+        "1.000 : 3 = 333 de lei"
+      ],
+      "text": "Compari ultimul rând cu ce îți rămâne dintr-un montaj. Dacă rămâne mai puțin de 333 de lei, schimbi oferta, pagina sau reclama, câte una pe rând."
+    },
+    {
+      "type": "h2",
+      "text": "Cum începi cu o pagină în Zafirok și adaugi restul mai târziu"
+    },
+    {
+      "type": "p",
+      "text": "În Zafirok orice site începe cu o singură pagină, deci o poți folosi ca landing page din prima zi. Alegi un șablon apropiat de meseria ta, schimbi textele direct pe pagină, ștergi mărcile, părerile și cifrele de exemplu, apoi apeși „Publică”. Galeria are 83 de șabloane, iar pentru climatizare e „Polar”."
+    },
+    {
+      "type": "image",
+      "name": "landing-editor",
+      "alt": "Landing page-ul Clima Nord Montaj deschis în editorul Zafirok, cu butonul „Publică” în dreapta sus și „Adaugă o bifă” sub avantaje",
+      "caption": "Aceeași pagină, în editor. Apeși pe un text și îl rescrii pe loc."
+    },
+    {
+      "type": "p",
+      "text": "Site-ul cu o pagină costă **12 $ pe an**, iar primele 3 zile după prima publicare sunt gratuite. Când ai nevoie de mai multe pagini, pornești „Pagini” din „Pluginuri”: 1 $ pe lună, până la 100 de pagini în plus. Cu ele pornite tot anul ajungi la 12 + 12 = 24 $. Pașii, de la cont la domeniu, sunt în [Cum creezi un site pentru firma ta](blog:creare-site)."
+    },
+    {
+      "type": "note",
+      "title": "Limite de știut",
+      "text": "Adresa primită la publicare, care se termină în 2-site.com, nu apare în Google: pentru asta legi un domeniu al tău. Editorul nu are câmpuri pentru Meta Pixel sau Google Analytics. Vizitatorii, cererile și apăsările pe telefon le vezi în „Mai multe acțiuni”, la „Statistici”, iar „Conversie” împarte cererile la vizitatori în locul tău."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Landing page și site cu o pagină sunt același lucru?",
+      "answer": "Arată la fel, diferă scopul. Un site cu o pagină prezintă firma pe scurt, cu toate serviciile. Un landing page vorbește despre o singură ofertă și cere un singur lucru."
+    },
+    {
+      "question": "Pot avea mai multe landing page-uri?",
+      "answer": "Da. Faci câte un site pentru fiecare ofertă, cel mult trei pe firmă, fiecare cu 12 $ pe an. Sau pornești „Pagini” și faci pagini separate pe același site, iar în reclamă pui adresa paginii potrivite."
+    },
+    {
+      "question": "Poate un landing page să apară în Google?",
+      "answer": "Poate, dacă stă pe domeniul tău și are text pe care îl caută cineva. Nimeni nu poate garanta un loc anume. Dacă oferta ține două săptămâni, te ajută mai mult reclama și mesajele, fiindcă intrarea în Google cere timp."
+    },
+    {
+      "question": "Pun sau nu prețul pe pagină?",
+      "answer": "Pune-l sau scrie „de la” și ce intră în el. Dacă prețul depinde de măsurători, scrie de ce depinde și când îl află clientul."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Ads: sfaturi pentru pagina de destinație",
+      "url": "https://support.google.com/google-ads/answer/6238826"
+    },
+    {
+      "title": "Google Ads: cerințe pentru destinația reclamei",
+      "url": "https://support.google.com/adspolicy/answer/6368661"
+    }
+  ],
+  "action": {
+    "title": "Pune oferta ta pe o pagină",
+    "text": "Alegi un șablon, scrii oferta și vezi pagina înainte să plătești ceva. Plata începe după cele 3 zile gratuite de la prima publicare.",
+    "label": "Începe cu o pagină"
+  }
+}

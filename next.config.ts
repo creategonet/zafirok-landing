@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 /** Paginile românești, scrise fără prefixul limbii. */
-const romanianPages = ["despre", "contact", "confidentialitate", "cookies"];
+const romanianPages = ["despre", "contact", "confidentialitate", "cookies", "blog"];
 
 type Condition = NonNullable<Awaited<ReturnType<NonNullable<NextConfig["redirects"]>>>[number]["missing"]>[number];
 
@@ -17,6 +17,9 @@ const notAFirstVisit: Condition[] = [
 
 const nextConfig: NextConfig = {
   experimental: { globalNotFound: true },
+  // Articolele se fac la cerere. Titlul, descrierea și adresele celorlalte limbi vin mereu în <head>, pentru orice robot
+  // care le citește fără JavaScript (Google, ChatGPT, Claude).
+  htmlLimitedBots: /.*/,
   async redirects() {
     return [
       { source: "/ro", destination: "/", permanent: true },
@@ -48,6 +51,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/", destination: "/ro" },
       { source: `/:page(${romanianPages.join("|")})`, destination: "/ro/:page" },
+      { source: "/blog/:slug", destination: "/ro/blog/:slug" },
     ];
   },
 };

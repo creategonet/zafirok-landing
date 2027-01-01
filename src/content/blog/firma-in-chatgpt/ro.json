@@ -1,0 +1,336 @@
+{
+  "slug": "cum-apare-firma-in-chatgpt",
+  "title": "Cum ajunge firma ta în răspunsurile din ChatGPT și Claude",
+  "seoTitle": "Cum apar în ChatGPT și Claude cu firma mea · Zafirok",
+  "description": "Ce spun oficial OpenAI, Anthropic și Google despre site-urile citate în răspunsuri, ce scrii pe site și cinci întrebări cu care verifici lunar.",
+  "excerpt": "ChatGPT și Claude caută pe internet și arată de unde au luat răspunsul. Vezi ce îi trebuie site-ului tău ca să poată fi printre surse și cum verifici în fiecare lună.",
+  "summary": [
+    "Site-ul stă pe **domeniul tău** și e deschis pentru roboții de căutare OAI-SearchBot, Claude-SearchBot și Claude-User.",
+    "Pe pagini scrii în text ce faci, unde, cât costă, ce include și când lucrezi.",
+    "Fiecare serviciu sau produs are pagina lui.",
+    "Nimeni nu garantează locul. Pui lunar aceleași cinci întrebări și notezi ce răspund."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Ca să apari în ChatGPT sau în Claude, ai nevoie de un site care poate fi găsit și care răspunde limpede la ce întreabă omul: ce faci, în ce oraș, cât costă, când ești liber. Când întrebarea cere informații la zi, cele două programe caută pe internet și arată paginile din care au luat răspunsul."
+    },
+    {
+      "type": "p",
+      "text": "Ai trei lucruri de făcut. Pui site-ul pe domeniul tău, lași roboții lor de căutare să intre și scrii informațiile ca text, cu câte o pagină pentru fiecare serviciu. Garanție nu există. OpenAI scrie negru pe alb că [locul nu e garantat](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum apare un site în ChatGPT, în Claude și în Google"
+    },
+    {
+      "type": "p",
+      "text": "Fiecare companie are un robot care citește site-uri pentru căutare. Dacă îl oprești, pagina ta nu mai poate fi aleasă sau e aleasă mai rar. Tabelul rezumă paginile lor oficiale, citite la 1 ianuarie 2027."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Unde",
+        "Cine citește site-ul",
+        "Ce spune compania"
+      ],
+      "rows": [
+        [
+          "ChatGPT",
+          "OAI-SearchBot",
+          "Un site care îl blochează nu apare în răspunsurile din căutarea ChatGPT; poate rămâne cel mult ca simplu link"
+        ],
+        [
+          "Claude",
+          "Claude-SearchBot și Claude-User",
+          "Dacă îi blochezi, site-ul poate fi văzut mai puțin în căutările din Claude"
+        ],
+        [
+          "Răspunsurile AI din Google",
+          "Robotul obișnuit al Google",
+          "Pagina trebuie să fie în Google și să poată apărea cu un fragment de text"
+        ]
+      ],
+      "caption": "Sursele: paginile oficiale OpenAI, Anthropic și Google, cu linkurile la sfârșitul articolului."
+    },
+    {
+      "type": "p",
+      "text": "ChatGPT transformă întrebarea omului în una sau mai multe căutări, apoi alege după [cât se potrivește pagina, cât de nouă e informația și ce vrea omul să facă](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization). Anthropic nu publică o listă asemănătoare pentru Claude. Cine îți vinde „locul întâi în ChatGPT” vinde ceva ce nu depinde de el."
+    },
+    {
+      "type": "h2",
+      "text": "Pregătește site-ul: domeniu, Google, roboți"
+    },
+    {
+      "type": "p",
+      "text": "Întâi verifici dacă site-ul poate fi găsit. Fără asta, programele nu au ce citi."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Domeniul tău.** Un site Zafirok pe adresa primită la publicare, cu 2-site.com, e închis pentru căutare. Leagă [un domeniu propriu](blog:domeniu-site).",
+        "**Prezența în Google.** Caută site:firma-ta.md. Dacă nu iese nimic, urmează pașii din articolul [de ce nu apare site-ul în Google](blog:site-in-google).",
+        "**Roboții de căutare.** Deschide firma-ta.md/robots.txt. Dacă vezi „Disallow: /” sub OAI-SearchBot, Claude-SearchBot, Claude-User sau sub steluță (*), site-ul e închis pentru ei. Cere-i celui care îl întreține să schimbe asta.",
+        "**Setarea din Search Console.** Google are acolo o opțiune prin care [site-ul iese din răspunsurile lui AI](https://developers.google.com/search/docs/fundamentals/gen-ai-controls) și rămâne în căutarea obișnuită. Dacă ai preluat site-ul de la altcineva, verifică să nu fie aleasă."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "GPTBot și ClaudeBot sunt alți roboți, care adună texte pentru antrenarea programelor. Îi poți lăsa sau opri separat; [alegerea nu schimbă căutarea](https://developers.openai.com/api/docs/bots). După o modificare în robots.txt, OpenAI are nevoie cam de 24 de ore ca s-o vadă."
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii pe site ca să poți fi citat"
+    },
+    {
+      "type": "p",
+      "text": "Scrii propoziții care răspund singure la o întrebare, cu cifra lângă condiția ei. „Prețuri avantajoase” nu ajută pe nimeni. „De la 2.900 de lei, cu materiale incluse” poate fi preluat într-un răspuns."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "Prima pagină a unui site de aer condiționat: serviciul, orașul Chișinău, ce se montează, garanția de 2 ani și formularul",
+      "caption": "Site de exemplu, firmă inventată. Serviciul, orașul, garanția și termenul sunt scrise ca text, chiar pe primul ecran."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce întreabă omul",
+        "Scris așa nu spune nimic",
+        "Scris așa răspunde"
+      ],
+      "rows": [
+        [
+          "Cât costă montajul unui aparat de aer condiționat în Chișinău?",
+          "Prețuri avantajoase",
+          "Montajul standard costă de la 2.900 de lei, cu materiale incluse. Preț valabil din ianuarie 2027."
+        ],
+        [
+          "Cine montează sâmbăta?",
+          "Program flexibil",
+          "Montăm de luni până sâmbătă, între 8:00 și 19:00, în Chișinău, Durlești și Codru."
+        ],
+        [
+          "Ce garanție primesc?",
+          "Calitate garantată",
+          "Garanția la montaj e de 2 ani și acoperă scurgerile și legăturile electrice făcute de noi."
+        ]
+      ],
+      "caption": "Propoziții inventate pentru exemplu. Pune-le pe ale tale numai dacă sunt adevărate."
+    },
+    {
+      "type": "p",
+      "text": "Microsoft, care are motorul de căutare Bing, [recomandă același lucru](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works): informația și condiția ei stau alături, în textul paginii, iar prețurile și disponibilitatea se țin la zi. Nu lăsa lista de prețuri numai într-o poză sau într-un PDF."
+    },
+    {
+      "type": "template",
+      "title": "Ce trebuie să scrie pe site",
+      "text": "Cine suntem: [firma], [din ce an], [câți oameni], [autorizații, dacă ai]\nCe facem: [serviciul 1], [serviciul 2], [serviciul 3]\nUnde: [orașul], [localitățile în care mergem]\nCât costă: [serviciul] de la [prețul], include [ce], nu include [ce], valabil din [luna și anul]\nCând: [zilele și orele], [în cât timp răspundem]\nGaranția: [cât], [ce acoperă]\nContact: [telefon], [email], [adresa]"
+    },
+    {
+      "type": "h2",
+      "text": "O pagină pentru fiecare serviciu sau produs"
+    },
+    {
+      "type": "p",
+      "text": "O întrebare despre un singur serviciu se potrivește mai ușor cu o pagină numai despre el. Pune pe pagina serviciului prețul, durata, ce include și întrebările pe care ți le pun clienții la telefon, cu răspunsul scurt sub fiecare."
+    },
+    {
+      "type": "p",
+      "text": "În magazinul din Zafirok, fiecare produs are deja pagina lui, cu nume, preț, stoc și descriere. Pentru servicii pornești „Pagini”, iar pentru sfaturi mai lungi „Blog”. Le găsești la „Mai multe acțiuni”, apoi „Pluginuri”, și costă câte 1 $ pe lună."
+    },
+    {
+      "type": "image",
+      "name": "produs-public-desk",
+      "alt": "Pagina unui produs din magazin: „Cană cu toartă lată”, stoc rămas 4, preț 230,00 MDL, mărimi, culori și descriere",
+      "caption": "Produs de exemplu. Prețul, stocul, mărimea și „se spală în mașina de spălat vase” sunt răspunsuri gata scrise."
+    },
+    {
+      "type": "image",
+      "name": "blog",
+      "alt": "Articolul „Ce putere de aer condiționat ți se potrivește” în editor, cu titlu, copertă, text și butonul „Publică acum”",
+      "caption": "Articol de exemplu. Titlul e chiar întrebarea clientului, iar prima propoziție răspunde cu cifre."
+    },
+    {
+      "type": "p",
+      "text": "Scrie și titlul pentru căutare, cu serviciul și orașul. Îl găsești la „Mai multe acțiuni”, „Cum apare în Google”."
+    },
+    {
+      "type": "image",
+      "name": "google-titlu",
+      "alt": "Fereastra „Cum apare în Google” cu titlul „Montaj aer condiționat într-o zi, Chișinău” și descrierea cu prețul de la 2.900 lei",
+      "caption": "Titlul spune serviciul și orașul, descrierea spune prețul și garanția."
+    },
+    {
+      "type": "h2",
+      "text": "Ce nu te ajută, deși se vinde ca optimizare pentru AI"
+    },
+    {
+      "type": "p",
+      "text": "Google scrie că pentru răspunsurile lui AI [nu e nevoie de fișiere sau marcaje speciale](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Nume ca GEO sau AEO înseamnă aceeași muncă pe care o faci pentru căutarea obișnuită."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Fișierul llms.txt.** Căutarea Google nu îl folosește.",
+        "**Câte o pagină pentru fiecare fel de a pune întrebarea.** Google tratează asta ca spam.",
+        "**Text ascuns**, alb pe fond alb sau cu litere de mărimea zero. Și el intră la spam.",
+        "**Data schimbată fără nimic nou.** Pui altă dată doar când ai schimbat prețul sau textul.",
+        "**Texte copiate** de la alții. Pozele de la lucrările tale și prețurile tale nu le mai are nimeni."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum verifici dacă apari în ChatGPT și Claude"
+    },
+    {
+      "type": "p",
+      "text": "O dată pe lună pui aceleași cinci întrebări în ambele programe și notezi ce primești. Răspunsurile diferă de la un om la altul, pentru că ChatGPT ține cont de [memorie și de zona în care ești](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pornești o discuție curată",
+          "text": "În ChatGPT deschizi un chat temporar. Dacă apare opțiunea de personalizare, alegi „Unpersonalized”. Așa nu ține cont de ce știe despre tine. Zona ta o poate ghici și atunci, de aceea întrebările au orașul scris."
+        },
+        {
+          "title": "Pornești căutarea pe web",
+          "text": "În ChatGPT apeși „+” și alegi „Web search”. În Claude e tot la [butonul „+”](https://support.claude.com/en/articles/10684626-enable-and-use-web-search). Dacă nu găsești opțiunea acolo, Claude hotărăște singur când caută."
+        },
+        {
+          "title": "Pui întrebările",
+          "text": "Le copiezi de mai jos, cu serviciul și orașul tău. Nu le schimba de la o lună la alta."
+        },
+        {
+          "title": "Deschizi sursele",
+          "text": "Te uiți ce pagini au fost citate și ce scrie pe ele. Acolo vezi ce îți lipsește."
+        }
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Cele cinci întrebări",
+      "text": "1. Cine face [serviciul] în [orașul]? Dă-mi trei firme și spune de unde ai aflat.\n2. Cât costă [serviciul] în [orașul] și ce include prețul?\n3. Am nevoie de [serviciul] sâmbătă. Pe cine pot suna în [orașul]?\n4. Ce știi despre firma [numele firmei] din [orașul]?\n5. Pe cine alegi pentru [serviciul] în [orașul] și ce criterii ai folosit?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Luna",
+        "Întrebarea",
+        "Programul",
+        "Ne numește?",
+        "Ce pagină citează",
+        "Ce fac"
+      ],
+      "rows": [
+        [
+          "Ianuarie",
+          "1",
+          "ChatGPT",
+          "Nu",
+          "Un portal cu firme",
+          "Verific dacă suntem pe portal"
+        ],
+        [
+          "Ianuarie",
+          "2",
+          "Claude",
+          "Nu",
+          "Pagina altei firme, cu prețuri",
+          "Scriu prețurile pe pagina serviciului"
+        ],
+        [
+          "Februarie",
+          "4",
+          "ChatGPT",
+          "Da",
+          "Site-ul nostru",
+          "Corectez programul, e cel vechi"
+        ]
+      ],
+      "caption": "Exemplu inventat de tabel completat. Îl ții într-o foaie de calcul, cu zece rânduri pe lună."
+    },
+    {
+      "type": "p",
+      "text": "Dacă un răspuns are prețul greșit, deschide sursa lui. Când sursa e site-ul tău, schimbi textul. Când e un portal sau o pagină veche de Facebook, corectezi acolo."
+    },
+    {
+      "type": "h2",
+      "text": "Ce face singur un site din Zafirok și ce pui tu"
+    },
+    {
+      "type": "p",
+      "text": "Pe domeniul tău, site-ul lasă toți roboții să intre și își actualizează singur harta, sitemap.xml, cu pagini, produse și articole. Produsele, închirierile și articolele primesc și date pe care motoarele de căutare le citesc direct."
+    },
+    {
+      "type": "p",
+      "text": "Tu pui prețurile adevărate, pozele proprii, programul la zi și răspunsurile la întrebări. Fișier llms.txt nu facem, iar un loc în răspunsuri nu putem promite."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Cât durează până apar în ChatGPT?",
+      "answer": "OpenAI nu dă un termen. Site-ul trebuie întâi citit și găsit prin căutare. Google scrie că ajunge la o pagină în [câteva zile sau câteva săptămâni](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) și nu promite că o va arăta."
+    },
+    {
+      "question": "Pot plăti ca să fiu recomandat?",
+      "answer": "Paginile oficiale citite la 1 ianuarie 2027 despre căutarea din ChatGPT și Claude nu descriu o plată pentru a fi citat. Descriu roboții, potrivirea cu întrebarea și sursele."
+    },
+    {
+      "question": "Dacă blochez GPTBot, dispar din ChatGPT?",
+      "answer": "Nu din cauza asta. GPTBot strânge texte pentru antrenare. Pentru căutare contează OAI-SearchBot."
+    },
+    {
+      "question": "Ajută recenziile și profilul de pe Google Maps?",
+      "answer": "Profilul ajută la căutarea locală din Google. Păstrează aceleași date peste tot: un program sau un telefon vechi, rămas pe alt site, poate ajunge în răspuns."
+    },
+    {
+      "question": "Trebuie să scriu altfel pentru AI decât pentru oameni?",
+      "answer": "Nu. Google spune că nu e nevoie să tai textul în bucăți sau să-l rescrii pentru AI. Scrie pentru omul care te sună, cu cifra și condiția la vedere."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI: roboții și ce face fiecare",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "title": "OpenAI: căutarea pe web în ChatGPT",
+      "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+    },
+    {
+      "title": "OpenAI: cum se aleg rezultatele",
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+    },
+    {
+      "title": "Anthropic: roboții Claude și blocarea lor",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+    },
+    {
+      "title": "Anthropic: căutarea pe web în Claude",
+      "url": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search"
+    },
+    {
+      "title": "Google: ghid pentru răspunsurile AI",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+      "title": "Google: setarea pentru răspunsurile AI",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
+    },
+    {
+      "title": "Google: regulile despre spam",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "title": "Microsoft: ce funcționează în căutarea cu AI",
+      "url": "https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works"
+    }
+  ],
+  "action": {
+    "title": "Pune datele firmei pe un site al tău",
+    "text": "Scrii serviciile, prețurile și programul, publici și legi domeniul. Primele 3 zile după publicare sunt gratuite, apoi site-ul costă 12 $ pe an.",
+    "label": "Creează site-ul"
+  }
+}

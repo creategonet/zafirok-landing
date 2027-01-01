@@ -1,0 +1,299 @@
+{
+  "slug": "website-contact-form",
+  "title": "Contact form for your website: how many fields, and where requests go",
+  "seoTitle": "Contact form for a website: how many fields to use · Zafirok",
+  "description": "Three fields are enough to start. Questions to ask in five trades, where each request ends up, and a template for your first reply.",
+  "excerpt": "A name, a phone number and one question about the job are enough to start. See what to ask in your trade, where requests go and how to reply the same day.",
+  "summary": [
+    "**Three fields** are enough: name, phone or email, and one question about what the person needs.",
+    "Add a fourth only if the answer changes what you do before you call.",
+    "Each request goes to your email (up to 5 addresses) and to your account. The list in “Statistics” keeps it for 30 days.",
+    "Before you share the site, send yourself a request from your phone."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Keep the contact form on your website to three fields: a name, a phone number or email, and one question about the job. That tells you who to call and what about. Leave the rest for the conversation, since most people would rather talk than type."
+    },
+    {
+      "type": "p",
+      "text": "Requests go to your email and to your website account. In Zafirok you can add up to five email addresses, and the list in “Statistics” keeps each request for 30 days. Further down you'll find questions for five trades, the settings step by step and a template for your first reply."
+    },
+    {
+      "type": "image",
+      "name": "formular-setari",
+      "alt": "The “Contact form” window on the “Fields” tab: name required, email hidden, phone required, with a preview of the three-field form and the button “Book my installation”",
+      "caption": "An air conditioning company's form, as an example: name, phone and “Which unit?”. Email is hidden because this company calls back."
+    },
+    {
+      "type": "h2",
+      "text": "How many fields should a contact form have?"
+    },
+    {
+      "type": "p",
+      "text": "Three, and a fourth has to earn its place. Ask yourself: if I knew this answer, would I do anything differently before calling? If yes, keep the field. If not, leave it for the phone."
+    },
+    {
+      "type": "p",
+      "text": "Many people fill in a form on a phone, with one thumb, between two other things. Every extra line is a reason to leave it for later. Here is how some common fields hold up:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**“When suits you?” stays** if you plan your week around the answer. Offer three choices so nobody has to type.",
+        "**Town or ZIP code stays** if your price depends on distance. Ask for the street when you set up the visit.",
+        "**“How did you hear about us?” goes.** Your website statistics already show where visits come from.",
+        "**Budget goes** for small jobs. Put your own “from” price right above the form instead.",
+        "**Date of birth and ID details** never belong in a first contact."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What should you ask in your trade?"
+    },
+    {
+      "type": "p",
+      "text": "Your third field is the question you already ask in the first seconds of a call. A fourth makes sense only where it helps you prepare the answer."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Trade",
+        "Third question",
+        "Fourth, if you need it",
+        "Leave for the call"
+      ],
+      "rows": [
+        [
+          "AC installation",
+          "Which unit?",
+          "When suits you? (list)",
+          "Floor, pipe run, photos"
+        ],
+        [
+          "Dental practice",
+          "What is the appointment for? (list: check-up, cleaning, implant)",
+          "Morning or afternoon? (list)",
+          "Anything about health"
+        ],
+        [
+          "Courses",
+          "Which course? (list)",
+          "What is your level? (list)",
+          "Payment, paperwork"
+        ],
+        [
+          "Movers",
+          "Where from and where to?",
+          "Moving day? (date)",
+          "Furniture list, stairs, parking"
+        ],
+        [
+          "Cleaning",
+          "What kind of place? (list: home, office, after a renovation)",
+          "Roughly how big? (number)",
+          "Keys, pets, special surfaces"
+        ]
+      ],
+      "caption": "The type of answer is in parentheses. You choose it in the editor."
+    },
+    {
+      "type": "p",
+      "text": "For the dental practice, a list of three choices also spares people from describing a health problem in a web form. That conversation belongs in the office."
+    },
+    {
+      "type": "h2",
+      "text": "How do you set up the contact form in Zafirok?"
+    },
+    {
+      "type": "p",
+      "text": "All the settings are in one window and apply to every form on the site. In the editor, press the three dots, “More actions”, then “Contact form”."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Decide what is required",
+          "text": "On the “Fields” tab, name, email and message can be “Required”, “Optional” or “Hidden”. The phone stays required as long as the email is not, because you need one of the two to reply. The easiest place for your third question is the “Message” field: type it under “Label”, for example “Which unit?”, and choose “Required”."
+        },
+        {
+          "title": "Add your own question",
+          "text": "You need this step when people should pick from a list, or when you want a fourth question. Press “Add a question” and choose how the visitor answers: a short text, a date, a number, one option from a list, or a tick (yes or no). A list can have 2 to 16 options. Leave “An answer is required” off if you can manage without it. If the list replaces the message, set “Message” to “Hidden” and you are still at three fields.",
+          "image": {
+            "name": "formular-camp-nou",
+            "alt": "A new form question, “When suits you?”, answered from a list with the options Tomorrow, This week and Next week",
+            "caption": "Tapping one of three options on a phone is easier than typing into an empty box."
+          }
+        },
+        {
+          "title": "Write the button and the thank-you message",
+          "text": "On the “Texts” tab, change the “Button”: “Book my installation” says more than “Submit”. In “Confirmation message”, say when you will reply. You can also add up to four short lines under the button that put people at ease, for example that you don't share their number.",
+          "image": {
+            "name": "formular-trimis",
+            "alt": "The form after sending, on a phone: a green “Request sent” button and a message saying the company will call today to set the day and time",
+            "caption": "The message makes a promise. Make one you can keep."
+          }
+        },
+        {
+          "title": "Add the email addresses",
+          "text": "Back in “More actions”, open “Statistics” and the “Enquiries” tab. Under “Enquiries by email”, type an address and press “Add”, up to five times. If you add none, requests go to the site's contact email.",
+          "image": {
+            "name": "cereri-email",
+            "alt": "The “Enquiries by email” box with two addresses, a field for another one and a note that the second address gets the enquiries from now on",
+            "caption": "Add yourself and whoever answers while you are out on a job. The change counts from the next request."
+          }
+        },
+        {
+          "title": "Publish",
+          "text": "Press “Done” in the form window, then “Publish”. Until then visitors see the old form."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where do website requests go?"
+    },
+    {
+      "type": "p",
+      "text": "Each request lands in several places automatically. They differ in how long they keep it and what you can do with it there."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Where",
+        "What you get",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "Email, up to 5 addresses",
+          "Everything the person wrote, the page and the time",
+          "If they left an email, your reply goes straight to them"
+        ],
+        [
+          "“Statistics”, “Enquiries” tab",
+          "Name, phone, message, answers to your own questions, page and language",
+          "Kept for 30 days"
+        ],
+        [
+          "“Website” module, “Website requests”",
+          "The last 100 requests",
+          "No stages and no notes"
+        ],
+        [
+          "“Clients”, with the Standard Package ($9 a month)",
+          "A new client in the first column, with the message in the notes",
+          "The same phone or email is added to the existing client"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "name": "cereri-fila",
+      "alt": "The “Enquiries” tab in the website statistics: the email address that gets the requests and four requests with a name, phone, message and the “Delete the details” button",
+      "caption": "The people and numbers are made up. Press a phone number to call straight from the list."
+    },
+    {
+      "type": "p",
+      "text": "With a few requests a week, email and the list are enough. To know at once, turn on “Phone notifications” in the Zafirok app. When you start forgetting who you've called, move on to “Clients”, where every person has a stage."
+    },
+    {
+      "type": "h2",
+      "text": "How do you reply to a request the same day?"
+    },
+    {
+      "type": "p",
+      "text": "Say which request you are answering in the first sentence, give a “from” price and offer two times. The person may have written to three companies, so help them place you. This works as a message and as a phone script:"
+    },
+    {
+      "type": "template",
+      "title": "First reply, fill in the gaps",
+      "text": "Hi [customer's name], this is [your name] from [company]. You sent us a request today about [what they wrote].\n\nThe price starts at [amount] and covers [what is included].\nTo give you an exact figure I need just [one thing: two photos, the size, the address].\n\nI can come on [day, time] or [day, time]. Which suits you?\n\n[your name], [phone]"
+    },
+    {
+      "type": "h2",
+      "text": "What about personal data in a contact form?"
+    },
+    {
+      "type": "p",
+      "text": "Collect only what you need and say why you need it. If you have customers in the EU, the GDPR applies, and the European Commission puts the rule this way: data must be [limited to what is necessary for the purpose](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en). The European Data Protection Board even gives [a web form as its example](https://www.edpb.europa.eu/system/files/2026-02/edpb-summary-gdpr-data-protection-design-default_en.pdf): do not make date of birth a required field if all you do is send a receipt."
+    },
+    {
+      "type": "p",
+      "text": "In the US, the Federal Trade Commission gives businesses [the same advice for security reasons](https://www.ftc.gov/business-guidance/resources/start-security-guide-business): data you never collected cannot be stolen (all checked on January 1, 2027). In practice that means three things:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Read and rewrite your “Privacy Policy” under “More actions”, “Legal pages”. The default text is a starting point. A link to it sits under the form button.",
+        "If you need a consent box, turn on “Ask for consent before sending”. Ask a lawyer whether your case calls for one.",
+        "Delete requests you no longer need. “Delete the details” clears the list in “Statistics” only: the email and the card in “Clients” are deleted separately, and the request stays in the “Website” module."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you test the form before you share the site?"
+    },
+    {
+      "type": "p",
+      "text": "Send yourself a request from your own phone, on mobile data. In two minutes you'll see the whole route a request takes."
+    },
+    {
+      "type": "image",
+      "name": "formular-telefon",
+      "alt": "The form filled in on a phone with a name, a number and “12,000 BTU, living room of 300 sq ft”, above the button “Book my installation”",
+      "caption": "Check whether all the fields and the button fit on one screen."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Enter the name “Test” and your own number. Does the keyboard cover the button?",
+        "Press the button and read the message. Does it say when you will call?",
+        "Find the email, and look in spam too. Did it reach every address you added?",
+        "Open “Enquiries” and press the number. Does your phone ring?",
+        "Press “Delete the details” so the test does not stay in the list."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Once the form works, look at the page around it: [how to make a landing page](blog:creare-landing-page) covers what should convince people before they reach the button."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Should I ask for a phone number or an email?",
+      "answer": "Phone, if you settle jobs by talking. Email, if you send quotes or documents. One of the two always stays required, and you can hide the other."
+    },
+    {
+      "question": "Can customers attach photos?",
+      "answer": "No. The form takes text, dates, numbers, list choices and checkboxes. Ask for photos in your first reply."
+    },
+    {
+      "question": "What do I do about spam?",
+      "answer": "Open the “Anti-spam” tab in the form settings and pick a visible check: “Simple sum”, “Matching icon” or “Slide to confirm”. Start without one, because real customers have to pass it too."
+    },
+    {
+      "question": "Do requests arrive by text message?",
+      "answer": "No. They come by email and, if you turn on notifications, in the Zafirok app on iPhone or Android."
+    }
+  ],
+  "sources": [
+    {
+      "title": "European Commission: principles of the GDPR",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en"
+    },
+    {
+      "title": "European Data Protection Board: data protection by design and by default, February 2026 (PDF)",
+      "url": "https://www.edpb.europa.eu/system/files/2026-02/edpb-summary-gdpr-data-protection-design-default_en.pdf"
+    },
+    {
+      "title": "US Federal Trade Commission: Start with Security",
+      "url": "https://www.ftc.gov/business-guidance/resources/start-security-guide-business"
+    }
+  ],
+  "action": {
+    "title": "Make a page with a form that fits your trade",
+    "text": "Start with three fields and your own email address. Publish when you are ready: the first 3 days are free.",
+    "label": "Create the site"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "pret-pe-zi-la-inchiriere",
+  "title": "Ce preț pui pe zi la închiriere: calcul pe un exemplu",
+  "seoTitle": "Preț de închiriere pe zi: cum îl calculezi · Zafirok",
+  "description": "Cum calculezi prețul de închiriere pe zi la o sculă de 4.800 de lei: minimul, prețul pentru 3, 7 și 14 zile, garanția și o foaie pentru cifrele tale.",
+  "excerpt": "Aduni cât te costă scula într-o zi de închiriere, timpul tău la predare și câștigul. Calculul e dus până la capăt pe o sculă și pe o rochie, iar la sfârșit ai o foaie de completat.",
+  "summary": [
+    "Minimul pe zi: uzura și cheltuielile, împărțite la zilele închiriate, plus timpul tău la predare.",
+    "În exemplu, o sculă de 4.800 de lei are un minim de **170 de lei** și se închiriază cu 220 de lei pe zi.",
+    "Predarea costă la fel pentru o zi și pentru două săptămâni. De aceea poți ieftini perioadele lungi.",
+    "Cu o reducere prea mare de la 14 zile, clientul plătește pentru 14 zile mai puțin decât pentru 13."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Prețul de închiriere pe zi îl calculezi pornind de la costuri. Aduni uzura, reparațiile și cheltuielile, le împarți la zilele în care scula chiar e la un client, adaugi timpul tău la predare și ai minimul. Peste minim pui câștigul, apoi compari cu trei firme din zona ta."
+    },
+    {
+      "type": "p",
+      "text": "De exemplu, un rotopercutor cumpărat cu 4.800 de lei are un minim de 170 de lei pentru o zi și ajunge pe site la 220. Cifrele sunt inventate, ca să se vadă calculul, iar pentru ale tale ai o foaie la sfârșit. TVA-ul și impozitele nu sunt socotite aici, pentru ele întreabă contabilul."
+    },
+    {
+      "type": "image",
+      "name": "produs-chirie-telefon",
+      "alt": "Pagina unui rotopercutor pe telefon: 220 MDL pentru o zi, 198 de la 3 zile, 176 de la 7 zile, 154 de la 14 zile și garanție 1.500 MDL",
+      "caption": "Prețul scade după numărul de zile. Firma e un exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Ce intră în prețul de închiriere pe zi?"
+    },
+    {
+      "type": "p",
+      "text": "Intră trei feluri de costuri: uzura sculei, cheltuielile de peste an și munca de la fiecare predare. Le ții separat, fiindcă se împart diferit."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Uzura:** prețul de cumpărare, minus cât mai iei pe ea la sfârșit, împărțit la toate zilele în care va fi închiriată.",
+        "**Cheltuielile pe an:** reparații, consumabile, partea care îi revine din depozit, reclame și site, împărțite la zilele închiriate într-un an.",
+        "**Predarea:** minutele în care o scoți, o arăți, o primești și o verifici. Le socotești o singură dată la fiecare închiriere, oricât ar ține ea."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Împarți la zilele închiriate, nu la cele 365 din an. Zilele în care scula stă pe raft le plătesc tot clienții din celelalte zile."
+    },
+    {
+      "type": "h2",
+      "text": "Care e prețul minim pe zi la o sculă de 4.800 de lei?"
+    },
+    {
+      "type": "p",
+      "text": "Minimul e de 170 de lei pentru o închiriere de o zi. Am presupus că scula ține 3 ani, e închiriată 80 de zile pe an și la sfârșit nu mai valorează nimic, iar ora ta de lucru costă 120 de lei."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: minimul pentru o zi",
+      "rows": [
+        [
+          "Uzura: 4.800 ÷ (3 ani × 80 de zile)",
+          "20 de lei"
+        ],
+        [
+          "Reparații: 1.200 pe an ÷ 80",
+          "15 lei"
+        ],
+        [
+          "Perii, unsoare, piese mărunte: 800 pe an ÷ 80",
+          "10 lei"
+        ],
+        [
+          "Depozit, reclame, site: 2.800 pe an ÷ 80",
+          "35 de lei"
+        ],
+        [
+          "Predare și primire: 45 de minute",
+          "90 de lei"
+        ]
+      ],
+      "total": [
+        "Minimul pentru o zi",
+        "170 de lei"
+      ],
+      "text": "Cu un câștig de 30% peste minim: 170 × 1,3 = 221, rotunjit la 220 de lei."
+    },
+    {
+      "type": "p",
+      "text": "Cel mai mult contează câte zile pe an e închiriată scula. La numai 40 de zile pe an, uzura urcă de la 20 la 40 de lei pe zi, iar reparațiile și celelalte cheltuieli de peste an, de la 60 la 120 (4.800 pe an ÷ 40). Cu predarea, minimul ajunge la 250 de lei, mai mult decât prețul de 220. La început pune un număr prudent de zile și refă calculul după câteva luni."
+    },
+    {
+      "type": "h2",
+      "text": "Cât ceri pentru 3, 7 și 14 zile?"
+    },
+    {
+      "type": "p",
+      "text": "La perioade mai lungi ceri mai puțin pe zi, pentru că predarea o faci o singură dată. Cei 90 de lei se împart la tot mai multe zile, iar o parte din diferență o lași clientului."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Durata",
+        "Te costă",
+        "Reducere",
+        "Plătește clientul",
+        "Rămâne"
+      ],
+      "rows": [
+        [
+          "1 zi",
+          "170 de lei",
+          "0%",
+          "220 de lei",
+          "50 de lei"
+        ],
+        [
+          "3 zile",
+          "330 de lei",
+          "10%",
+          "594 de lei",
+          "264 de lei"
+        ],
+        [
+          "7 zile",
+          "650 de lei",
+          "20%",
+          "1.232 de lei",
+          "582 de lei"
+        ],
+        [
+          "14 zile",
+          "1.210 lei",
+          "25%",
+          "2.310 lei",
+          "1.100 de lei"
+        ]
+      ],
+      "caption": "Exemplu. Costul e de 80 de lei pe zi, plus 90 de lei la predare. Din ce rămâne se plătesc și impozitele."
+    },
+    {
+      "type": "note",
+      "title": "Verifică ziua dinaintea fiecărei reduceri",
+      "text": "În captura de sus, reducerea de la 14 zile e de 30%. Pentru 13 zile, cu 20% reducere, clientul plătește 2.288 de lei, iar pentru 14 zile, cu 30%, plătește 2.156: mai ia o zi și dă cu 132 de lei mai puțin. Cu 25%, totalul crește cum trebuie, la 2.310 lei. Dacă primele trepte sunt de 10% și 20%, oprește-te la cel mult 25%."
+    },
+    {
+      "type": "h2",
+      "text": "Unde scrii pe site reducerile pentru mai multe zile?"
+    },
+    {
+      "type": "p",
+      "text": "Reducerile le scrii o singură dată, la „Reduceri”, în „Pentru mai multe zile”, cu butonul „Editează”. Se aplică la toate produsele, iar treapta atinsă e valabilă pentru toată perioada, și la accesoriile plătite pe zi. Cele plătite o dată rămân la prețul lor."
+    },
+    {
+      "type": "image",
+      "name": "reduceri",
+      "alt": "Fila Reduceri: treptele de 10% de la 3 zile, 20% de la 7 și 30% de la 14, două cupoane și trei clienți cu reducere permanentă",
+      "caption": "În stânga sus sunt treptele. Cupoanele și clienții cu reducere se văd separat."
+    },
+    {
+      "type": "p",
+      "text": "Pentru un produs cu altă socoteală deschizi fereastra lui și la „Reducere pentru mai multe zile” alegi „Doar aici”. În editorul site-ului scrii treptele direct la „Reduceri”, iar pentru un singur produs pornești în fereastra lui „Reduceri proprii pentru mai multe zile”. Cum faci site-ul de la zero scrie în [ghidul pentru site-ul de închirieri](blog:site-inchirieri), iar ce pui la accesorii, în [articolul despre scule și utilaje](blog:site-inchiriere-scule-utilaje)."
+    },
+    {
+      "type": "h2",
+      "text": "Ce se schimbă când închiriezi o rochie?"
+    },
+    {
+      "type": "p",
+      "text": "La rochii calculezi costul unei închirieri întregi. O rochie pleacă de obicei la un singur eveniment și apoi merge la curățat, așa că două zile sau trei te costă la fel."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: o rochie de seară de 4.000 de lei",
+      "rows": [
+        [
+          "Uzura: (4.000 - 500 la vânzare) ÷ 14 închirieri",
+          "250 de lei"
+        ],
+        [
+          "Curățare după fiecare client",
+          "180 de lei"
+        ],
+        [
+          "Mici reparații",
+          "50 de lei"
+        ],
+        [
+          "Probă, predare, primire: o oră și jumătate",
+          "180 de lei"
+        ],
+        [
+          "Salon și reclame, partea ei",
+          "200 de lei"
+        ]
+      ],
+      "total": [
+        "Minimul pentru o închiriere",
+        "860 de lei"
+      ],
+      "text": "Cu 30% câștig ies 1.118 lei. Pe site poți scrie 1.200 de lei pentru primele 3 zile."
+    },
+    {
+      "type": "image",
+      "name": "rochii-produs",
+      "alt": "Pagina unei rochii de seară: 1.200 MDL pentru 3 zile, 200 MDL pentru o zi în plus, reduceri de la 5 și 7 zile, garanție 1.000 MDL și calendarul",
+      "caption": "Un preț pentru primele 3 zile și unul pentru fiecare zi în plus."
+    },
+    {
+      "type": "p",
+      "text": "În Zafirok, prețul acesta se numește „Primele zile la un loc”, iar în editorul site-ului, „Pe mai multe zile”. Scrii suma, câte zile acoperă și cât costă fiecare zi în plus. La mașini nu uita timpul dintre clienți: spălatul și verificarea se socotesc la predare, la fel ca cele 45 de minute de la sculă."
+    },
+    {
+      "type": "h2",
+      "text": "Ce garanție ceri la închiriere?"
+    },
+    {
+      "type": "p",
+      "text": "Ceri o sumă care acoperă necazurile obișnuite: reparația cea mai frecventă și două zile de întârziere. La rotopercutor, 1.000 de lei pentru reparație și 2 × 220 pentru întârziere fac 1.440, rotunjit la 1.500 de lei."
+    },
+    {
+      "type": "p",
+      "text": "Garanția nu acoperă o sculă dispărută. Pentru asta ai actul clientului, contractul și, la lucrurile scumpe, asigurarea. Suma garanției o scrii în fereastra produsului, la „Garanție”, iar pe site apare separat de total."
+    },
+    {
+      "type": "h2",
+      "text": "Cum compari cu prețurile din zona ta?"
+    },
+    {
+      "type": "p",
+      "text": "Alegi trei firme din oraș și compari produse de aceeași mărime, pe aceeași durată și cu aceleași lucruri incluse. Notezi prețul pe o zi, prețul pe 7 zile, garanția, ce e în cutie și cât costă livrarea."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Ești sub ei:** verifică dacă n-ai sărit vreun cost, de obicei timpul tău. Dacă le-ai pus pe toate, poți urca prețul.",
+        "**Ești aproape:** rămâi la prețul tău și scrie limpede ce e inclus.",
+        "**Minimul tău e peste prețul lor:** nu coborî sub minim. Caută cum să închiriezi scula mai multe zile pe an, cumpăr-o la mâna a doua sau las-o altora."
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Foaia ta de calcul",
+      "text": "A. Prețul de cumpărare: [lei]\nB. Cât iei pe ea la sfârșit: [lei]\nC. Câți ani o ții: [ani]\nD. Zile închiriate pe an: [zile]\nE. Reparații, consumabile, depozit, reclame, pe an: [lei]\nF. Predare și primire, la o închiriere: [lei]\n\nCostul pe zi = (A - B) ÷ (C × D) + E ÷ D = [lei]\nMinimul pentru N zile = costul pe zi × N + F = [lei]\nPrețul pentru o zi = (costul pe zi + F) × 1,3 = [lei]\nGaranția = reparația obișnuită + 2 zile de preț = [lei]\n\nFirma 1: [preț pe zi, pe 7 zile, garanție]\nFirma 2: [preț pe zi, pe 7 zile, garanție]\nFirma 3: [preț pe zi, pe 7 zile, garanție]"
+    }
+  ],
+  "questions": [
+    {
+      "question": "De unde știu câte zile va fi închiriată, dacă abia încep?",
+      "answer": "Pornește de la o săptămână obișnuită. Două zile închiriate pe săptămână, timp de 35 de săptămâni, fac 70 de zile pe an. Pune cifra aceasta sau una mai mică și refă calculul după trei luni, cu rezervările adevărate."
+    },
+    {
+      "question": "Pot avea alt preț în weekend sau vara?",
+      "answer": "În Zafirok nu există prețuri separate pentru weekend sau sezon. Poți schimba prețul produsului la începutul sezonului și să-l pui la loc la sfârșit."
+    },
+    {
+      "question": "Ce preț pun la burghie, discuri și livrare?",
+      "answer": "Separat de sculă. La burghie și discuri pornești de la prețul de cumpărare și adaugi timpul în care te aprovizionezi. La livrare socotești combustibilul și orele de drum, de două ori dacă tu duci scula și tot tu o iei înapoi."
+    },
+    {
+      "question": "Scriu prețul pe site sau „preț la cerere”?",
+      "answer": "Scrie-l. Calendarul și rezervarea au nevoie de un preț ca să facă totalul, iar omul care compară trei firme nu are ce compara la cea fără cifre."
+    }
+  ],
+  "action": {
+    "title": "Treci prețurile tale pe site",
+    "text": "Scrii prețul pe zi, garanția și treptele o singură dată. Totalul pentru fiecare client se calculează singur.",
+    "label": "Creează site-ul de închirieri"
+  }
+}

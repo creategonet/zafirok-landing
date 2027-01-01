@@ -1,0 +1,377 @@
+{
+  "slug": "domain-name-for-website",
+  "title": "Domain name for your website: how to choose and connect it",
+  "seoTitle": "Domain name for your website: choose and connect it · Zafirok",
+  "description": "Which ending to pick, how to test a name over the phone, what renewal costs, and the two DNS records that make your domain open your website.",
+  "excerpt": "A good domain name survives one phone call. Here is how to pick one, what to check before you pay, and how to connect it to your site, with screenshots.",
+  "summary": [
+    "Pick **.com** if you sell in several countries, or your country's ending if your customers live in one.",
+    "Choose one or two words that people can spell after hearing them once.",
+    "A .com bought on crelto.com connects to your Zafirok site by itself. For a domain from anywhere else you add two DNS records.",
+    "Register it in your company's name, with an email you read, and check the renewal price before you pay."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "The right domain name for your website is short, easy to spell after hearing it once, and ends in .com or in the ending of the country where your customers live. You pay for it by the year, and it stays yours for as long as you keep renewing it."
+    },
+    {
+      "type": "p",
+      "text": "There are two ways to connect it. Buy a .com, .net or .shop on crelto.com from inside Zafirok and it connects by itself. Or use a domain you already own, or one with an ending not sold there, and add two DNS records where you bought it. After that, your site opens at your own address within a few minutes to a few hours."
+    },
+    {
+      "type": "h2",
+      "text": "Why does your website need its own domain?"
+    },
+    {
+      "type": "p",
+      "text": "Without your own domain, a site built in Zafirok does not show up on Google. The address you get when you publish ends in 2-site.com. It works for anyone who has the link, and you can test the form on it."
+    },
+    {
+      "type": "p",
+      "text": "There is a second reason. Your address ends up on the van, the business cards and the invoices. If the domain is registered to you, you can build a new site next year, with another tool or another designer, and everything you printed still works."
+    },
+    {
+      "type": "h2",
+      "text": "Which domain ending should you choose?"
+    },
+    {
+      "type": "p",
+      "text": "Take your country's ending if you serve one country, and .com if you sell across borders. [Google says](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) the ending only matters when you want people in a specific country, and only slightly even then. Keywords in the domain name alone have hardly any effect, so there is no reason to pay extra for an address like best-cheap-ac-repair."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ending",
+        "Choose it when",
+        "Check before you buy"
+      ],
+      "rows": [
+        [
+          ".com",
+          "You sell in several countries, or your customers expect it",
+          "The renewal price. Each seller sets its own"
+        ],
+        [
+          ".co.uk, .ie, .de and other country endings",
+          "Your customers are in that country",
+          "Whether the registry asks for a local address or company"
+        ],
+        [
+          ".eu",
+          "You sell in the European Union",
+          "Eligibility: EU citizens anywhere, plus residents and companies based in the EU"
+        ],
+        [
+          ".shop, .store, .online and similar",
+          "The .com is taken and the name reads well",
+          "The renewal price, and whether people will remember the ending"
+        ]
+      ],
+      "caption": "Checked on January 1, 2027. For .eu, Iceland, Liechtenstein and Norway count too."
+    },
+    {
+      "type": "p",
+      "text": "The .eu rules come from [EURid](https://eurid.eu/en/knowledge-centre/rules-for-eu-domains/), the registry that runs the ending. For a country ending, look for the same kind of page at that country's registry."
+    },
+    {
+      "type": "h2",
+      "text": "How do you choose a good domain name for your business?"
+    },
+    {
+      "type": "p",
+      "text": "Use the phone test: say the name once, and the other person should type it correctly without asking you anything. Write down three options and run each of them through this list."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Say it** to someone outside the business and ask them to text it back. If they get it wrong, customers will too.",
+        "**One or two words.** Long names get mistyped and do not fit on a sign.",
+        "**No hyphens and no digits**, if you can avoid them. “Is that the number four or the word?”",
+        "**No clever spelling.** A name with a K where people expect a C needs explaining every time.",
+        "**No price, street or product model** in the name. You will move or raise your prices, and the address stays.",
+        "**Search for it** on Google, Facebook and Instagram. If someone in your line of work already uses it, pick another. Registering a domain does not give you rights to a brand name."
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Option",
+        "What the phone test shows"
+      ],
+      "rows": [
+        [
+          "northcooling",
+          "Two plain words, spelled the way they sound"
+        ],
+        [
+          "northkooling",
+          "“With a K?”"
+        ],
+        [
+          "4cooling",
+          "Four, for or 4?"
+        ],
+        [
+          "north-cooling-repair-arlington",
+          "Three hyphens to dictate, and a town you may outgrow"
+        ],
+        [
+          "cheapcooling",
+          "What happens when you raise your prices?"
+        ]
+      ],
+      "caption": "Made-up options for North Cooling, the example company in the screenshots."
+    },
+    {
+      "type": "h2",
+      "text": "How do you buy a domain that connects to the site by itself?"
+    },
+    {
+      "type": "p",
+      "text": "Press “Buy a domain” in Zafirok, choose and pay for the name on crelto.com, and it is connected without any DNS work. You need a separate account there, because your Zafirok login does not work on crelto.com."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Press “Buy a domain”",
+          "text": "The button sits next to each site without a domain in the “Website” module, and in the window that opens after publishing. Only the company administrator can use it, and only in a browser, so do not look for it in the phone app. It opens crelto.com in a new tab.",
+          "image": {
+            "name": "modul-site-publicat-lista",
+            "alt": "The “Company websites” list with two published sites, each with an “Edit” and a “Buy a domain” button",
+            "caption": "The company and its sites are an example."
+          }
+        },
+        {
+          "title": "Search for the name and read the price",
+          "text": "You see the yearly price before you pay, and it depends on the ending. On January 1, 2027 the list includes .com, .net, .org, .shop and .store. Endings such as .eu, .co.uk or .de are not sold there. Buy those from another seller and connect the domain the second way, described below."
+        },
+        {
+          "title": "Enter the owner's real details",
+          "text": "Name, email, phone, country and address. Read the domain letter by letter once more: after registration it cannot be canceled or refunded."
+        },
+        {
+          "title": "Open the confirmation email",
+          "text": "After you buy, you may get an email asking you to confirm your address. It comes from the registrar, the company that registers the name, or from its partner, so the sender may not be Crelto. Check your spam folder too, and confirm within 15 days, or [the domain can be suspended](https://www.icann.org/resources/pages/registration-data-accuracy-obligations-gdpr-2021-06-14-en)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you connect a domain you already own?"
+    },
+    {
+      "type": "p",
+      "text": "Type the domain in Zafirok, copy the two DNS records you get, and add them where you bought the domain. Have the login for that account ready before you start."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Open the domain page",
+          "text": "In the window after publishing, press “My domain is somewhere else”. Later you can reach it from the editor: “More actions”, then “Domain”.",
+          "image": {
+            "name": "publicat",
+            "alt": "The window “The site is published” with the site address, “Buy a domain” and “My domain is somewhere else”",
+            "caption": "The link for a domain bought elsewhere is at the bottom, next to “Open the site”."
+          }
+        },
+        {
+          "title": "Type your domain",
+          "text": "Under “Your domain”, write it without https://, for example yourbusiness.com, and press “Connect domain”.",
+          "image": {
+            "name": "domeniu",
+            "alt": "The “Custom domain” page with the “Buy a domain” button, the “Your domain” field and the “Connect domain” button",
+            "caption": "Both ways are on one page: buy at the top, connect below."
+          }
+        },
+        {
+          "title": "Copy the two records",
+          "text": "A table called “DNS records” appears, with a copy button beside each value.",
+          "image": {
+            "name": "domeniu-inregistrari",
+            "alt": "The status “Waiting for the DNS records”, the “Check now” button and the table with an A record and a CNAME record",
+            "caption": "The values in the picture are examples. Copy the ones on your own page."
+          }
+        },
+        {
+          "title": "Add them where you bought the domain",
+          "text": "Sign in there and look for “DNS”, “Manage DNS” or “Zone editor”. Add both rows. If the domain already has other A records, delete them."
+        },
+        {
+          "title": "Come back and press “Check now”",
+          "text": "The secure connection (https) turns on by itself. When you read “Your domain works”, the site opens at your address."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type",
+        "Name",
+        "Value",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "A",
+          "@",
+          "The number address shown on your page",
+          "yourbusiness.com opens the site"
+        ],
+        [
+          "CNAME",
+          "www",
+          "Your address ending in 2-site.com",
+          "www.yourbusiness.com opens the same site"
+        ]
+      ],
+      "caption": "@ means the domain itself. Some companies want the field empty, or the domain written in full."
+    },
+    {
+      "type": "note",
+      "title": "Already using email on that domain?",
+      "text": "Leave the MX records alone. They deliver your email. Zafirok does not ask for them or change them. We do not offer mailboxes either: for an address like hello@yourbusiness.com, use an email provider."
+    },
+    {
+      "type": "h3",
+      "text": "If you only see fields for name servers"
+    },
+    {
+      "type": "p",
+      "text": "Then the records live somewhere else. Name servers (often ns1 and ns2) point to the company that holds your DNS, usually an old host or a DNS service. Sign in there and add the A and CNAME rows in its DNS table."
+    },
+    {
+      "type": "h2",
+      "text": "What does “Waiting for the DNS records” mean?"
+    },
+    {
+      "type": "p",
+      "text": "Zafirok cannot see your two records yet. It checks by itself every few minutes for three days. After that it stops, and once you have fixed the records you press “Check now” yourself."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What the page says",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "We haven’t found the domain’s records yet.",
+          "Give it a few hours. If the message stays, check that you saved the rows and added them at the right company."
+        ],
+        [
+          "The domain has several A records.",
+          "Keep the one from the table and delete the others."
+        ],
+        [
+          "The CNAME record for www is missing.",
+          "Add it, or the address with www will not open."
+        ],
+        [
+          "Connecting the domain",
+          "Nothing. It usually takes 1-3 minutes."
+        ]
+      ],
+      "caption": "On Cloudflare, keep the records “DNS only” until the domain works."
+    },
+    {
+      "type": "h2",
+      "text": "How much does a domain cost, and what if you forget to renew?"
+    },
+    {
+      "type": "p",
+      "text": "You pay for a domain every year, separately from the website, and the second year can cost more than the first. Add up three years before you decide. The two domain prices below are made up to show the calculation."
+    },
+    {
+      "type": "sum",
+      "title": "Example: a domain and a one-page site over three years",
+      "rows": [
+        [
+          "Domain, first year",
+          "$9"
+        ],
+        [
+          "Domain, two renewals, $19 × 2",
+          "$38"
+        ],
+        [
+          "Website in Zafirok, $12 × 3",
+          "$36"
+        ]
+      ],
+      "total": [
+        "Three-year total",
+        "$83"
+      ],
+      "text": "Replace $9 and $19 with the prices you were quoted. The website price is from January 1, 2027, with no extras turned on."
+    },
+    {
+      "type": "p",
+      "text": "The other costs, from writing to extra features, are in [how much a website costs](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "p",
+      "text": "For .com and similar endings, sellers must send you [two reminders, about a month and a week before the date](https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en). Once an expired name is deleted, there are 30 days in which it can still be restored. Then anyone can register it. Country endings have rules of their own. Domains bought on crelto.com are renewed in the account there."
+    },
+    {
+      "type": "h2",
+      "text": "Whose name should the domain be in?"
+    },
+    {
+      "type": "p",
+      "text": "Your company's, with an email address you read, even if someone else builds the site. Reminders and changes go through the contact details on the domain, so an old address of a former designer can cost you the name."
+    },
+    {
+      "type": "template",
+      "title": "Message to whoever holds your domain now",
+      "text": "Hello,\n\nPlease transfer the domain [yourbusiness.com] to [company name], with [your email] as the owner and billing contact.\n\nPlease also tell me:\n- which company it is registered with;\n- the date it expires;\n- where its DNS records are changed.\n\nThank you,\n[your name, phone]"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I connect a subdomain, such as shop.yourbusiness.com?",
+      "answer": "Yes. Type it under “Your domain” like any other domain. Instead of two rows you get a single CNAME row."
+    },
+    {
+      "question": "Can one website have two domains?",
+      "answer": "A Zafirok site has one domain. You can point the second one to the first from the account where you bought it, if that company offers redirects."
+    },
+    {
+      "question": "What happens to my 2-site.com address?",
+      "answer": "It stays and sends visitors on to your domain. Links you have already shared keep working."
+    },
+    {
+      "question": "How soon will the site be on Google after I connect the domain?",
+      "answer": "Google says a crawl takes [a few days to a few weeks](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl), and it does not promise to show the page. You can ask for indexing in Search Console."
+    },
+    {
+      "question": "Can I move the domain to another site later?",
+      "answer": "Yes. Press “Remove domain”, then change the records where you bought it. You delete the old rows yourself, because Zafirok has no access to that account."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google: SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google: ask Google to recrawl your URLs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"
+    },
+    {
+      "title": "ICANN: domain renewal and expiration",
+      "url": "https://www.icann.org/resources/pages/domain-name-renewal-expiration-faqs-2018-12-07-en"
+    },
+    {
+      "title": "EURid: who can register a .eu domain",
+      "url": "https://eurid.eu/en/knowledge-centre/rules-for-eu-domains/"
+    }
+  ],
+  "action": {
+    "title": "Site first, domain second",
+    "text": "Make a first version, publish it on the address you get, and connect your domain once you like what you see. The first 3 days after publishing are free.",
+    "label": "Create the site"
+  }
+}

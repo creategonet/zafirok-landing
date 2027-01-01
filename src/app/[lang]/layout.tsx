@@ -46,6 +46,8 @@ export default async function RootLayout({
   return (
     <html
       lang={language}
+      // Alunecarea lină rămâne în interiorul paginii; o pagină nouă începe direct de sus.
+      data-scroll-behavior="smooth"
       className={`${manrope.variable} h-full antialiased`}
       // Versiunea (închisă sau deschisă) o pune scriptul de mai jos, înainte de prima desenare.
       suppressHydrationWarning

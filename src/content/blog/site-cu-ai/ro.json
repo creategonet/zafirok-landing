@@ -1,0 +1,330 @@
+{
+  "slug": "creare-site-cu-ai",
+  "title": "Creare site cu AI: ce îi scrii și ce corectezi după",
+  "seoTitle": "Creare site cu AI: ce îi scrii și ce corectezi · Zafirok",
+  "description": "Cum descrii firma ca AI-ul să scrie texte bune, ce verifici de mână înainte de publicare și ce rămâne în grija ta dacă faci site-ul în ChatGPT sau Claude.",
+  "excerpt": "AI-ul scrie prima variantă a site-ului, tu aduci faptele. Găsești formula descrierii, cereri gata scrise pentru asistent și zece lucruri de verificat.",
+  "summary": [
+    "AI-ul scrie prima variantă a textelor. Prețurile, garanțiile și pozele vin **numai de la tine**.",
+    "O descriere bună are cinci răspunsuri: **ce faci, pentru cine, unde, prin ce te deosebești, ce vrei să facă omul**.",
+    "După generare verifici de mână zece lucruri, începând cu cifrele.",
+    "În Zafirok ai 5 generări și 30 de cereri către asistent pe zi. Site-ul costă **12 $ pe an**."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un site cu AI pornește de la descrierea firmei: patru-șase propoziții cu fapte. Alegi apoi serviciile și primești prima variantă a paginii. La urmă corectezi ce AI-ul nu are de unde să știe: prețurile, termenele, garanția, cifrele și pozele."
+    },
+    {
+      "type": "p",
+      "text": "Rezultatul depinde mai ales de descriere. Din „facem mobilă de calitate” ies propoziții care se potrivesc oricui. Din „bucătării la comandă, montate în 30 de zile, în Chișinău și Ialoveni” iese o pagină despre tine."
+    },
+    {
+      "type": "image",
+      "name": "asistent-ai-cerere",
+      "alt": "Editorul cu pagina firmei Clima Nord în stânga și panoul „Asistent AI” în dreapta, unde e scrisă cererea „Scrie primul titlu mai scurt și spune că montăm și sâmbăta”",
+      "caption": "Scrii ce vrei schimbat, iar pagina rămâne sub ochi. Firma din imagine e un exemplu, iar site-ul ei pornește dintr-un șablon."
+    },
+    {
+      "type": "h2",
+      "text": "Ce face bine AI-ul la un site și unde greșește"
+    },
+    {
+      "type": "p",
+      "text": "AI-ul e bun la formă: ordinea paginii, titluri, propoziții corecte. Greșește la fapte, pe care le completează cu ce i se pare probabil."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce lași în seama AI-ului",
+        "Ce scrii tu"
+      ],
+      "rows": [
+        [
+          "Prima variantă a textelor, ca să nu pornești de la o pagină goală",
+          "Prețurile și ce intră în ele"
+        ],
+        [
+          "Scurtarea unui text lung",
+          "Termenele și garanția"
+        ],
+        [
+          "Ordinea secțiunilor pe pagină",
+          "Cifrele: ani, lucrări, clienți"
+        ],
+        [
+          "Întrebări frecvente, ca idee",
+          "Părerile clienților"
+        ],
+        [
+          "Mai multe variante de titlu",
+          "Ce scrie în lege, în contracte, în condiții"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Chiar OpenAI avertizează că ChatGPT [poate greși, chiar când pare sigur pe el](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth), cu date, citate sau surse inventate, și recomandă să tratezi răspunsul ca pe o ciornă (verificat la 1 ianuarie 2027)."
+    },
+    {
+      "type": "h2",
+      "text": "Ce îi scrii AI-ului despre firmă"
+    },
+    {
+      "type": "p",
+      "text": "Îi scrii cinci răspunsuri, în ordinea aceasta: ce faci, pentru cine, unde, prin ce te deosebești, ce vrei să facă vizitatorul. La fiecare pui un fapt, de preferat cu o cifră."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Slab:** „Firmă serioasă, facem mobilă de calitate la prețuri bune.”",
+        "**Bun:** „Facem bucătării și dulapuri la comandă pentru apartamente din Chișinău și Ialoveni. Venim la măsurători, desenăm proiectul și montăm în 30 de zile. Prețul pornește de la 4.500 de lei pe metru. Garanție de 3 ani la feronerie. Vrem ca oamenii să ne trimită poza camerei și dimensiunile.”"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A doua variantă îi dă AI-ului din ce să facă titlul, avantajele, rândurile despre firmă și garanția. Cifrele din exemplu sunt inventate, tu le pui pe ale tale. În Zafirok i se cere să nu inventeze prețuri, păreri sau termene de garanție, iar prima variantă vine fără secțiune de prețuri: o adaugi tu, din „+”, apoi „Prețuri”."
+    },
+    {
+      "type": "template",
+      "title": "Descrierea firmei pentru AI",
+      "text": "Facem [ce anume] pentru [ce fel de clienți] în [oraș, zonă].\nLucrăm din [an], suntem [câți oameni].\n[Prin ce vă deosebiți, un fapt care se poate verifica].\nPrețul pornește de la [sumă] / îl spunem [când].\nTermenul obișnuit este [câte zile]. Garanția: [cât și la ce].\nNu facem [ce vi se cere des și refuzați].\nVrem ca vizitatorul să [sune / lase numărul / se programeze]."
+    },
+    {
+      "type": "p",
+      "text": "Rândul cu „nu facem” îi spune AI-ului ce să nu-ți propună la servicii. Telefonul și emailul nu le scrie aici, fiindcă descrierea ajunge la AI. Le completezi în editor, la „Mai multe acțiuni”, apoi „Detalii”."
+    },
+    {
+      "type": "h2",
+      "text": "Cum faci site-ul cu AI, pas cu pas"
+    },
+    {
+      "type": "p",
+      "text": "În Zafirok sunt doi pași înainte de editor: descrierea și serviciile. Contul și restul drumului, până la domeniu, sunt în [ghidul despre crearea unui site](blog:creare-site)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Lipești descrierea",
+          "text": "În modulul „Site” apeși „Creează site-ul”. La „Ce face firma ta?” încap 1.000 de caractere. Mai jos alegi limba principală și apeși „Continuă”.",
+          "image": {
+            "name": "site-nou-pas1-descriere",
+            "alt": "Câmpul „Ce face firma ta?” completat cu o descriere de 334 de caractere: montaj de aer condiționat în Chișinău, echipă de 6 oameni, din 2016, garanție 2 ani",
+            "caption": "Patru propoziții, toate cu fapte: unde, ce, câți oameni, de când, ce garanție."
+          }
+        },
+        {
+          "title": "Îți dai acordul",
+          "text": "Citești „Acordul pentru AI” și apeși „Sunt de acord”. Dacă nu vrei, apeși „Pornește dintr-un șablon” și nimic nu pleacă la AI."
+        },
+        {
+          "title": "Alegi serviciile",
+          "text": "La „Ce servicii oferi?” bifezi ce ți se propune sau scrii tu, cu „Adaugă un serviciu”. Încap 12. Lasă numai ce faci cu adevărat, fiindcă fiecare primește o descriere pe site.",
+          "image": {
+            "name": "site-nou-pas2",
+            "alt": "Pasul 2, „Ce servicii oferi?”, cu șase servicii alese din 12: montaj, curățare, freon, reparații, demontare și consultanță",
+            "caption": "Scrie-le scurt: numele serviciului devine titlu pe pagină."
+          }
+        },
+        {
+          "title": "Generezi și alegi aspectul",
+          "text": "Apeși „Generează site-ul”. Prima variantă are un prim ecran cu formular, avantaje, servicii, câteva rânduri despre firmă, trei pași, garanția și contactul. În fereastra „Alege aspectul site-ului” apeși „Păstrează aspectul de acum” sau iei de la un șablon „Doar designul”, ca textele tale să rămână. „Șablonul întreg” vine și cu textele lui de exemplu."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ai cinci generări pe zi, iar fiecare face un site nou. O firmă are loc pentru trei, cu tot cu ciorne. Dacă prima variantă nu-ți place, rescrie descrierea, șterge ciorna nereușită și abia apoi generează din nou."
+    },
+    {
+      "type": "h2",
+      "text": "Cum îi ceri asistentului o schimbare"
+    },
+    {
+      "type": "p",
+      "text": "Îi spui locul, schimbarea și ce să lase neatins. În editor apeși „Asistent AI”, scrii cererea și apeși „Trimite”. Dacă nu-ți place ce a făcut, apeși „Anulează”."
+    },
+    {
+      "type": "table",
+      "head": [
+        "În loc de",
+        "Scrii"
+      ],
+      "rows": [
+        [
+          "„Fă-l mai bun”",
+          "„Scurtează fiecare descriere din «Ce oferim» la o propoziție. Păstrează cifrele.”"
+        ],
+        [
+          "„Alt titlu”",
+          "„Scrie titlul în cel mult șapte cuvinte, cu orașul și termenul de 30 de zile.”"
+        ],
+        [
+          "„Adaugă întrebări”",
+          "„Adaugă o secțiune cu întrebări frecvente despre măsurători, termen, plată și garanție.”"
+        ],
+        [
+          "„Sună prea pompos”",
+          "„Scoate cuvintele «premium», «de top» și «soluții» din toată pagina.”"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Asistentul schimbă texte, ordinea secțiunilor, iconițe și culori, cu cel mult 30 de cereri pe zi. Prețurile, adresele linkurilor, harta și videoclipurile le schimbi tu. Nu face nici poze."
+    },
+    {
+      "type": "h2",
+      "text": "Ce verifici de mână înainte de publicare"
+    },
+    {
+      "type": "p",
+      "text": "Verifici tot ce ți-ar putea cere un client să respecți. Citește pagina cu voce tare și oprește-te la fiecare cifră și la fiecare promisiune."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Prețurile.** Sunt ale tale, cu ce intră în ele?",
+        "**Garanția.** Perioada și la ce se aplică.",
+        "**Termenele.** „În 24 de ore” rămâne numai dacă așa lucrezi.",
+        "**Cifrele.** Ani, lucrări, clienți. Rămân numai cele pe care le poți dovedi.",
+        "**Serviciile.** Scoți ce nu faci.",
+        "**Zona.** Orașele în care chiar mergi.",
+        "**Părerile și mărcile.** Numai clienți adevărați, cu acordul lor, și numai mărci cu care lucrezi.",
+        "**Cuvintele mari.** „Cel mai bun”, „lider”, „garantat 100%”.",
+        "**Telefonul, emailul, programul.** Suni de pe alt telefon și trimiți o cerere de probă.",
+        "**Pozele.** Le înlocuiești cu ale tale, făcute la lucrare."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "text-editat",
+      "alt": "Titlul „Cât costă montajul” rescris direct pe pagină, cu prețurile 2.900, 3.200 și 3.900 de lei dedesubt",
+      "caption": "Prețurile le scrii cu mâna ta: apeși pe cifră și o schimbi pe loc."
+    },
+    {
+      "type": "p",
+      "text": "Google cere același lucru: conținutul făcut cu AI e acceptat, dar [un om trebuie să verifice](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) faptele, titlurile și descrierile (verificat la 1 ianuarie 2027). Exemple de texte slabe și bune, secțiune cu secțiune, sunt în [articolul despre landing page](blog:creare-landing-page)."
+    },
+    {
+      "type": "h2",
+      "text": "Site făcut în ChatGPT sau Claude: ce rămâne în grija ta"
+    },
+    {
+      "type": "p",
+      "text": "Amândouă pot face o pagină dintr-o descriere și o pot pune la un link. Diferența e în ce urmează: domeniul, cererile clienților și schimbările din fiecare lună."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Codul, urcat de tine",
+        "ChatGPT Sites",
+        "Zafirok"
+      ],
+      "rows": [
+        [
+          "De ce ai nevoie",
+          "Găzduire și puțină tehnică",
+          "Plus, Pro, Business sau Enterprise. Nu e disponibil pe Free și Go",
+          "Un cont"
+        ],
+        [
+          "Găzduirea",
+          "După tariful firmei alese",
+          "Gratuită pe Plus și Pro până la 31 ianuarie 2027, prețul de după nu e anunțat",
+          "12 $ pe an, cu editorul"
+        ],
+        [
+          "Domeniul tău",
+          "Îl legi la găzduire",
+          "Îl legi prin setări DNS, unde opțiunea e disponibilă",
+          "Îl legi din „Domeniu”"
+        ],
+        [
+          "Formularul",
+          "Îl legi tu la un email",
+          "Îl ceri, apoi verifici că păstrează cererile",
+          "E pe pagină, cererile vin pe email și în modulul „Site”"
+        ],
+        [
+          "Cum schimbi un preț",
+          "În cod sau printr-o nouă cerere",
+          "Scrii în chat, apoi publici iar",
+          "Apeși pe preț, scrii, publici iar"
+        ],
+        [
+          "Ce libertate ai",
+          "Cea mai mare",
+          "Mare, inclusiv aplicații mici",
+          "Secțiuni și șabloane gata făcute"
+        ]
+      ],
+      "caption": "ChatGPT Sites după pagina de ajutor OpenAI, verificată la 1 ianuarie 2027."
+    },
+    {
+      "type": "p",
+      "text": "Detaliile despre planuri și domeniu sunt în [pagina OpenAI despre ChatGPT Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites). Claude [dă paginii un link](https://support.claude.com/en/articles/9547008-share-artifacts) pe care îl poate deschide oricine, iar pagina lui de ajutor nu pomenește de un domeniu propriu (verificat la 1 ianuarie 2027). Pentru un calculator sau un prototip sunt foarte potrivite. Pentru pagina firmei, întreabă-te cine o repară peste un an."
+    },
+    {
+      "type": "h2",
+      "text": "Ce date pleacă la AI"
+    },
+    {
+      "type": "p",
+      "text": "La generare pleacă la OpenAI numele, activitatea, serviciile și descrierile lor. Telefonul, emailul, adresa și rețelele din detaliile site-ului nu pleacă niciodată, la fel cererile vizitatorilor. La publicare pleacă și textele site-ului, cu subsolul și programul, ca să fie traduse. Dacă site-ul are o singură limbă, nu se traduce nimic. Așa scrie în acordul de pe ecran și în editor."
+    },
+    {
+      "type": "image",
+      "name": "site-nou-acord-ai",
+      "alt": "Caseta „Acordul pentru AI” cu explicația datelor trimise la OpenAI, butonul „Sunt de acord” și varianta „Pornește dintr-un șablon”",
+      "caption": "Citește-l înainte să apeși. Sub linie e drumul fără AI."
+    },
+    {
+      "type": "p",
+      "text": "Asistentul din editor își cere acordul separat, la prima deschidere. La el pleacă cererea ta, ultimele 10 mesaje și textele paginii la care lucrezi, cu antetul și subsolul, fără poze. Primul acord îl retragi din „Mai multe acțiuni”, cu „Retrage acordul pentru AI”, iar pe al doilea din cele trei puncte ale asistentului."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Poate AI-ul să facă tot site-ul singur?",
+      "answer": "Poate face prima variantă. Nu știe însă cât ceri, ce garanție dai și cum arată lucrările tale, iar pentru ce scrie pe pagină răspunzi tu."
+    },
+    {
+      "question": "În ce limbă îi scriu?",
+      "answer": "În limba în care va fi site-ul: română, rusă sau engleză ca limbă principală. Alte limbi se pornesc mai târziu din editor, cu 1 $ pe lună fiecare, și se traduc automat la publicare."
+    },
+    {
+      "question": "Apare în Google un site scris cu AI?",
+      "answer": "Poate apărea, dacă textele ajută pe cineva și site-ul stă pe domeniul tău. Adresa primită de la Zafirok la publicare, care se termină în 2-site.com, nu apare în Google. Un loc anume nu îl garantează nimeni."
+    },
+    {
+      "question": "Îmi face AI-ul și pozele sau sigla?",
+      "answer": "În Zafirok, nu. Încarci pozele tale, până la 30 MB fiecare, și sigla ta. Câteva poze făcute cu telefonul la lucrare ajung pentru început."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI: Does ChatGPT tell the truth?",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "title": "OpenAI: Creating and using ChatGPT Sites",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites"
+    },
+    {
+      "title": "Claude: Share artifacts",
+      "url": "https://support.claude.com/en/articles/9547008-share-artifacts"
+    },
+    {
+      "title": "Google: folosirea conținutului generat cu AI",
+      "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+    }
+  ],
+  "action": {
+    "title": "Scrie cinci rânduri despre firma ta",
+    "text": "Le lipești la „Ce face firma ta?” și vezi prima variantă a paginii. Nu plătești nimic înainte de publicare.",
+    "label": "Începe site-ul"
+  }
+}

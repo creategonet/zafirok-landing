@@ -130,6 +130,14 @@ export function listUrl(setup: Setup, language: Language): string {
   return `${FACTORY}/setup?type=other&${setupQuery(setup)}${withProgram(setup) ? "" : "&plan=modules"}&lang=${language}`;
 }
 
+/**
+ * Contul nou al unei firme care închiriază. Închirierile nu stau în lista de pe prima pagină,
+ * dar Factory le știe (`modules=rentals`) și deschide direct „Ce închiriezi?”.
+ */
+export function rentalsUrl(language: Language): string {
+  return `${FACTORY}/setup?type=other&modules=rentals&lang=${language}`;
+}
+
 /** Parametrii cu care se întorc „Schimbă” din Factory și Accounting; se scot din adresă după ce au fost citiți. */
 export const SETUP_PARAMS = ["type", "modules", "site", "extras", "employees", "companies", "plan"];
 

@@ -1,0 +1,429 @@
+{
+  "slug": "import-products-from-excel",
+  "title": "Import products from Excel, Shopify or WooCommerce",
+  "seoTitle": "Import products from Excel, Shopify or WooCommerce · Zafirok",
+  "description": "How to export products from Shopify or WooCommerce, set up an Excel sheet with variants and photos, check the import and deal with old product links.",
+  "excerpt": "Export a CSV from your old store, or fill in a sheet with names and prices. Then check what was read, import, and decide what happens to the old product links.",
+  "summary": [
+    "**From Shopify or WooCommerce**: export a CSV and upload it without renaming any columns.",
+    "**From Excel**: a name and a price are enough, with one row for each size or color.",
+    "**Before the import** you see how many products are new. Afterward you can undo it.",
+    "**Keep the old store open** until your photos have arrived and your links are sorted out."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "To import products from Excel into an online store, put each product on its own row with a name and a price, save the sheet as .xlsx or .csv, and upload it. If you are moving from Shopify or WooCommerce, export your products as a CSV file and upload that instead."
+    },
+    {
+      "type": "p",
+      "text": "Before anything is added, you see how many products are new, what is missing and how each price was read. Shoppers see the products only after you publish."
+    },
+    {
+      "type": "image",
+      "name": "magazin-produse",
+      "alt": "The “Products” tab with 8 ceramic items, their prices and stock, and the “Categories”, “Import” and “Add a product” buttons",
+      "caption": "The “Import” button is on the “Products” tab. The pottery studio, products and prices in the screenshots are an example."
+    },
+    {
+      "type": "h2",
+      "text": "How to export products from Shopify"
+    },
+    {
+      "type": "p",
+      "text": "Use the Export button on the Products page. The file for all products arrives by email ([Shopify Help](https://help.shopify.com/en/manual/products/import-export/export-products))."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "In the Shopify admin, go to Products and click Export.",
+        "Choose All products, then CSV file for Excel, Numbers, or another spreadsheet program.",
+        "Click Export products and wait for the email."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Collections are not in that file. Neither is stock, if you keep inventory in [more than one location](https://help.shopify.com/en/manual/products/import-export/using-csv). Shopify also warns against sorting the file in a spreadsheet, because variants and photos can come apart from their products."
+    },
+    {
+      "type": "h2",
+      "text": "How to export products from WooCommerce"
+    },
+    {
+      "type": "p",
+      "text": "Go to Products → All Products, click Export, leave all columns selected, and click Generate CSV. Your browser downloads the file ([WooCommerce documentation](https://woocommerce.com/document/product-csv-importer-exporter/))."
+    },
+    {
+      "type": "p",
+      "text": "The import recognizes the column names of both platforms. This is where the main ones end up:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "In your new store",
+        "From Shopify",
+        "From WooCommerce"
+      ],
+      "rows": [
+        [
+          "Name",
+          "Title",
+          "Name"
+        ],
+        [
+          "Price",
+          "Price",
+          "Sale price, or Regular price if there is no sale"
+        ],
+        [
+          "Old price, crossed out",
+          "Compare-at price",
+          "Regular price, during a sale"
+        ],
+        [
+          "Category",
+          "Type",
+          "The first one in Categories"
+        ],
+        [
+          "Photos",
+          "Product image URL",
+          "Images"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Both files hold links to your photos, and the photos themselves stay on the old site. Leave that store and its products in place until the import has finished."
+    },
+    {
+      "type": "h2",
+      "text": "How to set up an Excel sheet for import"
+    },
+    {
+      "type": "p",
+      "text": "Put the column names in the first row. For new products, fill in at least Name and Price. The order of the columns doesn't matter."
+    },
+    {
+      "type": "p",
+      "text": "A product that comes in several sizes or colors takes one row per variant. Write its name once, and repeat the product code and the option:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Product code",
+        "Name",
+        "Option 1",
+        "Value 1",
+        "Price",
+        "Stock",
+        "SKU"
+      ],
+      "rows": [
+        [
+          "MUG",
+          "Wide handle mug",
+          "Size",
+          "8 oz",
+          "19",
+          "18",
+          "MUG-8"
+        ],
+        [
+          "MUG",
+          "(empty)",
+          "Size",
+          "12 oz",
+          "23",
+          "15",
+          "MUG-12"
+        ],
+        [
+          "VASE",
+          "Narrow neck vase, 9 in",
+          "(empty)",
+          "(empty)",
+          "69",
+          "8",
+          "VAS-01"
+        ]
+      ],
+      "caption": "Three rows, two products. Leave the cell blank where it says (empty)."
+    },
+    {
+      "type": "p",
+      "text": "You can also add Description, Category, Old price, Photos, Variant photo and Visible. Each product takes one category and up to 8 photos. The “Excel template” button downloads a sheet with every column in place. Its sample rows, marked EXAMPLE, are skipped if you forget to delete them."
+    },
+    {
+      "type": "h3",
+      "text": "Photos: links or a ZIP file"
+    },
+    {
+      "type": "p",
+      "text": "Paste public links into the Photos column, separated by commas. For Google Drive or Dropbox, give access to anyone with the link. Or put the sheet and the photos in one ZIP file and name each photo after its SKU, such as VAS-01-1.jpg. A ZIP can be up to 60 MB, and one photo up to 25 MB."
+    },
+    {
+      "type": "p",
+      "text": "Links save work in a large store. For example, 320 products with 3 photos of 400 KB each come to 384 MB. That is seven ZIP files, each with its share of the sheet."
+    },
+    {
+      "type": "h2",
+      "text": "How to import products from your Excel or CSV file"
+    },
+    {
+      "type": "p",
+      "text": "In the site editor, open “More actions”, then “Shop”, then the “Products” tab, and press “Import”. If you haven't set up a shop yet, start with [how to create an online store](blog:creare-magazin-online)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Add the file or paste a list",
+          "text": "Drag the file into the window. You can copy a short list straight from Excel, column names included, and press “Check the text”.",
+          "image": {
+            "name": "import-lista-lipita",
+            "alt": "The “Import products” window at step “The file”, with six pasted rows under Name, SKU, Price, Old price, Category and Stock, and the “Check the text” button",
+            "caption": "Six rows copied from a spreadsheet. The Excel and CSV templates are on the same screen."
+          }
+        },
+        {
+          "title": "Compare the numbers",
+          "text": "Does the count of new products match your sheet? Below it you see how many have no photo or description, and what the shop will cost per month.",
+          "image": {
+            "name": "import-verifica",
+            "alt": "Step “Check”: 5 new products, 1 product stays as it is, 5 products have no photo, “Skip them” selected, and the “Import 5 products” button",
+            "caption": "Six rows, but five new products. The vase was already in the shop."
+          }
+        },
+        {
+          "title": "Read the first products",
+          "text": "Look at the price, category and SKU. If a column was misread, open “The file's columns”, choose what it holds and press “Read again”.",
+          "image": {
+            "name": "import-produse-citite",
+            "alt": "The first products as read from the list, with price, category and SKU; the teapot shows $62.00 with $74.00 crossed out; “Recognised: 6 of 6”",
+            "caption": "The teapot's old price is crossed out, so it landed in the right column."
+          }
+        },
+        {
+          "title": "Press “Import”",
+          "text": "The button says how many products will be added. The products go in first and the photos follow. You can close the window and the import carries on."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What happens to products you already have"
+    },
+    {
+      "type": "p",
+      "text": "You choose whether to skip them, update them or add them again. Products that are in the shop but missing from the file stay as they are. In the screenshots, the vase costs $68 in the shop and $69 in the list:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your choice",
+        "What happens to the vase",
+        "Use it when"
+      ],
+      "rows": [
+        [
+          "Skip them",
+          "It stays at $68",
+          "You are only adding new products"
+        ],
+        [
+          "Update them",
+          "It changes to $69",
+          "Prices, stock or descriptions have changed"
+        ],
+        [
+          "Add them again",
+          "You get two vases, at $68 and $69",
+          "Two different products share a name"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "When you update, an empty cell deletes nothing. A number in the Stock column does replace the stock in the shop, so remove that column if orders have come in since you made the file."
+    },
+    {
+      "type": "h2",
+      "text": "Messages you may see at “Check”"
+    },
+    {
+      "type": "p",
+      "text": "Each message names the row and the fix. You can import the good rows now and upload the corrected file later, since products already added won't be duplicated."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Message",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Excel turned the value into a date",
+          "Excel can read size 10-12 as October 12 or December 10. Set the column to Text and type it again"
+        ],
+        [
+          "One stock for several variants",
+          "One cell says S, M, L. Give each size its own row"
+        ],
+        [
+          "The price is in another currency",
+          "Change the amounts to your shop's currency"
+        ],
+        [
+          "The photo isn't in the file you sent",
+          "The sheet has a file name. Send the sheet and photos together in a ZIP"
+        ],
+        [
+          "It's an old Excel format",
+          "Save the file as .xlsx"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "If you are offered AI",
+      "text": "When a sheet is hard to read, you may be asked whether an AI can look at it. Nothing is sent unless you press “Use AI”. OpenAI then gets the column names and a few rows or, for a list with no table, all of its text. Emails, phone numbers, links and photos are not sent. Check the prices it read."
+    },
+    {
+      "type": "h2",
+      "text": "What the shop costs after the import"
+    },
+    {
+      "type": "p",
+      "text": "The price depends on how many products you show. Variants don't count, however many rows they take."
+    },
+    {
+      "type": "sum",
+      "title": "Example: a clothing store with 320 products",
+      "rows": [
+        [
+          "Products without variants",
+          "250 rows"
+        ],
+        [
+          "70 products in 5 sizes",
+          "350 rows"
+        ],
+        [
+          "Rows in the sheet",
+          "600"
+        ],
+        [
+          "Shop with 201 to 400 products",
+          "$6 × 12 months = $72"
+        ],
+        [
+          "Site",
+          "$12"
+        ]
+      ],
+      "total": [
+        "One year",
+        "$84"
+      ],
+      "text": "Working on a draft costs nothing. You also get 3 free days after you first publish."
+    },
+    {
+      "type": "h2",
+      "text": "What to check before you publish"
+    },
+    {
+      "type": "p",
+      "text": "Open ten products and compare them with your sheet: the cheapest, the most expensive, three with variants, two with an old price, one that is sold out and two picked at random. Look at the price, category, photos and the stock of each variant."
+    },
+    {
+      "type": "p",
+      "text": "If the whole file went wrong, open “Import” again, find “Imports made” and press “Undo the import”. New products are deleted, even if you have worked on them since, and those with orders are hidden instead. Updated products go back to how they were; if you changed one after the import, it stays as it is."
+    },
+    {
+      "type": "h2",
+      "text": "What happens to your old product links"
+    },
+    {
+      "type": "p",
+      "text": "They don't move with the products, and the editor has no place to set up redirects (checked on January 1, 2027). Your options depend on the domain."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**New domain.** Redirect from the old store while it is still running. In Shopify, go to Content → Menus → URL redirects and enter the old address and the full address of the new product. It works only once [the old page no longer loads](https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect).",
+        "**Same domain.** New product pages start with /shop/, and the old addresses stop opening. Update the links you control, such as your Google Business Profile, Instagram, ads and printed QR codes."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Google recommends sending each old page to its closest match, not all of them to the home page, and keeping redirects [for at least a year](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes). If many of your orders start on a product page found in Google, weigh that loss before you move a domain."
+    },
+    {
+      "type": "p",
+      "text": "A shop on the address you get when you publish, ending in 2-site.com, doesn't appear in Google at all. For that you need [your own domain](blog:domeniu-site)."
+    },
+    {
+      "type": "h2",
+      "text": "What the import doesn't do"
+    },
+    {
+      "type": "p",
+      "text": "It brings your products over once and keeps no connection to the file or the old store."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Stock isn't shared. If you run both stores for a while, a sale in one has to be entered in the other.",
+        "Prices aren't converted. A 50 in the sheet means $50 in a dollar shop, even if you meant euros.",
+        "Orders, customers and reviews stay behind.",
+        "One file can have 60,000 rows, a product 60 variants and a shop 6,400 products."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I update only my prices from a spreadsheet?",
+      "answer": "Yes. Make a sheet with two columns, SKU and Price, and choose “Update them”. You don't need the Name column here, because products are matched by SKU. Everything else about them stays the same, and a row with a SKU that isn't in the shop is left out."
+    },
+    {
+      "question": "Can I import a PDF price list?",
+      "answer": "Not as a file. Copy the text, paste it under “Or paste the list” and compare the result with the PDF."
+    },
+    {
+      "question": "Can an employee import the products?",
+      "answer": "An employee can prepare the sheet. The import itself is done by the account administrator, the only person who can open the site editor."
+    },
+    {
+      "question": "Can I try a few products first?",
+      "answer": "Yes. Import ten rows and look at the result, then upload the full file with “Skip them” selected so the first ten aren't duplicated. You can run 30 imports a day."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shopify Help: Exporting products",
+      "url": "https://help.shopify.com/en/manual/products/import-export/export-products"
+    },
+    {
+      "title": "Shopify Help: Using CSV files",
+      "url": "https://help.shopify.com/en/manual/products/import-export/using-csv"
+    },
+    {
+      "title": "Shopify Help: URL redirects",
+      "url": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+    },
+    {
+      "title": "WooCommerce: Product CSV importer and exporter",
+      "url": "https://woocommerce.com/document/product-csv-importer-exporter/"
+    },
+    {
+      "title": "Google Search Central: Site moves with URL changes",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    }
+  ],
+  "action": {
+    "title": "Start with ten rows",
+    "text": "Copy ten products from your sheet and see how they are read. A draft costs nothing. The site is $12 a year and a shop with up to 25 products is $2 a month, after 3 free days.",
+    "label": "Import your first products"
+  }
+}

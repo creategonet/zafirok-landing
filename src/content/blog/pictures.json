@@ -1,0 +1,1226 @@
+{
+  "en/accesorii": [
+    1800,
+    1679
+  ],
+  "en/adauga-sectiune": [
+    1800,
+    1272
+  ],
+  "en/asistent-ai-cerere": [
+    1800,
+    1294
+  ],
+  "en/aspect-poze-titlu": [
+    1488,
+    1080
+  ],
+  "en/blog": [
+    1800,
+    1441
+  ],
+  "en/buton-telefon": [
+    1520,
+    1640
+  ],
+  "en/cereri-email": [
+    1800,
+    564
+  ],
+  "en/cereri-fila": [
+    1800,
+    1668
+  ],
+  "en/comanda-deschisa": [
+    1800,
+    912
+  ],
+  "en/comanda-primita": [
+    1800,
+    1325
+  ],
+  "en/comenzi": [
+    1800,
+    1269
+  ],
+  "en/domeniu": [
+    1800,
+    1125
+  ],
+  "en/domeniu-inregistrari": [
+    1760,
+    1822
+  ],
+  "en/editor-site": [
+    1800,
+    1125
+  ],
+  "en/finalizare": [
+    1800,
+    1892
+  ],
+  "en/finalizare-telefon": [
+    780,
+    1688
+  ],
+  "en/firma-si-telefon-1": [
+    1800,
+    1125
+  ],
+  "en/formular-camp-nou": [
+    1800,
+    1800
+  ],
+  "en/formular-setari": [
+    1800,
+    1800
+  ],
+  "en/formular-telefon": [
+    780,
+    1688
+  ],
+  "en/formular-trimis": [
+    780,
+    1688
+  ],
+  "en/google-titlu": [
+    1600,
+    1640
+  ],
+  "en/import-lista-lipita": [
+    1760,
+    1472
+  ],
+  "en/import-produse-citite": [
+    1760,
+    1710
+  ],
+  "en/import-verifica": [
+    1760,
+    1710
+  ],
+  "en/inchirieri-blocheaza": [
+    1008,
+    1476
+  ],
+  "en/inchirieri-calendar": [
+    1800,
+    1620
+  ],
+  "en/inchirieri-ce": [
+    1800,
+    1160
+  ],
+  "en/inchirieri-demonstratie": [
+    1800,
+    785
+  ],
+  "en/landing-editor": [
+    1800,
+    1125
+  ],
+  "en/landing-public-desk": [
+    1800,
+    1125
+  ],
+  "en/landing-public-intreg": [
+    1800,
+    6538
+  ],
+  "en/landing-public-telefon": [
+    780,
+    1688
+  ],
+  "en/limba-pret": [
+    1520,
+    1036
+  ],
+  "en/limbi": [
+    1520,
+    1616
+  ],
+  "en/livrare-retur-pagini": [
+    1760,
+    1710
+  ],
+  "en/magazin-livrare": [
+    1488,
+    1120
+  ],
+  "en/magazin-plata": [
+    1488,
+    1070
+  ],
+  "en/magazin-pret": [
+    1040,
+    1326
+  ],
+  "en/magazin-produse": [
+    1800,
+    1292
+  ],
+  "en/masini-desk": [
+    1800,
+    1453
+  ],
+  "en/masini-produs": [
+    1800,
+    1515
+  ],
+  "en/modul-site-publicat": [
+    1800,
+    1125
+  ],
+  "en/modul-site-publicat-lista": [
+    1800,
+    627
+  ],
+  "en/pagina-livrare-publica": [
+    1800,
+    1250
+  ],
+  "en/pagina-noua": [
+    1800,
+    1658
+  ],
+  "en/pagini-legale-magazin": [
+    1760,
+    1710
+  ],
+  "en/pagini-meniu": [
+    1800,
+    1140
+  ],
+  "en/plata-carduri": [
+    1424,
+    1208
+  ],
+  "en/plata-inchirieri": [
+    1144,
+    1136
+  ],
+  "en/plata-maib": [
+    1424,
+    2178
+  ],
+  "en/plata-stripe": [
+    1424,
+    2274
+  ],
+  "en/plugin-pret": [
+    1520,
+    1036
+  ],
+  "en/pluginuri": [
+    1600,
+    1616
+  ],
+  "en/portofoliu": [
+    1800,
+    1777
+  ],
+  "en/poza-schimbata": [
+    1800,
+    987
+  ],
+  "en/primul-ecran-formular": [
+    1800,
+    1272
+  ],
+  "en/produs-bucati": [
+    1800,
+    1490
+  ],
+  "en/produs-chirie-desk": [
+    1800,
+    1563
+  ],
+  "en/produs-chirie-telefon": [
+    780,
+    1688
+  ],
+  "en/produs-inchiriat": [
+    1464,
+    2936
+  ],
+  "en/produs-nou": [
+    1760,
+    1760
+  ],
+  "en/produs-optiuni": [
+    1760,
+    1760
+  ],
+  "en/produs-public-desk": [
+    1800,
+    1125
+  ],
+  "en/promovare-cautare": [
+    1800,
+    1643
+  ],
+  "en/publicat": [
+    1800,
+    1184
+  ],
+  "en/reduceri": [
+    1800,
+    831
+  ],
+  "en/retrage": [
+    1600,
+    724
+  ],
+  "en/retrage-meniu": [
+    1800,
+    1660
+  ],
+  "en/retur-pagina": [
+    1760,
+    1710
+  ],
+  "en/rezervare-deschisa": [
+    960,
+    2000
+  ],
+  "en/rezervare-la-client": [
+    960,
+    2000
+  ],
+  "en/rezervare-pas": [
+    1440,
+    1850
+  ],
+  "en/rochii-desk": [
+    1800,
+    1384
+  ],
+  "en/rochii-produs": [
+    1800,
+    1515
+  ],
+  "en/sabloane-domenii": [
+    1800,
+    1411
+  ],
+  "en/sabloane-magazin": [
+    1800,
+    1292
+  ],
+  "en/sablon-deschis": [
+    1800,
+    1125
+  ],
+  "en/setari-zile": [
+    1144,
+    1172
+  ],
+  "en/site-activeaza-magazin": [
+    1800,
+    517
+  ],
+  "en/site-alta-limba": [
+    1800,
+    1125
+  ],
+  "en/site-inchirieri-desk": [
+    1800,
+    1300
+  ],
+  "en/site-nou-acord-ai": [
+    1800,
+    1294
+  ],
+  "en/site-nou-pas1": [
+    1800,
+    1125
+  ],
+  "en/site-nou-pas1-descriere": [
+    1360,
+    410
+  ],
+  "en/site-nou-pas2": [
+    1408,
+    664
+  ],
+  "en/site-public-desk": [
+    1800,
+    1125
+  ],
+  "en/site-public-intreg": [
+    1800,
+    7953
+  ],
+  "en/site-public-telefon": [
+    780,
+    1688
+  ],
+  "en/statistici": [
+    1800,
+    1125
+  ],
+  "en/statistici-grafic": [
+    1800,
+    648
+  ],
+  "en/statistici-surse": [
+    1800,
+    1034
+  ],
+  "en/statistici-telefon": [
+    1800,
+    862
+  ],
+  "en/termeni-inchiriere": [
+    1464,
+    1092
+  ],
+  "en/text-editat": [
+    1800,
+    1294
+  ],
+  "en/utilaje-desk": [
+    1800,
+    1309
+  ],
+  "en/utilaje-produs": [
+    1800,
+    1515
+  ],
+  "en/vedere-telefon": [
+    1800,
+    1294
+  ],
+  "en/vitrina-desk": [
+    1800,
+    1413
+  ],
+  "en/zafirok-alege": [
+    1800,
+    732
+  ],
+  "en/zafirok-pret": [
+    788,
+    694
+  ],
+  "en/zafirok-preturi": [
+    1800,
+    902
+  ],
+  "ro/accesorii": [
+    1800,
+    1679
+  ],
+  "ro/adauga-sectiune": [
+    1800,
+    1272
+  ],
+  "ro/asistent-ai-cerere": [
+    1800,
+    1294
+  ],
+  "ro/aspect-poze-titlu": [
+    1488,
+    1080
+  ],
+  "ro/blog": [
+    1800,
+    1441
+  ],
+  "ro/buton-telefon": [
+    1520,
+    1640
+  ],
+  "ro/cereri-email": [
+    1800,
+    564
+  ],
+  "ro/cereri-fila": [
+    1800,
+    1668
+  ],
+  "ro/comanda-deschisa": [
+    1800,
+    912
+  ],
+  "ro/comanda-primita": [
+    1800,
+    1325
+  ],
+  "ro/comenzi": [
+    1800,
+    1269
+  ],
+  "ro/domeniu": [
+    1800,
+    1125
+  ],
+  "ro/domeniu-inregistrari": [
+    1760,
+    1822
+  ],
+  "ro/editor-site": [
+    1800,
+    1125
+  ],
+  "ro/finalizare": [
+    1800,
+    1892
+  ],
+  "ro/finalizare-telefon": [
+    780,
+    1688
+  ],
+  "ro/firma-si-telefon-1": [
+    1800,
+    1125
+  ],
+  "ro/formular-camp-nou": [
+    1800,
+    1800
+  ],
+  "ro/formular-setari": [
+    1800,
+    1800
+  ],
+  "ro/formular-telefon": [
+    780,
+    1688
+  ],
+  "ro/formular-trimis": [
+    780,
+    1688
+  ],
+  "ro/google-titlu": [
+    1600,
+    1626
+  ],
+  "ro/import-lista-lipita": [
+    1760,
+    1472
+  ],
+  "ro/import-produse-citite": [
+    1760,
+    1710
+  ],
+  "ro/import-verifica": [
+    1760,
+    1710
+  ],
+  "ro/inchirieri-blocheaza": [
+    1008,
+    1384
+  ],
+  "ro/inchirieri-calendar": [
+    1800,
+    1620
+  ],
+  "ro/inchirieri-ce": [
+    1800,
+    1160
+  ],
+  "ro/inchirieri-demonstratie": [
+    1800,
+    785
+  ],
+  "ro/landing-editor": [
+    1800,
+    1125
+  ],
+  "ro/landing-public-desk": [
+    1800,
+    1125
+  ],
+  "ro/landing-public-intreg": [
+    1800,
+    6505
+  ],
+  "ro/landing-public-telefon": [
+    780,
+    1688
+  ],
+  "ro/limba-pret": [
+    1520,
+    996
+  ],
+  "ro/limbi": [
+    1520,
+    1616
+  ],
+  "ro/livrare-retur-pagini": [
+    1760,
+    1710
+  ],
+  "ro/magazin-livrare": [
+    1488,
+    1120
+  ],
+  "ro/magazin-plata": [
+    1488,
+    1030
+  ],
+  "ro/magazin-pret": [
+    1040,
+    1286
+  ],
+  "ro/magazin-produse": [
+    1800,
+    1292
+  ],
+  "ro/masini-desk": [
+    1800,
+    1453
+  ],
+  "ro/masini-produs": [
+    1800,
+    1515
+  ],
+  "ro/modul-site-publicat": [
+    1800,
+    1125
+  ],
+  "ro/modul-site-publicat-lista": [
+    1800,
+    627
+  ],
+  "ro/pagina-livrare-publica": [
+    1800,
+    1250
+  ],
+  "ro/pagina-noua": [
+    1800,
+    1620
+  ],
+  "ro/pagini-legale-magazin": [
+    1760,
+    1710
+  ],
+  "ro/pagini-meniu": [
+    1800,
+    1140
+  ],
+  "ro/plata-carduri": [
+    1424,
+    1354
+  ],
+  "ro/plata-inchirieri": [
+    1144,
+    1136
+  ],
+  "ro/plata-maib": [
+    1424,
+    2178
+  ],
+  "ro/plata-stripe": [
+    1424,
+    2276
+  ],
+  "ro/plugin-pret": [
+    1520,
+    996
+  ],
+  "ro/pluginuri": [
+    1600,
+    1616
+  ],
+  "ro/portofoliu": [
+    1800,
+    1777
+  ],
+  "ro/poza-schimbata": [
+    1800,
+    987
+  ],
+  "ro/primul-ecran-formular": [
+    1800,
+    1272
+  ],
+  "ro/produs-bucati": [
+    1800,
+    1420
+  ],
+  "ro/produs-chirie-desk": [
+    1800,
+    1563
+  ],
+  "ro/produs-chirie-telefon": [
+    780,
+    1688
+  ],
+  "ro/produs-inchiriat": [
+    1464,
+    2936
+  ],
+  "ro/produs-nou": [
+    1760,
+    1760
+  ],
+  "ro/produs-optiuni": [
+    1760,
+    1760
+  ],
+  "ro/produs-public-desk": [
+    1800,
+    1125
+  ],
+  "ro/promovare-cautare": [
+    1800,
+    1643
+  ],
+  "ro/publicat": [
+    1800,
+    1184
+  ],
+  "ro/reduceri": [
+    1800,
+    831
+  ],
+  "ro/retrage": [
+    1600,
+    724
+  ],
+  "ro/retrage-meniu": [
+    1800,
+    1660
+  ],
+  "ro/retur-pagina": [
+    1760,
+    1710
+  ],
+  "ro/rezervare-deschisa": [
+    960,
+    2000
+  ],
+  "ro/rezervare-la-client": [
+    960,
+    2000
+  ],
+  "ro/rezervare-pas": [
+    1440,
+    1850
+  ],
+  "ro/rochii-desk": [
+    1800,
+    1384
+  ],
+  "ro/rochii-produs": [
+    1800,
+    1515
+  ],
+  "ro/sabloane-domenii": [
+    1800,
+    1411
+  ],
+  "ro/sabloane-magazin": [
+    1800,
+    1292
+  ],
+  "ro/sablon-deschis": [
+    1800,
+    1125
+  ],
+  "ro/setari-zile": [
+    1144,
+    1172
+  ],
+  "ro/site-activeaza-magazin": [
+    1800,
+    517
+  ],
+  "ro/site-alta-limba": [
+    1800,
+    1125
+  ],
+  "ro/site-inchirieri-desk": [
+    1800,
+    1300
+  ],
+  "ro/site-nou-acord-ai": [
+    1800,
+    1294
+  ],
+  "ro/site-nou-pas1": [
+    1800,
+    1125
+  ],
+  "ro/site-nou-pas1-descriere": [
+    1360,
+    410
+  ],
+  "ro/site-nou-pas2": [
+    1408,
+    664
+  ],
+  "ro/site-public-desk": [
+    1800,
+    1125
+  ],
+  "ro/site-public-intreg": [
+    1800,
+    7953
+  ],
+  "ro/site-public-telefon": [
+    780,
+    1688
+  ],
+  "ro/statistici": [
+    1800,
+    1125
+  ],
+  "ro/statistici-grafic": [
+    1800,
+    648
+  ],
+  "ro/statistici-surse": [
+    1800,
+    1034
+  ],
+  "ro/statistici-telefon": [
+    1800,
+    862
+  ],
+  "ro/termeni-inchiriere": [
+    1464,
+    1092
+  ],
+  "ro/text-editat": [
+    1800,
+    1294
+  ],
+  "ro/utilaje-desk": [
+    1800,
+    1309
+  ],
+  "ro/utilaje-produs": [
+    1800,
+    1515
+  ],
+  "ro/vedere-telefon": [
+    1800,
+    1294
+  ],
+  "ro/vitrina-desk": [
+    1800,
+    1413
+  ],
+  "ro/zafirok-alege": [
+    1800,
+    732
+  ],
+  "ro/zafirok-pret": [
+    788,
+    694
+  ],
+  "ro/zafirok-preturi": [
+    1800,
+    902
+  ],
+  "ru/accesorii": [
+    1800,
+    1679
+  ],
+  "ru/adauga-sectiune": [
+    1800,
+    1272
+  ],
+  "ru/asistent-ai-cerere": [
+    1800,
+    1294
+  ],
+  "ru/aspect-poze-titlu": [
+    1488,
+    1080
+  ],
+  "ru/blog": [
+    1800,
+    1441
+  ],
+  "ru/buton-telefon": [
+    1520,
+    1640
+  ],
+  "ru/cereri-email": [
+    1800,
+    594
+  ],
+  "ru/cereri-fila": [
+    1800,
+    1698
+  ],
+  "ru/comanda-deschisa": [
+    1800,
+    912
+  ],
+  "ru/comanda-primita": [
+    1800,
+    1325
+  ],
+  "ru/comenzi": [
+    1800,
+    1269
+  ],
+  "ru/domeniu": [
+    1800,
+    1125
+  ],
+  "ru/domeniu-inregistrari": [
+    1760,
+    1968
+  ],
+  "ru/editor-site": [
+    1800,
+    1125
+  ],
+  "ru/finalizare": [
+    1800,
+    1892
+  ],
+  "ru/finalizare-telefon": [
+    780,
+    1688
+  ],
+  "ru/firma-si-telefon-1": [
+    1800,
+    1125
+  ],
+  "ru/formular-camp-nou": [
+    1800,
+    1800
+  ],
+  "ru/formular-setari": [
+    1800,
+    1800
+  ],
+  "ru/formular-telefon": [
+    780,
+    1688
+  ],
+  "ru/formular-trimis": [
+    780,
+    1688
+  ],
+  "ru/google-titlu": [
+    1600,
+    1640
+  ],
+  "ru/import-lista-lipita": [
+    1760,
+    1472
+  ],
+  "ru/import-produse-citite": [
+    1760,
+    1710
+  ],
+  "ru/import-verifica": [
+    1760,
+    1710
+  ],
+  "ru/inchirieri-blocheaza": [
+    1008,
+    1384
+  ],
+  "ru/inchirieri-calendar": [
+    1800,
+    1620
+  ],
+  "ru/inchirieri-ce": [
+    1800,
+    1216
+  ],
+  "ru/inchirieri-demonstratie": [
+    1800,
+    758
+  ],
+  "ru/landing-editor": [
+    1800,
+    1125
+  ],
+  "ru/landing-public-desk": [
+    1800,
+    1125
+  ],
+  "ru/landing-public-intreg": [
+    1800,
+    6693
+  ],
+  "ru/landing-public-telefon": [
+    780,
+    1688
+  ],
+  "ru/limba-pret": [
+    1520,
+    1116
+  ],
+  "ru/limbi": [
+    1520,
+    1616
+  ],
+  "ru/livrare-retur-pagini": [
+    1760,
+    1710
+  ],
+  "ru/magazin-livrare": [
+    1488,
+    1120
+  ],
+  "ru/magazin-plata": [
+    1488,
+    1030
+  ],
+  "ru/magazin-pret": [
+    1040,
+    1406
+  ],
+  "ru/magazin-produse": [
+    1800,
+    1292
+  ],
+  "ru/masini-desk": [
+    1800,
+    1453
+  ],
+  "ru/masini-produs": [
+    1800,
+    1515
+  ],
+  "ru/modul-site-publicat": [
+    1800,
+    1125
+  ],
+  "ru/modul-site-publicat-lista": [
+    1800,
+    627
+  ],
+  "ru/pagina-livrare-publica": [
+    1800,
+    1250
+  ],
+  "ru/pagina-noua": [
+    1800,
+    1697
+  ],
+  "ru/pagini-legale-magazin": [
+    1760,
+    1710
+  ],
+  "ru/pagini-meniu": [
+    1800,
+    1140
+  ],
+  "ru/plata-carduri": [
+    1424,
+    1394
+  ],
+  "ru/plata-inchirieri": [
+    1144,
+    1136
+  ],
+  "ru/plata-maib": [
+    1424,
+    2178
+  ],
+  "ru/plata-stripe": [
+    1424,
+    2268
+  ],
+  "ru/plugin-pret": [
+    1520,
+    1116
+  ],
+  "ru/pluginuri": [
+    1600,
+    1616
+  ],
+  "ru/portofoliu": [
+    1800,
+    1777
+  ],
+  "ru/poza-schimbata": [
+    1800,
+    987
+  ],
+  "ru/primul-ecran-formular": [
+    1800,
+    1272
+  ],
+  "ru/produs-bucati": [
+    1800,
+    1420
+  ],
+  "ru/produs-chirie-desk": [
+    1800,
+    1563
+  ],
+  "ru/produs-chirie-telefon": [
+    780,
+    1688
+  ],
+  "ru/produs-inchiriat": [
+    1464,
+    2936
+  ],
+  "ru/produs-nou": [
+    1760,
+    1760
+  ],
+  "ru/produs-optiuni": [
+    1760,
+    1760
+  ],
+  "ru/produs-public-desk": [
+    1800,
+    1125
+  ],
+  "ru/promovare-cautare": [
+    1800,
+    1643
+  ],
+  "ru/publicat": [
+    1800,
+    1184
+  ],
+  "ru/reduceri": [
+    1800,
+    831
+  ],
+  "ru/retrage": [
+    1600,
+    724
+  ],
+  "ru/retrage-meniu": [
+    1800,
+    1660
+  ],
+  "ru/retur-pagina": [
+    1760,
+    1710
+  ],
+  "ru/rezervare-deschisa": [
+    960,
+    2000
+  ],
+  "ru/rezervare-la-client": [
+    960,
+    2000
+  ],
+  "ru/rezervare-pas": [
+    1440,
+    1850
+  ],
+  "ru/rochii-desk": [
+    1800,
+    1384
+  ],
+  "ru/rochii-produs": [
+    1800,
+    1515
+  ],
+  "ru/sabloane-domenii": [
+    1800,
+    1411
+  ],
+  "ru/sabloane-magazin": [
+    1800,
+    1292
+  ],
+  "ru/sablon-deschis": [
+    1800,
+    1125
+  ],
+  "ru/setari-zile": [
+    1144,
+    1172
+  ],
+  "ru/site-activeaza-magazin": [
+    1800,
+    517
+  ],
+  "ru/site-alta-limba": [
+    1800,
+    1125
+  ],
+  "ru/site-inchirieri-desk": [
+    1800,
+    1300
+  ],
+  "ru/site-nou-acord-ai": [
+    1800,
+    1294
+  ],
+  "ru/site-nou-pas1": [
+    1800,
+    1125
+  ],
+  "ru/site-nou-pas1-descriere": [
+    1360,
+    410
+  ],
+  "ru/site-nou-pas2": [
+    1408,
+    664
+  ],
+  "ru/site-public-desk": [
+    1800,
+    1125
+  ],
+  "ru/site-public-intreg": [
+    1800,
+    8283
+  ],
+  "ru/site-public-telefon": [
+    780,
+    1688
+  ],
+  "ru/statistici": [
+    1800,
+    1125
+  ],
+  "ru/statistici-grafic": [
+    1800,
+    648
+  ],
+  "ru/statistici-surse": [
+    1800,
+    1034
+  ],
+  "ru/statistici-telefon": [
+    1800,
+    862
+  ],
+  "ru/termeni-inchiriere": [
+    1464,
+    1092
+  ],
+  "ru/text-editat": [
+    1800,
+    1294
+  ],
+  "ru/utilaje-desk": [
+    1800,
+    1309
+  ],
+  "ru/utilaje-produs": [
+    1800,
+    1515
+  ],
+  "ru/vedere-telefon": [
+    1800,
+    1294
+  ],
+  "ru/vitrina-desk": [
+    1800,
+    1413
+  ],
+  "ru/zafirok-alege": [
+    1800,
+    765
+  ],
+  "ru/zafirok-pret": [
+    788,
+    694
+  ],
+  "ru/zafirok-preturi": [
+    1800,
+    902
+  ]
+}

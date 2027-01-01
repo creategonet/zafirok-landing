@@ -1,0 +1,336 @@
+{
+  "slug": "how-to-show-up-in-chatgpt",
+  "title": "How to show up in ChatGPT and Claude answers",
+  "seoTitle": "How to show up in ChatGPT and Claude searches · Zafirok",
+  "description": "What OpenAI, Anthropic and Google officially say about the sites they cite, what to write on yours, and five questions to test it every month.",
+  "excerpt": "ChatGPT and Claude search the web and show where an answer came from. See what your site needs to be one of those sources, and how to check it with five questions a month.",
+  "summary": [
+    "Keep the site on **your own domain** and open to the search robots OAI-SearchBot, Claude-SearchBot and Claude-User.",
+    "Say in plain text what you do, where, what it costs, what that includes and when you work.",
+    "Give each service or product its own page.",
+    "Nobody guarantees a place. Ask the same five questions every month and write down the answers."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "To show up in ChatGPT and Claude answers, you need a site that search engines can find and that plainly answers what people ask: what you do, in which town, what it costs, when you are available. When a question needs current information, both programs search the web and show the pages they used."
+    },
+    {
+      "type": "p",
+      "text": "There are three jobs. Put the site on your own domain, let their search robots in, and write facts as text, one page per service. Even then there is no guarantee. OpenAI's own help page says [placement is not guaranteed](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)."
+    },
+    {
+      "type": "h2",
+      "text": "How does a website get into ChatGPT, Claude and Google's AI answers?"
+    },
+    {
+      "type": "p",
+      "text": "Each company runs a robot that reads websites for search. Shut it out and your page won't be picked, or will be picked less often. This is what the companies say, checked on January 1, 2027."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Where",
+        "Who reads your site",
+        "What the company says"
+      ],
+      "rows": [
+        [
+          "ChatGPT",
+          "OAI-SearchBot",
+          "Sites that block it are not shown in ChatGPT search answers, though they may remain as a plain link"
+        ],
+        [
+          "Claude",
+          "Claude-SearchBot and Claude-User",
+          "Blocking them may make your site less visible in Claude's searches"
+        ],
+        [
+          "Google's AI answers",
+          "Google's usual robot",
+          "The page must be in Google and allowed to appear with a text snippet"
+        ]
+      ],
+      "caption": "From official pages by OpenAI, Anthropic and Google, linked at the end."
+    },
+    {
+      "type": "p",
+      "text": "ChatGPT turns a question into one or more searches, then weighs pages by [relevance, how recent they are and what the person is trying to do](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization). Anthropic does not publish a similar list for Claude. So anyone selling “first place in ChatGPT” is selling something they don't control."
+    },
+    {
+      "type": "h2",
+      "text": "Get the site ready: domain, Google, robots"
+    },
+    {
+      "type": "p",
+      "text": "Check first that the site can be found at all. Otherwise the programs have nothing to read."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Your own domain.** A Zafirok site on the address you get at publishing, ending in 2-site.com, is kept out of search. Connect [a domain of your own](blog:domeniu-site).",
+        "**Google.** Search for site:yourfirm.com. If nothing comes up, follow the steps in [why your website is not showing up on Google](blog:site-in-google).",
+        "**Robots.** Open yourfirm.com/robots.txt. A line “Disallow: /” under OAI-SearchBot, Claude-SearchBot, Claude-User or the asterisk (*) means the robot is shut out. Ask whoever runs the site to remove it.",
+        "**The Search Console setting.** Google has an option there that [takes a site out of its AI answers](https://developers.google.com/search/docs/fundamentals/gen-ai-controls) and leaves it in normal search. If you took the site over from someone else, check that it isn't selected."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "GPTBot and ClaudeBot do a different job: they collect text for training. You can allow or block them separately, and [that choice doesn't touch search](https://developers.openai.com/api/docs/bots). OpenAI needs about 24 hours to notice a change in robots.txt."
+    },
+    {
+      "type": "h2",
+      "text": "What to write so your business can be quoted"
+    },
+    {
+      "type": "p",
+      "text": "Write sentences that answer a question by themselves, with the number next to its condition. “Great prices” gives nobody an answer. “From $490, materials included” does."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "Home page of an air conditioning site: the service, Arlington VA, what they do, a 2-year warranty and a request form",
+      "caption": "An example site for a made-up business. The service, town, timing and warranty are all plain text on the first screen."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What people ask",
+        "This says nothing",
+        "This answers it"
+      ],
+      "rows": [
+        [
+          "How much does AC installation cost in Arlington?",
+          "Affordable prices",
+          "Standard installation starts at $490, materials included. Price valid from January 2027."
+        ],
+        [
+          "Who works on Saturdays?",
+          "Flexible hours",
+          "We install Monday to Saturday, 8 a.m. to 7 p.m., in Arlington, Falls Church and McLean."
+        ],
+        [
+          "What warranty do I get?",
+          "Quality guaranteed",
+          "Our installation warranty lasts 2 years and covers leaks and the wiring we did."
+        ]
+      ],
+      "caption": "Invented sentences, as examples. Write only what is true for you."
+    },
+    {
+      "type": "p",
+      "text": "Microsoft, which runs Bing, [gives the same advice](https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works): keep a fact and its condition together in the page text, and keep prices and availability current. Don't leave your price list only in a picture or a PDF."
+    },
+    {
+      "type": "template",
+      "title": "Facts your site should state",
+      "text": "Who we are: [business name], since [year], [number of people], [licenses, if any]\nWhat we do: [service 1], [service 2], [service 3]\nWhere: [town], and we travel to [places]\nWhat it costs: [service] from [price], includes [what], does not include [what], valid from [month and year]\nWhen: [days and hours], we reply within [time]\nWarranty: [length], covers [what]\nContact: [phone], [email], [address]"
+    },
+    {
+      "type": "h2",
+      "text": "Give each service or product its own page"
+    },
+    {
+      "type": "p",
+      "text": "Someone who asks a precise question needs a page about exactly that. Put in the price, the time it takes, what is included and the questions customers ask you on the phone, with a short answer under each."
+    },
+    {
+      "type": "p",
+      "text": "In a Zafirok shop, every product already has its own page with a name, price, stock and description. For services, turn on “Pages”, and for longer advice, “Blog”. Both are under “More actions”, then “Plugins”, at $1 a month each."
+    },
+    {
+      "type": "image",
+      "name": "produs-public-desk",
+      "alt": "Product page for “Wide handle mug”: only 4 left, $23.00, sizes, colors and a description",
+      "caption": "An example product. The price, the stock, the size and “dishwasher safe” each answer a question a buyer would ask."
+    },
+    {
+      "type": "image",
+      "name": "blog",
+      "alt": "The article “What size air conditioner do you need?” in the editor, with a title, cover, text and the “Publish now” button",
+      "caption": "An example article. The title is the customer's question, and the first sentence answers it with numbers."
+    },
+    {
+      "type": "p",
+      "text": "Write the search title yourself as well, with the service and the town. It is under “More actions”, then “How it looks in Google”."
+    },
+    {
+      "type": "image",
+      "name": "google-titlu",
+      "alt": "The “How it looks in Google” window with the title “AC Installation in One Day, Arlington VA” and a description starting at $490",
+      "caption": "The title names the service and the town. The description gives the price and the warranty."
+    },
+    {
+      "type": "h2",
+      "text": "What doesn't help, even when it's sold as AI search optimization"
+    },
+    {
+      "type": "p",
+      "text": "For its AI answers, Google asks for [no special files and no special markup](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Names like GEO and AEO describe the same work you do for ordinary search."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**An llms.txt file.** Google Search doesn't use it.",
+        "**A page for every way to word a question.** Google counts that as spam.",
+        "**Hidden text**, white on white or in a zero-size font. Also spam.",
+        "**A new date with nothing new.** Change the date only when the price or the text has changed.",
+        "**Copied text.** Use what nobody else has: photos of your own jobs and your own prices."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to check whether you show up in ChatGPT and Claude"
+    },
+    {
+      "type": "p",
+      "text": "Once a month, ask both programs the same five questions and note the answers. They vary from person to person, because ChatGPT can use [what it remembers and your rough location](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Start with a clean chat",
+          "text": "In ChatGPT, open a Temporary Chat. If you see a personalization option, select “Unpersonalized”. That way it doesn't answer from what it knows about you. It can still guess your area, which is why the questions name the town."
+        },
+        {
+          "title": "Turn on web search",
+          "text": "In ChatGPT, press “+” and pick “Web search”. In Claude it is [behind the “+” button](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) as well. If the option is not there, Claude decides by itself when to search."
+        },
+        {
+          "title": "Ask the questions",
+          "text": "Copy them from below and put in your service and town. Keep the wording the same every month."
+        },
+        {
+          "title": "Open the sources",
+          "text": "See which pages were cited and what they say. That shows you what yours is missing."
+        }
+      ]
+    },
+    {
+      "type": "template",
+      "title": "The five questions",
+      "text": "1. Who does [service] in [town]? Name three businesses and tell me where you found them.\n2. How much does [service] cost in [town], and what does the price include?\n3. I need [service] on Saturday. Who can I call in [town]?\n4. What do you know about [business name] in [town]?\n5. Who would you choose for [service] in [town], and why?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Month",
+        "Question",
+        "Program",
+        "Are we named?",
+        "Source cited",
+        "What we do"
+      ],
+      "rows": [
+        [
+          "January",
+          "1",
+          "ChatGPT",
+          "No",
+          "A business directory",
+          "Check that we are listed there"
+        ],
+        [
+          "January",
+          "2",
+          "Claude",
+          "No",
+          "Another firm's price page",
+          "Put our prices on the service page"
+        ],
+        [
+          "February",
+          "4",
+          "ChatGPT",
+          "Yes",
+          "Our own site",
+          "Update the opening hours, they are out of date"
+        ]
+      ],
+      "caption": "A made-up example of a filled table. Five questions in two programs make ten rows a month."
+    },
+    {
+      "type": "p",
+      "text": "If an answer has the wrong price, open its source. If the source is your site, change the text. If it is a directory or an old Facebook page, correct it there."
+    },
+    {
+      "type": "h2",
+      "text": "What a Zafirok site does, and what is left to you"
+    },
+    {
+      "type": "p",
+      "text": "On your own domain, the site lets every robot in and keeps its own map, sitemap.xml, with pages, products and articles. Products, rentals and articles also carry data that search engines read directly."
+    },
+    {
+      "type": "p",
+      "text": "The facts are yours to supply: real prices, your own photos, current hours, answers to questions. We don't create an llms.txt file, and we don't promise a place in an answer."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long until I appear in ChatGPT?",
+      "answer": "OpenAI doesn't say. The site has to be read and found through search first. Google says a crawl takes [a few days to a few weeks](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl), and it does not promise to show the page."
+    },
+    {
+      "question": "Can I pay to be recommended?",
+      "answer": "The official pages about search in ChatGPT and Claude, read on January 1, 2027, don't describe a fee for being cited. They talk about robots, relevance and sources."
+    },
+    {
+      "question": "If I block GPTBot, do I disappear from ChatGPT?",
+      "answer": "Not because of that. GPTBot collects text for training. OAI-SearchBot is the one that matters for search."
+    },
+    {
+      "question": "Does a Google Business Profile help?",
+      "answer": "It helps in Google's local search. Keep your details the same everywhere, because an old phone number on another site can end up in an answer."
+    },
+    {
+      "question": "Should I write differently for AI?",
+      "answer": "No. Google says there is no need to cut text into pieces or rewrite it for AI. Write for the person who will call you, with the number and its condition in plain view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI: the robots and what each one does",
+      "url": "https://developers.openai.com/api/docs/bots"
+    },
+    {
+      "title": "OpenAI: searching the web with ChatGPT",
+      "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+    },
+    {
+      "title": "OpenAI: how search results are ranked",
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+    },
+    {
+      "title": "Anthropic: Claude's robots and how to block them",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+    },
+    {
+      "title": "Anthropic: web search in Claude",
+      "url": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search"
+    },
+    {
+      "title": "Google: guide to AI answers in Search",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    {
+      "title": "Google: the setting for AI answers",
+      "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls"
+    },
+    {
+      "title": "Google: spam policies",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "title": "Microsoft: what works in AI search",
+      "url": "https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works"
+    }
+  ],
+  "action": {
+    "title": "Put your business facts on your own site",
+    "text": "Write down your services, prices and hours, publish, and connect your domain. The first 3 days after publishing are free, then the site costs $12 a year.",
+    "label": "Create your site"
+  }
+}

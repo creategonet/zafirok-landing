@@ -1,0 +1,288 @@
+{
+  "slug": "rata-de-conversie-landing-page",
+  "title": "Cum știi dacă landing page-ul aduce clienți: cifre simple",
+  "seoTitle": "Rata de conversie la un landing page: calcul simplu · Zafirok",
+  "description": "Patru numere îți spun dacă pagina aduce clienți. Formula, un exemplu calculat, câți vizitatori îți trebuie și un tabel de copiat pentru fiecare lună.",
+  "excerpt": "Vizitatori, cereri, apeluri și clienți: din patru numere afli rata de conversie și cât te costă un client. Vezi calculul, ce schimbi întâi și tabelul pe care îl completezi lunar.",
+  "summary": [
+    "Notezi patru numere pe lună: **vizitatori, cereri, apeluri, clienți**.",
+    "Rata de conversie = (cereri + apeluri) împărțit la vizitatori.",
+    "La 20 sau 50 de vizitatori, rata sare de la o zi la alta. Compară luni întregi.",
+    "Cifrele arată și ce repari întâi: pagina, răspunsul tău sau numărul de oameni care intră."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Ca să știi dacă un landing page își face treaba, numeri la sfârșitul lunii câți dintre cei care au intrat te-au contactat și câți au plătit. Îți trebuie patru numere: vizitatori, cereri, apeluri și clienți. Aduni cererile cu apelurile, împarți la vizitatori și ai rata de conversie."
+    },
+    {
+      "type": "p",
+      "text": "Un exemplu: 400 de vizitatori, 12 cereri și 8 apeluri înseamnă 20 de contacte, deci o rată de 5%. Dacă 5 dintre ei au cumpărat, împarți banii cheltuiți la 5 și afli cât te-a costat un client. Vezi de unde iei fiecare număr și ce schimbi când unul e prea mic."
+    },
+    {
+      "type": "image",
+      "name": "statistici",
+      "alt": "Fila „Statistici” a unui site: 107 vizitatori, 108 intrări, 133 de afișări de pagini, 4 cereri, 7 apăsări pe telefon și conversie 3,7 %",
+      "caption": "Cifre de probă, puse pentru exemplu. De aici iei vizitatorii și cererile; apăsările pe telefon stau separat."
+    },
+    {
+      "type": "h2",
+      "text": "De unde iei cele patru numere"
+    },
+    {
+      "type": "p",
+      "text": "Primele două sunt în statisticile site-ului, al treilea în telefonul tău, iar al patrulea în caietul sau programul în care ții lucrările."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Numărul",
+        "Unde îl găsești",
+        "La ce să fii atent"
+      ],
+      "rows": [
+        [
+          "Vizitatori",
+          "În editor: „Mai multe acțiuni”, „Statistici”, apoi la „Perioada” alegi „Luna trecută”",
+          "Cine revine în altă zi e numărat din nou"
+        ],
+        [
+          "Cereri",
+          "Același ecran, cifra „Cereri”. Numele și mesajele sunt în fila „Cereri”",
+          "Scade cererile de probă și mesajele fără rost"
+        ],
+        [
+          "Apeluri",
+          "Lista de apeluri a telefonului, comparată cu „Ultimele apăsări pe telefon”",
+          "Întreabă-l pe om de unde are numărul. Cine a trimis și o cerere se numără o singură dată"
+        ],
+        [
+          "Clienți",
+          "Caietul, factura sau programul tău",
+          "Numeri doar oamenii care au plătit. Ofertele trimise nu intră aici"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Vizitele pe care le faci tu, după ce deschizi site-ul din editor, nu intră în calcul în ziua aceea. Nici roboții nu se numără."
+    },
+    {
+      "type": "h3",
+      "text": "Ce îți spun apăsările pe telefon"
+    },
+    {
+      "type": "p",
+      "text": "Îți spun câți au apăsat pe număr și cam câți au și sunat. Dacă omul a lipsit de pe site cel puțin 10 secunde, scrie „Probabil a sunat”. Dacă s-a întors repede, scrie „Fără apel, poate o apăsare din greșeală”. Apelul în sine se vede numai în telefonul tău, așa că verifică ora."
+    },
+    {
+      "type": "image",
+      "name": "statistici-telefon",
+      "alt": "Lista „Ultimele apăsări pe telefon”: cinci rânduri cu „Probabil a sunat” și unul cu „Fără apel, poate o apăsare din greșeală”, fiecare cu data, ora și sursa",
+      "caption": "Ora și sursa stau pe fiecare rând. Caută aceeași oră în lista de apeluri și vezi dacă ați vorbit."
+    },
+    {
+      "type": "h2",
+      "text": "Cum calculezi rata de conversie și costul unui client"
+    },
+    {
+      "type": "p",
+      "text": "Împarți contactele la vizitatori, apoi banii la contacte și la clienți. Sunt trei împărțiri, le faci cu calculatorul din telefon."
+    },
+    {
+      "type": "sum",
+      "title": "O lună de landing page (exemplu, cifre inventate)",
+      "rows": [
+        [
+          "Vizitatori",
+          "400"
+        ],
+        [
+          "Cereri + apeluri",
+          "12 + 8 = 20 de contacte"
+        ],
+        [
+          "Rata de conversie",
+          "20 : 400 = 5%"
+        ],
+        [
+          "Clienți",
+          "5, adică unul din patru contacte"
+        ],
+        [
+          "Bani cheltuiți pe reclamă",
+          "2.400 de lei"
+        ],
+        [
+          "Cost pe contact (cost pe lead)",
+          "2.400 : 20 = 120 de lei"
+        ]
+      ],
+      "total": [
+        "Cost pe client",
+        "2.400 : 5 = 480 de lei"
+      ],
+      "text": "Compară 480 de lei cu ce îți rămâne dintr-o lucrare, după materiale și muncă. Dacă îți rămân 1.000, pagina și reclama își scot banii. Dacă îți rămân 400, pierzi la fiecare client."
+    },
+    {
+      "type": "note",
+      "title": "Cifra „Conversie” din Zafirok numără numai cererile",
+      "text": "În exemplul de mai sus, site-ul ar arăta 12 : 400 = 3%, fiindcă nu știe care apăsări pe telefon au devenit discuții. Dacă la tine se sună mult, calculează singur rata cu tot cu apeluri și folosește în fiecare lună aceeași formulă."
+    },
+    {
+      "type": "h2",
+      "text": "Câți vizitatori îți trebuie ca să judeci pagina"
+    },
+    {
+      "type": "p",
+      "text": "Câteva sute, ca să vezi o problemă mare. La 20 de vizitatori, o singură cerere în plus îți mută rata de la 5% la 10%, iar asta ține de noroc. Aceeași rată de 5% înseamnă lucruri diferite, după câți oameni au intrat:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Vizitatori și contacte",
+        "Rata calculată",
+        "Între ce valori poate fi, de fapt"
+      ],
+      "rows": [
+        [
+          "20 și 1",
+          "5%",
+          "între 1% și 24%"
+        ],
+        [
+          "100 și 5",
+          "5%",
+          "între 2% și 11%"
+        ],
+        [
+          "400 și 20",
+          "5%",
+          "între 3% și 8%"
+        ],
+        [
+          "1.000 și 50",
+          "5%",
+          "între 4% și 7%"
+        ]
+      ],
+      "caption": "Calculul nostru, rotunjit, cu metoda Wilson pentru procente, la nivelul obișnuit de 95%."
+    },
+    {
+      "type": "p",
+      "text": "Metoda e descrisă în [manualul de statistică NIST](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm), dacă vrei s-o verifici. În practică, compari luni întregi. O săptămână cu 30 de intrări nu e motiv nici de bucurie, nici de spaimă."
+    },
+    {
+      "type": "image",
+      "name": "statistici-grafic",
+      "alt": "Graficul „Vizitatori pe zile”, cu coloane care cresc și scad de la 2 la 12 vizitatori pe zi, și filele „Grafic” și „Tabel”",
+      "caption": "Într-o zi 3 vizitatori, în următoarea 6. Ca să vezi lunile, alege „Pe luni” la „Grupare”."
+    },
+    {
+      "type": "p",
+      "text": "Ce e stricat repari pe loc, oricâți vizitatori ai avea: un număr de telefon greșit, un formular care nu trimite, un preț vechi."
+    },
+    {
+      "type": "h2",
+      "text": "Ce schimbi întâi, în funcție de cifre"
+    },
+    {
+      "type": "p",
+      "text": "Te uiți unde se pierd cei mai mulți oameni: înainte să intre, pe pagină sau după ce te-au contactat. De acolo începi."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce vezi",
+        "Unde e problema, de obicei",
+        "Ce faci întâi"
+      ],
+      "rows": [
+        [
+          "Mulți vizitatori, aproape nicio cerere",
+          "Pe primul ecran sau la oamenii pe care îi aduci",
+          "Trimite o cerere de probă, apoi pune sus oferta, prețul „de la” și formularul"
+        ],
+        [
+          "Cereri destule, puțini clienți",
+          "După cerere: răspunzi târziu sau omul află abia la telefon prețul ori zona",
+          "Sună în aceeași zi, scrie pe pagină prețul și unde lucrezi, pune o întrebare în formular"
+        ],
+        [
+          "Puțini vizitatori",
+          "Pagina n-a avut ocazia să arate ce poate",
+          "Leagă domeniul tău, fiindcă adresa cu 2-site.com nu apare în Google. Trimite linkul clienților vechi, pune-l pe rețele și în profilul Google, apoi încearcă o reclamă mică"
+        ],
+        [
+          "Un canal aduce oameni, dar nicio cerere",
+          "Ce ai promis acolo nu se potrivește cu pagina",
+          "Schimbă textul anunțului sau fă o pagină pentru el"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pentru ultimul rând, deschide „De unde vin vizitatorii”: fiecare sursă are alături intrările și cererile. Dacă plătești reclamă, pune etichete în link, după modelul din articolul despre [landing page-ul pentru reclame](blog:landing-page-reclame). Dacă formularul pare vinovat, vezi [ce câmpuri păstrezi](blog:formular-de-contact)."
+    },
+    {
+      "type": "image",
+      "name": "statistici-surse",
+      "alt": "Tabelul „De unde vin vizitatorii” cu Google, Facebook, Instagram, intrări directe și TikTok, iar sub el „Canale”, „Pagini”, „Dispozitive” și „Campanii”",
+      "caption": "Uită-te la cele două cifre de pe rând. În acest exemplu, Google are 41 de intrări și 2 cereri, TikTok 6 intrări și nicio cerere."
+    },
+    {
+      "type": "p",
+      "text": "Schimbă câte un singur lucru și notează data. Altfel, peste o lună nu mai știi dacă a ajutat prețul pus sus sau poza nouă. Google recomandă, la testele din reclame, [două-trei săptămâni de așteptare](https://support.google.com/google-ads/answer/6318747) înainte de a trage o concluzie (verificat la 1 ianuarie 2027); la un trafic mic, lasă o lună întreagă."
+    },
+    {
+      "type": "h2",
+      "text": "Tabelul pe care îl completezi în prima zi a lunii"
+    },
+    {
+      "type": "p",
+      "text": "Îl completezi în zece minute. După trei luni pui tabelele alături și vezi dacă rata crește sau scade."
+    },
+    {
+      "type": "template",
+      "title": "Raportul lunii, de copiat",
+      "text": "Luna: [ianuarie]\nBani cheltuiți pe reclamă: [suma]\nVizitatori: [număr]\nCereri, fără cele de probă: [număr]\nApeluri venite de pe site: [număr]\nTotal contacte: [cereri + apeluri]\nClienți care au plătit: [număr]\n\nRata de conversie: [contacte : vizitatori × 100] %\nCost pe contact: [bani : contacte]\nCost pe client: [bani : clienți]\n\nDe unde au venit cele mai multe cereri: [sursa]\nCe am schimbat luna asta: [un singur lucru, cu data]\nCe schimb luna viitoare: [un singur lucru]"
+    },
+    {
+      "type": "p",
+      "text": "Completează-l chiar la început de lună: în Zafirok, fila „Cereri” păstrează mesajele 30 de zile, iar cifrele din „Statistici” rămân 25 de luni."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Ce rată de conversie e bună pentru un landing page?",
+      "answer": "Nu există o cifră valabilă pentru toți: un montaj de 3.000 de lei și un curs gratuit nu se compară. Compară-te cu luna ta trecută și vezi dacă un client te costă mai puțin decât îți aduce."
+    },
+    {
+      "question": "De ce are Facebook mai multe clickuri decât am eu vizite?",
+      "answer": "O parte dintre oameni închid pagina înainte să se încarce, iar alții apasă de două ori. Cele două programe numără și diferit. Folosește mereu aceeași sursă pentru același rând din tabel."
+    },
+    {
+      "question": "Îmi trebuie Google Analytics?",
+      "answer": "Pentru cele patru numere, nu. În Zafirok nici nu ai unde să pui codul lui: statisticile sunt deja în site, fără cookie-uri. Dacă vrei să urmărești ce face omul pas cu pas pe pagină, ai nevoie de alt instrument."
+    },
+    {
+      "question": "Cum număr pe cei care mi-au scris pe WhatsApp sau pe Facebook?",
+      "answer": "Statisticile nu îi văd. Întreabă-i de unde au aflat de tine și trece-i în tabel pe un rând separat, ca să nu amesteci rata paginii cu mesajele venite din altă parte."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST: intervale de încredere pentru procente",
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+    },
+    {
+      "title": "Google Ads: cât lași un experiment să meargă",
+      "url": "https://support.google.com/google-ads/answer/6318747"
+    }
+  ],
+  "action": {
+    "title": "O pagină care își numără vizitatorii",
+    "text": "În Zafirok, statisticile vin cu site-ul: vizitatori, cereri, apăsări pe telefon și surse. Alege un șablon, publică, iar luna viitoare completezi primul tabel.",
+    "label": "Fă un landing page"
+  }
+}

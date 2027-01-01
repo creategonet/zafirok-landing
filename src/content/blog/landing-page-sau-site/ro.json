@@ -1,0 +1,262 @@
+{
+  "slug": "landing-page-sau-site",
+  "title": "Landing page sau site cu mai multe pagini: cum alegi",
+  "seoTitle": "Landing page sau site cu mai multe pagini · Zafirok",
+  "description": "Landing page sau site: tabel de comparație, cinci meserii luate pe rând, un test de zece minute cu întrebările clienților și costul pe an.",
+  "excerpt": "Alegi după câte lucruri vinzi și după cum ajung oamenii la tine. Un tabel, cinci meserii și un test scurt te ajută să hotărăști azi.",
+  "summary": [
+    "**Landing page**: vinzi un singur lucru și aduci tu oamenii, din reclame sau postări.",
+    "**Site cu mai multe pagini**: ai servicii diferite, fiecare cu prețul și întrebările lui, căutate după nume.",
+    "Dacă eziți, începi cu o pagină și adaugi altele pe același site. Adresa rămâne aceeași.",
+    "În Zafirok: 12 $ pe an cu o pagină, 24 $ pe an cu mai multe, plus domeniul."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Alege un landing page dacă vinzi un singur lucru și aduci tu oamenii la el, din reclame sau din postări. Alege un site cu mai multe pagini dacă ai servicii diferite, fiecare cu prețul și întrebările lui, iar clienții le caută după nume."
+    },
+    {
+      "type": "p",
+      "text": "Dacă nu te poți hotărî, începe cu o singură pagină și adaugă altele când ai ce scrie pe ele. Site-ul și adresa rămân aceleași. Testul de mai jos durează zece minute și pornește de la întrebările clienților tăi."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "Site-ul firmei Clima Nord: meniu cu Servicii, Prețuri, Ce include, Întrebări și Contact, titlu despre montaj, curățare și reparații și un formular de cerere",
+      "caption": "Varianta din mijloc: o singură pagină cu mai multe servicii. Meniul duce la secțiuni din aceeași pagină. Firma e un exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Care e diferența dintre un landing page și un site cu mai multe pagini"
+    },
+    {
+      "type": "p",
+      "text": "Landing page-ul duce un singur mesaj până la un singur buton. Site-ul cu mai multe pagini dă fiecărui mesaj pagina lui și îl lasă pe om să aleagă. De aici vin și celelalte diferențe."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Landing page",
+        "Site cu mai multe pagini"
+      ],
+      "rows": [
+        [
+          "Câte mesaje",
+          "Unul: o ofertă, un preț, un buton",
+          "Câte unul pe pagină: un serviciu, prețurile, lucrările, echipa"
+        ],
+        [
+          "De unde vin oamenii",
+          "Îi aduci tu: reclame, postări, cod QR",
+          "Și din căutări, după numele serviciului, dacă ai domeniul tău"
+        ],
+        [
+          "În Google",
+          "Un singur titlu și un singur text",
+          "Titlu și text separat pentru fiecare serviciu"
+        ],
+        [
+          "Ce pregătești",
+          "Un text și 3-5 poze",
+          "Câte un text și câteva poze pentru fiecare pagină"
+        ],
+        [
+          "Cât costă în Zafirok",
+          "12 $ pe an",
+          "12 $ pe an și 1 $ pe lună pentru toate paginile"
+        ],
+        [
+          "Ce ții la zi",
+          "Oferta, prețul, termenul",
+          "Prețurile, pe fiecare pagină unde apar"
+        ]
+      ],
+      "caption": "Prețuri Zafirok, 1 ianuarie 2027. Domeniul se plătește separat în ambele cazuri."
+    },
+    {
+      "type": "p",
+      "text": "Rândul despre Google e valabil numai cu un domeniu al tău: pe adresa primită la publicare, terminată în 2-site.com, site-ul nu apare în căutări. Google recomandă ca fiecare pagină să aibă [un titlu clar, numai al ei](https://developers.google.com/search/docs/appearance/title-link), așa că un serviciu cu pagina lui e mai ușor de înțeles. Tot Google scrie că [niciun loc nu e garantat](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), iar paginile făcute la grămadă, numai pentru poziții, [intră la spam](https://developers.google.com/search/docs/essentials/spam-policies) (verificat la 1 ianuarie 2027). Fă o pagină numai când ai ceva de spus pe ea."
+    },
+    {
+      "type": "h2",
+      "text": "Testul cu zece întrebări: câte pagini îți trebuie"
+    },
+    {
+      "type": "p",
+      "text": "Scrie ultimele zece întrebări primite de la clienți și adună-le pe servicii. Dacă aproape toate țin de același lucru, îți ajunge o pagină. Dacă un serviciu strânge singur patru întrebări sau mai multe, merită pagina lui."
+    },
+    {
+      "type": "template",
+      "title": "Copiază și completează",
+      "text": "Ultimele 10 întrebări de la clienți, din telefon și din mesaje:\n1. [întrebarea] / ține de: [serviciul]\n2. [întrebarea] / ține de: [serviciul]\n… până la 10\n\nÎntrebări numai despre [serviciul 1]: [câte]\nÎntrebări numai despre [serviciul 2]: [câte]\nÎntrebări despre firmă (program, adresă, garanție): [câte]\n\n4 sau mai multe la un serviciu: îi faci pagina lui.\nMai puține: îi ajunge o secțiune pe pagina principală."
+    },
+    {
+      "type": "p",
+      "text": "Pragul de patru e orientativ, îl poți schimba. Testul îți arată mai ales dacă ai ce scrie. O pagină cu două fraze și un buton nu ajută pe nimeni."
+    },
+    {
+      "type": "h2",
+      "text": "Ce alege un instalator, o clinică, un atelier de mobilă, un curs și un contabil"
+    },
+    {
+      "type": "p",
+      "text": "Instalatorului și cursului le ajunge o pagină, clinica are nevoie de mai multe, iar atelierul și contabilul sunt undeva la mijloc. Iată de ce:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Instalator cu un singur serviciu: landing page.** Clientul întreabă cât costă, când veniți și ce garanție dați. Cele trei răspunsuri încap pe primul ecran, lângă formular.",
+        "**Clinică stomatologică: site cu mai multe pagini.** Cine caută un implant nu citește despre detartraj și vrea să vadă medicul înainte să sune. Pornești cu implanturi, aparate dentare, medici și prețuri.",
+        "**Atelier de mobilă: o pagină și un portofoliu.** Întrebarea de fiecare dată e „ce ați mai făcut?”. Bucătăriile și dulapurile gata făcute conving mai mult decât o pagină despre materiale.",
+        "**Curs cu grupe: landing page.** Programul, prețul, profesorul și data limită stau pe o pagină. La grupa următoare schimbi data și publici din nou. Când ai trei cursuri, fiecare primește pagina lui.",
+        "**Contabil: o pagină la început.** Lista serviciilor și un preț „de la” ajung. Paginile separate apar când ai două feluri de clienți, de exemplu firme și persoane fizice, care întreabă lucruri diferite."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă vinzi produse cu livrare sau dai lucruri în chirie, alegerea e alta: citește [cum deschizi un magazin online](blog:creare-magazin-online) sau [cum faci un site de închirieri](blog:site-inchirieri). Iar dacă ai hotărât că e landing page, ai separat [ce pui în fiecare secțiune](blog:creare-landing-page)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum treci de la o pagină la mai multe, pe același site"
+    },
+    {
+      "type": "p",
+      "text": "Pornești opțiunea „Pagini” din editor și adaugi câte o pagină, în ritmul în care ai texte. Pagina principală rămâne unde era. În Zafirok faci asta în patru pași."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Deschide „Pluginuri”",
+          "text": "În editor apeși cele trei puncte, „Mai multe acțiuni”, apoi „Pluginuri”. „Pagini” e primul rând. Apeși comutatorul din dreapta.",
+          "image": {
+            "name": "pluginuri",
+            "alt": "Fereastra „Pluginuri” din editor, cu rândurile Pagini, Portofoliu și Blog, fiecare cu +$1 pe lună și primele 3 zile gratuite",
+            "caption": "„Pagini” și „Portofoliu” sunt opțiuni separate. Pornește-o numai pe cea de care ai nevoie."
+          }
+        },
+        {
+          "title": "Citește prețul și apasă „Adaugă, 3 zile gratuit”",
+          "text": "Fereastra arată cât plătești acum și cât vei plăti. Un dolar pe lună acoperă toate paginile, până la o sută. Cele 3 zile se numără de când opțiunea apare pe site.",
+          "image": {
+            "name": "plugin-pret",
+            "alt": "Fereastra „Pornești „Pagini”?” cu prețul +$1 pe lună, primele 3 zile gratuite și butonul „Adaugă, 3 zile gratuit”",
+            "caption": "După zilele gratuite nu se ia nimic automat. Plătești numai dacă apeși „Activează”."
+          }
+        },
+        {
+          "title": "Fă pagina serviciului",
+          "text": "Sub bara de sus a apărut un rând cu paginile. Apeși „Pagină nouă” și scrii numele așa cum îl spune clientul, de exemplu „Curățare aer condiționat”. La „Pagină gata făcută” alegi „Pagina unui serviciu”: are deja loc pentru ce include, cum decurge și întrebările obișnuite. Pagina intră singură în meniu.",
+          "image": {
+            "name": "pagini-meniu",
+            "alt": "Fereastra „Pagini” din editor cu Despre noi, Servicii și Contact, adresa fiecăreia, butonul „Editează în pagină”, săgeți pentru ordine și „Pagină nouă”",
+            "caption": "Sus, rândul cu pagini. „Gestionează paginile” deschide lista, unde vezi adresa fiecăreia și îi schimbi locul."
+          }
+        },
+        {
+          "title": "Mută răspunsurile și publică",
+          "text": "Pui pe pagina nouă întrebările din test, cu răspunsurile și prețul. Pe pagina principală lași două rânduri și un buton care duce acolo: la „Acțiune la apăsare” alegi „Pagină”. Apoi apeși „Publică”."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă pe an fiecare variantă"
+    },
+    {
+      "type": "p",
+      "text": "Cu o pagină plătești 12 $ pe an, iar cu mai multe pagini 24 $ pe an. Suma crește cu fiecare opțiune pornită. Numărul paginilor nu o schimbă."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Varianta",
+        "Calculul",
+        "Pe an"
+      ],
+      "rows": [
+        [
+          "O singură pagină",
+          "12",
+          "12 $"
+        ],
+        [
+          "Site cu mai multe pagini",
+          "12 + 12 luni × 1",
+          "24 $"
+        ],
+        [
+          "Site cu mai multe pagini și portofoliu",
+          "12 + 12 luni × 2",
+          "36 $"
+        ],
+        [
+          "Site al firmei și, separat, un site pentru o ofertă",
+          "12 + 12",
+          "24 $"
+        ]
+      ],
+      "caption": "Fără domeniu. Site-ul se plătește anual, opțiunile lunar."
+    },
+    {
+      "type": "p",
+      "text": "Cele două variante de 24 $ se comportă diferit. O ofertă pusă ca pagină pe site-ul firmei folosește același domeniu și aceeași statistică. Un site separat are nevoie de domeniul lui și merită când oferta poartă alt nume decât firma. Celelalte plăți din primul an sunt în [cât costă un site](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum îți păstrezi adresa când crești"
+    },
+    {
+      "type": "p",
+      "text": "Adresa se pierde când o iei de la capăt cu alt site. Cât timp adaugi pagini la cel pe care îl ai, adresa rămâne. Patru obiceiuri te scutesc de griji:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Legi domeniul înainte să tipărești ceva.** Adresa terminată în 2-site.com se formează singură din numele site-ului. Pe cărțile de vizită, pe mașină și în anunțuri pui domeniul tău.",
+        "**Domeniul poartă numele firmei.** Un domeniu cu numele ofertei te ține pe loc când vinzi și altceva.",
+        "**Alegi bine numele fiecărei pagini.** După ce ai publicat-o, adresa ei nu se mai schimbă, chiar dacă îi modifici titlul.",
+        "**Nu ștergi site-ul ca să faci altul mai mare.** Ștergerea e definitivă. Schimbi designul și adaugi pagini pe cel existent. Ca să-l ascunzi o vreme, apeși „Retrage de pe internet”."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pagina principală poate fi și landing page?",
+      "answer": "Da, cât timp firma vinde un singur lucru. Când apar mai multe servicii, pagina principală rămâne a firmei, iar oferta primește pagina ei, pe care o pui în reclamă."
+    },
+    {
+      "question": "Ce se întâmplă dacă nu activez paginile după cele 3 zile?",
+      "answer": "Rămân pe site și vizitatorii le văd, dar nu le mai poți edita până nu apeși „Activează”. Dacă oprești opțiunea, paginile dispar de pe site și nu plătești nimic pentru ele."
+    },
+    {
+      "question": "Pot duce fiecare reclamă la altă pagină?",
+      "answer": "Da. Fiecare pagină are adresa ei, iar în reclamă o pui pe cea care vorbește despre oferta respectivă."
+    },
+    {
+      "question": "Câte linkuri încap în meniu?",
+      "answer": "Cel mult 12. Pentru o firmă mică sunt mai ușor de parcurs cinci sau șase."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Search Central: titlurile paginilor în rezultate",
+      "url": "https://developers.google.com/search/docs/appearance/title-link"
+    },
+    {
+      "title": "Google Search Central: ghidul de început pentru căutare",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google Search Central: politicile despre spam",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    }
+  ],
+  "action": {
+    "title": "Începe cu o pagină și crește de acolo",
+    "text": "Scrii ce vinzi, alegi un șablon și publici. Paginile în plus le pornești în ziua în care ai ce pune pe ele.",
+    "label": "Creează prima pagină"
+  }
+}

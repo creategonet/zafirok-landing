@@ -1,0 +1,341 @@
+{
+  "slug": "car-rental-website",
+  "title": "Car rental website: daily prices, deposit and online booking",
+  "seoTitle": "Car rental website: daily rates, deposits, booking · Zafirok",
+  "description": "What a car rental website needs on each car page, how to set daily rates and a deposit, how to take card payments, and sample terms to adapt.",
+  "excerpt": "Renters want the price for their dates, the deposit and a car that is free. Here are the steps, a sample bill for a three-day booking, terms to copy and the yearly cost.",
+  "summary": [
+    "On each car page, show the daily rate, the discounts for 3, 7, 14 and 30 days or more, the deposit and the paid extras.",
+    "The renter picks dates, sees the total and sends the booking. The same car cannot be booked twice for the same days.",
+    "Example: a site with 12 cars in 8 models, a second language and card payments costs **$60 a year**, plus the domain.",
+    "Rentals run on whole calendar days, with no hourly rates. The agreement and the deposit are handled at pickup."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A car rental website should let people see, on one page, which cars you have, what their dates cost, how big the deposit is and whether the car is free. Then they can book while you are out handing over keys."
+    },
+    {
+      "type": "p",
+      "text": "This guide is for a local fleet of 3 to 30 cars. It covers the car page, daily rates, the deposit, payments and the rental terms. To see the result first, open [Kilometru](https://demo-auto.2-site.com/en), a demonstration site, and try a booking. Nothing there is real. Its prices are in Moldovan lei (MDL); yours can be in dollars, pounds, euros or another currency."
+    },
+    {
+      "type": "h2",
+      "text": "What should a car rental website show?"
+    },
+    {
+      "type": "p",
+      "text": "Show the full price for the renter's dates, the deposit and everything that costs extra. The US Federal Trade Commission tells renters to [check card holds, mileage limits, fuel, late returns and extra driver fees](https://consumer.ftc.gov/articles/renting-car), so cover the same points on your page."
+    },
+    {
+      "type": "image",
+      "name": "masini-desk",
+      "alt": "“Cars for hire” page on the Kilometru demo site: seven models with a daily price, lower prices from 3, 7 and 30 days and how many are available today",
+      "caption": "A demonstration site. The list has room for three price steps per car. The 14-day step is on the car's own page."
+    },
+    {
+      "type": "table",
+      "head": [
+        "The renter asks",
+        "You write",
+        "Where it goes"
+      ],
+      "rows": [
+        [
+          "What do five days cost?",
+          "the daily rate and the discounts for longer rentals",
+          "car list and car page"
+        ],
+        [
+          "How much is the deposit?",
+          "the amount, with the return date in the terms",
+          "under the price"
+        ],
+        [
+          "Will we fit?",
+          "seats, luggage space, gearbox, fuel type",
+          "“Details”"
+        ],
+        [
+          "Can I get it at the airport?",
+          "a price for airport handover, a child seat, a second driver",
+          "“Extras”"
+        ],
+        [
+          "Is mileage limited?",
+          "miles per day and the price of each extra mile",
+          "description and terms"
+        ],
+        [
+          "I am 22. Can I rent?",
+          "minimum age, years of driving experience, documents to bring",
+          "rental terms"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you set daily rates?"
+    },
+    {
+      "type": "p",
+      "text": "Enter a price for one day, then the percentage you take off longer rentals and the number of days where each discount starts. The discount covers the whole rental: if 10% off starts at 3 days, all three days get cheaper."
+    },
+    {
+      "type": "image",
+      "name": "masini-produs",
+      "alt": "“Large 4x4 SUV” page: MDL 2,000 a day, lower prices from 3, 7, 14 and 30 days, a deposit of MDL 12,000, 11 to 13 January selected and a total of MDL 5,400",
+      "caption": "Once the renter picks three days, the “3+ days” step lights up and the total appears beside “Book”."
+    },
+    {
+      "type": "sum",
+      "title": "Example: a $60 car for 3 days, with a child seat and airport handover",
+      "rows": [
+        [
+          "Car, 3 days × $60",
+          "$180.00"
+        ],
+        [
+          "Child seat, 3 days × $5",
+          "$15.00"
+        ],
+        [
+          "10% off everything charged by the day",
+          "−$19.50"
+        ],
+        [
+          "Airport handover, charged once",
+          "$30.00"
+        ]
+      ],
+      "total": [
+        "Total to pay",
+        "$205.50"
+      ],
+      "text": "The deposit is shown on its own line and stays out of the total. Extras charged once are not discounted."
+    },
+    {
+      "type": "p",
+      "text": "Check what the last day before each discount costs. With 20% off at 7 days and 28% off at 14, this $60 car costs $624 for 13 days and $604.80 for 14, so keeping it longer costs less. Set the 14-day discount at 25% and two weeks come to $630."
+    },
+    {
+      "type": "note",
+      "title": "A rental day is a calendar day",
+      "text": "The first and the last day both count. Monday 10 a.m. to Tuesday 10 a.m. is two days, and the car stays booked on Tuesday. If you charge by 24-hour periods, say so on the site and enter those rentals yourself under “New booking”, where there is a “Discount” field."
+    },
+    {
+      "type": "h2",
+      "text": "How do you put your cars online?"
+    },
+    {
+      "type": "p",
+      "text": "In Zafirok you work in “Rentals”, a module that needs the Standard Package. If you only want the website, start from the “Kilometru” template or turn on “Rentals” under “Plugins” in the site editor. The fields are the same, but that route has no demonstration mode: visitors can book the sample cars straight away, so delete them first."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Choose “Cars”",
+          "text": "Sign up through the [car rental link](https://factory.zafirok.com/setup?type=other&modules=rentals&rentals=cars&lang=en). Under “What do you rent out?” pick “Cars” and “New demo website”, then press “Set it up”. You get 7 sample cars with prices and a calendar. It stays a demonstration, with no payments and no messages, until you switch it to real use.",
+          "image": {
+            "name": "inchirieri-ce",
+            "alt": "“What do you rent out?” screen with cards for construction tools, heavy machinery, cars and dresses, the “New demo website” option and the “Set it up” button",
+            "caption": "Tools are selected in the picture. You want the “Cars” card."
+          }
+        },
+        {
+          "title": "Switch to real use and set the currency",
+          "text": "Look around the demonstration first. Then press “Use it for real” and choose “Delete them”, which clears the sample cars, the trial bookings and the sample discounts for longer rentals. Enter your own discounts under “Discounts”, “For longer rentals”. Prices start in Moldovan lei and the currency can be changed only while there are no bookings, so open “Settings”, “Business” right away and pick yours."
+        },
+        {
+          "title": "Fill in the first car",
+          "text": "Go to “Inventory” and press “Add car”. Add up to 8 photos, the name, “Price per day” and “Deposit”. Under “Discount for longer rentals” keep “Same as all” to use the shared discounts, or choose “Only here”. Gearbox, fuel and seats go under “Details”.",
+          "image": {
+            "name": "produs-inchiriat",
+            "alt": "Rental item window with photos, name, category, a price of $28 per day, a $150 deposit, discounts from 3, 7 and 14 days and a list of extras",
+            "caption": "The picture shows a rotary hammer. A car has the same fields."
+          }
+        },
+        {
+          "title": "Number identical cars",
+          "text": "Three identical hatchbacks are one item with three units. Give each unit its plate number. The renter chooses the model and the system sets aside one free car. Mark a car as “In repair” and it is no longer offered. A different gearbox or a different price means a separate item.",
+          "image": {
+            "name": "produs-bucati",
+            "alt": "An item page in the inventory with the January calendar and the “Units” list: four units with serial numbers, one of them in repair",
+            "caption": "Four units of one item. One is in repair, so the calendar shows at most three free."
+          }
+        },
+        {
+          "title": "Add the child seat and airport handover",
+          "text": "Under “Extras” press “Add extra”. Charge the seat “Per day” and set its stock to “Counted”, so you never promise a fifth seat when you own four. Charge airport handover “Once” and choose the type “Delivery”, which makes the site ask for an address."
+        },
+        {
+          "title": "Choose how you get paid",
+          "text": "Open “Settings”, then “Payment”. Cash at pickup and bank transfer are switched on here, cards in the site editor.",
+          "image": {
+            "name": "plata-inchirieri",
+            "alt": "“Payment” window with “Cash at pickup” and “Bank transfer” switched on, a payee and a payment reference, and an “Open the editor” button next to Card",
+            "caption": "Toolyard is an example company, and its account number is left out. Add yours here. Renters see the details after they send a booking."
+          }
+        },
+        {
+          "title": "Check it on your phone",
+          "text": "Open a car page on your phone, pick three days and see whether the price, the deposit and “Book” are easy to find. Remove any template text or links that are not yours."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you avoid double bookings?"
+    },
+    {
+      "type": "p",
+      "text": "Keep every booking in one calendar, including the ones that come by phone. When you add a caller under “New booking”, those days close on the website too, and the system refuses a second booking for the same car."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Website requests wait for your confirmation. They hold the days for 48 hours and then expire. You can change that under “Bookings from the site”.",
+        "When a car goes in for service or you need it yourself, press a free day in the calendar and choose “Block the unit”.",
+        "If cleaning takes a full day, enter 1 under “Preparation after each rental”."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The calendar and the emails customers receive are covered in the [rental website guide](blog:site-inchirieri)."
+    },
+    {
+      "type": "h2",
+      "text": "How do you take card payments and a deposit?"
+    },
+    {
+      "type": "p",
+      "text": "A card payment covers the whole booking at once. You cannot charge part of it in advance, and the site does not place a hold on the renter's card. Collect the deposit at pickup, in cash or by bank transfer, and press “Deposit taken” in the booking."
+    },
+    {
+      "type": "p",
+      "text": "Cards go through your own Stripe account. In the US the [standard price is 2.9% + $0.30](https://stripe.com/payments/pricing) for a domestic card, or $6.26 on the $205.50 booking above. In Ireland it is [1.5% + €0.25](https://stripe.com/ie/payments/pricing) for a standard European card, and in the UK [1.5% + £0.20](https://stripe.com/gb/payments/pricing) for a standard UK card. Prices checked on January 1, 2027. If a paid rental is canceled, you send the money back from Stripe yourself."
+    },
+    {
+      "type": "h2",
+      "text": "What goes in the rental terms?"
+    },
+    {
+      "type": "p",
+      "text": "Say who may drive, what the price includes, what happens if the car is late and when the deposit comes back. Paste the text under “Settings”, “Terms”, where you have 1,800 characters. Renters check a box to accept it before they send the booking. The sample below fits that limit. Have a local lawyer read it first."
+    },
+    {
+      "type": "template",
+      "title": "Car rental terms, a sample to adapt",
+      "text": "1. The driver is at least [23] and has held a license for [2] years. Bring the license and a passport or ID card.\n2. Prices are per calendar day. The first and last day both count.\n3. The price includes [150] miles a day. Each extra mile costs [$0.25].\n4. The car leaves with a full tank and comes back full. Otherwise you pay for the missing fuel.\n5. Only drivers named in the agreement may drive. Add a second driver when you book.\n6. The car may leave [state / country] only with our written consent.\n7. The deposit shown for each car is paid at pickup, by [cash / transfer], and returned within [number] days after we check the car together.\n8. We deduct only for missing fuel, extra days and miles, fines from your rental dates, and damage supported by photos and a repair estimate. You do not pay for normal wear.\n9. Insurance included: [type and limit of cover]. For damage you cause, you pay at most [amount].\n10. Call before the return time if you are running late. Each extra day costs the daily price.\n11. Free cancellation until [24 hours] before pickup.\n12. After an accident, call the emergency number first, then us: [phone]."
+    },
+    {
+      "type": "p",
+      "text": "Rules differ by country. These points were checked on January 1, 2027:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**EU:** renters must be told about a deposit before they are bound by the contract, and the 14-day right to cancel does not cover car rental for set dates ([Directive 2011/83](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927), articles 6 and 16). The [European Consumer Centres](https://www.eccnet.eu/consumer-rights/what-are-my-consumer-rights/travel-and-passenger-rights/road-travel-rights/car) tell renters to inspect the car with your staff and take photos.",
+        "**UK:** vehicle rental for an agreed date is [outside the 14-day cancellation right](https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales). Charges for canceling or for breaking the contract still have to be fair, and the [official guidance](https://www.gov.uk/guidance/writing-a-fair-contract-for-customers) explains what that means.",
+        "**US:** state laws and insurance policies differ, so there is no single rule to copy. Ask a lawyer and your insurer before you fill in points 1 and 9."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How much does a car rental website cost per year?"
+    },
+    {
+      "type": "p",
+      "text": "You pay $12 for the site, plus a monthly fee for rentals that depends on how many models you show. Ten identical cars count as one."
+    },
+    {
+      "type": "sum",
+      "title": "Example: 12 cars in 8 models, English plus one more language",
+      "rows": [
+        [
+          "Website",
+          "$12"
+        ],
+        [
+          "Rentals, 6 to 25 items: $2 × 12 months",
+          "$24"
+        ],
+        [
+          "One extra language: $1 × 12 months",
+          "$12"
+        ],
+        [
+          "Card payments: $1 × 12 months",
+          "$12"
+        ]
+      ],
+      "total": [
+        "Per year, without the domain",
+        "$60"
+      ],
+      "text": "To run rentals inside Zafirok as well, add the Standard Package: $9 a month, or $108 a year, for a total of $168. It includes one administrator, and each employee who works with bookings adds $3 a month. Zafirok prices on January 1, 2027."
+    },
+    {
+      "type": "p",
+      "text": "You are charged for these options only after you press “Activate”. For other budgets, see [what a website costs](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "h2",
+      "text": "What still happens offline?"
+    },
+    {
+      "type": "p",
+      "text": "You sign the agreement at pickup, on paper or however your lawyer set it up. The site does not write contracts, check licenses or track mileage, and it does not sync with car rental marketplaces. Arrange the pickup time by phone once you confirm the booking."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Will my site show up in Google for “car rental near me”?",
+      "answer": "Only once it runs on your own domain. The address you start with, on 2-site.com, is not shown in search. Nobody can promise a position. A separate page for each model, with its price, photos and your town, gives Google something to match."
+    },
+    {
+      "question": "Is a website better than listing my cars on a marketplace?",
+      "answer": "You can have both. A marketplace brings people who have never heard of you. Your own site is the address you print on a business card, give to a hotel or send to a repeat customer. Enter marketplace rentals under “New booking” so the same car is not promised twice."
+    },
+    {
+      "question": "Can renters cancel by themselves?",
+      "answer": "Yes, before the first rental day and only if they have not paid yet. After payment they contact you, and you cancel and refund."
+    },
+    {
+      "question": "Can I rent cars by the hour?",
+      "answer": "Not with this calendar. It counts whole days, so it suits daily and weekly rentals. For car sharing by the hour, look for software built for it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FTC, Renting a car",
+      "url": "https://consumer.ftc.gov/articles/renting-car"
+    },
+    {
+      "title": "Directive 2011/83/EU, articles 6 and 16",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927"
+    },
+    {
+      "title": "European Consumer Centres Network, Car rental",
+      "url": "https://www.eccnet.eu/consumer-rights/what-are-my-consumer-rights/travel-and-passenger-rights/road-travel-rights/car"
+    },
+    {
+      "title": "Business Companion, Consumer contracts: distance sales",
+      "url": "https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales"
+    },
+    {
+      "title": "GOV.UK, Writing a fair contract for customers",
+      "url": "https://www.gov.uk/guidance/writing-a-fair-contract-for-customers"
+    },
+    {
+      "title": "Stripe, pricing",
+      "url": "https://stripe.com/payments/pricing"
+    }
+  ],
+  "action": {
+    "title": "Put your first car online",
+    "text": "Sign up, choose “Cars” and look around the calendar with the sample fleet. Swap in your own cars when you are ready.",
+    "label": "Start with your cars"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "slug": "online-store-terms-and-return-policy",
+  "title": "Return policy template, shipping policy and terms for your online store",
+  "seoTitle": "Return policy template, shipping and store terms · Zafirok",
+  "description": "Copy a short return policy template and a shipping policy template, fill in the gaps, and see what US, UK and EU rules ask of an online store.",
+  "excerpt": "Two short templates you can copy today, one for shipping and one for returns, with the rules behind them: 14 days in the UK and the EU, and what the FTC and New York ask for.",
+  "summary": [
+    "A shipping page answers four things: cost, time, places you serve, and what to do with a damaged parcel.",
+    "A return page answers four more: how many days, where to send it, who pays, and when the money comes back.",
+    "UK and EU buyers get at least **14 days**. In the US you mostly set the rule yourself, and then you have to keep it.",
+    "Copy the templates below, fill in the brackets, and ask a lawyer to read the result."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Before the first sale, your store needs three pages: delivery (how the order reaches the buyer), returns (how they send it back) and the terms of the sale. A good return policy template fits on one phone screen and states the number of days, the return address and who pays. A shipping policy can be just as short."
+    },
+    {
+      "type": "p",
+      "text": "Both templates are here, ready to copy. Next to them are the rules for the United States, the United Kingdom and the European Union, checked on January 1, 2027. Fill in your own facts, then have a lawyer read the final version."
+    },
+    {
+      "type": "image",
+      "name": "pagina-livrare-publica",
+      "alt": "The “Delivery” page on the Clay & Fire store: courier $8, free from $100, 2-5 business days, payment methods and contact details",
+      "caption": "The delivery page as a buyer sees it. The pottery studio and the figures in the screenshots are an example."
+    },
+    {
+      "type": "h2",
+      "text": "What should each page tell the buyer?"
+    },
+    {
+      "type": "p",
+      "text": "Each page should answer the questions people ask before they pay. Use this table to check the pages you already have."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Page",
+        "What buyers ask",
+        "What you write"
+      ],
+      "rows": [
+        [
+          "Delivery",
+          "How much? How long? Do you ship to me? What if it arrives broken?",
+          "Price, days, places, steps on arrival"
+        ],
+        [
+          "Returns",
+          "How many days do I have? Where do I send it? Who pays? When do I get my money?",
+          "Deadline, address, cost, refund date"
+        ],
+        [
+          "Terms",
+          "Who is selling? When is my order accepted? Where do I complain?",
+          "Business details, confirmation, contact"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Shipping policy template"
+    },
+    {
+      "type": "p",
+      "text": "Copy this one, fill in the brackets and delete the lines you don't need. Leave the delivery price out of it: in Zafirok the price and the time come from your shop settings and appear on the page on their own."
+    },
+    {
+      "type": "template",
+      "title": "Shipping policy",
+      "text": "WHERE WE SHIP\nWe ship to [the 48 contiguous states / the UK / ...]. We don't ship to [...].\n\nWHEN YOUR ORDER LEAVES\nOrders confirmed by [2 pm], Monday to Friday, leave [the same day]. Later orders leave on the next business day.\n\nIF WE ARE LATE\nWe email you the new date. You can wait, or cancel and get a full refund.\n\nDELIVERY\nThe carrier is [name]. If nobody is home, the parcel [is left at ... / comes back the next day].\n\nPICKUP\n[Address], [days and hours], once we tell you the order is ready.\n\nDAMAGED OR MISSING ITEMS\nCheck the parcel when it arrives. If something is broken or missing, send a photo and your order number to [email]. We replace the item or refund you, and we pay the shipping."
+    },
+    {
+      "type": "image",
+      "name": "magazin-livrare",
+      "alt": "The “Delivery” tab of the shop: delivery cost 8 USD, free delivery from 100, local pickup on, delivery time 2-5 business days",
+      "caption": "“Shop”, then the “Delivery” tab. Press “Save” and publish, and the page updates."
+    },
+    {
+      "type": "p",
+      "text": "Write a delivery time you can keep in a busy week. In the US, the FTC expects you to ship within the time you stated, or within 30 days if you stated none. If you can't, you tell the buyer and offer a refund; a store credit doesn't count as one ([FTC guide](https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule)). In the UK, goods have to arrive within 30 days unless you both agreed otherwise ([GOV.UK](https://www.gov.uk/online-and-distance-selling-for-businesses)). The EU has the same limit ([Directive 2011/83/EU, article 18](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927))."
+    },
+    {
+      "type": "h2",
+      "text": "What return rules apply to an online store?"
+    },
+    {
+      "type": "p",
+      "text": "It depends on where your buyer lives. UK and EU buyers have a legal right to change their mind. In the US, the FTC's three-day cooling-off rule [leaves out sales made entirely online](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help), and the federal credit card rules [don't require refunds for returns](https://www.law.cornell.edu/cfr/text/12/1026.12). So look at your own written policy and your state's law."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "US",
+        "UK",
+        "EU"
+      ],
+      "rows": [
+        [
+          "Days to change their mind",
+          "Your policy; some states set rules",
+          "14 days after delivery",
+          "14 days after delivery"
+        ],
+        [
+          "Time to send it back",
+          "Your policy",
+          "14 days after they tell you",
+          "14 days after they tell you"
+        ],
+        [
+          "Refund due",
+          "Your policy; to a credit card, within 7 business days of accepting the return",
+          "Within 14 days of getting the goods or proof of sending, whichever comes first",
+          "Within 14 days of the notice; you may wait for the goods or proof of sending"
+        ],
+        [
+          "Standard delivery refunded",
+          "Your policy",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Who pays the return",
+          "Your policy",
+          "The buyer, if you said so",
+          "The buyer, if you said so"
+        ]
+      ],
+      "caption": "Sources: [GOV.UK on returns](https://www.gov.uk/accepting-returns-and-giving-refunds), [Business Companion](https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales), [Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927)."
+    },
+    {
+      "type": "p",
+      "text": "New York shows how a state rule can look. An online store there must show its refund policy, or a link to it, before checkout. If no policy is posted, the store accepts unused, undamaged goods back for 30 days with proof of purchase ([New York Department of State](https://dos.ny.gov/node/93676)). Look up your own state, and the states you ship to most."
+    },
+    {
+      "type": "p",
+      "text": "In the UK and the EU, some goods are exempt: personalized items, food and flowers that spoil, sealed hygiene products once opened, and sealed discs or software once opened. A sale price is not an exemption."
+    },
+    {
+      "type": "sum",
+      "title": "Example: a refund under UK or EU rules",
+      "rows": [
+        [
+          "Teapot",
+          "$62"
+        ],
+        [
+          "Standard delivery",
+          "$8"
+        ]
+      ],
+      "total": [
+        "You refund",
+        "$70"
+      ],
+      "text": "If the buyer had chosen $20 express delivery, you would still refund $70, and the extra $12 would be their cost. They pay to send the teapot back, as long as your page said so before the order."
+    },
+    {
+      "type": "h2",
+      "text": "Return policy template"
+    },
+    {
+      "type": "p",
+      "text": "This version works as a generous US policy and covers the main UK and EU points. Pick one option in each bracket. In the UK and the EU you also give buyers the standard cancellation form: the EU text is in Annex I of [Directive 2011/83/EU](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927). They may use it, or send any clear message like the one below."
+    },
+    {
+      "type": "template",
+      "title": "Return policy",
+      "text": "HOW LONG YOU HAVE\nYou can return an item within [14 / 30] days of receiving it. You don't have to give a reason.\nWe can't take back: [items made to order], [...].\n\nWHAT TO DO\n1. Email [address] with your name, your order number and what you are returning.\n2. We reply within [one business day].\n3. Send the item within 14 days of your message to: [name, address, phone].\nYou may open the box and try the item the way you would in a shop.\n\nWHO PAYS FOR THE RETURN\n[You do / We do.] If we sent the wrong item or it is faulty, we pay.\n\nYOUR REFUND\nWe refund the price and standard delivery within 14 days of your message, to the payment method you used. We may wait until the item arrives or you send proof of shipping.\n\nFAULTY ITEMS\nSend us a photo and your order number. We [repair, replace or refund] it. Your legal rights stay the same."
+    },
+    {
+      "type": "template",
+      "title": "Message a buyer can copy",
+      "text": "To: [store name, email, address]\nI am canceling my purchase of: [items]\nOrder number: [...]\nOrdered on: [date] / Received on: [date]\nName: [...]\nAddress: [...]\nDate: [...]"
+    },
+    {
+      "type": "h2",
+      "text": "What goes into your online store terms and conditions?"
+    },
+    {
+      "type": "p",
+      "text": "Keep the terms short and use them for what the other two pages don't say. The default text in Zafirok already names the operator and explains that the automatic email only confirms the order was received. Add these:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Who you are**: legal name, address, and a registration or VAT number if you have one. There is a ready section in [legal basics for an online store](blog:acte-magazin-online).",
+        "**When an order is accepted**: “We confirm by email within [one business day].”",
+        "**What happens if an item has sold out**: a different item, or the money back.",
+        "**How to complain**: an address and the number of days you need to answer."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where to paste the texts in Zafirok"
+    },
+    {
+      "type": "p",
+      "text": "In the editor, press “More actions” and then “Legal pages”. “Delivery” and “Returns” appear there once the shop is on."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Read what is already there",
+          "text": "Paragraphs with a lock icon are the same on every site and can't be changed. They mention 14 days “if distance-contract rules apply”. They don't give your address or say who pays."
+        },
+        {
+          "title": "Press “Add your text”",
+          "text": "There is a button under each part. Put the days under “Right of withdrawal”, the steps under “How to return an item” and the money under “Your refund”. Each box holds up to 3,000 characters.",
+          "image": {
+            "name": "retur-pagina",
+            "alt": "The “Returns” tab in “Legal pages” with “Right of withdrawal”, “How to return an item”, “Your refund” and an “Add your text” button under each",
+            "caption": "Changes save by themselves and go live when you publish."
+          }
+        },
+        {
+          "title": "Add the message for buyers",
+          "text": "Use “Add a section” at the bottom of the same tab."
+        },
+        {
+          "title": "Publish and test",
+          "text": "At checkout the buyer checks a box for the terms, delivery and returns. Open each link from there and check that the days match on every page.",
+          "image": {
+            "name": "finalizare",
+            "alt": "The “Checkout” window with a $90 total and the box “I have read and accept” linking to the terms, delivery and returns",
+            "caption": "The box and the links are added for you. The buyer is made up."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Return policy mistakes to avoid"
+    },
+    {
+      "type": "p",
+      "text": "Most trouble starts with a page copied from a bigger store. You end up promising deadlines that only work with that store's warehouse."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**“All sales are final.”** For ordinary goods sold online to UK or EU consumers, this has no effect.",
+        "**“Unopened boxes only.”** UK and EU buyers may open the box and check the item. You can deduct money only for use beyond that.",
+        "**A restocking fee.** [UK guidance](https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales) says you can't charge one when a buyer cancels within the 14 days.",
+        "**Store credit as the only refund.** UK and EU buyers get the money back the way they paid, unless they agree to something else.",
+        "**Three different delivery times** on three pages. Keep one."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "If you sell to the EU",
+      "text": "Since June 19, 2026, a store whose EU buyers have the 14-day right to withdraw also needs a two-step withdrawal function on the site (Directive 2011/83/EU, article 11a). Zafirok doesn't have one: its “Returns” page asks the buyer to write to you. Ask a lawyer how to cover this before you open to EU buyers. Since September 27, 2026, you also have to show the official notice about the legal guarantee, in color and unchanged ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm)). Zafirok doesn't add it for you, so place the picture on a page yourself."
+    },
+    {
+      "type": "p",
+      "text": "The templates are a starting point and not legal advice. A lawyer will get through them faster if your days, addresses and exceptions are already filled in."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Do I have to accept returns in the US?",
+      "answer": "As far as we could find, no general federal rule makes you take back goods that simply didn't suit the buyer. States can require you to show your policy, and a faulty or wrongly described item is a separate matter. Check with your state's consumer office."
+    },
+    {
+      "question": "Can I offer more than 14 days?",
+      "answer": "Yes. 14 days is the minimum in the UK and the EU. If you offer 30, say when the count starts and who pays for the return, and apply it to everyone."
+    },
+    {
+      "question": "Where should the policy be visible?",
+      "answer": "Before the buyer pays. Zafirok links delivery and returns at checkout, next to the box buyers check, and both pages have their own address that you can send in a message."
+    },
+    {
+      "question": "Does my own text change when I change the delivery price?",
+      "answer": "No. Only the part made from your settings changes, after you publish again. So leave the price out of your own text."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FTC: Mail, Internet, or Telephone Order Merchandise Rule, business guide",
+      "url": "https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule"
+    },
+    {
+      "title": "FTC: the cooling-off rule and what it doesn't cover",
+      "url": "https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help"
+    },
+    {
+      "title": "Federal credit card rules, 12 CFR 1026.12 (Cornell Law School)",
+      "url": "https://www.law.cornell.edu/cfr/text/12/1026.12"
+    },
+    {
+      "title": "New York Department of State: refund policies, December 23, 2026",
+      "url": "https://dos.ny.gov/node/93676"
+    },
+    {
+      "title": "GOV.UK: accepting returns and giving refunds",
+      "url": "https://www.gov.uk/accepting-returns-and-giving-refunds"
+    },
+    {
+      "title": "GOV.UK: online and distance selling for businesses",
+      "url": "https://www.gov.uk/online-and-distance-selling-for-businesses"
+    },
+    {
+      "title": "Business Companion: consumer contracts, distance sales",
+      "url": "https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales"
+    },
+    {
+      "title": "Your Europe: EU legal guarantee notice",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm"
+    },
+    {
+      "title": "Directive 2011/83/EU on consumer rights, consolidated",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Fill in the pages on a draft",
+    "text": "Start a site with a shop, paste your delivery and return texts and read them as a buyer would. A draft costs nothing, and you get 3 free days after you first publish.",
+    "label": "Start the store"
+  }
+}

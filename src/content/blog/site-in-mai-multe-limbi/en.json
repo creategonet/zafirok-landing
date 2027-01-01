@@ -1,0 +1,334 @@
+{
+  "slug": "multilingual-website",
+  "title": "Multilingual website: two or three languages done right",
+  "seoTitle": "Multilingual website: how to add 2 or 3 languages · Zafirok",
+  "description": "When a second language pays off, how to turn it on, what Google asks for, and six writing rules with examples so your text translates well.",
+  "excerpt": "On a good multilingual website each language has its own address and no stray lines from the others. See how to set it up and how to write text that translates cleanly.",
+  "summary": [
+    "Each language gets its own address, such as yourfirm.com for English and yourfirm.com/es for Spanish.",
+    "In Zafirok you write in the main language and AI translates the others when you publish. An extra language costs $1 a month.",
+    "You can't edit a translation by hand. Reword the sentence in the main language and publish again.",
+    "Turn on a language only if someone can answer customers in it."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A multilingual website has one address per language, a button for choosing between them, and pages translated all the way through, from the menu to the form. In Zafirok you write the site once, in its main language, and turn on Spanish or French under “Site languages”. AI translates the text when you press “Publish”."
+    },
+    {
+      "type": "p",
+      "text": "Each extra language costs $1 a month. You can't correct a single word in a translation, so your work is in two other places: keep the original text simple, then read every translated page and reword whatever came out badly."
+    },
+    {
+      "type": "h2",
+      "text": "What does a good multilingual website look like?"
+    },
+    {
+      "type": "p",
+      "text": "Each page is in one language from top to bottom, and the visitor switches with a button. Google's guide recommends [a different address for each language version](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) and advises against guessing a visitor's language and redirecting them automatically."
+    },
+    {
+      "type": "image",
+      "name": "site-alta-limba",
+      "alt": "An American air conditioning site opened in Spanish, with the language menu showing English and Español",
+      "caption": "An example business. The menu, headline, form and button are all in Spanish, while the business name stays as written. We wrote the Spanish in this picture ourselves."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What to check",
+        "Good",
+        "Mixed up"
+      ],
+      "rows": [
+        [
+          "Address",
+          "yourfirm.com and yourfirm.com/es",
+          "One address where the text changes by itself"
+        ],
+        [
+          "Page",
+          "All of it in Spanish",
+          "Menu in Spanish, text in English"
+        ],
+        [
+          "Button",
+          "English, Español, each named in its own language",
+          "A small flag with no name"
+        ],
+        [
+          "Link you send a customer",
+          "Opens in their language",
+          "Opens in English and they look for the button"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There is also a tag visitors never see, called hreflang. It tells Google which page is the Spanish version of which. Each version has to list [all the others and itself](https://developers.google.com/search/docs/specialty/international/localized-versions). A Zafirok site on your own domain adds these tags for you. On the address you get at publishing, ending in 2-site.com, the site stays out of Google in every language."
+    },
+    {
+      "type": "h2",
+      "text": "When is a second language worth it?"
+    },
+    {
+      "type": "p",
+      "text": "It is worth it when people already contact you in that language and someone can reply in it. For two weeks, note the language of every call and message. Having someone who can answer matters far more than the dollar a month."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Language",
+        "Requests in two weeks",
+        "Share",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "English",
+          "29 of 40",
+          "72.5%",
+          "Main language"
+        ],
+        [
+          "Spanish",
+          "8 of 40",
+          "20%",
+          "Turn it on now"
+        ],
+        [
+          "French",
+          "3 of 40",
+          "7.5%",
+          "Count for another month"
+        ]
+      ],
+      "caption": "A made-up example. You choose the threshold. Here it is one request in ten."
+    },
+    {
+      "type": "p",
+      "text": "The same count works anywhere, with another pair: English and Polish in Leeds, German and English in Vienna. If nobody at your company speaks the language, a page in it brings calls you can't handle."
+    },
+    {
+      "type": "h2",
+      "text": "How to add a language to your website"
+    },
+    {
+      "type": "p",
+      "text": "Turn it on in the editor, then publish. You pick the main language (English, Romanian or Russian) when you create the site, and you can add up to 12 more."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Open “Site languages”",
+          "text": "In the editor, press “More actions”, the three dots, then “Site languages”. The main language is at the top and the ones you can add are below.",
+          "image": {
+            "name": "limbi",
+            "alt": "The “Site languages” window: English as the main language, French and Spanish turned on, “2 of 12 extra languages”",
+            "caption": "“Appears at the next publish” means the language is not on the site yet."
+          }
+        },
+        {
+          "title": "Turn the language on and check the price",
+          "text": "Before you agree, you see what it costs and what you pay for options now. Press “Add, 3 days free”.",
+          "image": {
+            "name": "limba-pret",
+            "alt": "The “Add Spanish?” window with +$1 a month, the first 3 days free and the “Add, 3 days free” button",
+            "caption": "The 3 days count from when the language shows on the site."
+          }
+        },
+        {
+          "title": "Publish and give your consent",
+          "text": "The translation is done by OpenAI's AI, so you are asked to agree. The site's text and opening hours are sent. The phone, email and address in your site details and your customers' requests are not."
+        },
+        {
+          "title": "Read every language",
+          "text": "Open the site, pick the language with the button at the top and read the whole page. There is a checklist below."
+        },
+        {
+          "title": "Activate the ones you keep",
+          "text": "After the 3 days you pay only for the languages you have pressed “Activate” for. Turn the others off."
+        }
+      ]
+    },
+    {
+      "type": "sum",
+      "title": "What a site in three languages costs per year",
+      "rows": [
+        [
+          "The site with its main language",
+          "$12"
+        ],
+        [
+          "Spanish, 12 months × $1",
+          "$12"
+        ],
+        [
+          "French, 12 months × $1",
+          "$12"
+        ]
+      ],
+      "total": [
+        "Total a year",
+        "$36"
+      ],
+      "text": "An example without a domain or other options."
+    },
+    {
+      "type": "h2",
+      "text": "Six rules for text that translates well"
+    },
+    {
+      "type": "p",
+      "text": "Write as if your reader has been learning English for a year: short sentences, common words, nothing between the lines. Your English-speaking customers will find it easier too."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Rule",
+        "Hard to translate",
+        "Easy to translate"
+      ],
+      "rows": [
+        [
+          "1. One idea per sentence",
+          "We'll swing by, measure up, pop it in and you're good to go",
+          "We come in the morning. We measure the room. We install the unit the same day."
+        ],
+        [
+          "2. No figures of speech",
+          "We go the extra mile",
+          "We follow the manufacturer's instructions"
+        ],
+        [
+          "3. Say who and what",
+          "Delivered and installed",
+          "We deliver the door and install it"
+        ],
+        [
+          "4. No abbreviations",
+          "AC inst., 3rd fl. +",
+          "Air conditioner installation, third floor and up"
+        ],
+        [
+          "5. One name for each service",
+          "Installation, fitting, setup",
+          "Installation, the same word everywhere"
+        ],
+        [
+          "6. A number with its currency and unit",
+          "From 490",
+          "From $490 for one unit"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pay extra attention to rule 5. If the home page says “installation” and the form says “fitting”, the translation will have two names for one service as well."
+    },
+    {
+      "type": "h2",
+      "text": "What stays untranslated"
+    },
+    {
+      "type": "p",
+      "text": "A button with your phone number in its text stays in the language you wrote it in. “Call (202) 555-0111” looks the same on the Spanish page. Write “Call now”, which is translated, or use the number alone."
+    },
+    {
+      "type": "image",
+      "name": "buton-telefon",
+      "alt": "The “Edit button” window with the text “Call (202) 555-0111” and a note that text with a number isn't translated",
+      "caption": "The note is right under the “Button text” box. The number in the picture is an example."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Your business name** stays the way you wrote it in every language.",
+        "**Text inside photos and PDFs** is not translated. Move prices out of pictures and into the page.",
+        "**Product sizes** and bank transfer details stay unchanged too."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to check in each language after you publish"
+    },
+    {
+      "type": "p",
+      "text": "Read each language once on a computer and once on a phone. If you don't speak it, ask a customer or a colleague and hand them this list."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**The service name** is the one customers use. Type it into Google in that language and see what it suggests.",
+        "**Prices, hours and warranty** show the same numbers as the English page.",
+        "**The menu, buttons and form** are in the language of the page.",
+        "**Addresses** are still easy to recognize, with the street and town spelled right.",
+        "**On a phone**, longer headings fit the screen.",
+        "**A test request** sent from the Spanish page reaches you."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you find a bad sentence, say the same thing in other words in the main language and publish again. Publishing translates only new and edited text."
+    },
+    {
+      "type": "note",
+      "title": "Don't turn on twelve languages for show",
+      "text": "Google's spam policies, linked at the end, cover pages made in bulk from copied text, automatic translation included, when they give the reader little. Keep the languages you answer in and have read through."
+    },
+    {
+      "type": "h2",
+      "text": "How a shop works in two languages"
+    },
+    {
+      "type": "p",
+      "text": "Each product has its own address in each language, so you can send a customer a link straight to the Spanish page. Names, descriptions and categories are translated when you publish. The price stays in the same currency."
+    },
+    {
+      "type": "p",
+      "text": "The same six rules apply to product text. There are examples in our article on [product photos and descriptions](blog:poze-si-descrieri-produse). How pages get into search is covered in [why your website is not showing up on Google](blog:site-in-google)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I write the Spanish text myself?",
+      "answer": "Not on the same site, and Spanish can't be the main language. The main language is English, Romanian or Russian, and the others are always translated from it."
+    },
+    {
+      "question": "Does Google see translated pages as duplicate content?",
+      "answer": "No, if the text is fully translated. The trouble starts when you translate only the menu and leave the content in another language."
+    },
+    {
+      "question": "What happens if I turn a language off?",
+      "answer": "Its pages leave the site and you stop paying for it. The translations are kept in case you turn it on again."
+    },
+    {
+      "question": "What language do form requests arrive in?",
+      "answer": "The email about a request comes in the site's main language. The message stays as the customer wrote it."
+    },
+    {
+      "question": "Should I translate the site or make a separate one per country?",
+      "answer": "For one business with the same prices, one site in several languages is enough. A separate site makes sense when the prices, services or contacts differ. Each site costs $12 a year and needs its own domain, or a subdomain such as de.yourfirm.com, to appear in Google."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google: managing multilingual sites",
+      "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "title": "Google: localized versions and hreflang",
+      "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "title": "Google: spam policies",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    }
+  ],
+  "action": {
+    "title": "Write it once, then turn on the languages you need",
+    "text": "Build the site in your language, publish it and add another one when you are ready. The first 3 days are free for the site and for each language.",
+    "label": "Create your site"
+  }
+}

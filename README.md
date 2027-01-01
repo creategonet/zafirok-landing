@@ -49,6 +49,16 @@ Local, `NEXT_PUBLIC_FACTORY_ORIGIN` și `NEXT_PUBLIC_ACCOUNTING_ORIGIN` duc spre
 
 Pagina se reface la jumătate de oră. Dacă o platformă nu răspunde sau Crelto își schimbă prima pagină, rămân cifrele de dinainte; la build, secțiunea lipsește până la următoarea încercare. Nu se arată zerouri și niciun total fără o platformă.
 
+## Articolele
+
+Adresele: `/blog`, `/ru/blog`, `/en/blog`. Textele stau în `src/content/blog/<articol>/<ro|ru|en>.json`, zilele în `src/content/blog/calendar.json`, capturile în `public/blog/<limbă>/`.
+
+- Un articol cu data în viitor răspunde 404 și lipsește din listă, din hartă și din „Mai citește”. La ora lui apare singur, de la prima cerere, fără publicare nouă: lista, articolele și harta se fac la fiecare cerere (`force-dynamic`). Nu le trece pe `revalidate`: primul vizitator ar primi pagina veche, adică „nu există”. `BLOG_NOW=2027-01-10T09:01:00+02:00 npx next start` arată site-ul la altă dată, numai pe calculator.
+- `node scripts/blog.mjs` verifică textele și reface `index.json`. Se rulează după orice schimbare din texte sau din calendar; la fiecare build se rulează singur și oprește publicarea dacă găsește o greșeală.
+- `node scripts/blog.mjs poze DIR` face capturile pentru web din `DIR/<limbă>/<nume>.png` și rescrie `pictures.json`.
+- Linkul spre alt articol se scrie `[text](blog:<articol>)` și merge numai spre unul care apare mai devreme. Scriptul oprește greșelile.
+- Când schimbi conținutul unui articol deja apărut, adaugi `updatedAt` în calendar. Dacă nu s-a schimbat conținutul, data rămâne.
+
 ## Primul ecran
 
 `src/components/configurator/Orbit.tsx` ține „Zafirok AI” în mijloc, cu numele domeniilor rotindu-se pe două elipse, în sensuri opuse. Rotirea e numai CSS (`.orbit` din `globals.css`), iar la 3,6 secunde pleacă o rază spre un domeniu și în mijloc apar modulele lui. Un domeniu apăsat duce la contul nou. După orice schimbare de nume sau de mărimi se verifică o rotație întreagă, în română și rusă: numele de pe cele două elipse nu trebuie să se acopere vizibil.

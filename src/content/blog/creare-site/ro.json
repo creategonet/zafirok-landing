@@ -1,0 +1,233 @@
+{
+  "slug": "cum-creezi-un-site-web",
+  "title": "Cum creezi un site pentru firma ta, pas cu pas",
+  "seoTitle": "Creare site web pentru firmă, pas cu pas · Zafirok",
+  "description": "Ce pregătești înainte de crearea unui site, cum ajungi la varianta publicată și ce verifici în prima zi. Cu capturi din program și costul pe un an.",
+  "excerpt": "Ai nevoie de o descriere bună a firmei, de câteva poze și de o după-amiază liberă. Aici sunt toți pașii, de la cont până la domeniul tău, cu capturi din program.",
+  "summary": [
+    "Pregătești o descriere de trei propoziții, lista serviciilor, 5-10 poze și telefonul la care răspunzi.",
+    "Faci contul, scrii ce face firma, alegi un șablon, schimbi textele și publici.",
+    "Site-ul costă **12 $ pe an**. Primele 3 zile după publicare sunt gratuite, iar ciorna nu costă nimic.",
+    "Ca să apari în Google, legi la sfârșit un domeniu al tău, de exemplu firma-ta.md."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Ca să creezi un site pentru firmă ai nevoie de trei lucruri: textele despre ce faci, pozele și un loc în care să le pui. Textele și pozele le ai deja, în telefon și în cap. Locul îl alegi: un studio, un programator sau o platformă în care faci singur pagina."
+    },
+    {
+      "type": "p",
+      "text": "Mai jos e drumul pe o platformă, cu pașii din Zafirok, pe exemplul unei firme care montează aparate de aer condiționat. Dacă ai textele pregătite, prima variantă încape într-o după-amiază. O publici, o deschizi de pe telefon și o corectezi pe parcurs."
+    },
+    {
+      "type": "h2",
+      "text": "Ce pregătești înainte să te așezi la calculator"
+    },
+    {
+      "type": "p",
+      "text": "Începe cu textele, fiindcă fără ele nu ai ce pune pe pagină. Scrie-le întâi într-o notiță, cu cuvintele pe care le folosești la telefon cu clienții."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Ce faci, pentru cine și unde**, în trei propoziții. Exemplu: „Montăm aparate de aer condiționat în apartamente și birouri, în Chișinău și suburbii. Venim, măsurăm și spunem prețul înainte de lucru. Montajul unui aparat durează de obicei o zi.”",
+        "**Serviciile**, fiecare cu numele pe care îl spune clientul: „curățare aer condiționat”, nu „mentenanță sisteme HVAC”.",
+        "**5-10 poze** făcute de tine: lucrarea gata, omul la lucru, atelierul, mașina firmei.",
+        "**Prețul sau „de la”**. Scrie măcar o cifră, ca omul să știe la ce să se aștepte înainte să te sune.",
+        "**Un singur lucru** pe care vrei să-l facă vizitatorul: să sune, să lase numărul sau să comande."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum creezi site-ul, de la cont până la prima variantă"
+    },
+    {
+      "type": "p",
+      "text": "Sunt cinci pași. Nimic nu se vede pe internet până nu apeși „Publică”, așa că poți încerca liniștit."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Alegi „Site web” pe zafirok.com",
+          "text": "La „Alege ce-ți trebuie” bifezi „Site web” și apeși „Continuă”. Restul (pagini în plus, blog, magazin, altă limbă) îl pornești mai târziu din cont, dacă îți trebuie.",
+          "image": {
+            "name": "zafirok-alege",
+            "alt": "Lista „Alege ce-ți trebuie” de pe zafirok.com, cu „Site web” bifat și bara cu 12 $ pe an și butonul „Continuă”",
+            "caption": "Bifezi numai „Site web”. Jos vezi prețul înainte să mergi mai departe."
+          }
+        },
+        {
+          "title": "Faci contul și scrii numele firmei",
+          "text": "Ai nevoie de nume, email și parolă, sau de contul Google. Dacă alegi parola, confirmi adresa din emailul primit. Apoi scrii numele companiei și telefonul. În Moldova și în multe alte țări, numărul se confirmă cu un cod primit prin SMS. Cine nu are încă firmă bifează „Nu am încă o companie”.",
+          "image": {
+            "name": "firma-si-telefon-1",
+            "alt": "Formularul „Aproape gata”, cu numele companiei Clima Nord și numărul de telefon",
+            "caption": "Firma din capturi, Clima Nord, e un exemplu."
+          }
+        },
+        {
+          "title": "Spui ce face firma ta",
+          "text": "În modulul „Site” apeși „Creează site-ul” (aici accepți și prețul de 12 $ pe an, pe care îl plătești numai după publicare și după cele 3 zile gratuite) și lipești descrierea pregătită la „Ce face firma ta?”. Alegi limba principală: română, rusă sau engleză. Textele le scrie OpenAI, iar programul îți cere acordul înainte. Telefonul, emailul și adresa nu ajung acolo.",
+          "image": {
+            "name": "site-nou-pas1",
+            "alt": "Pasul 1 din 2: câmpul „Ce face firma ta?” completat, numele site-ului și limba principală",
+            "caption": "Cu cât descrierea e mai concretă, cu atât ai mai puțin de corectat după."
+          }
+        },
+        {
+          "title": "Bifezi serviciile și apeși „Generează site-ul”",
+          "text": "Primești sugestii de servicii și poți adăuga altele, cel mult 12. Dacă nu vrei texte scrise de AI, la pasul 1 ai linkul „Sau pornește dintr-un șablon, cu texte de exemplu, fără AI”.",
+          "image": {
+            "name": "site-nou-pas2",
+            "alt": "Pasul 2 din 2, „Ce servicii oferi?”, cu șase servicii ale firmei de aer condiționat bifate",
+            "caption": "Fiecare serviciu bifat primește o descriere pe site."
+          }
+        },
+        {
+          "title": "Alegi cum arată",
+          "text": "Editorul se deschide cu galeria de șabloane. Iei designul unui șablon și păstrezi textele tale. Îl poți schimba oricând din „Design”, iconița cu paletă din bara de sus.",
+          "image": {
+            "name": "editor-site",
+            "alt": "Editorul cu site-ul Clima Nord: meniu, titlul „Aer condiționat montat curat, în aceeași zi” și formularul",
+            "caption": "Site-ul din captură pornește din șablonul „Polar”, cu textele firmei puse în locul exemplelor."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce corectezi înainte să publici"
+    },
+    {
+      "type": "p",
+      "text": "Citește pagina ca un client care aude prima oară de firma ta. AI-ul nu știe ce garanție dai și cât costă la tine o lucrare. Apeși pe orice text și îl rescrii direct în pagină."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Titlul mare spune serviciul și orașul. „Montaj aer condiționat în Chișinău” e mai bun decât „Confortul tău, prioritatea noastră”.",
+        "Prețurile, termenele și garanția sunt cele pe care le dai cu adevărat. Laudele fără acoperire le ștergi.",
+        "Pozele sunt ale firmei. Le încarci din editor, cel mult 30 MB fiecare.",
+        "Ce vine cu șablonul și nu e al tău dispare: mărci la „Mărci și parteneri”, recenzii de completat, rețele sociale fără adresă.",
+        "Telefonul e corect. Sună tu la numărul de pe site.",
+        "Formularul cere puțin: nume, telefon și felul lucrării.",
+        "Datele firmei sunt scrise la „Paginile legale”, în „Mai multe acțiuni”."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum publici și cum legi domeniul tău"
+    },
+    {
+      "type": "p",
+      "text": "Apeși „Publică”. În cel mult un minut primești o adresă care se termină în 2-site.com și pe care o poți trimite oricui. De fiecare dată când schimbi ceva, apeși din nou „Publică”, altfel vizitatorii văd varianta veche."
+    },
+    {
+      "type": "image",
+      "name": "publicat",
+      "alt": "Fereastra „Site-ul e publicat”, cu adresa site-ului, butonul „Copiază adresa” și caseta „Cumpără un domeniu”",
+      "caption": "După publicare: adresa primită și domeniul, dacă vrei unul."
+    },
+    {
+      "type": "note",
+      "title": "Adresa primită nu apare în Google",
+      "text": "Adresa de pe 2-site.com e bună ca să arăți site-ul clienților și să încerci formularul. În Google intri numai cu domeniul tău. Un .com îl cumperi pe crelto.com, unde îți faci un cont separat. Un .md se ia de la nic.md și îl legi din „Mai multe acțiuni”, „Domeniu”, la fel ca pe unul pe care îl ai deja. Legarea unui domeniu durează de la câteva minute la câteva ore."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă un site făcut așa, în primul an"
+    },
+    {
+      "type": "p",
+      "text": "Plata pentru site e de 12 $ pe an și pornește după cele 3 zile gratuite de la prima publicare. Se adaugă domeniul, la prețul extensiei alese, și numai funcțiile pe care apeși „Activează”."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce plătești",
+        "Cât",
+        "Îți trebuie?"
+      ],
+      "rows": [
+        [
+          "Site-ul, cu o pagină",
+          "12 $ pe an",
+          "Da"
+        ],
+        [
+          "Domeniul tău",
+          "după extensie, pe an",
+          "Da, dacă vrei să te găsească lumea în Google"
+        ],
+        [
+          "Pagini în plus, până la 100",
+          "1 $ pe lună",
+          "Când fiecare serviciu merită pagina lui"
+        ],
+        [
+          "Încă o limbă",
+          "1 $ pe lună",
+          "Când clienții te sună și în rusă sau engleză"
+        ],
+        [
+          "Blog",
+          "1 $ pe lună",
+          "Numai dacă vei scrie"
+        ]
+      ],
+      "caption": "Prețuri Zafirok, 1 ianuarie 2027. Funcțiile se pot opri oricând."
+    },
+    {
+      "type": "h2",
+      "text": "Ce verifici în prima zi după publicare"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Deschizi site-ul de pe telefon, pe internet mobil. Titlul și butonul de contact se văd fără să derulezi?",
+        "Trimiți o cerere prin formular, cu numele „probă”, și vezi unde ajunge: pe email și în modulul „Site” din Zafirok.",
+        "Apeși pe numărul de telefon. Pornește apelul?",
+        "Rogi un om din afara firmei să-ți spună în zece secunde ce vinzi. Dacă nu poate, rescrii titlul.",
+        "Pui adresa în profilul Google al firmei, pe Facebook, pe Instagram și în semnătura emailului."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "site-public-telefon",
+      "alt": "Site-ul Clima Nord deschis pe telefon, cu titlul, trei avantaje și formularul „Programează montajul”",
+      "caption": "Verifică și varianta de telefon: titlul și formularul se văd primele."
+    },
+    {
+      "type": "h2",
+      "text": "Când e mai bine să lucrezi cu un studio"
+    },
+    {
+      "type": "p",
+      "text": "Un site făcut de tine ajunge pentru o firmă mică, cu servicii care se explică în câteva fraze. Mergi la un studio dacă ai nevoie de un design numai al tău, de cont de client cu acces la documente, de legături cu programe interne sau dacă știi că nu vei găsi timp pentru texte. Cere în scris ce primești, cine rămâne cu domeniul și cât costă al doilea an."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot să fac site-ul de pe telefon?",
+      "answer": "Poți corecta texte și de pe telefon, în browser. Pentru prima variantă e mai comod un calculator: vezi pagina întreagă și muți secțiunile mai ușor."
+    },
+    {
+      "question": "Am nevoie de firmă înregistrată ca să am un site?",
+      "answer": "Pentru un site de prezentare, la înscriere poți bifa „Nu am încă o companie”. Dacă vinzi online, regulile sunt altele: magazinul cere datele vânzătorului înainte de publicare."
+    },
+    {
+      "question": "Ce se întâmplă dacă nu mai plătesc?",
+      "answer": "Site-ul rămâne pornit, iar plata anului se încearcă din nou în fiecare zi. Dacă nu mai vrei să plătești, îl retragi din editor: „Mai multe acțiuni”, apoi „Retrage de pe internet”. Textele rămân în editor și îl poți publica din nou."
+    },
+    {
+      "question": "Pot adăuga mai târziu un magazin?",
+      "answer": "Da. Magazinul se pornește din editor, la „Pluginuri”, pe același site. Costă de la 1 $ pe lună, după numărul de produse arătate."
+    }
+  ],
+  "action": {
+    "title": "Începe cu prima pagină",
+    "text": "Faci contul, scrii ce face firma și vezi prima variantă. Plătești numai după ce o publici și trec cele 3 zile gratuite.",
+    "label": "Creează site-ul"
+  }
+}

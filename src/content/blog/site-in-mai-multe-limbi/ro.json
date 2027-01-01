@@ -1,0 +1,347 @@
+{
+  "slug": "site-in-mai-multe-limbi",
+  "title": "Site în română, rusă și engleză: cum îl faci fără texte amestecate",
+  "seoTitle": "Site în mai multe limbi: română, rusă, engleză · Zafirok",
+  "description": "Când merită un site în mai multe limbi, cum pornești rusa și engleza, ce cere Google și șase reguli, cu exemple, ca textul să se traducă bine.",
+  "excerpt": "Un site în mai multe limbi are câte o adresă pentru fiecare limbă și nicio frază rămasă în alta. Vezi cum îl pornești și cum scrii ca traducerea să iasă curată.",
+  "summary": [
+    "Fiecare limbă are adresa ei: firma-ta.md pentru română, firma-ta.md/ru pentru rusă, firma-ta.md/en pentru engleză.",
+    "În Zafirok scrii în limba principală, iar celelalte se traduc cu AI la publicare. O limbă în plus costă 1 $ pe lună.",
+    "Traducerile nu se corectează de mână. Schimbi fraza din limba principală și publici din nou.",
+    "Pornește o limbă numai dacă are cine răspunde clienților în ea."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un site în mai multe limbi are câte o adresă pentru fiecare limbă, un buton pentru limbă și pagini traduse întregi, de la meniu la formular. În Zafirok scrii site-ul o singură dată, în limba principală, și pornești rusa sau engleza din „Limbile site-ului”. Textele se traduc cu AI când apeși „Publică”."
+    },
+    {
+      "type": "p",
+      "text": "O limbă în plus costă 1 $ pe lună. Traducerea nu o poți corecta de mână, așa că ai două lucruri de făcut: scrii simplu textul de bază, apoi citești fiecare pagină tradusă și schimbi frazele care au ieșit rău."
+    },
+    {
+      "type": "h2",
+      "text": "Cum arată un site multilingv făcut bine"
+    },
+    {
+      "type": "p",
+      "text": "Pe o pagină e o singură limbă, de sus până jos, iar omul o schimbă singur dintr-un buton. Google recomandă în ghidul lui [adrese diferite pentru fiecare limbă](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) și te sfătuiește să nu trimiți automat vizitatorul la limba pe care ai ghicit-o tu."
+    },
+    {
+      "type": "image",
+      "name": "site-alta-limba",
+      "alt": "Un site românesc de aer condiționat deschis în rusă, cu meniul de limbi: Română, English, Русский",
+      "caption": "Firmă de exemplu. Meniul, titlul, formularul și butonul sunt toate în rusă, iar numele firmei rămâne cum e scris. Textele din poză sunt pregătite de noi."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce verifici",
+        "Bine",
+        "Amestecat"
+      ],
+      "rows": [
+        [
+          "Adresa",
+          "firma-ta.md și firma-ta.md/ru",
+          "Aceeași adresă, textul se schimbă singur"
+        ],
+        [
+          "Pagina",
+          "Toată în rusă",
+          "Meniul în rusă, textul în română"
+        ],
+        [
+          "Butonul",
+          "Română, English, Русский, fiecare scrisă în limba ei",
+          "Un steag mic, fără nume"
+        ],
+        [
+          "Linkul trimis unui client",
+          "Se deschide în limba lui",
+          "Se deschide în română și clientul caută butonul"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Mai e un marcaj pe care vizitatorul nu îl vede: hreflang. El îi arată lui Google care pagini spun același lucru în limbi diferite. Pe fiecare variantă trebuie trecute [toate celelalte și ea însăși](https://developers.google.com/search/docs/specialty/international/localized-versions). Un site din Zafirok legat la domeniul tău pune singur aceste marcaje. Pe adresa primită la publicare, cu 2-site.com, site-ul nu apare în Google în nicio limbă."
+    },
+    {
+      "type": "h2",
+      "text": "Când merită un site în mai multe limbi"
+    },
+    {
+      "type": "p",
+      "text": "A doua limbă merită când primești deja cereri în ea și ai cine răspunde. Notează două săptămâni limba fiecărui telefon și a fiecărui mesaj. Costul e mic; mai greu e să ai un om care răspunde în limba aceea."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Limba",
+        "Cereri în două săptămâni",
+        "Cât din total",
+        "Ce faci"
+      ],
+      "rows": [
+        [
+          "Română",
+          "26 din 40",
+          "65%",
+          "Limba principală"
+        ],
+        [
+          "Rusă",
+          "11 din 40",
+          "27,5%",
+          "O pornești acum"
+        ],
+        [
+          "Engleză",
+          "3 din 40",
+          "7,5%",
+          "Mai notezi o lună"
+        ]
+      ],
+      "caption": "Exemplu inventat, pentru o firmă din Chișinău. Pragul îl alegi tu, noi am luat o cerere din zece."
+    },
+    {
+      "type": "p",
+      "text": "Dacă nimeni din firmă nu vorbește engleza, un site în engleză aduce apeluri la care nu ai ce spune. Pornește-l când ai măcar un răspuns scris pregătit și un om care îl trimite."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pornești rusa și engleza pe site"
+    },
+    {
+      "type": "p",
+      "text": "Le pornești din editor, apoi publici. Limba principală, română, rusă sau engleză, o alegi când faci site-ul. Pe lângă ea poți avea până la 12."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Deschizi „Limbile site-ului”",
+          "text": "În editor apeși „Mai multe acțiuni”, cele trei puncte, apoi „Limbile site-ului”. Sus e limba principală, mai jos cele pe care le poți adăuga.",
+          "image": {
+            "name": "limbi",
+            "alt": "Fereastra „Limbile site-ului”: Română ca limbă principală, Engleză și Rusă pornite, „2 din 12 limbi în plus”",
+            "caption": "„Apare la următoarea publicare” înseamnă că limba nu e încă pe site."
+          }
+        },
+        {
+          "title": "Pornești limba și vezi prețul",
+          "text": "Înainte să accepți, vezi cât costă și cât plătești acum pentru opțiuni. Apeși „Adaugă, 3 zile gratuit”.",
+          "image": {
+            "name": "limba-pret",
+            "alt": "Fereastra „Adaugi limba rusă?” cu +$1 pe lună, primele 3 zile gratuite și butonul „Adaugă, 3 zile gratuit”",
+            "caption": "Cele 3 zile se numără de când limba apare pe site."
+          }
+        },
+        {
+          "title": "Publici și dai acordul",
+          "text": "Traducerea o face AI-ul de la OpenAI, deci ți se cere acordul. La OpenAI pleacă textele site-ului și programul de lucru. Telefonul, emailul, adresa din detaliile site-ului și cererile clienților nu pleacă."
+        },
+        {
+          "title": "Citești fiecare limbă",
+          "text": "Deschizi site-ul, alegi limba din butonul de sus și citești pagina întreagă. Lista de verificare e mai jos."
+        },
+        {
+          "title": "Activezi ce păstrezi",
+          "text": "După cele 3 zile plătești numai limbile la care ai apăsat „Activează”. Pe cele de care nu ai nevoie le oprești."
+        }
+      ]
+    },
+    {
+      "type": "sum",
+      "title": "Cât costă pe an un site în trei limbi",
+      "rows": [
+        [
+          "Site-ul, cu limba principală",
+          "12 $"
+        ],
+        [
+          "Rusa, 12 luni × 1 $",
+          "12 $"
+        ],
+        [
+          "Engleza, 12 luni × 1 $",
+          "12 $"
+        ]
+      ],
+      "total": [
+        "Total pe an",
+        "36 $"
+      ],
+      "text": "Exemplu fără domeniu și fără alte opțiuni."
+    },
+    {
+      "type": "h2",
+      "text": "Șase reguli ca textul să se traducă bine"
+    },
+    {
+      "type": "p",
+      "text": "Scrii ca pentru cineva care învață româna de un an: propoziții scurte, cuvinte obișnuite, fără subînțelesuri. Textul iese mai clar și pentru cititorii tăi români."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Regula",
+        "Greu de tradus",
+        "Ușor de tradus"
+      ],
+      "rows": [
+        [
+          "1. O idee într-o propoziție",
+          "Venim, măsurăm, montăm și ai scăpat de griji",
+          "Venim dimineața. Măsurăm camera. Montăm aparatul în aceeași zi."
+        ],
+        [
+          "2. Fără expresii",
+          "Facem treaba ca la carte",
+          "Lucrăm după instrucțiunile producătorului"
+        ],
+        [
+          "3. Spui cine și ce",
+          "O aducem și o montăm",
+          "Aducem ușa și o montăm"
+        ],
+        [
+          "4. Fără prescurtări",
+          "Montaj AC, et. 3+",
+          "Montaj aer condiționat, de la etajul 3 în sus"
+        ],
+        [
+          "5. Un singur nume pentru serviciu",
+          "Montaj, instalare, punere în funcțiune",
+          "Montaj aer condiționat, peste tot la fel"
+        ],
+        [
+          "6. Cifra cu moneda și unitatea",
+          "De la 2.900",
+          "De la 2.900 de lei, pentru un aparat"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "La regula a cincea uită-te de două ori. Dacă pe prima pagină scrii „montaj”, iar în formular „instalare”, și traducerea va avea două cuvinte pentru același serviciu."
+    },
+    {
+      "type": "h2",
+      "text": "Ce rămâne netradus pe site"
+    },
+    {
+      "type": "p",
+      "text": "Un buton în care ai scris numărul de telefon rămâne în limba în care l-ai scris. „Sună: 060 000 011” apare la fel și pe pagina rusă. Scrie „Sună acum”, care se traduce, sau numai numărul."
+    },
+    {
+      "type": "image",
+      "name": "buton-telefon",
+      "alt": "Fereastra „Editează butonul” cu textul „Sună: 060 000 011” și explicația că un text cu număr nu se traduce",
+      "caption": "Explicația e chiar sub câmpul „Textul butonului”. Numărul din poză e un exemplu."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Numele firmei** rămâne cum l-ai scris, în toate limbile.",
+        "**Textul din poze și din PDF-uri** nu se traduce. Scoate prețurile din imagini și scrie-le în pagină.",
+        "**Mărimile produselor** și datele pentru transfer bancar rămân și ele neschimbate."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce verifici după publicare"
+    },
+    {
+      "type": "p",
+      "text": "Citești fiecare limbă o dată pe calculator și o dată pe telefon. Dacă nu știi limba, roagă un client sau un coleg și dă-i lista asta."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Numele serviciului** e cel pe care îl spun clienții. Scrie-l în Google în limba aceea și uită-te ce cuvinte propune.",
+        "**Prețurile, programul și garanția** au aceleași cifre ca în română.",
+        "**Meniul, butoanele și formularul** sunt în limba paginii.",
+        "**Adresele** au rămas ușor de recunoscut, cu strada și orașul scrise corect.",
+        "**Pe telefon**, titlurile mai lungi nu ies din ecran.",
+        "**O cerere de probă** trimisă din pagina rusă ajunge la tine."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Când găsești o frază proastă, scrie-o cu alte cuvinte în limba principală și publică din nou. Se traduc din nou numai textele schimbate."
+    },
+    {
+      "type": "note",
+      "title": "Nu porni douăsprezece limbi doar ca să fie",
+      "text": "Google socotește spam [paginile făcute în masă din texte copiate](https://developers.google.com/search/docs/essentials/spam-policies), inclusiv prin traducere automată, când cititorul nu câștigă nimic din ele. Ține limbile în care răspunzi și pe care le-ai citit."
+    },
+    {
+      "type": "h2",
+      "text": "Cum funcționează magazinul în două limbi"
+    },
+    {
+      "type": "p",
+      "text": "Fiecare produs are adresa lui în fiecare limbă, deci poți trimite unui client linkul direct în rusă. Numele, descrierile și categoriile se traduc la publicare. Prețul rămâne în aceeași monedă."
+    },
+    {
+      "type": "note",
+      "title": "În Moldova, româna e obligatorie într-un magazin online",
+      "text": "Datele vânzătorului se dau în română, iar altă limbă se poate adăuga ([Legea 284/2004, art. 12](https://www.legis.md/cautare/getResults?doc_id=150486&lang=ro)). Informația despre produse e în română sau în română și o limbă de circulație internațională ([Legea 105/2003, art. 33](https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro)). Verificat la 1 ianuarie 2027. Dacă scrii magazinul în rusă, pornește și româna."
+    },
+    {
+      "type": "p",
+      "text": "Cele șase reguli sunt bune și la descrieri, iar exemple de texte pentru produse găsești în articolul despre [poze și descrieri](blog:poze-si-descrieri-produse). Dacă paginile nu ajung în căutare, citește [de ce nu apare site-ul în Google](blog:site-in-google)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot scrie eu textul în rusă, în locul traducerii?",
+      "answer": "Nu pe același site. Poți face un al doilea site, cu rusa ca limbă principală, și îl scrii de mână. Se plătește separat, 12 $ pe an. Ca să apară în Google, îi legi alt domeniu sau un subdomeniu, de exemplu ru.firma-ta.md. O firmă poate avea 3 site-uri."
+    },
+    {
+      "question": "Google vede paginile traduse ca text copiat?",
+      "answer": "Nu, dacă textul e tradus întreg. Problema apare când traduci numai meniul și lași conținutul în altă limbă."
+    },
+    {
+      "question": "Ce se întâmplă dacă opresc o limbă?",
+      "answer": "Paginile ei dispar de pe site și nu o mai plătești. Traducerile rămân păstrate, în caz că o pornești din nou."
+    },
+    {
+      "question": "În ce limbă primesc cererile din formular?",
+      "answer": "Emailul cu cererea vine în limba principală a site-ului. Mesajul rămâne cum l-a scris clientul."
+    },
+    {
+      "question": "Ce limbă aleg ca principală în Moldova?",
+      "answer": "Limba în care scrii cel mai bine și în care primești cele mai multe cereri. Din ea pleacă toate traducerile, deci greșelile de acolo ajung peste tot."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google: site-uri în mai multe limbi",
+      "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+    },
+    {
+      "title": "Google: variantele de limbă și hreflang",
+      "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+    },
+    {
+      "title": "Google: regulile despre spam",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "title": "Legea 284/2004 (Moldova), serviciile societății informaționale",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150486&lang=ro"
+    },
+    {
+      "title": "Legea 105/2003 (Moldova), protecția consumatorilor",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro"
+    }
+  ],
+  "action": {
+    "title": "Scrie o dată, pornește limbile care îți trebuie",
+    "text": "Faci site-ul în limba ta, îl publici și adaugi rusa sau engleza când ești gata. Primele 3 zile sunt gratuite, și pentru site, și pentru limbi.",
+    "label": "Creează site-ul"
+  }
+}

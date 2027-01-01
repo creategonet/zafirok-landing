@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ConsentSettingsButton } from "./ConsentSettingsButton";
 import { Logo } from "./Logo";
+import { blogCopy } from "@/lib/blog/copy";
 import { homeCopy } from "@/lib/home-copy";
 import { localizedPath, type Language } from "@/lib/i18n";
 import { programs } from "@/lib/programs";
@@ -19,6 +20,7 @@ export function Footer({ language }: { language: Language }) {
         { label: c.nav.fields, href: href("/#domenii") },
         { label: c.nav.modules, href: href("/#module") },
         { label: c.nav.prices, href: href("/#preturi") },
+        { label: blogCopy[language].nav, href: href("/blog") },
         { label: c.nav.about, href: href("/despre") },
         { label: c.nav.contact, href: href("/contact") },
       ],
@@ -53,7 +55,7 @@ export function Footer({ language }: { language: Language }) {
           ))}
         </div>
         <div className="mt-10 flex flex-col gap-x-8 gap-y-2 border-t border-line pt-5 text-sm sm:flex-row sm:items-center sm:justify-between">
-          <span>© 2026 Zafirok. {c.footer.rights}</span>
+          <span>© {new Date().getFullYear()} Zafirok. {c.footer.rights}</span>
           <nav aria-label={c.footer.legal} className="flex flex-wrap items-center gap-x-6">
             <Link href={href("/confidentialitate")} className={LINK}>{c.footer.privacy}</Link>
             <Link href={href("/cookies")} className={LINK}>{c.footer.cookies}</Link>

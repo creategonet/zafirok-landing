@@ -1,0 +1,339 @@
+{
+  "slug": "website-subscription-vs-one-time-payment",
+  "title": "Website subscription or one-time payment: what you keep",
+  "seoTitle": "Website subscription or one-time payment: what you keep",
+  "description": "What you keep when you stop paying for a website, what leaving costs with four builders, and when a one-time payment becomes cheaper than a subscription.",
+  "excerpt": "You can keep your domain, words and photos either way. The site itself is another matter. See what happens when the payments stop, and when paying once is cheaper.",
+  "summary": [
+    "You keep your domain, words and photos either way, **if the domain is registered to you**.",
+    "With a subscription the site itself usually stays with the provider. With a one-time payment you own it only if the contract says so.",
+    "In our example a $500 site becomes cheaper than a $12-a-month builder after about 4.6 years, and only if its hosting is cheap.",
+    "Ask three things before you sign: what can I take, what does leaving cost, and what happens if a payment fails?"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "When a website subscription ends, you keep your words, your photos and your domain, as long as the domain is registered to you. The design and the working site usually stay with the provider. When you pay once, you can keep those too, but only if the contract says so."
+    },
+    {
+      "type": "p",
+      "text": "As for money, a subscription is cheaper at the start and a one-time payment can be cheaper later. How much later depends on what hosting costs you, as the example below shows. The sections after it cover what leaving involves, with the answers for Zafirok included."
+    },
+    {
+      "type": "h2",
+      "text": "What is yours and what is rented"
+    },
+    {
+      "type": "p",
+      "text": "A website has five parts, and each can belong to someone different. Ask about them one by one."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**The domain** is yours if your company is the registrant and you can log in where it renews. [ICANN's rules](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en) let you move a domain like a .com to another registrar, and the transfer code must reach you within five calendar days of asking. Some exceptions apply, such as the first 60 days after registration.",
+        "**Words and photos** are yours if you made them. If you paid someone, get the rights in writing.",
+        "**Customer requests** sit in your inbox or in the site's dashboard. Save them before you close the account.",
+        "**The design and code** are yours only by contract. In the United States a transfer of copyright has to be [in writing and signed](https://www.copyright.gov/title17/92chap2.html), so an invoice marked “website” may not be enough.",
+        "**The hosting** is rented in both cases. With a subscription it ends when the subscription ends."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "modul-site-publicat",
+      "alt": "The Website module in Zafirok with the yearly price of $12.00, two published sites and the start of the Website requests list",
+      "caption": "In Zafirok, requests and the yearly price are in the “Website” module, next to the list of sites. The company and the people are made up for the example."
+    },
+    {
+      "type": "p",
+      "text": "The domain matters most. While it is yours, you can put a different site at the same address, and your business cards, signs and old links keep working."
+    },
+    {
+      "type": "image",
+      "name": "domeniu-inregistrari",
+      "alt": "The Custom domain page in Zafirok with northcooling.example, two DNS records and the Remove domain button",
+      "caption": "A domain bought elsewhere is connected with two records and disconnected with “Remove domain”. The name and addresses here are examples."
+    },
+    {
+      "type": "h2",
+      "text": "What happens when you stop paying"
+    },
+    {
+      "type": "p",
+      "text": "The site goes offline, moves to an address with ads, or has to be rebuilt somewhere else. It depends on the provider, and the answer is usually in their help pages."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Provider",
+        "What you can take",
+        "When you stop paying"
+      ],
+      "rows": [
+        [
+          "Squarespace",
+          "[Part of the content](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content), in a file for WordPress. Styles, portfolio and store pages are not in it",
+          "[Offline](https://support.squarespace.com/hc/en-us/articles/205810508-Cancel-your-website-subscription) at the end of the billing period. Content is kept for a while in case you return"
+        ],
+        [
+          "Wix",
+          "The site [cannot be hosted elsewhere](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere)",
+          "[Stays online](https://support.wix.com/en/article/canceling-a-wix-premium-plan) at a Wix address, with Wix ads"
+        ],
+        [
+          "Tilda",
+          "The page code, on the [Business plan](https://tilda.cc/pricing/)",
+          "Unpublished. Data is kept for 6 months"
+        ],
+        [
+          "Zafirok",
+          "Words and photos, copied by hand. There is no export",
+          "An unpaid year does not switch the site off. You take it offline yourself"
+        ]
+      ],
+      "caption": "Checked on January 1, 2027 on each company's own pages. Terms change, so read them again before you sign up."
+    },
+    {
+      "type": "h2",
+      "text": "When a one-time payment becomes cheaper than a website subscription"
+    },
+    {
+      "type": "p",
+      "text": "Divide the one-time price by the gap between a year of subscription and a year of hosting. The result is the number of years until both cost the same."
+    },
+    {
+      "type": "p",
+      "text": "Here is an example with published prices. A freelancer charges $500, the low end in [WP Engine's guide](https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/). Shared hosting costs $3 a month, the low end in [Hostinger's guide](https://www.hostinger.com/tutorials/how-much-small-business-website-cost/). On the other side is [Squarespace Basic](https://www.squarespace.com/pricing) at $12 a month, paid yearly. We left the domain out."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Paid in total after",
+        "$500 once, plus hosting",
+        "Subscription"
+      ],
+      "rows": [
+        [
+          "1 year",
+          "$536",
+          "$144"
+        ],
+        [
+          "3 years",
+          "$608",
+          "$432"
+        ],
+        [
+          "5 years",
+          "$680",
+          "$720"
+        ]
+      ],
+      "caption": "Our own calculation: 500 / (144 − 36) = 4.6 years, with prices from January 1, 2027 kept the same."
+    },
+    {
+      "type": "p",
+      "text": "Now change one number. With managed hosting at $15 a month, hosting alone is $180 a year, more than the subscription, so the one-time site never becomes the cheaper one. In that case you pay once for other reasons: you want the files, or you need something a builder cannot do."
+    },
+    {
+      "type": "p",
+      "text": "The full list of first-year payments is in [Small business website cost](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "h2",
+      "text": "Pay monthly websites: installments or rent?"
+    },
+    {
+      "type": "p",
+      "text": "With installments there is a last payment, and then the site is yours. With rent there is no last payment. Agencies use “pay monthly” for both, so ask which one you are signing."
+    },
+    {
+      "type": "p",
+      "text": "Check the minimum term, too. Multiply the monthly price by the number of months you cannot leave, and compare that amount with a one-time quote. That is the real size of your commitment, even if the first payment is small."
+    },
+    {
+      "type": "h2",
+      "text": "How the Zafirok subscription works"
+    },
+    {
+      "type": "p",
+      "text": "Zafirok is a subscription: $12 a year for the site, plus the options you activate. The site runs only on the platform, so when you leave you take your content and your domain, and rebuild the site elsewhere."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "Whose is the domain?",
+          "Yours. One bought on crelto.com belongs to the crelto.com account that paid for it, and it is renewed there"
+        ],
+        [
+          "What if the yearly payment fails?",
+          "The site stays online and the payment is tried again every day"
+        ],
+        [
+          "How do I stop paying?",
+          "Take the site offline. The year you paid for stays valid until it ends. While the site is offline its options are not charged, except rentals, which stay in their own module"
+        ],
+        [
+          "Can an option start charging by itself?",
+          "No. After 3 free days you pay only if you press “Activate”"
+        ],
+        [
+          "Where are my customers' requests?",
+          "In the “Website” module and in your email"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "name": "site-activeaza-magazin",
+      "alt": "A site with a shop of 8 products, free until January 4, 2027, and the button Activate, $2.00 a month",
+      "caption": "An option that has not been activated. It says how long it is free and what it costs after that."
+    },
+    {
+      "type": "h2",
+      "text": "How to stop a site without losing your text"
+    },
+    {
+      "type": "p",
+      "text": "Take it offline and do not delete it. Your text stays in the editor, and you can publish again later."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Save what you want to keep",
+          "text": "Copy the page text into a document, check that you have the original photos, and move the requests you care about into your own list."
+        },
+        {
+          "title": "Open “More actions”",
+          "text": "In the “Website” module press “Edit”, then the three dots next to “Publish”. Choose “Take offline”, in red near the bottom.",
+          "image": {
+            "name": "retrage-meniu",
+            "alt": "The three-dots menu in the editor, with Take offline and Delete site in red at the bottom",
+            "caption": "“Take offline” and “Delete site” are both in red near the bottom. Read the line before you press."
+          }
+        },
+        {
+          "title": "Confirm",
+          "text": "Press “Take offline” again. Visitors no longer find the site at its address until you publish it again.",
+          "image": {
+            "name": "retrage",
+            "alt": "The window Take the site offline? with the buttons Cancel and Take offline",
+            "caption": "The window also says what is kept: your text stays in the editor."
+          }
+        },
+        {
+          "title": "Decide about the domain",
+          "text": "It has its own payment. Renew it if you want to put another site at the same address."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Deleting is final",
+      "text": "“Delete site” is in the same menu. Use it only after you have copied everything."
+    },
+    {
+      "type": "h2",
+      "text": "What a free website builder leaves out"
+    },
+    {
+      "type": "p",
+      "text": "Usually your own domain. [Webador's comparison table](https://www.webador.com/pricing) says its Free plan has no domain name, mailbox, visitor statistics or online store, and that the site is not ad-free. On Wix, a site without a plan stays on a Wix address and shows Wix ads."
+    },
+    {
+      "type": "p",
+      "text": "On Zafirok, a draft costs nothing and the first 3 days after you first publish are free. The address ending in 2-site.com works for links you send yourself, but it is not in Google. [Why your website is not showing up on Google](blog:site-in-google) explains what to do about that."
+    },
+    {
+      "type": "h2",
+      "text": "Subscription or one-time payment: how to choose"
+    },
+    {
+      "type": "p",
+      "text": "Decide by who will work on the site for the next three years and by what you want to keep."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Pay once** if you need something built for your company alone, you want the files, and someone will look after them.",
+        "**Pay a studio monthly** if you ask for changes almost every month and do not want to make them yourself.",
+        "**Use a platform** if you need an ordinary site, you will edit it yourself, and you accept that leaving means building it again."
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Email to a provider before you sign",
+      "text": "Hello,\n\nBefore I sign for the [my company] website, please answer these in writing:\n\n1. Who will be the registrant of the domain, and who can log in to its account?\n2. After which payment does the site become mine? If it never does, what can I take?\n3. What does it cost to move the site to other hosting, and in what form will I get it?\n4. What is the minimum term, and how much notice do you need?\n5. What happens to the site if a payment is late, and how long do you keep my data?\n6. How do I get the list of customer requests?\n7. Is the price the same in the second year?\n\nThank you,\n[name], [phone]"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I switch providers and keep my web address?",
+      "answer": "Yes, if the domain is yours. Get the new site ready, then change the domain's DNS records. Keep the same page addresses where you can, so old links still work. [Domain name for your website](blog:domeniu-site) covers the connection."
+    },
+    {
+      "question": "What if my web designer registered the domain in their name?",
+      "answer": "Ask in writing for it to be moved to your company, along with access to the account. It is easier while you still work together."
+    },
+    {
+      "question": "Does a website subscription renew by itself?",
+      "answer": "On Zafirok it does: the year is taken from your account balance, and anything missing from your saved card. With other providers, look for the words “automatic renewal” and the notice period."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Squarespace, pricing",
+      "url": "https://www.squarespace.com/pricing"
+    },
+    {
+      "title": "Squarespace, exporting your site",
+      "url": "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content"
+    },
+    {
+      "title": "Squarespace, canceling a website subscription",
+      "url": "https://support.squarespace.com/hc/en-us/articles/205810508-Cancel-your-website-subscription"
+    },
+    {
+      "title": "Wix, hosting a Wix site elsewhere",
+      "url": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere"
+    },
+    {
+      "title": "Wix, canceling a plan",
+      "url": "https://support.wix.com/en/article/canceling-a-wix-premium-plan"
+    },
+    {
+      "title": "Tilda, pricing",
+      "url": "https://tilda.cc/pricing/"
+    },
+    {
+      "title": "Webador, pricing and plan comparison",
+      "url": "https://www.webador.com/pricing"
+    },
+    {
+      "title": "ICANN, domain holders' rights",
+      "url": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en"
+    },
+    {
+      "title": "US Copyright Office, ownership and transfer",
+      "url": "https://www.copyright.gov/title17/92chap2.html"
+    },
+    {
+      "title": "WP Engine, small business website cost",
+      "url": "https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/"
+    },
+    {
+      "title": "Hostinger, small business website cost",
+      "url": "https://www.hostinger.com/tutorials/how-much-small-business-website-cost/"
+    }
+  ],
+  "action": {
+    "title": "Try it before you subscribe",
+    "text": "Build the site, look at it and publish it. The first 3 days after publishing are free, and no card is asked for at the start.",
+    "label": "Create your site"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "slug": "plata-cu-cardul-pe-site",
+  "title": "Plata cu cardul pe site: maib sau Stripe și cum o pornești",
+  "seoTitle": "Plata cu cardul pe site: cum pornești maib sau Stripe · Zafirok",
+  "description": "maib pentru firmele din Moldova, Stripe pentru cele din România și alte țări: ce pregătești, pașii de conectare, comisioanele, proba și returnarea banilor.",
+  "excerpt": "Firma din Moldova alege maib, cea din România alege Stripe. Vezi ce cere fiecare, unde lipești cheile, cât se oprește din fiecare plată și cum faci o probă fără bani.",
+  "summary": [
+    "Firmă din Moldova: maib, în lei sau euro. Firmă din România, UE, Regatul Unit sau SUA: Stripe.",
+    "maib ia 200 de lei la conectare, apoi 1,9%, 2,5% sau 3% plus 1 leu la fiecare plată. În România, Stripe ia de la 1,5% plus 1 leu românesc.",
+    "În Zafirok, modulul costă 1 $ pe lună, după 3 zile gratuite.",
+    "Banii merg direct în contul tău, iar datele cardului rămân la bancă sau la Stripe."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Pentru plata cu cardul pe site îți trebuie o firmă, un cont la cel care procesează plățile și cheile primite de la el. Cu o firmă înregistrată în Moldova alegi maib. Cu una din România sau din altă țară de pe lista Stripe alegi Stripe. Cheile le lipești în magazin, faci o probă și publici."
+    },
+    {
+      "type": "p",
+      "text": "În magazinul Zafirok, fiecare dintre cele două e un modul separat, la 1 $ pe lună. Cumpărătorul plătește pe pagina băncii sau a Stripe, iar banii ajung direct la tine. Aprobarea contului nu depinde de tine, așa că începe cu ea."
+    },
+    {
+      "type": "image",
+      "name": "plata-carduri",
+      "alt": "Secțiunea „Plată online cu cardul” cu modulele maib și Stripe, amândouă neconectate, fiecare cu „+$1 pe lună, primele 3 zile gratuite”",
+      "caption": "Le găsești la „Magazin”, fila „Plată”, sub plata la livrare și transfer."
+    },
+    {
+      "type": "h2",
+      "text": "maib sau Stripe: care ți se potrivește?"
+    },
+    {
+      "type": "p",
+      "text": "Hotărăște țara în care e înregistrată firma. [Lista țărilor Stripe](https://stripe.com/global) are România, dar nu are Moldova, iar [maib cere](https://docs.maibmerchants.md/main/ro/integration/requirements) o firmă înregistrată în Moldova, care să fie client al băncii. Ambele pagini au fost verificate la 1 ianuarie 2027."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "maib",
+        "Stripe"
+      ],
+      "rows": [
+        [
+          "Pentru cine",
+          "Firme din Moldova",
+          "Firme din România, restul UE, Regatul Unit, SUA și alte țări din listă"
+        ],
+        [
+          "Moneda magazinului",
+          "MDL sau EUR",
+          "Aproape orice monedă"
+        ],
+        [
+          "Ce lipești în Zafirok",
+          "Project ID, Project Secret, Signature Key",
+          "O cheie care începe cu rk_live_"
+        ],
+        [
+          "Unde returnezi banii",
+          "În portalul maib",
+          "În contul Stripe"
+        ],
+        [
+          "Prețul modulului",
+          "1 $ pe lună",
+          "1 $ pe lună"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă ai firme în ambele țări și le pornești pe amândouă, cumpărătorul alege la comandă. Vezi și moneda: magazinul are una singură, iar prin maib nu se poate plăti în lei românești sau în dolari."
+    },
+    {
+      "type": "h2",
+      "text": "Ce pregătești înainte de conectare?"
+    },
+    {
+      "type": "p",
+      "text": "Actele firmei și un site gata de arătat. maib verifică site-ul înainte să pornească plățile, deci produsele, prețurile și paginile legale trebuie să fie deja pe el."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Actele.** maib cere [un extras din Registrul de stat](https://www.maib.md/en/persoane-juridice/e-commerce/e-commerce) de cel mult 6 luni, buletinul administratorului și buletinele beneficiarilor care dețin peste 25%.",
+        "**Paginile legale.** Termeni și condiții, livrare, retur, date personale și contacte. În Zafirok le completezi la „Mai multe acțiuni”, „Paginile legale”.",
+        "**Datele firmei pe site.** Denumirea, adresa și IDNO. Pentru IDNO nu există câmp separat, așa că îl scrii într-o secțiune adăugată de tine în pagina cu termenii.",
+        "**Siglele maib, Visa și Mastercard.** Le pui în secțiunea „Mărci și parteneri”, de preferat jos pe pagină.",
+        "**Domeniul.** Cumpără-l înainte să depui cererea, ca banca să vadă adresa finală. Pașii sunt în [articolul despre domeniu](blog:domeniu-site)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Banca nu acceptă orice fel de comerț. Pe lista celor refuzate sunt jocurile de noroc, tutunul și medicamentele cu rețetă. Dacă lucrezi pe cont propriu, fără SRL sau ÎI, întreabă la maib înainte să faci site-ul, pentru că pagina lor nu spune dacă te primește."
+    },
+    {
+      "type": "h2",
+      "text": "Cum conectezi maib?"
+    },
+    {
+      "type": "p",
+      "text": "Deschizi două ferestre, portalul maib și magazinul, și copiezi între ele: adresele merg la bancă, cheile vin în magazin. Le poate lega numai administratorul firmei."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Ceri proiectul la bancă",
+          "text": "Completezi cererea pe [pagina maib pentru e-commerce](https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce) și primești documentele pentru conectare. Pe pagină nu scrie în câte zile se aprobă cererea, deci întreabă când depui actele."
+        },
+        {
+          "title": "Deschizi modulul în magazin",
+          "text": "În editor: „Mai multe acțiuni”, „Magazin”, fila „Plată”, apoi „Conectează maib”."
+        },
+        {
+          "title": "Duci adresele la bancă",
+          "text": "Copiezi în proiectul maib adresa IP a serverului și cele trei adrese: Callback URL, Ok URL și Fail URL. Ia-le din fereastra ta. Cele din poză sunt exemple și nu merg la tine.",
+          "image": {
+            "name": "plata-maib",
+            "alt": "Modulul maib deschis: adresa IP a serverului, trei adrese cu butonul „Copiază” și câmpurile goale Project ID, Project Secret și Signature Key",
+            "caption": "Adresa IP din poză e inventată. Copiaz-o pe a ta."
+          }
+        },
+        {
+          "title": "Aduci cheile în magazin",
+          "text": "Din portalul maib iei Project ID, Project Secret și Signature Key, le lipești în cele trei câmpuri și apeși „Conectează”. După ce le salvezi, nu se mai arată niciodată."
+        },
+        {
+          "title": "Pornești și publici",
+          "text": "Muți comutatorul „Plata cu cardul prin maib”, confirmi prețul și apeși „Publică”. Până la publicare, cumpărătorii nu văd nimic nou. După cele 3 zile gratuite, modulul se plătește numai dacă apeși „Activează” la el, în modulul „Site”."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă scrie că maib nu cunoaște încă adresa serverului, cheile sunt bune, dar lipsește adresa IP din proiect. O adaugi acolo și apeși „Verifică din nou”."
+    },
+    {
+      "type": "h2",
+      "text": "Cum conectezi Stripe?"
+    },
+    {
+      "type": "p",
+      "text": "Faci în contul Stripe o cheie cu patru permisiuni și o lipești în magazin. Ai nevoie de un cont activ, cu datele firmei și contul bancar completate."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Deschizi pagina cheilor",
+          "text": "În fila „Plată” apeși „Conectează Stripe”, apoi „Deschide Stripe”. Pe pagina „API keys” apeși „Create secret key”."
+        },
+        {
+          "title": "Spui pentru cine e cheia",
+          "text": "Alegi „third-party plugin”, apoi „custom permissions”. Nu da acces complet: o cheie care începe cu sk_ este refuzată de magazin."
+        },
+        {
+          "title": "Dai patru permisiuni",
+          "text": "Checkout Sessions și Webhook Endpoints cu Write, PaymentIntents și Charges cu Read. Lângă fiecare e un cod pe care îl copiezi și îl cauți pe pagina Stripe.",
+          "image": {
+            "name": "plata-stripe",
+            "alt": "Modulul Stripe deschis, cu patru pași, cele patru permisiuni cu butonul „Copiază” și câmpul „Cheia din Stripe”",
+            "caption": "Pașii rămân pe ecran cât lucrezi în Stripe."
+          }
+        },
+        {
+          "title": "Copiezi cheia",
+          "text": "Îi dai un nume, apeși „Create key” și o copiezi pe loc, fiindcă Stripe o arată o singură dată. O lipești în „Cheia din Stripe” și apeși „Conectează”."
+        },
+        {
+          "title": "Pornești și publici",
+          "text": "Muți comutatorul „Plata cu cardul prin Stripe”, confirmi prețul și apeși „Publică”. Și aici, după zilele gratuite plătești numai dacă apeși „Activează”."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Cheia este ca o parolă",
+      "text": "Nu o trimite pe chat, pe email sau într-o poză, nici cuiva care spune că e de la asistență. [Stripe scrie](https://docs.stripe.com/keys-best-practices) că nu îți cere niciodată cheia secretă. Dacă a văzut-o cineva, o ștergi din contul Stripe, faci alta și apeși „Înlocuiește cheia”."
+    },
+    {
+      "type": "h2",
+      "text": "Cum faci o plată de probă?"
+    },
+    {
+      "type": "p",
+      "text": "Conectezi întâi cheile de test: cele ale proiectului de test maib sau o cheie Stripe care începe cu rk_test_. Comanda apare plătită, cu rândul „Plată de probă: banii nu vin.”, iar din cont nu pleacă nimic."
+    },
+    {
+      "type": "p",
+      "text": "La Stripe plătești cu [cardul lor de test](https://docs.stripe.com/testing), 4242 4242 4242 4242, cu orice dată viitoare și orice trei cifre. Previzualizarea nu primește comenzi, deci proba se face pe site-ul publicat. Alege o oră liniștită, anulează la sfârșit comanda de probă ca produsele să revină în stoc și pune cheile adevărate. Cât timp rămân cele de test, un client adevărat poate primi „Plată reușită” fără să fi plătit."
+    },
+    {
+      "type": "h2",
+      "text": "Ce vede cumpărătorul?"
+    },
+    {
+      "type": "p",
+      "text": "La comandă îi apare încă o variantă, „Plată online cu cardul”. Pentru ea trebuie să lase și adresa de email. Apasă „Plătește cu cardul”, trece pe pagina băncii sau a Stripe, plătește și se întoarce la magazin, unde scrie „Plată reușită”. Confirmarea vine și pe email."
+    },
+    {
+      "type": "image",
+      "name": "finalizare",
+      "alt": "Fereastra „Finalizează comanda” cu livrare prin curier, plată la livrare sau transfer bancar, datele cumpărătorului și totalul de 880 MDL",
+      "caption": "În exemplu sunt pornite plata la livrare și transferul. Cardul se adaugă în aceeași listă, la „Plată”."
+    },
+    {
+      "type": "p",
+      "text": "Tu primești anunțul numai după ce plata e confirmată. Dacă omul închide pagina fără să plătească, comanda se anulează singură după aproximativ o oră, iar produsele se întorc în stoc."
+    },
+    {
+      "type": "h2",
+      "text": "Cât se oprește din fiecare plată?"
+    },
+    {
+      "type": "p",
+      "text": "Depinde de cardul cu care se plătește. Prețurile sunt cele publicate de [maib](https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce) și de [Stripe pentru România](https://stripe.com/en-ro/payments/pricing), verificate la 1 ianuarie 2027. Zafirok nu ia nimic din plată."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cardul",
+        "Comision",
+        "Cât rămâne oprit, exemplu"
+      ],
+      "rows": [
+        [
+          "maib, card emis de maib",
+          "1,9% + 1 leu",
+          "10,50 lei din 500"
+        ],
+        [
+          "maib, card al altei bănci din Moldova",
+          "2,5% + 1 leu",
+          "13,50 lei din 500"
+        ],
+        [
+          "maib, card străin",
+          "3% + 1 leu",
+          "16 lei din 500"
+        ],
+        [
+          "Stripe, card obișnuit din Spațiul Economic European",
+          "1,5% + 1 leu românesc",
+          "4 lei din 200"
+        ],
+        [
+          "Stripe, card premium din aceeași zonă",
+          "2,8% + 1 leu românesc",
+          "6,60 lei din 200"
+        ],
+        [
+          "Stripe, card din afara zonei, fără schimb valutar",
+          "3,15% + 1 leu românesc",
+          "7,30 lei din 200"
+        ]
+      ],
+      "caption": "La maib, conectarea costă 200 de lei o dată, iar cea mai mică plată e de 10 lei."
+    },
+    {
+      "type": "p",
+      "text": "Leul fix se simte la sumele mici. La 2,5% + 1 leu, din 100 de lei pleacă 3,50, adică 3,5%, iar din 1.000 de lei pleacă 26, adică 2,6%."
+    },
+    {
+      "type": "p",
+      "text": "[Tarifele maib din 2 februarie 2027](https://www.maib.md/userfiles/files/2026/tarife-si-conditii/pj/Anexa-nr1-Tarife-MAIB-necreditare-PJ-in-vigoare-din-02_02_2027-1.pdf) mai au două rânduri de citit înainte de contract: peste 30.000 de lei la o singură plată ai nevoie de acordul băncii, iar depozitul de asigurare se stabilește pentru fiecare firmă în parte."
+    },
+    {
+      "type": "h2",
+      "text": "Cum returnezi banii?"
+    },
+    {
+      "type": "p",
+      "text": "Din portalul maib sau din contul Stripe, nu din magazin. În magazin anulezi comanda, ca produsele să revină în stoc, apoi faci returnarea acolo unde au ajuns banii. Anunță tu clientul, pentru că magazinul nu îi trimite mesaj la anulare."
+    },
+    {
+      "type": "p",
+      "text": "Stripe [nu dă înapoi comisionul](https://docs.stripe.com/refunds) plătit la prima tranzacție, iar clientul vede banii după 5-10 zile lucrătoare. La maib returnarea nu costă nimic, după aceeași listă de prețuri. Întreabă banca dacă îți întoarce și comisionul primei plăți."
+    },
+    {
+      "type": "h2",
+      "text": "Când nu ai nevoie încă de card?"
+    },
+    {
+      "type": "p",
+      "text": "Când ai puține comenzi, clienții te cunosc și plătesc la livrare sau prin transfer. Ambele sunt incluse în prețul magazinului și se pornesc din aceeași filă, fără cerere la bancă."
+    },
+    {
+      "type": "image",
+      "name": "magazin-plata",
+      "alt": "Fila „Plată”: moneda, comutatoarele „Plată la livrare” și „Transfer bancar” pornite și caseta „Detalii pentru transfer”",
+      "caption": "Contul din poză are numai zerouri. Detaliile tale le vede doar cine alege transferul."
+    },
+    {
+      "type": "p",
+      "text": "Cardul merită când trimiți des colete care se întorc neridicate. De exemplu, trei colete refuzate pe lună, cu 60 de lei drumul într-un sens, înseamnă 360 de lei pierduți. Comisionul maib pentru 20 de plăți de câte 500 de lei, cu carduri ale altor bănci din Moldova, este de 270 de lei. Cine a plătit dinainte are un motiv în plus să ridice coletul."
+    },
+    {
+      "type": "h2",
+      "text": "Ce nu face plata cu cardul din Zafirok"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Nu ia avans: cardul achită toată comanda.",
+        "Nu are rate, PayPal, Paynet sau MIA.",
+        "Nu se pune într-un formular de contact. Merge în magazin și în modulul de închirieri.",
+        "Nu emite bon sau factură. Întreabă contabilul ce document dai la o plată online.",
+        "Nu aduce funcția de retragere din contract, cerută în România și în restul UE [din 19 iunie 2026](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF) pe site-urile unde consumatorul are dreptul să se retragă din cumpărare. Întreabă un jurist cum o acoperi."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă nu ai încă magazinul, începe cu [pașii de creare](blog:creare-magazin-online) și pornește plata la livrare. Cererea la bancă o poți depune în paralel."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Firma mea e din Moldova. Pot folosi totuși Stripe?",
+      "answer": "Numai dacă ai o firmă într-o țară de pe lista Stripe. Nu declara o altă țară ca să deschizi contul: la verificarea actelor, plățile pot fi oprite."
+    },
+    {
+      "question": "Pot porni maib și Stripe în același magazin?",
+      "answer": "Da, dacă ai conturi la amândouă și moneda magazinului e acceptată de ele, de exemplu euro. Sunt două module, deci 2 $ pe lună."
+    },
+    {
+      "question": "Când ajung banii la mine?",
+      "answer": "maib scrie pe pagina serviciului „următoarea zi lucrătoare”, iar la întrebări „până la 3 zile”. Caută termenul în contractul tău. La Stripe, calendarul viramentelor e în contul tău."
+    },
+    {
+      "question": "Ce fac dacă un client contestă plata la banca lui?",
+      "answer": "Răspunzi cu dovezi: comanda, mesajele și dovada livrării. maib ia 450 de lei pentru un caz, oricare ar fi rezultatul. Stripe în România ia 100 de lei românești și încă 100 dacă răspunzi manual, pe care îi dă înapoi dacă ai câștigat. Păstrează bonurile de la curier câteva luni."
+    }
+  ],
+  "sources": [
+    {
+      "title": "maib: plăți pentru e-commerce, comisioane",
+      "url": "https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce"
+    },
+    {
+      "title": "maib: cerințe pentru comerciant și site",
+      "url": "https://docs.maibmerchants.md/main/ro/integration/requirements"
+    },
+    {
+      "title": "maib: tarife în vigoare din 2 februarie 2027 (PDF)",
+      "url": "https://www.maib.md/userfiles/files/2026/tarife-si-conditii/pj/Anexa-nr1-Tarife-MAIB-necreditare-PJ-in-vigoare-din-02_02_2027-1.pdf"
+    },
+    {
+      "title": "Stripe: țările în care lucrează",
+      "url": "https://stripe.com/global"
+    },
+    {
+      "title": "Stripe: prețuri pentru România (în engleză)",
+      "url": "https://stripe.com/en-ro/payments/pricing"
+    },
+    {
+      "title": "Stripe: returnarea banilor (în engleză)",
+      "url": "https://docs.stripe.com/refunds"
+    },
+    {
+      "title": "Stripe: carduri de test (în engleză)",
+      "url": "https://docs.stripe.com/testing"
+    },
+    {
+      "title": "Stripe: cum păzești cheia secretă (în engleză)",
+      "url": "https://docs.stripe.com/keys-best-practices"
+    },
+    {
+      "title": "OUG 18/2026, România: funcția de retragere pe site",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    }
+  ],
+  "action": {
+    "title": "Pregătește magazinul până răspunde banca",
+    "text": "Pune produsele, paginile legale și datele firmei. Cât timp site-ul e ciornă nu plătești nimic, iar modulul de card îl pornești când ai cheile.",
+    "label": "Deschide magazinul"
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "slug": "site-rent-a-car",
+  "title": "Site pentru rent a car: prețuri pe zile, garanție și rezervări",
+  "seoTitle": "Site rent a car cu prețuri pe zile și rezervări · Zafirok",
+  "description": "Ce pui pe un site de rent a car: prețul pe zile, garanția, scaunul de copil, predarea la aeroport, plata cu cardul și un model de condiții de închiriere.",
+  "excerpt": "Clientul vrea să știe cât îl costă zilele lui, ce garanție lasă și dacă mașina e liberă. Găsești aici pașii, un calcul complet, un model de condiții și costul site-ului pe un an.",
+  "summary": [
+    "La fiecare mașină scrii prețul pe zi, reducerile de la 3, 7, 14 și 30 de zile, garanția și ce se plătește în plus.",
+    "Clientul alege zilele, vede totalul și trimite rezervarea. Două rezervări nu pot ocupa aceeași mașină în aceleași zile.",
+    "Exemplu: un site cu 12 mașini în 8 modele, trei limbi și plata cu cardul costă **72 $ pe an**, plus domeniul.",
+    "Se închiriază pe zile întregi, nu pe ore. Contractul se semnează și garanția se lasă la predare."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un site de rent a car (sau de chirie auto, cum se spune la Chișinău) îi arată clientului ce mașini ai, cât îl costă zilele lui, ce garanție lasă și când e liberă mașina. Dacă le găsește pe toate pe aceeași pagină, trimite rezervarea fără să mai aștepte un răspuns la telefon."
+    },
+    {
+      "type": "p",
+      "text": "Pașii sunt scriși pentru un parc de 3-30 de mașini: ce scrii la fiecare, cum pui prețurile pe zile, cum iei banii și ce treci în condiții. Prețurile din exemple sunt luate de pe [Kilometru](https://demo-auto.2-site.com), un site demonstrativ. Poți face acolo și o rezervare de probă, fiindcă nimic nu e real."
+    },
+    {
+      "type": "h2",
+      "text": "Ce caută clientul pe un site de închirieri auto"
+    },
+    {
+      "type": "p",
+      "text": "Clientul compară prețul pentru zilele lui, garanția și ce plătește în plus. Dacă lipsește ceva, trebuie să te sune ca să afle, iar între timp are deschise și alte site-uri."
+    },
+    {
+      "type": "image",
+      "name": "masini-desk",
+      "alt": "Lista „Mașini de închiriat” de pe site-ul Kilometru: șapte modele, fiecare cu prețul pe zi, prețul de la 3, 7 și 30 de zile și câte sunt libere azi",
+      "caption": "Site demonstrativ. În listă încap trei trepte de preț; pe cea de la 14 zile clientul o vede pe pagina mașinii."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce vrea să știe",
+        "Ce scrii",
+        "Unde apare"
+      ],
+      "rows": [
+        [
+          "Cât costă zilele mele",
+          "prețul pe o zi și reducerile de la 3, 7, 14, 30 de zile",
+          "pe pagina mașinii; în listă, trei dintre trepte"
+        ],
+        [
+          "Câtă garanție las",
+          "suma; termenul la care o dai înapoi îl scrii în condiții",
+          "pe pagina mașinii, sub preț"
+        ],
+        [
+          "Ce mașină primesc",
+          "cutie, combustibil, locuri, consum, portbagaj",
+          "la „Detalii”"
+        ],
+        [
+          "Ce plătesc în plus",
+          "scaun pentru copil, al doilea șofer, predare la aeroport, acte pentru străinătate",
+          "la „Accesorii și servicii”"
+        ],
+        [
+          "Ce intră în preț",
+          "kilometri pe zi, asigurare, ajutor pe drum",
+          "în descriere"
+        ],
+        [
+          "Dacă am voie s-o iau",
+          "vârsta, vechimea permisului, actele",
+          "în condițiile de închiriere"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum pui prețurile pe zile"
+    },
+    {
+      "type": "p",
+      "text": "Scrii prețul pentru o zi, apoi reducerea în procente de la un anumit număr de zile în sus. Site-ul o aplică la toată perioada: dacă de la 3 zile scazi 10%, toate cele 3 zile sunt mai ieftine."
+    },
+    {
+      "type": "image",
+      "name": "masini-produs",
+      "alt": "Pagina „SUV mare 4x4”: 2.000 MDL pe zi, trepte de la 3, 7, 14 și 30 de zile, garanție 12.000 MDL, zilele 11-13 ianuarie alese și totalul 5.400 MDL",
+      "caption": "După ce clientul alege 11-13 ianuarie, treapta „3+ zile” se aprinde și totalul apare jos, lângă „Rezervă”."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: SUV pe 3 zile, cu scaun de copil și predare la aeroport",
+      "rows": [
+        [
+          "Mașina, 3 zile × 2.000 de lei",
+          "6.000 de lei"
+        ],
+        [
+          "Scaunul, 3 zile × 60 de lei",
+          "180 de lei"
+        ],
+        [
+          "Reducerea de 10% la ce se plătește pe zi",
+          "−618 lei"
+        ],
+        [
+          "Predarea la aeroport, o singură dată",
+          "300 de lei"
+        ]
+      ],
+      "total": [
+        "De plată",
+        "5.862 de lei"
+      ],
+      "text": "Garanția de 12.000 de lei apare separat și nu intră în total. Reducerea pentru zile se aplică și accesoriilor plătite pe zi, dar nu celor plătite o singură dată."
+    },
+    {
+      "type": "p",
+      "text": "Verifică ziua dinaintea fiecărui prag. La SUV-ul din exemplu, 13 zile costă 20.800 de lei, iar 14 zile costă 20.160: cine mai ia o zi plătește mai puțin. Dacă nu vrei asta, pui 25% în loc de 28% la pragul de 14 zile și ajungi la 21.000 de lei."
+    },
+    {
+      "type": "note",
+      "title": "O zi înseamnă o zi din calendar",
+      "text": "Prima și ultima zi se numără amândouă. De luni, ora 10:00, până marți, ora 10:00, sunt două zile, iar marți mașina rămâne ocupată. Dacă tu socotești la 24 de ore, scrie clar pe site cum numeri sau fă tu rezervarea din „Rezervare nouă”, unde ai câmpul „Reducere”."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pui mașinile pe site, pas cu pas"
+    },
+    {
+      "type": "p",
+      "text": "În Zafirok lucrezi în modulul „Închirieri”, pentru care ai nevoie de Pachetul Standard. Dacă vrei numai site-ul, fără pachet, îl faci cu șablonul „Kilometru” sau pornești „Închirieri” din „Pluginuri”, în editorul site-ului. Câmpurile sunt aceleași, dar acolo nu există demonstrație: clienții pot rezerva și mașinile de exemplu, așa că le ștergi imediat."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Alegi „Automobile”",
+          "text": "Te înscrii din [linkul pentru chirie auto](https://factory.zafirok.com/setup?type=other&modules=rentals&rentals=cars&lang=ro) și scrii numele firmei. La „Ce închiriezi?” alegi „Automobile” și „Site demonstrativ nou”, apoi apeși „Pregătește”. Primești 7 mașini de exemplu, cu prețuri și calendar. Până apeși „Folosește pe bune” totul e o demonstrație și nimeni nu plătește nimic.",
+          "image": {
+            "name": "inchirieri-ce",
+            "alt": "Ecranul „Ce închiriezi?” cu patru cartonașe: instrumente de construcții, utilaje grele, automobile și rochii, apoi „Site demonstrativ nou” și butonul „Pregătește”",
+            "caption": "În captură e bifat „Instrumente de construcții”. Tu apeși pe „Automobile”."
+          }
+        },
+        {
+          "title": "Scrii prețul și garanția",
+          "text": "În „Inventar” apeși „Adaugă mașină”. Pui până la 8 poze, numele, „Preț pe zi” și „Garanție”. La „Reducere pentru mai multe zile” lași „Ca la toate” sau alegi „Doar aici”, pentru o mașină cu alte trepte. La „Detalii” treci cutia de viteze, combustibilul și numărul de locuri.",
+          "image": {
+            "name": "produs-inchiriat",
+            "alt": "Fereastra unui produs de închiriat: poze, nume, categorie, preț pe zi 220 MDL, garanție 1.500 MDL, reduceri de la 3, 7 și 14 zile și lista de accesorii",
+            "caption": "Aici e o sculă, dar la mașini completezi aceleași câmpuri."
+          }
+        },
+        {
+          "title": "Numerotezi mașinile identice",
+          "text": "Pentru trei hatchbackuri la fel faci un singur produs, cu trei bucăți, și scrii la fiecare numărul de înmatriculare. Clientul alege modelul, iar programul îi păstrează o mașină liberă. Pe cea din service o treci „În reparație” și nu mai poate fi rezervată. Altă cutie de viteze sau alt preț înseamnă alt produs.",
+          "image": {
+            "name": "produs-bucati",
+            "alt": "Pagina unui produs din inventar cu calendarul lunii ianuarie și lista „Bucăți”: patru bucăți cu serie, trei „În lucru” și una „În reparație”",
+            "caption": "Patru bucăți ale aceluiași produs. Una e la reparație, așa că în calendar sunt libere cel mult 3."
+          }
+        },
+        {
+          "title": "Adaugi scaunul de copil și predarea la aeroport",
+          "text": "În „Accesorii” apeși „Adaugă accesoriu”. La scaun alegi „Pe zi” și „Se numără”, ca să nu promiți un al cincilea scaun când ai patru. Pentru predarea la aeroport alegi „O dată”, iar la „Fel” pui „Livrare”, ca să completeze clientul și adresa."
+        },
+        {
+          "title": "Alegi cum se plătește",
+          "text": "În „Setări”, la „Plată”, pornești numerarul la predare și transferul bancar. Plata cu cardul o pornești din editorul site-ului.",
+          "image": {
+            "name": "plata-inchirieri",
+            "alt": "Fereastra „Plată” cu „Numerar la predare” și „Transfer bancar” pornite, datele pentru transfer și butonul „Deschide editorul” la card",
+            "caption": "Șantier Pro e o firmă de exemplu și contul ei lipsește din captură. Tu scrii și contul bancar; clientul primește datele după ce trimite rezervarea."
+          }
+        },
+        {
+          "title": "Treci de la probă la clienți adevărați",
+          "text": "Deschizi site-ul pe telefon și îl citești de la cap la coadă. Apoi apeși „Folosește pe bune” și, la „Produsele de exemplu”, alegi „Le șterg”. Dispar rezervările de probă și reducerile pe zile venite cu exemplele. Pe ale tale le scrii în „Reduceri”, la „Pentru mai multe zile”; până atunci, „Ca la toate” înseamnă fără reducere. Dacă lucrezi în altă monedă decât leul moldovenesc, o schimbi acum în „Setări”, „Afacerea”, fiindcă după prima rezervare nu se mai poate. La urmă scoți de pe site textele și linkurile din șablon care nu sunt ale tale."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum eviți două rezervări pe aceeași mașină"
+    },
+    {
+      "type": "p",
+      "text": "Ții toate rezervările în același calendar, inclusiv pe cele primite la telefon, pe care le scrii cu „Rezervare nouă”. O mașină rezervată pe site sau la birou apare ocupată peste tot în zilele acelea, iar programul refuză a doua rezervare pe ea."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Cererile de pe site așteaptă să le confirmi. Țin zilele ocupate 48 de ore, apoi expiră. Termenul îl schimbi la „Rezervări de pe site”.",
+        "Când mașina merge la service sau pleci tu cu ea, apeși o zi liberă în calendar și alegi „Blochează bucata”.",
+        "Dacă îți trebuie o zi ca s-o speli și s-o verifici, pui 1 la „Pregătire după fiecare închiriere”."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Calendarul, confirmările și mesajele către client sunt explicate pe larg în [ghidul despre site-ul de închirieri](blog:site-inchirieri)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum iei plata cu cardul și ce faci cu garanția"
+    },
+    {
+      "type": "p",
+      "text": "Cu cardul, clientul plătește rezervarea întreagă, dintr-o dată. Avans cu cardul nu poți lua, iar garanția nu se încasează și nu se blochează pe card: o primești la predare, în numerar sau prin transfer, și o notezi în rezervare cu „Am luat garanția”."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Firmă din Moldova:** maib, în lei sau euro. Banca ia [200 de lei la conectare, apoi 1,9%, 2,5% sau 3%](https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce), în funcție de cardul clientului, plus 1 leu la fiecare plată. Pentru cei 5.862 de lei de mai sus, plătiți cu un card de la altă bancă din Moldova, comisionul e de 147,55 lei.",
+        "**Închirieri lungi:** la maib, o plată nu trece de 30.000 de lei fără acordul băncii. Limita e aceeași în [tarifele din 12 august 2026](https://www.maib.md/files/2026/tarife-si-conditii/pj/Tarife-MAIB-necreditare-PJ-in-vigoare-din-12_08_2026%20.pdf) și în [cele din 2 februarie 2027](https://www.maib.md/userfiles/files/2026/tarife-si-conditii/pj/Anexa-nr1-Tarife-MAIB-necreditare-PJ-in-vigoare-din-02_02_2027-1.pdf). SUV-ul închiriat pe 30 de zile costă 37.200 de lei, deci propui transferul bancar.",
+        "**Firmă din România:** Stripe, [1,5% + 1 leu](https://stripe.com/en-ro/payments/pricing) la un card obișnuit din Spațiul Economic European. O firmă din Moldova nu poate folosi Stripe."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Comisioanele sunt verificate la 1 ianuarie 2027. Dacă o închiriere plătită cu cardul se anulează, banii îi întorci tu, din portalul maib sau din Stripe."
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii în condițiile de închiriere auto"
+    },
+    {
+      "type": "p",
+      "text": "Scrii cine poate conduce, ce intră în preț, ce se întâmplă la întârziere și când dai garanția înapoi. Textul îl pui la „Setări”, „Condiții”, unde încap 1.800 de caractere, iar clientul bifează că îl acceptă înainte să trimită rezervarea. Modelul de mai jos intră în această limită. Dă-l unui jurist să-l citească înainte să-l publici."
+    },
+    {
+      "type": "template",
+      "title": "Condiții de închiriere auto, model de completat",
+      "text": "1. Șoferul are cel puțin [21] de ani și permis de cel puțin [2] ani. Aduce buletinul sau pașaportul și permisul.\n2. Prețul e pe zi din calendar. Prima și ultima zi se numără.\n3. În preț intră [200] km pe zi. Peste ei, [2] lei pe km.\n4. Mașina pleacă cu plinul făcut și se întoarce la fel. Altfel se plătește combustibilul lipsă.\n5. Conduce numai cine e trecut în contract. Al doilea șofer se adaugă la rezervare.\n6. Mașina iese din țară numai cu acordul nostru scris. Țări permise: [România].\n7. Garanția scrisă la fiecare mașină se dă la predare, [în numerar / prin transfer], și se întoarce în [număr de zile] după ce verificăm mașina împreună.\n8. Din garanție oprim numai combustibilul lipsă, zilele și kilometrii în plus, amenzile din perioada închirierii și pagubele dovedite cu poze și deviz. Uzura normală nu se plătește.\n9. Mașina are RCA, [cu CASCO / fără CASCO]. La o pagubă din vina șoferului, clientul plătește cel mult [sumă].\n10. Întârzierea se anunță din timp. Fiecare zi în plus costă prețul pe o zi.\n11. Rezervarea se anulează fără plată până la [o zi] înainte de predare.\n12. La accident, șoferul sună întâi la 112, apoi la noi: [telefon]."
+    },
+    {
+      "type": "p",
+      "text": "Când completezi modelul, ții cont de trei reguli, verificate la 1 ianuarie 2027:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Garanția se spune înainte.** În Moldova, clientul trebuie să afle de ea înainte de contract ([Codul civil](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro), art. 1015). În România regula e aceeași și vine din [directiva europeană](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927), art. 6.",
+        "**Renunțarea în 14 zile** nu se aplică închirierii de autoturisme pe o perioadă stabilită (Codul civil din Moldova, art. 1065; directiva, art. 16). Scrie totuși pe site ce se întâmplă la anulare.",
+        "**RCA nu plătește mașina ta.** În Moldova, RCA nu acoperă paguba la mașina asigurată ([legea 106/2022](https://www.legis.md/cautare/getResults?doc_id=151082&lang=ro), art. 16). De aceea nu lăsa necompletat punctul 9."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă pe an un site de rent a car"
+    },
+    {
+      "type": "p",
+      "text": "Plătești site-ul pe an, iar închirierile pe lună, după câte modele arăți. Zece mașini la fel se numără ca un singur produs."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: 12 mașini în 8 modele, site în română, rusă și engleză",
+      "rows": [
+        [
+          "Site-ul",
+          "12 $"
+        ],
+        [
+          "Închirieri, 6-25 de produse: 2 $ × 12 luni",
+          "24 $"
+        ],
+        [
+          "Două limbi în plus: 2 $ × 12 luni",
+          "24 $"
+        ],
+        [
+          "Plata cu cardul: 1 $ × 12 luni",
+          "12 $"
+        ]
+      ],
+      "total": [
+        "Pe an, fără domeniu",
+        "72 $"
+      ],
+      "text": "Dacă vrei și modulul din program, se adaugă Pachetul Standard, 9 $ pe lună, adică 108 $ pe an: în total 180 $. În pachet intră un administrator, iar fiecare angajat care lucrează cu rezervările costă încă 3 $ pe lună. Prețuri Zafirok la 1 ianuarie 2027."
+    },
+    {
+      "type": "p",
+      "text": "Funcțiile se plătesc numai după ce apeși „Activează”. Alte exemple de buget sunt în articolul [cât costă un site](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "h2",
+      "text": "Ce rămâne de făcut în afara site-ului"
+    },
+    {
+      "type": "p",
+      "text": "Contractul se semnează la predare, pe hârtie sau cum l-a pregătit juristul tău. Site-ul nu face contracte și nu citește permise, iar kilometrii îi notezi tu. Ora de predare o stabilești la telefon, după ce confirmi rezervarea."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Apare site-ul în Google când cineva caută „chirie auto Chișinău”?",
+      "answer": "Poate apărea numai dacă stă pe domeniul tău. Adresa primită la început, care se termină în 2-site.com, nu intră în căutări. Pe ce loc ajungi nu-ți poate promite nimeni; ajută o pagină pentru fiecare model, cu preț, poze și orașul scris clar."
+    },
+    {
+      "question": "Am numai trei mașini. Merită calendarul?",
+      "answer": "Da, dacă primești rezervări și la telefon, și de pe site. Până la 5 modele, închirierile costă 1 $ pe lună, pe lângă cei 12 $ pe an ai site-ului."
+    },
+    {
+      "question": "Poate clientul să anuleze singur?",
+      "answer": "Da, până în prima zi de închiriere și numai dacă nu a plătit. După ce a plătit, trebuie să te sune, iar tu anulezi rezervarea și îi întorci banii."
+    },
+    {
+      "question": "Pot opri rezervările iarna?",
+      "answer": "Da. Cu „Ascunde de pe site” ascunzi mașinile pe care nu le dai iarna. Dacă vrei pauză de tot, oprești „Închirieri” din „Pluginuri”. Mașinile și rezervările de până atunci rămân în cont."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codul civil al Republicii Moldova, art. 1015 și 1065",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Legea 106/2022 privind asigurarea RCA, Republica Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=151082&lang=ro"
+    },
+    {
+      "title": "Directiva 2011/83/UE, art. 6 și 16",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927"
+    },
+    {
+      "title": "maib, E-commerce: tarife",
+      "url": "https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce"
+    },
+    {
+      "title": "Stripe, prețuri pentru România",
+      "url": "https://stripe.com/en-ro/payments/pricing"
+    }
+  ],
+  "action": {
+    "title": "Pune prima mașină pe site",
+    "text": "Faci contul, alegi „Automobile” și vezi calendarul cu mașini de exemplu. Când ești gata, le înlocuiești cu ale tale.",
+    "label": "Începe cu mașinile"
+  }
+}

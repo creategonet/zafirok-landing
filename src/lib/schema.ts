@@ -4,11 +4,11 @@ import { homeCopy } from "./home-copy";
 import { programs } from "./programs";
 import { pages, pageUrl, SITE_URL, type PageId } from "./seo";
 
-const ORGANIZATION = `${SITE_URL}/#organization`;
+export const ORGANIZATION = `${SITE_URL}/#organization`;
 const WEBSITE = `${SITE_URL}/#website`;
 
 /** Cine e în spatele site-ului. Aceleași date ca pe pagina de contact. */
-const organization = {
+export const organization = {
   "@type": "Organization",
   "@id": ORGANIZATION,
   name: "Zafirok",
@@ -93,6 +93,7 @@ export function pageSchema(page: PageId, language: Language): object {
     });
   }
   if (page === "about") graph.push(webPage(page, language, "AboutPage"));
+  if (page === "blog") graph.push(webPage(page, language, "CollectionPage"));
   if (page === "contact") graph.push(webPage(page, language, "ContactPage"));
   return { "@context": "https://schema.org", "@graph": graph };
 }

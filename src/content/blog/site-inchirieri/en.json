@@ -1,0 +1,341 @@
+{
+  "slug": "rental-website-with-booking-calendar",
+  "title": "How to build a rental website with a booking calendar",
+  "seoTitle": "Rental website with a booking calendar: how to build it",
+  "description": "Build a rental website: what to enter for each item, how customers pick their days, how you confirm a booking, what a year costs and what the site can't do.",
+  "excerpt": "Customers see the day rate and the open days, pick their dates and send a booking. Here is every step, from adding the first item to handing it over, and what it costs for a year.",
+  "summary": [
+    "Each item gets a price per day, a deposit and a number of units. Customers can see for themselves which days are open.",
+    "For each booking you confirm it, hand the item over and take it back.",
+    "The first and last day both count, so March 10 to March 12 is 3 days.",
+    "If you turn rentals on from the site editor, a site with 6 to 25 items costs **$36 a year**, domain not included."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "To build a rental website with a booking calendar, you list what you rent out, each item with photos, a price per day, a deposit and the number of units you own. Customers pick open days and send a booking, and you confirm it. This works for anything rented by the day: tools, machines, cars, dresses, tents, party furniture."
+    },
+    {
+      "type": "p",
+      "text": "For rooms by the night or studios by the hour, look for a different program. This calendar counts days, so a two-night stay would be charged as three days. The steps below use Zafirok. Toolyard, the company in the screenshots, is an example."
+    },
+    {
+      "type": "image",
+      "name": "produs-chirie-desk",
+      "alt": "Rental page of a rotary hammer: $28 per day, lower rates from 3, 7 and 14 days, a $150 deposit and a calendar with January 11 to 13 selected",
+      "caption": "What a customer sees before calling you: the rate for each rental length, the deposit and the open days."
+    },
+    {
+      "type": "h2",
+      "text": "What should customers be able to see without calling?"
+    },
+    {
+      "type": "p",
+      "text": "The price, the days it is available, the deposit and what they can add. People phone to ask exactly this, so put the answers on the item's own page."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What people ask",
+        "Where the site answers"
+      ],
+      "rows": [
+        [
+          "“How much is it per day? And for a week?”",
+          "The day rate and the rates from 3, 7 or 14 days"
+        ],
+        [
+          "“Is it free on Saturday?”",
+          "The item's calendar: Available, Few left, Booked, No handover"
+        ],
+        [
+          "“What's the deposit?”",
+          "The deposit amount, shown separately from the total"
+        ],
+        [
+          "“Do you deliver? Are drill bits included?”",
+          "Extras and delivery, ticked while booking"
+        ],
+        [
+          "“What ID do I bring?”",
+          "Your rental conditions, accepted before the booking is sent"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you set up a rental website?"
+    },
+    {
+      "type": "p",
+      "text": "You can turn rentals on in the site editor or in the Rentals module in Zafirok. Both give you the same calendar. In the editor you pay for the site and for rentals, while the module also needs the Standard Package."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**No account yet, and you want your team to work in Zafirok:** create one from the [rentals page](https://factory.zafirok.com/setup?type=other&modules=rentals&lang=en) and enter your company name. After the free period you need the Standard Package.",
+        "**You are an administrator and have the Standard Package:** go to “Settings”, “System”, turn on “Rentals” under “Company modules” and press “Save changes”.",
+        "**You only want a site with bookings:** follow the [guide to making a business website](blog:creare-site). If you already have one, press “More actions”, “Plugins” in the editor and turn on “Rentals”."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Say what you rent out",
+          "text": "Construction tools, heavy machinery, cars and dresses come with 7 example items and prices. Keep “New demo website” and press “Set it up”. For tents, bikes or furniture choose “Something else” and “New website”, and you start with an empty list.",
+          "image": {
+            "name": "inchirieri-ce",
+            "alt": "The “What do you rent out?” screen with Construction tools, Heavy machinery, Cars, Dresses, Something else, the website choice and the “Set it up” button",
+            "caption": "Your choice only decides which examples you get. You can delete them later."
+          }
+        },
+        {
+          "title": "Practice on the trial bookings",
+          "text": "Confirm one, hand it over, take it back. While the demo is on, no messages go out and no money is taken.",
+          "image": {
+            "name": "inchirieri-demonstratie",
+            "alt": "The Rentals page in demo mode, with the banner “Demo: nobody pays and nobody gets messages”, the “Use it for real” button and two bookings to confirm",
+            "caption": "As long as you see this banner, nothing is real. Demo prices are in Moldovan lei (MDL). You set your own currency once the demo is over."
+          }
+        },
+        {
+          "title": "Press “Use it for real”",
+          "text": "The trial bookings are deleted, and you choose whether to keep or delete the example items. You then see the monthly price and a “Start for free” button. If you kept the examples, open “Discounts” next: the trial coupons and the trial clients with a discount stay there until you delete them."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Right after “Use it for real”, before the first real booking, go to “Settings”, “Business” and set your currency and time zone. As soon as there is a booking, even a trial one, the currency is locked. Prices are not converted when you change it: 220 lei becomes $220, so go through the example prices too."
+    },
+    {
+      "type": "note",
+      "title": "If you started from the site editor",
+      "text": "There is no demo here. For tools, machinery, cars and dresses you get 7 examples that customers can book, so choose “Keep them” or “Delete the demo content” right away. On a published site they appear at once. If other changes are still unpublished, they appear when you press “Publish”. With “Something else” the list starts empty."
+    },
+    {
+      "type": "h2",
+      "text": "How do you add an item with a day rate and a deposit?"
+    },
+    {
+      "type": "p",
+      "text": "Under “Inventory”, press “Add tool” (or machine, car, dress), upload the photos and fill in the window that opens. The item is on the site as soon as you press “Save”."
+    },
+    {
+      "type": "image",
+      "name": "produs-inchiriat",
+      "alt": "The window of a rotary hammer: photos, name, category, price 28 per day, deposit 150, discounts of 10, 20 and 30% and four ticked extras",
+      "caption": "An example item with its price, deposit, discounts and extras filled in."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Price:** per day, or “First days together”. A dress could be $90 for the first 3 days and $15 for each extra day.",
+        "**Deposit:** customers see it, but it is not part of the total. You take it at pickup and give it back when the item is returned.",
+        "**Discount for longer rentals:** in the screenshot, 10% from 3 days, 20% from 7 and 30% from 14. The customer gets that percentage off the whole rental, from the first day.",
+        "**How many you have:** three identical hammers are one item with three units. You enter the number when you add the item and change it later on the item's page, under “Units”.",
+        "**Extras:** drill bits, an extension cord, delivery. Tick everything that can be rented with this item."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What these are called in the site editor",
+      "text": "There the button is “Add a tool”, “First days together” is called “For several days”, and you turn on a discount for a single item with “Its own discounts for more days”. The number of units is changed in the item's window too, under “Pieces”."
+    },
+    {
+      "type": "h2",
+      "text": "How are days counted, and what does the customer pay?"
+    },
+    {
+      "type": "p",
+      "text": "Whole days are counted, including the first and the last. March 10 to March 12 is 3 days, even if the tool leaves at noon and comes back in the morning."
+    },
+    {
+      "type": "sum",
+      "title": "Example: a rotary hammer for 3 days",
+      "rows": [
+        [
+          "3 days × $28",
+          "$84.00"
+        ],
+        [
+          "Discount from 3 days, 10%",
+          "-$8.40"
+        ],
+        [
+          "SDS drill bit set, once",
+          "$9.00"
+        ]
+      ],
+      "total": [
+        "The customer pays",
+        "$84.60"
+      ],
+      "text": "The discount covers the tool and any extras charged per day. The drill bits are charged once, so their price stays the same. The $150 deposit is taken separately."
+    },
+    {
+      "type": "p",
+      "text": "If you are closed on Sundays, remove that day under “Settings”, “Days”. A customer can still keep the tool over a Sunday, but cannot choose Sunday for pickup or return."
+    },
+    {
+      "type": "h2",
+      "text": "How does a customer book?"
+    },
+    {
+      "type": "p",
+      "text": "They pick the days, leave a name and phone number and send the booking. They don't need an account."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Open the item and pick the first and last day in the calendar.",
+        "Choose the quantity and extras, then press “Book”.",
+        "Check the total and the deposit, press “Continue” and fill in the details.",
+        "Choose how to pay, accept the conditions and press “Send the booking”."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "rezervare-pas",
+      "alt": "The “Your details” step with name, phone, a message, cash at pickup, a $150 deposit and the “Send the booking” button",
+      "caption": "The last step. The $84.60 total is the one worked out above."
+    },
+    {
+      "type": "p",
+      "text": "The booking number appears on screen right away. Customers who leave an email also get a message when you confirm or cancel. The site doesn't send text messages, so call everyone else yourself."
+    },
+    {
+      "type": "h2",
+      "text": "What do you do when a booking comes in?"
+    },
+    {
+      "type": "p",
+      "text": "You find it under “Bookings”, in the “New” list. Its days are held for 48 hours. If you don't answer, the request expires and the days open up again. You can give yourself more time under “Settings”, “Bookings from the site”."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Confirm**, once you have checked that the unit is there and works.",
+        "**Hand over**, when the customer leaves with the item. Press “Deposit taken” at the same time, so your colleagues can see it too.",
+        "**Take back**, after you have checked the item's condition. Return the deposit and mark that as well."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "rezervare-deschisa",
+      "alt": "Booking 7, confirmed, for a circular saw over 5 days: total $119, deposit $120 and the buttons “Mark as paid”, “Deposit taken” and “Hand over”",
+      "caption": "A confirmed booking. The next step is “Hand over”."
+    },
+    {
+      "type": "p",
+      "text": "When someone calls, press “New booking” and choose the days for them. Enter every booking here, or the site will keep offering days you have already promised to someone."
+    },
+    {
+      "type": "h2",
+      "text": "Why can't two customers get the same unit?"
+    },
+    {
+      "type": "p",
+      "text": "Every unit has its own row in the rental booking calendar, and customers can't choose a day that is taken. If two people book the last unit at almost the same moment, only one booking goes through."
+    },
+    {
+      "type": "image",
+      "name": "inchirieri-calendar",
+      "alt": "Two-week calendar: a rotary hammer with four units, one of them in repair, and a concrete mixer with three days blocked for repair",
+      "caption": "Each row is one unit. The unit in repair is not offered on the site."
+    },
+    {
+      "type": "p",
+      "text": "When a unit breaks, press a free day in its row, choose “Block the unit”, then the days and the reason. The other units can still be booked. If you need time for cleaning, fill in “Preparation after each rental” under “Settings”, “Days”."
+    },
+    {
+      "type": "h2",
+      "text": "What does a rental website cost per year?"
+    },
+    {
+      "type": "p",
+      "text": "The site is $12 a year. Rentals are charged monthly, by the number of items you show: $1 for up to 5, $2 for up to 25, $3 for up to 50, $4 for up to 100. Units and extras don't count."
+    },
+    {
+      "type": "sum",
+      "title": "Example: 20 items, first year",
+      "rows": [
+        [
+          "The site",
+          "$12"
+        ],
+        [
+          "Rentals, 12 months × $2",
+          "$24"
+        ]
+      ],
+      "total": [
+        "From the site editor",
+        "$36"
+      ],
+      "text": "The Rentals module in Zafirok also needs the Standard Package: 12 × $9 = $108, so $144 a year with the site. The package includes one administrator, and each employee, with their own permissions, adds $3 a month. The domain is bought separately."
+    },
+    {
+      "type": "p",
+      "text": "The first 3 days after you first publish are free. Then you are charged the yearly price of the site, while rentals cost nothing until you press “Activate”. If you don't press it, bookings keep coming in, but you can no longer change items or prices."
+    },
+    {
+      "type": "note",
+      "title": "Google needs your own domain",
+      "text": "The address you get ends in 2-site.com, and Google does not list it. Connect a domain of your own under “More actions”, “Domain”. Every item then has a page that Google can find."
+    },
+    {
+      "type": "h2",
+      "text": "What can't this rental booking system do?"
+    },
+    {
+      "type": "p",
+      "text": "It is made for whole days and for things handed over in person. It does not have:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "hourly, half-day, nightly, weekend or seasonal rates;",
+        "contracts that fill themselves in, or signing on screen;",
+        "deposits or advances charged to a card, or automatic refunds;",
+        "text messages or pickup reminders;",
+        "a link to Airbnb, Booking.com or Google Calendar;",
+        "a two-step withdrawal function, which EU rules have required since June 19, 2026 on sites where consumers enter into contracts they have the right to withdraw from ([Directive 2011/83/EU, article 11a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927), checked on January 1, 2027). Car rental for a set period is outside that right (article 16), but tools and dresses are not named there. If you rent to consumers in the EU, ask a lawyer what applies to you."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you sell things as well, see [how to create an online store](blog:creare-magazin-online). For texts, photos and company details, use the business website guide linked above."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I see what it looks like before I sign up?",
+      "answer": "Yes. The [tool rental demo site](https://demo-instrumente.2-site.com/en) opens without an account, and you can send a trial booking. Nothing you do there is real."
+    },
+    {
+      "question": "Can customers pay for the rental by card on the site?",
+      "answer": "Yes, once you connect your own Stripe account, for $1 a month. Stripe's fee on each payment is separate. The deposit cannot be taken this way, so you still collect it at pickup."
+    },
+    {
+      "question": "What happens if a customer changes their mind?",
+      "answer": "They can cancel on their own before the first day if they haven't paid, and the days open up again. Once a booking is paid, only you can cancel it, and you send the money back yourself."
+    },
+    {
+      "question": "Can I track rentals without a website?",
+      "answer": "Yes, in Zafirok. Choose “No website for now” and enter bookings as people call. You pay for the Standard Package, plus rentals by the number of items."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Directive 2011/83/EU, articles 11a and 16",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Put your first item on the calendar",
+    "text": "Choose what you rent out and walk through the demo with 7 ready items. Switch to real bookings when you are ready.",
+    "label": "Create the rental site"
+  }
+}

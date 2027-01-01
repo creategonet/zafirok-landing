@@ -1,0 +1,474 @@
+{
+  "slug": "import-produse-din-excel",
+  "title": "Import de produse din Excel sau din alt magazin, pas cu pas",
+  "seoTitle": "Import de produse din Excel în magazinul online · Zafirok",
+  "description": "Import de produse din Excel: cum pregătești tabelul, cum scoți fișierul din Shopify sau WooCommerce, ce verifici și ce faci cu linkurile vechi.",
+  "excerpt": "Ca să începi, îți trebuie un tabel cu nume și preț. Vezi cum pui variantele și pozele, ce înseamnă mesajele de la verificare și ce se pierde când închizi magazinul vechi.",
+  "summary": [
+    "**Tabelul**: un produs nou are nevoie de nume și preț, iar fiecare variantă stă pe rândul ei.",
+    "**Shopify și WooCommerce**: încarci fișierul CSV exportat de ele, fără să schimbi coloanele.",
+    "**Verificarea**: vezi ce intră înainte să apeși butonul, iar un import greșit se poate anula.",
+    "**Linkurile vechi** nu se mută singure. Hotărăște ce faci cu ele înainte să închizi magazinul vechi."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Ca să faci un import de produse din Excel în magazinul online, pui fiecare produs pe un rând, cu nume și preț, și încarci tabelul salvat ca .xlsx sau .csv. Din Shopify și din WooCommerce pleci direct de la fișierul CSV pe care îl dau ele."
+    },
+    {
+      "type": "p",
+      "text": "Înainte să intre ceva în magazin, vezi câte produse sunt noi, ce lipsește și cum a fost citit fiecare preț. Pe site apar abia după ce publici."
+    },
+    {
+      "type": "image",
+      "name": "magazin-produse",
+      "alt": "Fila „Produse” cu 8 produse de ceramică, prețuri, stoc și butoanele „Categorii”, „Importă” și „Adaugă un produs”",
+      "caption": "Butonul „Importă” stă lângă „Adaugă un produs”. Atelierul, produsele și prețurile din capturi sunt un exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pregătești tabelul cu produse"
+    },
+    {
+      "type": "p",
+      "text": "Pui numele coloanelor pe primul rând, iar pentru produsele noi completezi cel puțin „Nume” și „Preț”. Coloanele pot sta în orice ordine, iar cele care nu sunt recunoscute le legi tu, la verificare."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Coloana",
+        "Ce scrii",
+        "De știut"
+      ],
+      "rows": [
+        [
+          "Nume",
+          "Vază cu gât îngust, 22 cm",
+          "Obligatoriu la un produs nou"
+        ],
+        [
+          "Preț",
+          "690 sau 249,90",
+          "Obligatoriu la un produs nou; doar numărul, în valuta magazinului"
+        ],
+        [
+          "Cod produs",
+          "VAZA",
+          "Același cod pe toate rândurile unui produs"
+        ],
+        [
+          "SKU",
+          "VAZ-01",
+          "Codul articolului; după el e recunoscut la următorul import"
+        ],
+        [
+          "Stoc",
+          "8",
+          "Număr întreg de bucăți"
+        ],
+        [
+          "Categorie",
+          "Pentru casă",
+          "Una la fiecare produs; în magazin încap 30"
+        ],
+        [
+          "Opțiune 1, Valoare 1",
+          "Mărime, 350 ml",
+          "Până la 3 opțiuni la un produs"
+        ],
+        [
+          "Poze",
+          "linkuri sau nume de fișiere",
+          "Până la 8 la un produs"
+        ]
+      ],
+      "caption": "Mai poți avea „Descriere”, „Preț vechi”, „Poza variantei” și „Vizibil”."
+    },
+    {
+      "type": "p",
+      "text": "Un produs cu mărimi sau culori ocupă câte un rând pentru fiecare variantă. Numele îl scrii doar pe primul rând, iar codul și opțiunea le repeți."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cod produs",
+        "Nume",
+        "Opțiune 1",
+        "Valoare 1",
+        "Preț",
+        "Stoc",
+        "SKU"
+      ],
+      "rows": [
+        [
+          "CANA",
+          "Cană cu toartă lată",
+          "Mărime",
+          "250 ml",
+          "190",
+          "18",
+          "CANA-250"
+        ],
+        [
+          "CANA",
+          "(gol)",
+          "Mărime",
+          "350 ml",
+          "230",
+          "15",
+          "CANA-350"
+        ],
+        [
+          "VAZA",
+          "Vază cu gât îngust, 22 cm",
+          "(gol)",
+          "(gol)",
+          "690",
+          "8",
+          "VAZ-01"
+        ]
+      ],
+      "caption": "Trei rânduri, două produse. Unde scrie (gol), lași celula necompletată."
+    },
+    {
+      "type": "p",
+      "text": "Dacă pornești de la zero, butonul „Model Excel” îți dă un tabel cu toate coloanele și câteva rânduri de probă. Rândurile cu codul EXEMPLU nu intră în magazin, chiar dacă uiți să le ștergi. Textul pentru coloana „Descriere” îl iei din [modelul de descriere](blog:poze-si-descrieri-produse)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum trimiți pozele"
+    },
+    {
+      "type": "p",
+      "text": "Pozele le trimiți în două feluri: ca linkuri publice, scrise în tabel, sau ca fișiere, în aceeași arhivă ZIP cu tabelul."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Linkuri**: lipești adresa pozei în coloana „Poze”, iar dacă sunt mai multe le desparți cu virgulă. În Google Drive sau Dropbox dai acces oricui are linkul.",
+        "**ZIP**: numești pozele după SKU, de exemplu VAZ-01-1.jpg și VAZ-01-2.jpg, sau scrii numele lor în coloana „Poze”. Arhiva poate avea 60 MB, iar o poză 25 MB."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă ai multe produse, cu linkuri scapi de împărțitul pe arhive. De exemplu, 140 de produse cu câte 3 poze de 400 KB fac 168 MB, adică trei arhive, fiecare cu partea ei de tabel."
+    },
+    {
+      "type": "h2",
+      "text": "Cum scoți produsele din Shopify sau WooCommerce"
+    },
+    {
+      "type": "p",
+      "text": "Le exporți din panoul vechiului magazin într-un fișier CSV și îl încarci așa cum e. Numele coloanelor lor sunt recunoscute."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce te interesează",
+        "Shopify",
+        "WooCommerce"
+      ],
+      "rows": [
+        [
+          "Unde apeși",
+          "Products → Export",
+          "Products → All Products → Export"
+        ],
+        [
+          "Ce alegi",
+          "All products și CSV file for Excel, apoi Export products",
+          "Toate coloanele, apoi Generate CSV"
+        ],
+        [
+          "Cum îl primești",
+          "Pe email",
+          "Se descarcă în browser"
+        ],
+        [
+          "La ce ești atent",
+          "Colecțiile nu sunt în fișier, iar stocul lipsește dacă ai mai multe locații",
+          "Dintre mai multe categorii ale unui produs rămâne prima"
+        ]
+      ],
+      "caption": "Pașii sunt din ajutorul oficial Shopify ([export](https://help.shopify.com/en/manual/products/import-export/export-products), [coloanele fișierului](https://help.shopify.com/en/manual/products/import-export/using-csv)) și [WooCommerce](https://woocommerce.com/document/product-csv-importer-exporter/), verificați la 1 ianuarie 2027."
+    },
+    {
+      "type": "p",
+      "text": "Ține magazinul vechi pornit până ajung pozele la tine. În fișier sunt doar adresele lor, iar Shopify cere și el să lași produsele la locul lor [până se termină importul](https://help.shopify.com/en/manual/products/import-export/export-products). Tot acolo scrie să nu sortezi fișierul în Excel, fiindcă variantele și pozele se pot despărți de produsul lor."
+    },
+    {
+      "type": "h2",
+      "text": "Cum faci importul de produse în magazinul online"
+    },
+    {
+      "type": "p",
+      "text": "În editorul site-ului deschizi „Mai multe acțiuni”, apoi „Magazin”, fila „Produse”, și apeși „Importă”. Dacă nu ai încă un magazin, pornește de la [cum creezi un magazin online](blog:creare-magazin-online)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Încarci fișierul sau lipești lista",
+          "text": "Tragi fișierul în fereastră. O listă scurtă o poți copia direct din Excel, cu tot cu numele coloanelor, apoi apeși „Verifică textul”.",
+          "image": {
+            "name": "import-lista-lipita",
+            "alt": "Fereastra „Importă produse”, pasul „Fișierul”: șase produse lipite cu Nume, Cod, Preț, Preț vechi, Categorie și Stoc, și butonul „Verifică textul”",
+            "caption": "Șase rânduri copiate din Excel. Tot aici sunt „Model Excel” și „Model CSV”."
+          }
+        },
+        {
+          "title": "Te uiți la numere",
+          "text": "Compari numărul de produse noi cu cel din tabel. Mai jos scrie câte nu au poză sau descriere și cât va costa magazinul pe lună.",
+          "image": {
+            "name": "import-verifica",
+            "alt": "Pasul „Verifică”: 5 produse noi, 1 produs rămâne cum e, 5 produse nu au poză, alegerea „Le sărim” și butonul „Importă 5 produse”",
+            "caption": "Șase rânduri în listă, cinci produse noi: vaza era deja în magazin."
+          }
+        },
+        {
+          "title": "Citești primele produse",
+          "text": "Te uiți la preț, categorie și cod. Dacă o coloană a fost înțeleasă greșit, deschizi „Coloanele din fișier”, alegi ce este și apeși „Citește din nou”.",
+          "image": {
+            "name": "import-produse-citite",
+            "alt": "Primele produse citite din listă, cu preț, categorie și cod; la ceainic, 620 MDL cu 740 MDL tăiat; „Recunoscute: 6 din 6”",
+            "caption": "Prețul vechi al ceainicului apare tăiat, semn că a ajuns în coloana potrivită."
+          }
+        },
+        {
+          "title": "Apeși „Importă”",
+          "text": "Pe buton scrie câte produse intră. Întâi intră produsele, apoi se aduc pozele. Poți închide fereastra, importul merge mai departe."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce se întâmplă cu produsele pe care le ai deja"
+    },
+    {
+      "type": "p",
+      "text": "Alegi tu: le sari, le actualizezi sau le adaugi încă o dată. Ce ai în magazin și nu e în fișier rămâne neatins. În capturi, vaza costă 680 MDL în magazin și 690 MDL în listă:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Alegerea",
+        "Ce se întâmplă cu vaza",
+        "Când o folosești"
+      ],
+      "rows": [
+        [
+          "Le sărim",
+          "Rămâne la 680 MDL",
+          "Adaugi doar produse noi"
+        ],
+        [
+          "Le actualizăm",
+          "Trece la 690 MDL",
+          "Ai schimbat prețuri, stocuri sau descrieri"
+        ],
+        [
+          "Le adăugăm din nou",
+          "Apar două vaze, la 680 și la 690 MDL",
+          "Sunt produse diferite cu același nume"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "La „Le actualizăm”, o celulă goală nu șterge nimic, dar un număr din coloana „Stoc” îl înlocuiește pe cel din magazin. Dacă între timp ai avut comenzi, scoate coloana înainte să încarci fișierul."
+    },
+    {
+      "type": "h2",
+      "text": "Ce înseamnă mesajele de la „Verifică”"
+    },
+    {
+      "type": "p",
+      "text": "Fiecare mesaj arată rândul și ce ai de făcut. Poți importa restul și reveni cu fișierul reparat: ce a intrat deja nu se dublează."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mesajul",
+        "Ce repari"
+      ],
+      "rows": [
+        [
+          "Excel a făcut din preț o dată",
+          "Ai scris 12.05 și Excel a văzut 12 mai. Pui coloana în formatul Număr și scrii prețul din nou"
+        ],
+        [
+          "Excel a făcut din valoare o dată",
+          "La fel pățește mărimea 10-12. Pui coloana în formatul Text"
+        ],
+        [
+          "Un singur stoc pentru mai multe variante",
+          "Ai scris S, M, L într-o celulă. Faci câte un rând pentru fiecare mărime"
+        ],
+        [
+          "Poza nu e în fișierul trimis",
+          "În tabel e un nume de fișier. Trimiți tabelul și pozele într-un ZIP"
+        ],
+        [
+          "E un format vechi de Excel",
+          "Salvezi fișierul ca .xlsx"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Când intervine AI-ul",
+      "text": "Dacă tabelul e greu de înțeles, programul îți poate cere voie să-l dea la citit unui AI. Fără „Folosește AI-ul” nu pleacă nimic. Dacă accepți, OpenAI primește numele coloanelor și câteva rânduri, iar la o listă fără tabel, tot textul. Emailurile, telefoanele, linkurile și pozele nu se trimit. Verifică prețurile pe care le-a citit."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă magazinul după import"
+    },
+    {
+      "type": "p",
+      "text": "Plătești după câte produse arăți pe site. Variantele nu se numără separat, deci un tabel cu multe rânduri nu înseamnă un preț mai mare."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: un magazin de haine cu 140 de produse",
+      "rows": [
+        [
+          "Produse fără variante",
+          "110 rânduri"
+        ],
+        [
+          "30 de produse cu câte 4 mărimi",
+          "120 de rânduri"
+        ],
+        [
+          "Rânduri în tabel",
+          "230"
+        ],
+        [
+          "Magazinul, între 101 și 200 de produse",
+          "5 $ × 12 luni = 60 $"
+        ],
+        [
+          "Site-ul",
+          "12 $"
+        ]
+      ],
+      "total": [
+        "Într-un an",
+        "72 $"
+      ],
+      "text": "Cât timp lucrezi în ciornă, nu plătești. După prima publicare ai 3 zile gratuite."
+    },
+    {
+      "type": "h2",
+      "text": "Ce verifici înainte să publici"
+    },
+    {
+      "type": "p",
+      "text": "Deschizi zece produse și le compari cu tabelul. Le alegi așa încât să prinzi greșelile care se repetă:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "cel mai ieftin și cel mai scump, pentru virgula de la preț;",
+        "trei cu variante, pentru stocul și poza fiecăreia;",
+        "două cu preț vechi, după [regula celor 30 de zile](blog:poze-si-descrieri-produse);",
+        "unul cu stoc zero, care trebuie să apară ca epuizat;",
+        "două din categorii diferite, alese la întâmplare."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă greșeala e în tot tabelul, deschizi din nou „Importă”, găsești „Importuri făcute” și apeși „Anulează importul”. Produsele noi se șterg, chiar dacă le-ai completat între timp, iar cele cu comenzi se ascund. Cele actualizate revin cum erau; dacă le-ai schimbat după import, rămân așa cum sunt."
+    },
+    {
+      "type": "h2",
+      "text": "Ce se întâmplă cu linkurile din magazinul vechi"
+    },
+    {
+      "type": "p",
+      "text": "Nu se mută singure. Editorul nu are un loc în care să scrii redirecționări (verificat la 1 ianuarie 2027), așa că ce poți face depinde de domeniu."
+    },
+    {
+      "type": "h3",
+      "text": "Magazinul nou are alt domeniu"
+    },
+    {
+      "type": "p",
+      "text": "Trimiți oamenii din magazinul vechi, cât timp e pornit. În Shopify mergi la Content → Menus → URL redirects și scrii adresa veche și adresa completă a produsului nou. Merge numai după ce [pagina veche nu se mai deschide](https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect). Google recomandă să trimiți fiecare adresă veche la produsul ei din magazinul nou, [cel puțin un an](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes), și să nu le duci pe toate la prima pagină."
+    },
+    {
+      "type": "h3",
+      "text": "Păstrezi același domeniu"
+    },
+    {
+      "type": "p",
+      "text": "Produsele vor sta la adrese care încep cu /shop/, iar cele vechi nu se vor mai deschide. Schimbi linkurile pe care le ții tu: profilul Google, Instagram, reclamele, codurile QR tipărite. Dacă multe comenzi vin din Google direct pe pagini de produs, socotește ce pierzi înainte să te muți."
+    },
+    {
+      "type": "p",
+      "text": "Pe adresa primită la publicare, care se termină în 2-site.com, magazinul nu apare în Google. Ai nevoie de [domeniul tău](blog:domeniu-site)."
+    },
+    {
+      "type": "h2",
+      "text": "Ce nu face importul"
+    },
+    {
+      "type": "p",
+      "text": "Aduce produsele o singură dată. Nu rămâne legat de fișier sau de magazinul vechi."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dacă vinzi o vreme în două magazine, stocul îl scazi tu în amândouă.",
+        "Nu schimbă valuta. Un 50 din tabel înseamnă 50 de lei dacă magazinul e în lei, chiar dacă la tine erau euro. Calculezi prețurile în Excel înainte.",
+        "Nu aduce comenzi, clienți sau recenzii.",
+        "Citește cel mult 60.000 de rânduri dintr-un fișier. Un produs poate avea 60 de variante, iar magazinul 6.400 de produse."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot schimba doar prețurile, dintr-un tabel?",
+      "answer": "Da. Faci două coloane, SKU și Preț, și alegi „Le actualizăm”. Coloana „Nume” nu e necesară aici, fiindcă produsele se găsesc după SKU. Restul datelor rămân, iar un rând cu un SKU care nu e în magazin nu intră."
+    },
+    {
+      "question": "Pot importa o listă de prețuri în PDF?",
+      "answer": "Nu direct. Copiezi textul din PDF, îl lipești la „Sau lipește lista” și compari rezultatul cu documentul, rând cu rând."
+    },
+    {
+      "question": "Cine poate face importul?",
+      "answer": "Administratorul contului, fiindcă numai el poate lucra în editorul site-ului. Un angajat poate pregăti tabelul."
+    },
+    {
+      "question": "Pot face importul în etape?",
+      "answer": "Da, până la 30 de importuri pe zi. Începe cu zece produse, vezi cum arată, apoi încarcă restul cu „Le sărim”: cele zece nu se dublează."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shopify: exportul produselor (în engleză)",
+      "url": "https://help.shopify.com/en/manual/products/import-export/export-products"
+    },
+    {
+      "title": "Shopify: coloanele fișierului CSV (în engleză)",
+      "url": "https://help.shopify.com/en/manual/products/import-export/using-csv"
+    },
+    {
+      "title": "Shopify: redirecționarea adreselor (în engleză)",
+      "url": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect"
+    },
+    {
+      "title": "WooCommerce: import și export CSV (în engleză)",
+      "url": "https://woocommerce.com/document/product-csv-importer-exporter/"
+    },
+    {
+      "title": "Google: mutarea unui site cu schimbarea adreselor (în engleză)",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    }
+  ],
+  "action": {
+    "title": "Încearcă întâi cu zece rânduri",
+    "text": "Copiază zece produse din Excel și vezi cum sunt citite. Plătești abia după publicare și după cele 3 zile gratuite: 12 $ pe an pentru site și 2 $ pe lună pentru un magazin cu cel mult 25 de produse.",
+    "label": "Importă primele produse"
+  }
+}

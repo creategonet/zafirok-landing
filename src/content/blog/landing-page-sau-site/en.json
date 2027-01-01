@@ -1,0 +1,262 @@
+{
+  "slug": "landing-page-vs-website",
+  "title": "Landing page vs website: how to choose for a small business",
+  "seoTitle": "Landing page vs website for a small business · Zafirok",
+  "description": "A comparison table, five trades worked through, a ten-minute test based on your customers' questions, and what each option costs per year.",
+  "excerpt": "It comes down to how many different things you sell and how people find you. A table, five examples and a short test help you decide.",
+  "summary": [
+    "**Landing page**: you sell one thing and bring people to it yourself, from ads or posts.",
+    "**Website with several pages**: different services, each with its own price and questions, searched for by name.",
+    "Not sure? Start with one page and add more to the same site. The address stays the same.",
+    "On Zafirok: $12 a year for one page, $24 a year with more pages, plus your domain."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Choose a landing page if you sell one thing and bring people to it yourself, from ads, posts or messages. Choose a website with several pages if you offer different services, each with its own price and its own questions, and customers look for them by name."
+    },
+    {
+      "type": "p",
+      "text": "If you are somewhere in between, start with one page and add others later. You do not need a second site or a new address for that. The table, the five trades and the ten-minute test below will show you which case is yours."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "The North Cooling website: a menu with Services, Prices, What's included, Questions and Contact, a headline about installing, cleaning and repairing air conditioners, and a request form",
+      "caption": "The option in between: a one-page website that covers several services. The menu jumps to sections of the same page. The company is an example."
+    },
+    {
+      "type": "h2",
+      "text": "What is the difference between a landing page and a website?"
+    },
+    {
+      "type": "p",
+      "text": "A landing page takes one message to one button. A website with several pages gives every subject a page of its own and lets the visitor pick. The other differences follow from that."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Landing page",
+        "Website with several pages"
+      ],
+      "rows": [
+        [
+          "Messages",
+          "One: an offer, a price, a button",
+          "One per page: a service, prices, past work, the team"
+        ],
+        [
+          "Where visitors come from",
+          "You bring them: ads, posts, a QR code",
+          "Also from searches for the service, once you have your own domain"
+        ],
+        [
+          "On Google",
+          "One title and one text",
+          "A title and a text for each service"
+        ],
+        [
+          "What you prepare",
+          "One text and 3 to 5 photos",
+          "A text and a few photos for every page"
+        ],
+        [
+          "Cost on Zafirok",
+          "$12 a year",
+          "$12 a year plus $1 a month for all the pages"
+        ],
+        [
+          "What you keep up to date",
+          "The offer, the price, the deadline",
+          "Prices, on every page that shows them"
+        ]
+      ],
+      "caption": "Zafirok prices, January 1, 2027. The domain is paid separately in both cases."
+    },
+    {
+      "type": "p",
+      "text": "The Google row applies only if you have your own domain. On the address you get when you publish, which ends in 2-site.com, the site does not appear in search. Google recommends [a clear title of its own for each page](https://developers.google.com/search/docs/appearance/title-link), so a service with its own page is easier to understand. It also says that [no place in the results is guaranteed](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), and that pages produced in bulk to win rankings count as spam (checked on January 1, 2027; the link to the spam policies is at the end). Add a page when you have something to say on it."
+    },
+    {
+      "type": "h2",
+      "text": "How many pages do you need? A test with ten questions"
+    },
+    {
+      "type": "p",
+      "text": "Write down the last ten questions customers asked you and group them by service. If nearly all are about the same thing, one page will do. If a single service collects four or more, it has earned its own page."
+    },
+    {
+      "type": "template",
+      "title": "Copy this and fill it in",
+      "text": "The last 10 questions from customers, from calls, emails and messages:\n1. [question] / about: [service]\n2. [question] / about: [service]\n… up to 10\n\nQuestions only about [service 1]: [how many]\nQuestions only about [service 2]: [how many]\nQuestions about the business (hours, address, warranty): [how many]\n\n4 or more for one service: give it a page.\nFewer: a section on the home page is enough."
+    },
+    {
+      "type": "p",
+      "text": "Four is a rule of thumb, so adjust it if you like. What the test really shows is whether you have material. A page with two sentences and a button helps nobody."
+    },
+    {
+      "type": "h2",
+      "text": "One page or several: an installer, a dentist, a cabinet maker, a course and an accountant"
+    },
+    {
+      "type": "p",
+      "text": "The installer and the course are fine with one page, the dentist needs several, and the cabinet maker and the accountant sit in the middle. Here is why."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**An installer with one service: a landing page.** People ask what it costs, when you can come and what warranty they get. All three answers fit on the first screen, next to the form.",
+        "**A dental practice: a website with pages.** Someone looking for an implant will not read about cleanings, and wants to see the dentist before calling. Start with implants, braces, the team and fees.",
+        "**A cabinet maker: one page and a portfolio.** The first question is always “can I see your work?” Finished kitchens and closets persuade better than a page about materials.",
+        "**A course with start dates: a landing page.** The program, the price, the teacher and the last day to enroll belong together. For the next group you change the date and publish again. Once you run three courses, each gets a page.",
+        "**An accountant: one page to begin with.** A list of services and a “from” price will do. Separate pages make sense when you serve two kinds of clients, such as companies and individuals, who ask different things."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Selling products with delivery, or renting things out, is a different choice: see [how to open an online store](blog:creare-magazin-online) and [how to make a rental website](blog:site-inchirieri). And if you have settled on a landing page, here is [what goes in each section](blog:creare-landing-page)."
+    },
+    {
+      "type": "h2",
+      "text": "How do you go from a one-page website to multiple pages?"
+    },
+    {
+      "type": "p",
+      "text": "You turn on “Pages” in the editor and add them one at a time, as you finish writing them. The home page stays where it is. In Zafirok this takes four steps."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Open “Plugins”",
+          "text": "In the editor, press the three dots, “More actions”, then “Plugins”. “Pages” is the first row. Press the switch on the right.",
+          "image": {
+            "name": "pluginuri",
+            "alt": "The “Plugins” window in the editor, with the rows Pages, Portfolio and Blog, each at +$1 a month with the first 3 days free",
+            "caption": "“Pages” and “Portfolio” are separate options. Turn on only the one you need."
+          }
+        },
+        {
+          "title": "Read the price and press “Add, 3 days free”",
+          "text": "The window shows what you pay now and what you would pay after activating it. One dollar a month covers all the extra pages, up to a hundred. The 3 days count from the moment the option shows on the site.",
+          "image": {
+            "name": "plugin-pret",
+            "alt": "The “Turn on Pages?” window with the price +$1 a month, the first 3 days free and the button “Add, 3 days free”",
+            "caption": "Nothing is charged by itself after the free days. You pay only if you press “Activate”."
+          }
+        },
+        {
+          "title": "Make the page for the service",
+          "text": "A row of pages has appeared under the top bar. Press “New page” and enter the name the way a customer would say it, for example “Air conditioner cleaning”. Under “Ready-made page” choose “A service’s page”: it already has room for what is included, how the job is done and the usual questions. It joins the menu by itself.",
+          "image": {
+            "name": "pagini-meniu",
+            "alt": "The “Pages” window in the editor with About us, Services and Contact, the address of each, the button “Edit on the page”, arrows for the order and “New page”",
+            "caption": "The row of pages is at the top. “Manage pages” opens this list, with each address and arrows to change the order."
+          }
+        },
+        {
+          "title": "Move the answers over and publish",
+          "text": "The questions from your test go on the new page, with the answers and the price. On the home page keep two lines and a button that leads there: under “On click”, choose “Page”. Then press “Publish”."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What do a landing page and a website cost per year?"
+    },
+    {
+      "type": "p",
+      "text": "One page costs $12 a year and a site with several pages costs $24 a year. The total depends on how many options you turn on. The number of pages does not change it."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Option",
+        "Calculation",
+        "Per year"
+      ],
+      "rows": [
+        [
+          "One page",
+          "12",
+          "$12"
+        ],
+        [
+          "Site with several pages",
+          "12 + 12 months × 1",
+          "$24"
+        ],
+        [
+          "Site with pages and a portfolio",
+          "12 + 12 months × 2",
+          "$36"
+        ],
+        [
+          "Company site plus a separate site for one offer",
+          "12 + 12",
+          "$24"
+        ]
+      ],
+      "caption": "Domain not included. The site is paid by the year, options by the month."
+    },
+    {
+      "type": "p",
+      "text": "The two $24 options behave differently. An offer on a page inside the company site uses the same domain and the same statistics. A separate site needs its own domain, and it is worth it when the offer has a different name from the company. The other first-year payments are in [what a small business website costs](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "h2",
+      "text": "How do you keep your address as you grow?"
+    },
+    {
+      "type": "p",
+      "text": "You lose an address when you start over on another site. As long as you add pages to the one you have, it stays. Four habits help:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Connect a domain before you print anything.** The 2-site.com address is made from the site name automatically. Put your own domain on cards, vans and ads.",
+        "**Name the domain after the company.** A domain named after one offer gets in the way as soon as you sell a second one.",
+        "**Get each page name right the first time.** Once a page is published its address no longer changes, even if you edit the title.",
+        "**Do not delete the site to build a bigger one.** Deleting is final. You can change the design and add pages on the one you have. To hide it for a while, press “Take offline”."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Is a landing page the same as a homepage?",
+      "answer": "It can be, while the company sells one thing. Once you have several services, the homepage speaks for the company and the offer gets a page of its own. That page is the one you link from your ads."
+    },
+    {
+      "question": "What happens if I do not activate the pages after 3 days?",
+      "answer": "They stay on the site and visitors still see them, but you cannot edit them until you press “Activate”. If you turn the option off, the pages leave the site and you pay nothing for them."
+    },
+    {
+      "question": "Can each ad lead to a different page?",
+      "answer": "Yes. Every page has its own address, so put the one that describes the offer in that ad."
+    },
+    {
+      "question": "How many links fit in the menu?",
+      "answer": "Up to 12. For a small business five or six are easier to take in."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Search Central: page titles in search results",
+      "url": "https://developers.google.com/search/docs/appearance/title-link"
+    },
+    {
+      "title": "Google Search Central: SEO starter guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google Search Central: spam policies",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    }
+  ],
+  "action": {
+    "title": "Start with one page and grow from there",
+    "text": "Say what you sell, pick a template and publish. Turn on more pages when the first one gets crowded.",
+    "label": "Create the first page"
+  }
+}

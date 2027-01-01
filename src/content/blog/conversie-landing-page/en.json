@@ -1,0 +1,288 @@
+{
+  "slug": "landing-page-conversion-rate",
+  "title": "Landing page conversion rate: is your page working?",
+  "seoTitle": "Landing page conversion rate: how to calculate it · Zafirok",
+  "description": "Four numbers show whether your landing page brings customers. The formula, a worked example, how many visitors you need and a monthly table to copy.",
+  "excerpt": "Visitors, requests, calls and customers: four numbers give you the conversion rate and the cost of one customer. See the math, what to fix first and a table to fill in each month.",
+  "summary": [
+    "Write down four numbers a month: **visitors, requests, calls, customers**.",
+    "Conversion rate = (requests + calls) divided by visitors.",
+    "With 20 or 50 visitors the rate jumps from day to day. Compare whole months.",
+    "The same numbers show what to fix first: the page, your replies, or how many people arrive."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Your landing page is working if, at the end of the month, you can say how many visitors got in touch and how many of them paid you. That takes four numbers: visitors, requests, calls and customers. Add requests and calls, divide by visitors, and you have your landing page conversion rate."
+    },
+    {
+      "type": "p",
+      "text": "For example, 400 visitors, 12 requests and 8 calls make 20 leads, a rate of 5%. If 5 of them bought, divide what you spent by 5 and you know what one customer cost. The rest of this article shows where to find each number and what to change when one of them is too low."
+    },
+    {
+      "type": "image",
+      "name": "statistici",
+      "alt": "The “Statistics” tab of a site: 107 visitors, 124 visits, 151 page views, 4 requests, 7 phone taps and a conversion of 3.7%",
+      "caption": "Trial figures, shown as an example. Visitors and requests come from here. Phone taps are counted separately."
+    },
+    {
+      "type": "h2",
+      "text": "Where do the four numbers come from?"
+    },
+    {
+      "type": "p",
+      "text": "Two are in your website statistics, one is in your phone, and the last is wherever you keep track of jobs."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Number",
+        "Where to find it",
+        "Watch out for"
+      ],
+      "rows": [
+        [
+          "Visitors",
+          "In the editor: “More actions”, “Statistics”, then set “Period” to “Last month”",
+          "Someone who returns on another day is counted again"
+        ],
+        [
+          "Requests",
+          "The same screen, under “Requests”. Names and messages are in the “Enquiries” tab",
+          "Take out your own tests and junk messages"
+        ],
+        [
+          "Calls",
+          "Your phone's call list, next to “Latest phone taps”",
+          "Ask callers where they found the number. Someone who also sent a request counts once"
+        ],
+        [
+          "Customers",
+          "Your notebook, invoices or job software",
+          "Count people who paid. A quote sent is not a customer yet"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Once you open the site from the editor, your own visits are left out for that day. Bots are left out too."
+    },
+    {
+      "type": "h3",
+      "text": "What phone taps can tell you"
+    },
+    {
+      "type": "p",
+      "text": "How many people tapped the number, and roughly how many went on to call. If someone was away from the site for at least 10 seconds, the list says “Probably called”. If they came straight back, it says “No call, maybe tapped by mistake”. Only your phone knows about the conversation itself, so compare the times."
+    },
+    {
+      "type": "image",
+      "name": "statistici-telefon",
+      "alt": "The “Latest phone taps” list: five rows marked “Probably called” and one “No call, maybe tapped by mistake”, each with a date, a time and a source",
+      "caption": "Each row has a time and a source. Find the same time in your call list to see if you spoke."
+    },
+    {
+      "type": "h2",
+      "text": "How do you calculate landing page conversion rate and cost per lead?"
+    },
+    {
+      "type": "p",
+      "text": "Divide leads by visitors, then divide what you spent by leads and by customers. That is three divisions and about two minutes with a calculator."
+    },
+    {
+      "type": "sum",
+      "title": "One month of a landing page (an example, figures made up)",
+      "rows": [
+        [
+          "Visitors",
+          "400"
+        ],
+        [
+          "Requests + calls",
+          "12 + 8 = 20 leads"
+        ],
+        [
+          "Conversion rate",
+          "20 ÷ 400 = 5%"
+        ],
+        [
+          "Customers",
+          "5, or one lead in four"
+        ],
+        [
+          "Spent on ads",
+          "$900"
+        ],
+        [
+          "Cost per lead",
+          "$900 ÷ 20 = $45"
+        ]
+      ],
+      "total": [
+        "Cost per customer",
+        "$900 ÷ 5 = $180"
+      ],
+      "text": "Compare $180 with what a job leaves you after materials and labor. If that is $400, the ads pay for themselves. If it is $150, you lose money on every customer."
+    },
+    {
+      "type": "note",
+      "title": "“Conversion” in Zafirok counts requests only",
+      "text": "In this example the site would show 12 ÷ 400 = 3%, because it cannot tell which phone taps turned into a conversation. If most of your customers call, work out the rate yourself with calls included, and use the same formula every month."
+    },
+    {
+      "type": "h2",
+      "text": "How many visitors before you can judge the page?"
+    },
+    {
+      "type": "p",
+      "text": "A few hundred, to spot a big problem. With 20 visitors, one extra request takes you from 5% to 10%, and that is luck. The same 5% means different things depending on how many people came:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Visitors and leads",
+        "Rate you work out",
+        "Where the real rate could be"
+      ],
+      "rows": [
+        [
+          "20 and 1",
+          "5%",
+          "1% to 24%"
+        ],
+        [
+          "100 and 5",
+          "5%",
+          "2% to 11%"
+        ],
+        [
+          "400 and 20",
+          "5%",
+          "3% to 8%"
+        ],
+        [
+          "1,000 and 50",
+          "5%",
+          "4% to 7%"
+        ]
+      ],
+      "caption": "Our own calculation, rounded, using the Wilson method for proportions at the usual 95% level."
+    },
+    {
+      "type": "p",
+      "text": "The method is described in the [NIST statistics handbook](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) if you want to check it. In practice, compare one month with another and don't read much into a week with 30 visits."
+    },
+    {
+      "type": "image",
+      "name": "statistici-grafic",
+      "alt": "The “Visitors by day” chart, with bars that go up and down between 2 and 12 visitors a day, and the tabs “Chart” and “Table”",
+      "caption": "Three visitors one day, six the next. To see months, set “Group by” to “By month”."
+    },
+    {
+      "type": "p",
+      "text": "Fix anything broken today, however few people came: a wrong phone number, a form that does not send, an old price."
+    },
+    {
+      "type": "h2",
+      "text": "What should you change first?"
+    },
+    {
+      "type": "p",
+      "text": "Find where most people drop out: before they arrive, on the page, or after they contact you. Work on that one this month."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you see",
+        "Where the problem usually is",
+        "What to do first"
+      ],
+      "rows": [
+        [
+          "Many visitors, hardly any requests",
+          "The first screen, or the wrong people arriving",
+          "Send a test request, then move the offer, a “from” price and the form to the top"
+        ],
+        [
+          "Plenty of requests, few customers",
+          "After the request: slow replies, or people learn the price or area only on the phone",
+          "Call back the same day, put the price and the area on the page, add one question to the form"
+        ],
+        [
+          "Few visitors",
+          "Hardly anyone has seen the page",
+          "Connect your own domain, because a 2-site.com address does not appear on Google. Send the link to past customers, add it to social media and your Google profile, then try a small ad"
+        ],
+        [
+          "One source brings visits but no requests",
+          "The promise made there does not match the page",
+          "Change the wording of the ad, or make a page just for it"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For the last row, open “Where visitors come from”, which lists visits and requests for each source. If you pay for ads, put labels in the link. There are ready-made ones in [landing pages for ads](blog:landing-page-reclame). If you suspect the form, see [which fields to keep](blog:formular-de-contact)."
+    },
+    {
+      "type": "image",
+      "name": "statistici-surse",
+      "alt": "The “Where visitors come from” table with Google, Facebook, direct visits, Instagram and TikTok, and below it “Channels”, “Pages”, “Devices” and “Campaigns”",
+      "caption": "Read the two figures on each row. In this example Google has 41 visits and 2 requests, TikTok 6 visits and none."
+    },
+    {
+      "type": "p",
+      "text": "Change one thing at a time and write down the date. Otherwise, a month later, you cannot tell whether the price at the top helped or the new photo did. For ad experiments Google suggests [waiting two to three weeks](https://support.google.com/google-ads/answer/6318747) (checked on January 1, 2027). If few people visit, give it a full month."
+    },
+    {
+      "type": "h2",
+      "text": "A conversion table to fill in on the first of the month"
+    },
+    {
+      "type": "p",
+      "text": "Set aside about ten minutes. After three months you can see which way things are going, which no single figure will tell you."
+    },
+    {
+      "type": "template",
+      "title": "Monthly report to copy",
+      "text": "Month: [January]\nSpent on ads: [amount]\nVisitors: [number]\nRequests, without tests: [number]\nCalls from the site: [number]\nTotal leads: [requests + calls]\nCustomers who paid: [number]\n\nConversion rate: [leads ÷ visitors × 100] %\nCost per lead: [spent ÷ leads]\nCost per customer: [spent ÷ customers]\n\nSource with the most requests: [source]\nWhat we changed this month: [one thing, with the date]\nWhat we will change next month: [one thing]"
+    },
+    {
+      "type": "p",
+      "text": "Do it early in the month. In Zafirok the “Enquiries” tab keeps messages for 30 days, while the figures in “Statistics” stay for 25 months."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is a good landing page conversion rate?",
+      "answer": "No single figure fits everyone, because a $500 installation and a free class cannot be compared. Measure against your own last month, and check that a customer costs you less than they bring in."
+    },
+    {
+      "question": "Why does Facebook show more clicks than my site shows visits?",
+      "answer": "Some people close the page before it loads, and some tap twice. The two systems also count differently. For each row of the table, always take the figure from the same place."
+    },
+    {
+      "question": "Do I need Google Analytics?",
+      "answer": "For these four numbers, no. Zafirok has no place for its code anyway: the statistics are built in and work without cookies. If you want to follow every step people take on the page, you need another tool."
+    },
+    {
+      "question": "How do I count people who wrote on WhatsApp or Facebook?",
+      "answer": "Website statistics do not see them. Ask how they heard about you and give them a separate row, so they do not get mixed into the page's rate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST: confidence intervals for proportions",
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+    },
+    {
+      "title": "Google Ads: how long to run an experiment",
+      "url": "https://support.google.com/google-ads/answer/6318747"
+    }
+  ],
+  "action": {
+    "title": "Make a page that counts its visitors",
+    "text": "In Zafirok the statistics come with the site: visitors, requests, phone taps and sources. Publish your page now and you can fill in your first table next month.",
+    "label": "Make a landing page"
+  }
+}

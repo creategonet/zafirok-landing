@@ -1,0 +1,296 @@
+{
+  "slug": "online-store-legal-requirements",
+  "title": "Legal requirements for an online store: what to have before you sell",
+  "seoTitle": "Online store legal requirements: US, UK, EU basics · Zafirok",
+  "description": "What to register, what buyers must see before they pay, and where each text goes in your store. US, UK and EU rules side by side, with official links.",
+  "excerpt": "Register the business if your country asks for it, show who is selling and the full price, and write four pages. Here are the US, UK and EU basics with official links and a checklist.",
+  "summary": [
+    "Register first where you have to: in the UK once you earn over £1,000 in a tax year, in the US mostly by state.",
+    "Show your name, address, email, full price with delivery, and how to cancel, **before** the order button.",
+    "UK and EU buyers have **14 days** to change their mind. The US has no matching federal rule that we could find.",
+    "Write four pages: terms, privacy, delivery, returns. Read them yourself before you publish."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "The legal requirements for an online store come down to three things: a business that is allowed to trade, a page that tells buyers who you are and what they will pay, and a clear way to cancel, return and complain. Most of it is writing. The rest is one or two registrations, depending on where you live."
+    },
+    {
+      "type": "p",
+      "text": "This article covers the basics for a small seller in the United States, the United Kingdom and the European Union. Every rule was checked on January 1, 2027, and the official page is linked beside it. Countries and states add their own steps, so use this as your list of questions and confirm the answers for your own country or state."
+    },
+    {
+      "type": "h2",
+      "text": "What do you need to start an online store, country by country?"
+    },
+    {
+      "type": "p",
+      "text": "You need a registration where the law asks for one, seller details on the site, and written rules for delivery and returns. This is how the three markets compare."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Topic",
+        "United States",
+        "United Kingdom",
+        "European Union"
+      ],
+      "rows": [
+        [
+          "Registration",
+          "By state; none if you trade under your own legal name",
+          "Sole traders: after £1,000 earned in a tax year",
+          "Set by each country"
+        ],
+        [
+          "Buyer's right to change their mind",
+          "No general federal rule found for online sales",
+          "14 days after delivery",
+          "14 days after delivery"
+        ],
+        [
+          "Time to ship",
+          "As promised, or 30 days if you name no date",
+          "30 days, unless you agree otherwise",
+          "30 days, unless you agree otherwise; name the date before the order"
+        ],
+        [
+          "Wording on the button",
+          "Clear wording is good practice",
+          "Must say that ordering means paying",
+          "Must say that ordering means paying"
+        ],
+        [
+          "Withdrawal function on the site",
+          "Follows your own policy",
+          "Optional",
+          "Required since June 19, 2026, where the 14 days apply"
+        ]
+      ],
+      "caption": "A short comparison. Sources follow in each section."
+    },
+    {
+      "type": "h2",
+      "text": "Do you have to register a business before you sell online?"
+    },
+    {
+      "type": "p",
+      "text": "It depends on the country and on the name you trade under. Start with these three official pages."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**US**: the Small Business Administration says that if you do business as yourself, under your legal name, you don't need to register anywhere. An LLC, a corporation or a partnership usually registers with the state ([SBA](https://www.sba.gov/counseling/launch-your-business/#register-business)). A local license may still apply, and retail is one of the activities the SBA names ([licenses and permits](https://www.sba.gov/counseling/launch-your-business/#licenses-permits)).",
+        "**UK**: you can start first, and you must register as a sole trader once you earn more than £1,000 in a tax year, April 6 to April 5 ([GOV.UK](https://www.gov.uk/become-sole-trader)).",
+        "**EU and nearby**: the rule is national. In Romania even a one-person business is registered before the first sale ([ANAF, in Romanian](https://static.anaf.ro/static/10/Iasi/material_informativ_23-11-2026.pdf)). In Moldova, outside the EU, a registered seller also files a trade notification with the town hall, for a fee of 100 lei ([Law 231/2010, in Romanian](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro)). Ask your own trade register what applies to you."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What must buyers see before they pay?"
+    },
+    {
+      "type": "p",
+      "text": "They must be able to see who is selling, what they get, the full price and how to cancel. In the UK and the EU this is law ([GOV.UK](https://www.gov.uk/online-and-distance-selling-for-businesses), [Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm)). Anywhere else it is still a good list to follow."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Your business name, address and email, and a phone number if you have one.",
+        "A product description that leaves no surprises when the parcel is opened.",
+        "The total price, with taxes and delivery included.",
+        "How you deliver, where you don't, and by when.",
+        "Which payment methods you accept, before the order begins.",
+        "How to cancel, who pays for the return, and which products cannot be returned. In the UK and the EU, the standard cancellation form too.",
+        "In the EU, since September 27, 2026, the official notice about the legal guarantee, in color and unchanged ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm)).",
+        "How to complain."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What should the order button say?"
+    },
+    {
+      "type": "p",
+      "text": "It should say that the order means payment. In the UK the safe wording is “Order with obligation to pay”, and “Buy now” or “Pay now” also work; if the button is unclear, the buyer is not bound by the contract ([Business Companion](https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales)). The EU guidance gives “Order & Pay” as its example. “Submit” or “Continue” says nothing about money."
+    },
+    {
+      "type": "h2",
+      "text": "Can online buyers change their mind?"
+    },
+    {
+      "type": "p",
+      "text": "In the UK and the EU, yes: they have 14 days from delivery and need no reason. In the US, no general federal right covers online purchases as far as we could find, but states have their own rules."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UK and EU**: if you forget to tell buyers about the 14 days, they get up to a year more. Personalized items and food that spoils are among the exceptions.",
+        "**EU only**: since June 19, 2026, where buyers have this right, the site itself needs a withdrawal function, in two steps, with a confirmation that shows the date and time ([Directive 2011/83/EU, article 11a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927)).",
+        "**US**: the FTC's three-day cooling-off rule leaves out sales made entirely online ([FTC](https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help)). New York is an example of a state rule: online stores must show or link their refund policy before checkout, and a shop that posts no policy must accept unused goods back for 30 days ([New York Department of State](https://dos.ny.gov/node/93676))."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How fast do you have to ship?"
+    },
+    {
+      "type": "p",
+      "text": "Ship when you said you would. In the US, if you name no date, you need good grounds to expect shipping within 30 days of the order. If you are going to be late, you write to the buyer first and let them choose between waiting and a refund ([FTC guide](https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule)). In the UK the limit is 30 days, unless you agreed on something else. Promise the slower end of what your courier usually does."
+    },
+    {
+      "type": "h2",
+      "text": "What should you know about taxes and personal data?"
+    },
+    {
+      "type": "p",
+      "text": "Ask about tax before the first order, and write down what you do with buyers' data. Both are easy to put off and slow to fix."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**US sales tax** is set by each state, and you may have to collect it where you have a physical or economic presence. Ask the state's Department of Revenue ([SBA](https://www.sba.gov/counseling/grow-your-business/)).",
+        "**VAT in the UK and the EU**: ask an accountant when you must register and what changes if you ship abroad.",
+        "**What the Zafirok shop does not do**: it does not calculate sales tax or VAT, and it does not issue invoices. The price you type is the price the buyer pays, so include the tax in it if you have to.",
+        "**Personal data in the EU**: when you collect a name and address you have to say who you are, why you need them, who receives them and how long you keep them ([GDPR, article 13](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02016R0679-20160504)).",
+        "**Personal data in the US**: whatever your privacy page promises, you have to do. The FTC holds companies to those promises ([FTC](https://www.ftc.gov/business-guidance/privacy-security))."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where do the legal details go in your store?"
+    },
+    {
+      "type": "p",
+      "text": "In Zafirok, everything sits in one window: “More actions”, then “Legal pages”. The store in the screenshots, Clay & Fire, is an invented pottery studio. If your shop isn't turned on yet, start with [how to create an online store](blog:creare-magazin-online)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Say who is selling",
+          "text": "Fill in “Operator name”, “Operator email” and “Operator address”. With the shop on, the site cannot be published without them.",
+          "image": {
+            "name": "pagini-legale-magazin",
+            "alt": "The “Legal pages” window with the operator's name, email and address filled in for Clay & Fire LLC",
+            "caption": "The company and the address are an example. Use the name on your registration papers, or your own legal name."
+          }
+        },
+        {
+          "title": "Add the details that have no field",
+          "text": "A phone number, a company number or a VAT number go into your own section. Press “Add a section” under “Terms and Conditions” and paste the template below."
+        },
+        {
+          "title": "Read “Delivery” and “Returns”",
+          "text": "The cost, the free-delivery threshold, the delivery time and the payment methods come from your shop settings. Press “Add your text” to add what is special about your store: areas you don't serve, or who pays for a return.",
+          "image": {
+            "name": "livrare-retur-pagini",
+            "alt": "The “Delivery” tab: courier for $8, free from $100, 2-5 business days, with the “Add your text” button below",
+            "caption": "Lines with a lock follow your settings. Your own text goes underneath."
+          }
+        },
+        {
+          "title": "Place a test order",
+          "text": "Publish, then buy something from yourself. The last screen should show the total, links to your terms, delivery and returns, a box to tick and “Order with obligation to pay”.",
+          "image": {
+            "name": "finalizare",
+            "alt": "The “Checkout” window with delivery, payment, a $90 total, the box for the terms and the “Order with obligation to pay” button",
+            "caption": "The total, the conditions and the button are on one screen. The buyer is made up."
+          }
+        }
+      ]
+    },
+    {
+      "type": "template",
+      "title": "“About the seller” section, ready to fill in",
+      "text": "Seller: [full business name and legal form, or your legal name]\nCompany or registration number: [if you have one]\nVAT number: [if you have one]\nAddress: [street, city, postal code, country]\nEmail: [address]\nPhone: [number], [days and hours you answer]\nComplaints: write to the email above with your order number. We reply within [number] working days.\nWe deliver to: [countries or states]. We don't deliver to: [...]"
+    },
+    {
+      "type": "note",
+      "title": "Three limits to know about",
+      "text": "The shop's email, with the items, the total and your business details, goes out only if the buyer typed an address, and that field is optional for orders paid on delivery or by transfer. Put a printed confirmation in the parcel for the others. Zafirok does not add the EU guarantee notice by itself, so you place the official picture on a page. And it does not have the two-step withdrawal function that EU rules require where buyers have the 14-day right: if you sell to EU consumers, ask a lawyer how to cover it before you publish."
+    },
+    {
+      "type": "h2",
+      "text": "What should you check before the first sale?"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "You know whether you have to register, and you have done it if so.",
+        "You asked about sales tax or VAT and wrote down the answer.",
+        "Name, address and email are on the site.",
+        "The price a buyer sees at checkout is the price they pay.",
+        "The Delivery page says what shipping costs, how long it takes and where you do not ship.",
+        "The Returns page says how many days buyers have, who pays and what is excluded.",
+        "You read all four pages from start to finish.",
+        "A test order went through and the email arrived."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you are unsure about any line, take it to a lawyer or an accountant where your business is based before the first sale."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Do I need a tax ID to sell online in the US?",
+      "answer": "You need a federal EIN if you have employees or run a corporation or a partnership, among other cases, and it is free ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number)). A sole proprietor without employees should ask the state about a sales tax permit."
+    },
+    {
+      "question": "Can I copy the terms from another store?",
+      "answer": "It is risky: you promise what they can do. Their delivery times, exceptions and country are probably different from yours. Start from a neutral text and fill in your own facts."
+    },
+    {
+      "question": "Does Zafirok check my registration papers?",
+      "answer": "No. You type the operator's name, email and address, and you are responsible for them. There is no field for uploading documents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SBA: register your business",
+      "url": "https://www.sba.gov/counseling/launch-your-business/#register-business"
+    },
+    {
+      "title": "SBA: apply for licenses and permits",
+      "url": "https://www.sba.gov/counseling/launch-your-business/#licenses-permits"
+    },
+    {
+      "title": "FTC: Mail, Internet, or Telephone Order Merchandise Rule, business guide",
+      "url": "https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule"
+    },
+    {
+      "title": "New York Department of State: refund policies, December 23, 2026",
+      "url": "https://dos.ny.gov/node/93676"
+    },
+    {
+      "title": "GOV.UK: online and distance selling for businesses",
+      "url": "https://www.gov.uk/online-and-distance-selling-for-businesses"
+    },
+    {
+      "title": "GOV.UK: become a sole trader",
+      "url": "https://www.gov.uk/become-sole-trader"
+    },
+    {
+      "title": "Business Companion: consumer contracts, distance sales",
+      "url": "https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales"
+    },
+    {
+      "title": "Your Europe: e-commerce and distance selling",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm"
+    },
+    {
+      "title": "Your Europe: EU legal guarantee notice",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm"
+    },
+    {
+      "title": "Directive 2011/83/EU on consumer rights, consolidated",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Build the store while the paperwork is in progress",
+    "text": "Add products and fill in the four pages, all as a draft at no cost, and publish when you are ready. The site is $12 a year and the shop starts at $1 a month, with 3 free days after you first publish.",
+    "label": "Start the store"
+  }
+}

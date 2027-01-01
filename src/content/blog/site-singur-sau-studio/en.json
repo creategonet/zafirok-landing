@@ -1,0 +1,321 @@
+{
+  "slug": "website-builder-vs-web-designer",
+  "title": "Website builder vs web designer, or do it all yourself?",
+  "seoTitle": "Website builder vs web designer: which one to choose · Zafirok",
+  "description": "Website builder vs web designer: hours, risks and who each one suits. Eight questions to decide, a one-hour test and a project brief you can copy.",
+  "excerpt": "An ordinary small business site takes about 12 hours of your time in a website builder. Hire a designer when the site has to work with other software, or when you have no time.",
+  "summary": [
+    "**Use a builder** if your services are easy to explain and you can find about 12 hours.",
+    "**Hire a designer or studio** if the site must share data with other software, customers need accounts, or you want a custom design. Expect to spend about 8 hours yourself.",
+    "**Do it all yourself** on your own hosting if you enjoy the technical side: about 20 hours to start, then an hour or two a month.",
+    "Not sure? Try the one-hour test below before you ask for quotes."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "For most small businesses with a few clear services, a website builder is enough, and it takes about 12 hours of your own time. Hire a web designer or a studio if the site has to share data with other software, if you want a design nobody else has, or if you cannot find those 12 hours."
+    },
+    {
+      "type": "p",
+      "text": "There is a third way: rent your own hosting, install something like WordPress and do everything yourself. You get the most control, and the upkeep is yours too. Start with the eight questions, then compare the three ways side by side."
+    },
+    {
+      "type": "h2",
+      "text": "Should I build my own website? Eight questions"
+    },
+    {
+      "type": "p",
+      "text": "Answer yes or no. One yes among the first four is enough reason to ask for quotes."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "If yes"
+      ],
+      "rows": [
+        [
+          "1. Does the site need to exchange data with your stock, accounting or booking software?",
+          "Designer or studio"
+        ],
+        [
+          "2. Do customers need to log in with a password?",
+          "Designer or studio"
+        ],
+        [
+          "3. Do you want a design drawn for your company, not one that starts from a template?",
+          "Designer or studio"
+        ],
+        [
+          "4. Do you need the site but cannot find 12 hours in the next few weeks?",
+          "Designer or studio"
+        ],
+        [
+          "5. Can you explain your services on a few pages?",
+          "Builder"
+        ],
+        [
+          "6. Do you change prices and photos often, and want to do it yourself?",
+          "Builder"
+        ],
+        [
+          "7. Do you want the site's files and a say in where they are kept?",
+          "Yourself, or a studio with that in the contract"
+        ],
+        [
+          "8. Do you like installing, updating and finding out what broke?",
+          "Yourself"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Website builder vs web designer: what each one asks of you"
+    },
+    {
+      "type": "p",
+      "text": "The main difference is who does the work and who fixes things when they break."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Yourself, own hosting",
+        "Designer or studio",
+        "Website builder"
+      ],
+      "rows": [
+        [
+          "Best for",
+          "People who like the technical side",
+          "Special needs, or no time",
+          "Ordinary services and frequent small changes"
+        ],
+        [
+          "Your hours at the start",
+          "About 20",
+          "About 8",
+          "About 12"
+        ],
+        [
+          "Your hours each month",
+          "1 or 2, for updates and backups",
+          "Almost none, if you pay for upkeep",
+          "Only your own changes"
+        ],
+        [
+          "How you pay",
+          "Domain and hosting every year",
+          "One larger amount, then domain and hosting",
+          "Subscription and domain"
+        ],
+        [
+          "Main risk",
+          "Updates are skipped and there is no backup",
+          "You find out later that words or changes were not included",
+          "You need something the builder does not have"
+        ]
+      ],
+      "caption": "The hours are our own estimate for a site with a few pages, worked out below."
+    },
+    {
+      "type": "p",
+      "text": "For the money, see [Small business website cost](blog:cat-costa-un-site), which adds up every payment. What you keep when you leave a provider is in [Website subscription or one-time payment](blog:site-cu-abonament)."
+    },
+    {
+      "type": "h2",
+      "text": "Where the 12 hours in a website builder go"
+    },
+    {
+      "type": "p",
+      "text": "Half of them go into words and photos, before you touch the builder. We assumed a home page, services, prices and contact, made by someone doing this for the first time."
+    },
+    {
+      "type": "sum",
+      "title": "Our estimate for a website builder",
+      "rows": [
+        [
+          "Writing what you do, your prices and answers to common questions",
+          "4 hours"
+        ],
+        [
+          "Taking and choosing 10 to 15 photos",
+          "2 hours"
+        ],
+        [
+          "Choosing a template, adding words and photos",
+          "4 hours"
+        ],
+        [
+          "Connecting the domain, testing the form, fixing the phone view",
+          "2 hours"
+        ]
+      ],
+      "total": [
+        "Total",
+        "12 hours"
+      ],
+      "text": "With a studio you skip the layout, but not the information: we count 3 hours for the brief and the facts, 2 for photos and 3 for checking, so 8. On your own hosting, add about 8 hours to the 12 for installation, theme, security and backups."
+    },
+    {
+      "type": "p",
+      "text": "Words and photos can take longer than our estimate. One studio in Moldova, [Artyonix](https://artyonix.md/blog/cat-costa-un-site-web/), puts them at 10 to 20 hours for a five-page site when the owner does both. Treat it as one studio's figure, not an average."
+    },
+    {
+      "type": "h2",
+      "text": "The one-hour test: is a builder right for you?"
+    },
+    {
+      "type": "p",
+      "text": "You will not finish a site in an hour, but you will know if this suits you. Bring three services with prices and four or five photos. The steps are for Zafirok, where a draft costs nothing."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pick a template (10 minutes)",
+          "text": "In the “Website” module press “Create the website”, then “Or start from a template with sample texts, without AI”. Enter the name and the language, press “Continue” and find your field in the list on the left. When you like one, press “Create the site with this template”.",
+          "image": {
+            "name": "sabloane-domenii",
+            "alt": "The Zafirok template gallery: 83 templates, with Construction and renovation selected and its templates shown as cards",
+            "caption": "83 templates, sorted by field. Look at how the information is arranged, since you will replace the photos."
+          }
+        },
+        {
+          "title": "Replace the words (25 minutes)",
+          "text": "Click a heading and type over it. Start with the first sentence, the services and the prices. Use the black bar to move, copy or delete a whole section.",
+          "image": {
+            "name": "text-editat",
+            "alt": "The Zafirok editor with the heading What installation costs open for typing and three installation prices below it",
+            "caption": "You type on the page itself. North Cooling and its prices are an example."
+          }
+        },
+        {
+          "title": "Add your photos (15 minutes)",
+          "text": "Go to a photo that came with the template and choose another in its place. “Upload photos or videos” brings files from your phone or computer. Then press “Use this photo”.",
+          "image": {
+            "name": "poza-schimbata",
+            "alt": "The window Choose a photo or a video, with six uploaded photos and the button Use this photo",
+            "caption": "Upload all your photos at once. They stay here for the other sections."
+          }
+        },
+        {
+          "title": "Look at it as a customer would (10 minutes)",
+          "text": "Press the phone icon in the top bar and read the page to the end. Show it to someone who does not know your work, and ask them what you sell and what it costs."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If after an hour you have a page you would send to a customer, keep going on your own. If every sentence was a struggle, at least pay someone to write the words."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "An air conditioning company's site with a large headline, three advantages and the Book an appointment form",
+      "caption": "A site that started from a template, after the words and photos were replaced."
+    },
+    {
+      "type": "h2",
+      "text": "What builders do well and where they stop"
+    },
+    {
+      "type": "p",
+      "text": "They are good at what every company needs: pages, a form, a gallery, a phone version, a simple shop. They stop at what only your company needs. On Zafirok, these are the limits to know before you start:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Customers cannot create accounts on your site.",
+        "You cannot add Google Analytics or Meta Pixel. You have the built-in statistics.",
+        "Translation is automatic and cannot be corrected by hand.",
+        "The site cannot be exported to other hosting."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If one of these is a problem for you, look for another builder or a studio now, before you have typed everything in."
+    },
+    {
+      "type": "h2",
+      "text": "When doing it all yourself makes sense"
+    },
+    {
+      "type": "p",
+      "text": "When you want control and accept a monthly chore. You rent hosting, install WordPress and choose a theme. After that, [WordPress's own guide](https://wordpress.org/documentation/article/updating-wordpress/) says to always run the latest version, back up before updating, and check that plugins and themes are compatible. Put a day in your calendar for it every month. If you know you will skip it, choose another way."
+    },
+    {
+      "type": "h2",
+      "text": "What to send when you hire a web designer"
+    },
+    {
+      "type": "p",
+      "text": "One page: what you sell, what the site has to do, and what you already have. Send the same text to three designers, or you will not be able to compare their prices."
+    },
+    {
+      "type": "template",
+      "title": "Website project brief",
+      "text": "Hello,\n\nI am looking for someone to build a website for [company name] in [city].\n\nWhat we do: [services in one sentence]\nWho our customers are: [type of customer]\nWhat a visitor should do: [call / send a request / buy]\n\nPages: [home, services, prices, projects, contact]\nLanguages: [English, Spanish]\nMust connect to: [stock software / calendar / nothing]\nSites I like, and why: [2 addresses]\n\nI have: [logo, photos, text, domain]\nI don't have: [text, photos, translation]\nDeadline: [date]. Budget: [amount]\n\nPlease include in your quote:\n- the pages and features in the price, and whether tax is included;\n- who writes the text and who translates it;\n- whose name the domain is in;\n- the cost of the second year and of an hour of changes;\n- what I receive at the end, and in what form.\n\nThank you,\n[name], [phone]"
+    },
+    {
+      "type": "h2",
+      "text": "Signs of a bad quote"
+    },
+    {
+      "type": "p",
+      "text": "Stop and ask questions if you see one of these:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**It promises first place on Google.** [Google itself says](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) that nobody can guarantee that.",
+        "**One price, with no list of pages and features.** You cannot tell what will cost extra.",
+        "**The domain goes in the designer's name.** Ask for it to be in your company's name.",
+        "**Nothing about the second year**, or about who fixes the site if it breaks.",
+        "**Pictures of sites, but no addresses.** Ask for live ones and open them on your phone.",
+        "**Full payment before you see anything.** Suggest paying in stages."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I start with a builder and move to a designer later?",
+      "answer": "Yes. You can reuse your words and photos, and the address stays the same if the domain is yours. The site itself has to be built again."
+    },
+    {
+      "question": "Can I pay someone to build my site in a website builder?",
+      "answer": "Yes, and it works well when time is all you lack. Open the account in your company's name and with your email, so it stays with you when the work is done. Find out what the person can see in the meantime: in Zafirok, only an administrator can edit the site, and an administrator sees all the company data in the account."
+    },
+    {
+      "question": "How long does a web designer take?",
+      "answer": "It depends on the number of pages and on how fast you send the information. As one published example, [Elementor](https://elementor.com/blog/how-long-does-it-take-to-build-a-website/) gives 4 to 8 weeks for a small business site of 5 to 15 pages built by a professional (checked on January 1, 2027). Ask for a date in the quote."
+    },
+    {
+      "question": "Can AI build the site for me?",
+      "answer": "It can write a first version that you then correct. Check the prices, the warranty and the deadlines yourself. [Build a website with AI](blog:site-cu-ai) shows what to tell it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google, do you need an SEO?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+    },
+    {
+      "title": "WordPress, updating WordPress",
+      "url": "https://wordpress.org/documentation/article/updating-wordpress/"
+    },
+    {
+      "title": "Artyonix, a studio in Moldova: hours for words and photos (in Romanian)",
+      "url": "https://artyonix.md/blog/cat-costa-un-site-web/"
+    },
+    {
+      "title": "Elementor, how long it takes to build a website",
+      "url": "https://elementor.com/blog/how-long-does-it-take-to-build-a-website/"
+    }
+  ],
+  "action": {
+    "title": "Take the one-hour test",
+    "text": "Pick a template, add three services and a few photos, and see if you like it. You pay nothing for a draft.",
+    "label": "Create your site"
+  }
+}

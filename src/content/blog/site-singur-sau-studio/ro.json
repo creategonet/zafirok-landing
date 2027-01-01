@@ -1,0 +1,321 @@
+{
+  "slug": "site-singur-studio-sau-platforma",
+  "title": "Faci site-ul singur, cu un studio sau pe o platformă?",
+  "seoTitle": "Site făcut singur, cu un studio sau pe o platformă · Zafirok",
+  "description": "Câte ore îți ia fiecare variantă, ce risc are și cui i se potrivește. Opt întrebări ca să alegi, un test de o oră și cererea de ofertă pentru un studio.",
+  "excerpt": "Un site obișnuit pentru o firmă mică îl poți face pe o platformă în vreo 12 ore de lucru. Alegi un studio când site-ul trebuie legat de alte programe sau când nu ai timp.",
+  "summary": [
+    "**Platformă**, dacă prezinți servicii obișnuite și ai cam 12 ore de lucru în luna asta.",
+    "**Studio**, dacă site-ul se leagă de alte programe, clienții au cont cu parolă sau vrei un design făcut pentru tine. Îți rămân și ție vreo 8 ore de lucru.",
+    "**Singur, pe găzduirea ta**, dacă îți place partea tehnică: cam 20 de ore la început, apoi o oră sau două pe lună.",
+    "Nu știi? Fă testul de o oră de mai jos, înainte să ceri oferte."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Pentru un site obișnuit de firmă mică, cu servicii, prețuri, poze și un formular, e suficientă o platformă, pe care lucrezi cam 12 ore. Alege un studio dacă site-ul trebuie legat de alte programe, dacă vrei un design făcut numai pentru tine sau dacă nu ai cele 12 ore."
+    },
+    {
+      "type": "p",
+      "text": "Îl poți face și complet singur, cu găzduire închiriată de tine și un program ca WordPress. Ai cel mai mult control, dar și întreținerea cade pe tine. Compară întâi cele trei variante în tabel, apoi răspunde la cele opt întrebări."
+    },
+    {
+      "type": "h2",
+      "text": "Cele trei variante, una lângă alta"
+    },
+    {
+      "type": "p",
+      "text": "Diferența mare e cine lucrează și cine răspunde când se strică ceva."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Singur, pe găzduirea ta",
+        "Studio",
+        "Platformă"
+      ],
+      "rows": [
+        [
+          "Cui i se potrivește",
+          "Celui căruia îi place partea tehnică",
+          "Firmei cu cerințe speciale sau fără timp",
+          "Firmei mici cu servicii obișnuite"
+        ],
+        [
+          "Orele tale la început",
+          "Cam 20",
+          "Cam 8",
+          "Cam 12"
+        ],
+        [
+          "Orele tale pe lună",
+          "1 sau 2, cu actualizări și copii",
+          "Aproape niciuna, dacă plătești întreținerea",
+          "Doar cât îți iau modificările"
+        ],
+        [
+          "Cum plătești",
+          "Domeniu și găzduire, în fiecare an",
+          "O sumă la început, apoi domeniu și găzduire",
+          "Abonament și domeniu"
+        ],
+        [
+          "Cel mai mare risc",
+          "Uiți de actualizări și nu ai o copie",
+          "Plătești și descoperi că textele, a doua limbă sau domeniul nu erau incluse",
+          "Îți trebuie ceva ce platforma nu are"
+        ]
+      ],
+      "caption": "Orele sunt estimarea noastră pentru un site cu câteva pagini. Calculul e mai jos."
+    },
+    {
+      "type": "p",
+      "text": "Sumele în lei, cu sursa fiecărui preț, sunt în [Cât costă un site](blog:cat-costa-un-site). Ce rămâne al tău când pleci de la un furnizor e în [Site cu abonament sau plătit o dată](blog:site-cu-abonament)."
+    },
+    {
+      "type": "h2",
+      "text": "Câte ore îți ia, de fapt"
+    },
+    {
+      "type": "p",
+      "text": "Pe o platformă, cam 12, iar jumătate din ele se duc pe texte și poze. Am socotit un site cu prima pagină, servicii, prețuri și contact, pentru cineva care face asta pentru prima dată."
+    },
+    {
+      "type": "sum",
+      "title": "Estimarea noastră pentru o platformă",
+      "rows": [
+        [
+          "Scrii ce faci, prețurile și întrebările clienților",
+          "4 ore"
+        ],
+        [
+          "Faci și alegi 10-15 poze",
+          "2 ore"
+        ],
+        [
+          "Alegi șablonul și pui textele și pozele",
+          "4 ore"
+        ],
+        [
+          "Legi domeniul, încerci formularul, corectezi pe telefon",
+          "2 ore"
+        ]
+      ],
+      "total": [
+        "Total",
+        "12 ore"
+      ],
+      "text": "Cu un studio scapi de așezarea în pagină, dar nu de informații: socotim 3 ore pentru cerere și texte, 2 pentru poze și 3 pentru verificări, adică 8. Singur, pe găzduirea ta, la cele 12 ore se adaugă vreo 8 pentru instalare, temă, securitate și copii."
+    },
+    {
+      "type": "p",
+      "text": "Textele și pozele pot lua mai mult decât am socotit noi. Studioul [Artyonix](https://artyonix.md/blog/cat-costa-un-site-web/) estimează pentru ele 10 până la 20 de ore la un site de cinci pagini, dacă le faci tu. Același studio dă un termen de 2 până la 6 săptămâni pentru un site cu design propriu."
+    },
+    {
+      "type": "h2",
+      "text": "Opt întrebări care te ajută să alegi"
+    },
+    {
+      "type": "p",
+      "text": "Răspunde cu „da” sau „nu”. Un singur „da” la primele patru e destul ca să ceri oferte de la studiouri."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Întrebarea",
+        "Dacă răspunsul e da"
+      ],
+      "rows": [
+        [
+          "1. Site-ul trebuie să schimbe date singur cu programul tău de stoc, contabilitate sau rezervări?",
+          "Studio"
+        ],
+        [
+          "2. Clienții trebuie să intre pe site cu cont și parolă?",
+          "Studio"
+        ],
+        [
+          "3. Vrei un design făcut special pentru firma ta, fără șablon?",
+          "Studio"
+        ],
+        [
+          "4. Îți trebuie site-ul, dar nu găsești 12 ore în următoarele săptămâni?",
+          "Studio"
+        ],
+        [
+          "5. Prezinți servicii pe care le explici în câteva pagini?",
+          "Platformă"
+        ],
+        [
+          "6. Schimbi des prețuri, poze sau program și vrei s-o faci singur?",
+          "Platformă"
+        ],
+        [
+          "7. Vrei să ai fișierele site-ului și să alegi tu unde stau?",
+          "Singur sau studio, cu asta scris în contract"
+        ],
+        [
+          "8. Îți place să instalezi, să actualizezi și să cauți ce s-a stricat?",
+          "Singur"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Testul de o oră: vezi dacă te descurci pe o platformă"
+    },
+    {
+      "type": "p",
+      "text": "Într-o oră nu termini site-ul, dar afli dacă ți se potrivește. Ai nevoie de trei servicii scrise cu preț și de patru sau cinci poze. Pașii sunt pentru Zafirok, unde ciorna nu costă nimic."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Alegi un șablon, 10 minute",
+          "text": "În modulul „Site” apeși „Creează site-ul”, apoi „Sau pornește dintr-un șablon, cu texte de exemplu, fără AI”. Scrii numele și limba, apeși „Continuă” și cauți domeniul tău de activitate în lista din stânga. Când îți place unul, apeși „Creează site-ul cu acest șablon”.",
+          "image": {
+            "name": "sabloane-domenii",
+            "alt": "Galeria de șabloane Zafirok: 83 în total, cu domeniul „Construcții și renovări” ales și cardurile șabloanelor",
+            "caption": "83 de șabloane, grupate pe domenii. Uită-te cum sunt așezate informațiile; pozele le schimbi oricum."
+          }
+        },
+        {
+          "title": "Înlocuiești textele, 25 de minute",
+          "text": "Apeși pe un titlu și scrii peste el. Începi cu prima frază, serviciile și prețurile. Bara neagră mută, copiază sau șterge toată secțiunea.",
+          "image": {
+            "name": "text-editat",
+            "alt": "Editorul Zafirok cu titlul „Cât costă montajul” deschis pentru scris și trei prețuri de montaj sub el",
+            "caption": "Textul se scrie direct în pagină. Firma Clima Nord și prețurile sunt un exemplu."
+          }
+        },
+        {
+          "title": "Pui pozele tale, 15 minute",
+          "text": "Mergi la o poză din șablon și alegi alta în loc. Cu „Încarcă poze sau videoclipuri” le aduci din telefon sau calculator, apoi apeși „Folosește poza”.",
+          "image": {
+            "name": "poza-schimbata",
+            "alt": "Fereastra „Alege o poză sau un videoclip”, cu șase poze încărcate și butonul „Folosește poza”",
+            "caption": "Încarcă toate pozele odată. Rămân aici și le folosești în orice secțiune."
+          }
+        },
+        {
+          "title": "Te uiți ca un client, 10 minute",
+          "text": "Apeși pictograma de telefon din bara de sus și citești pagina de la început la sfârșit. O arăți apoi cuiva care nu-ți cunoaște munca și îl întrebi ce vinzi și cât costă."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă după o oră ai o pagină pe care ai trimite-o unui client, mergi mai departe singur. Dacă te-ai luptat cu fiecare frază, plătește pe cineva măcar pentru texte."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "Site-ul unei firme de aer condiționat: titlu mare, trei avantaje și formularul „Programează montajul”",
+      "caption": "Un site pornit de la un șablon, după ce textele și pozele au fost schimbate."
+    },
+    {
+      "type": "h2",
+      "text": "Ce fac bine platformele și unde se opresc"
+    },
+    {
+      "type": "p",
+      "text": "Fac bine ce se repetă la toate firmele: pagini, formular, galerie, varianta de telefon, magazin simplu. Se opresc la ce are numai firma ta."
+    },
+    {
+      "type": "p",
+      "text": "La Zafirok, e bine să știi dinainte aceste limite:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "clienții nu își pot face cont pe site;",
+        "nu poți adăuga Google Analytics sau Meta Pixel, ai numai statisticile din platformă;",
+        "traducerea e automată și nu se corectează de mână;",
+        "site-ul nu se poate exporta ca să-l muți la altă găzduire."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă unul dintre rânduri te oprește, caută altă platformă sau un studio. E mai ieftin să afli acum decât după ce ai pus toate textele."
+    },
+    {
+      "type": "h2",
+      "text": "Când îți faci site-ul complet singur"
+    },
+    {
+      "type": "p",
+      "text": "Când vrei control și accepți munca din fiecare lună. Închiriezi găzduirea, instalezi WordPress și alegi o temă. Apoi îl ții la zi: [documentația WordPress](https://wordpress.org/documentation/article/updating-wordpress/) recomandă ultima versiune, o copie înainte de actualizare și verificarea temelor și a pluginurilor. Pune-ți o zi pe lună în calendar. Dacă știi că n-o vei respecta, alege altă variantă."
+    },
+    {
+      "type": "h2",
+      "text": "Ce îi trimiți unui studio ca să primești o ofertă bună"
+    },
+    {
+      "type": "p",
+      "text": "O pagină cu ce vinzi, ce trebuie să facă site-ul și ce ai deja. Trimite același text la trei studiouri, altfel nu poți compara prețurile."
+    },
+    {
+      "type": "template",
+      "title": "Cerere de ofertă pentru un site",
+      "text": "Bună ziua,\n\nCaut un studio pentru site-ul firmei [numele firmei], [oraș].\n\nCe facem: [serviciile, într-o frază]\nCine ne caută: [tipul de clienți]\nCe vreau să facă un vizitator: [să sune / să trimită o cerere / să cumpere]\n\nPagini: [acasă, servicii, prețuri, lucrări, contact]\nLimbi: [română, rusă]\nTrebuie legat de: [programul de stoc / calendar / nimic]\nSite-uri care îmi plac și de ce: [2 adrese]\n\nAm deja: [logo, poze, texte, domeniu]\nNu am: [texte, poze, traducere]\nTermen: [data]. Buget: [sumă]\n\nVă rog să scrieți în ofertă:\n- ce pagini și funcții intră în preț și dacă prețul cuprinde TVA;\n- cine scrie textele și cine traduce;\n- pe numele cui e domeniul;\n- cât costă anul al doilea și ora de modificări;\n- ce primesc la final și în ce formă.\n\nMulțumesc,\n[numele], [telefon]"
+    },
+    {
+      "type": "h2",
+      "text": "Semne că oferta nu e bună"
+    },
+    {
+      "type": "p",
+      "text": "Oprește-te și întreabă dacă vezi unul dintre ele:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Promite primul loc în Google.** [Google scrie](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) că nimeni nu poate garanta asta.",
+        "**Are un singur preț, fără lista de pagini și funcții.** Nu vei ști ce se plătește în plus.",
+        "**Domeniul se înregistrează pe studio.** Cere să fie pe firma ta.",
+        "**Nu spune nimic despre al doilea an**, nici despre cine repară dacă se strică ceva.",
+        "**Îți arată numai imagini cu site-urile făcute.** Cere adresele și deschide-le pe telefon.",
+        "**Cere toată suma înainte să vezi ceva.** Propune plata pe etape."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot să încep pe o platformă și să trec la un studio mai târziu?",
+      "answer": "Da. Textele și pozele le folosești din nou, iar dacă domeniul e al tău, adresa rămâne aceeași. Site-ul în sine se construiește de la zero."
+    },
+    {
+      "question": "Pot angaja un om să-mi facă site-ul pe o platformă?",
+      "answer": "Da, și e o variantă bună dacă îți lipsește numai timpul. Fă contul pe firma ta, cu emailul tău, ca să rămână la tine când omul termină. Află și ce vede cât lucrează: în Zafirok, site-ul îl poate edita numai un administrator, iar un administrator vede toate datele firmei din cont."
+    },
+    {
+      "question": "Am nevoie de un programator ca site-ul să arate bine?",
+      "answer": "Nu pentru un site de prezentare. Contează mai mult pozele tale, prețurile scrise clar și un titlu din care se înțelege ce faci. Ce scrii pe fiecare pagină găsești în [Site de prezentare](blog:site-de-prezentare)."
+    },
+    {
+      "question": "AI-ul poate face site-ul în locul meu?",
+      "answer": "Poate scrie o primă variantă, pe care o corectezi. Prețurile, garanția și termenele trebuie verificate de tine. Vezi [Creare site cu AI](blog:site-cu-ai)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google, ai nevoie de un specialist SEO?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+    },
+    {
+      "title": "WordPress, cum se actualizează",
+      "url": "https://wordpress.org/documentation/article/updating-wordpress/"
+    },
+    {
+      "title": "Artyonix, orele pentru texte și poze și termenele unui site",
+      "url": "https://artyonix.md/blog/cat-costa-un-site-web/"
+    }
+  ],
+  "action": {
+    "title": "Fă testul de o oră",
+    "text": "Alegi un șablon, pui trei servicii și câteva poze și vezi dacă îți place. Nu plătești nimic pentru ciornă.",
+    "label": "Creează site-ul"
+  }
+}

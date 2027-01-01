@@ -1,0 +1,233 @@
+{
+  "slug": "how-to-create-a-website-for-my-business",
+  "title": "How to create a website for your business, step by step",
+  "seoTitle": "How to create a website for your business · Zafirok",
+  "description": "What to prepare, how to get from a blank form to a published site, and what to check on day one. With real screenshots and the cost of the first year.",
+  "excerpt": "You need a clear description of your business, a few photos and a free afternoon. Here is every step, from sign-up to your own domain, with screenshots.",
+  "summary": [
+    "Prepare a three-sentence description, a list of services, 5 to 10 photos and the phone number you answer.",
+    "Sign up, describe the business, pick a template, correct the text and publish.",
+    "The site costs **$12 a year**. The first 3 days after publishing are free, and a draft costs nothing.",
+    "To be found on Google, connect your own domain at the end, such as yourbusiness.com."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "To create a website for your business you need words about what you do, some photos, and a place to put them. The words are already in your head and the photos are on your phone. The place is your choice: a web designer, a developer, or a website builder where you make the page yourself."
+    },
+    {
+      "type": "p",
+      "text": "This guide takes the builder route. The steps are in Zafirok, and the example is a company that installs air conditioning. Once your text is ready, a first version takes an afternoon. You publish it, open it on your phone and improve it as you go."
+    },
+    {
+      "type": "h2",
+      "text": "What should you prepare before you create a website?"
+    },
+    {
+      "type": "p",
+      "text": "Start with the writing, because without it there is nothing to put on the page. Type it into a note first, in the same words you use when a customer calls."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**What you do, for whom and where**, in three sentences. For example: “We install air conditioning in homes and small offices in Arlington, VA. We visit, measure and give you the price before any work starts. Fitting one unit usually takes a day.”",
+        "**Your services**, named the way customers name them: “air conditioner cleaning” rather than “HVAC maintenance solutions”.",
+        "**5 to 10 photos of your own**: a finished job, someone at work, the workshop, the van.",
+        "**A price, or a “from” price**. Give at least one number, so people know what to expect before they call.",
+        "**One thing** you want the visitor to do: call, leave a number or place an order."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you build the first version of the site?"
+    },
+    {
+      "type": "p",
+      "text": "There are five steps. Nothing is visible online until you press “Publish”, so you can try things safely."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Choose “Website” on zafirok.com",
+          "text": "Under “Pick what you need”, tick “Website” and press “Continue”. Everything else (more pages, a blog, a shop, a second language) can be turned on later from your account if you need it.",
+          "image": {
+            "name": "zafirok-alege",
+            "alt": "The “Pick what you need” list on zafirok.com, with “Website” ticked and a bar showing $12 a year and the “Continue” button",
+            "caption": "Tick “Website” only. The price is at the bottom before you go any further."
+          }
+        },
+        {
+          "title": "Sign up and name your company",
+          "text": "You need a name, an email and a password, or a Google account. If you choose a password, confirm your address from the email you receive. Then enter the company name and phone number. In the US, Canada and many other countries you also confirm the number with a code sent by text message. Not registered yet? Tick “I don't have a company yet”.",
+          "image": {
+            "name": "firma-si-telefon-1",
+            "alt": "The last sign-up form, with the company name North Cooling and a phone number",
+            "caption": "North Cooling, the company in these screenshots, is an example."
+          }
+        },
+        {
+          "title": "Say what your business does",
+          "text": "In the “Website” module press “Create the website”. This is also where you accept the price: $12 a year, charged only after you publish and the 3 free days pass. Paste your description under “What does your business do?” and choose the main language: English, Romanian or Russian. OpenAI writes the text, and the page asks for your agreement first. Your phone number, email and address are not sent to it.",
+          "image": {
+            "name": "site-nou-pas1",
+            "alt": "Step 1 of 2: the business description, the site name and the main language filled in",
+            "caption": "The more concrete the description, the less you fix afterwards."
+          }
+        },
+        {
+          "title": "Tick your services and generate the site",
+          "text": "You get suggested services and can add your own, up to 12 in total. If you would rather not have AI write for you, step 1 has a link to start from a template with sample text instead.",
+          "image": {
+            "name": "site-nou-pas2",
+            "alt": "Step 2 of 2, “What services do you offer?”, with six air conditioning services chosen",
+            "caption": "Name services the way customers do. Each one gets a description on the site."
+          }
+        },
+        {
+          "title": "Pick the look",
+          "text": "The editor opens with a gallery of templates. You can take only the design of a template and keep your own text. Change it whenever you like from “Design”, the palette icon at the top.",
+          "image": {
+            "name": "editor-site",
+            "alt": "The editor with the North Cooling site: menu, the headline “Air conditioning installed cleanly, the same day” and the form",
+            "caption": "The site in the picture starts from the “Polar” template, with the company's own text in place of the samples."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What should you fix before you publish?"
+    },
+    {
+      "type": "p",
+      "text": "Read the page as a customer who has never heard of you. The AI does not know your warranty or your prices. Click any sentence and rewrite it right on the page."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The headline names the service and the place. “Air conditioning installation in Arlington, VA” tells a customer more than “Your comfort is our priority”.",
+        "Prices, timing and warranty terms are the real ones. Delete any you would not honor.",
+        "The photos are your own. Replace them in the editor, up to 30 MB each.",
+        "Anything in the template that is not yours is gone: brand names in the partners section, placeholder reviews, social links with no address.",
+        "The phone number is right. Call it yourself from the site.",
+        "The form asks for little: name, phone and what the person needs.",
+        "Your company details are filled in under “Legal pages”, in the “More actions” menu."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do you publish the site and connect your domain?"
+    },
+    {
+      "type": "p",
+      "text": "Press “Publish”. Within about a minute you get an address ending in 2-site.com that you can send to anyone. Every time you change something, press “Publish” again, otherwise visitors keep seeing the old version."
+    },
+    {
+      "type": "image",
+      "name": "publicat",
+      "alt": "The “The site is published” window with the site address, the “Copy address” button and the option to buy a domain",
+      "caption": "After publishing: your address, and a domain if you want one."
+    },
+    {
+      "type": "note",
+      "title": "This address does not appear on Google",
+      "text": "The 2-site.com address is good for showing the site to customers and testing the form. Google only lists the site once it has your own domain. You can buy a .com on crelto.com, which needs a separate account. Endings such as .co.uk or .eu are bought elsewhere and connected under “More actions”, “Domain”, like a domain you already own. Connecting takes from a few minutes to a few hours."
+    },
+    {
+      "type": "h2",
+      "text": "What does a website like this cost in the first year?"
+    },
+    {
+      "type": "p",
+      "text": "The site is $12 a year, counted from the end of the 3 free days after you first publish. Your domain is extra, priced by its ending, and so is any option where you press “Activate”."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you pay for",
+        "How much",
+        "Do you need it?"
+      ],
+      "rows": [
+        [
+          "The site, one page",
+          "$12 a year",
+          "Yes"
+        ],
+        [
+          "Your own domain",
+          "depends on the ending, per year",
+          "Yes, if you want to be found on Google"
+        ],
+        [
+          "Extra pages, up to 100",
+          "$1 a month",
+          "When each service deserves its own page"
+        ],
+        [
+          "Another language",
+          "$1 a month",
+          "When customers call you in two languages"
+        ],
+        [
+          "Blog",
+          "$1 a month",
+          "Only if you are going to write"
+        ]
+      ],
+      "caption": "Zafirok prices on January 1, 2027. Extras can be turned off at any time."
+    },
+    {
+      "type": "h2",
+      "text": "What should you check on the site's first day online?"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Open the site on your phone, on mobile data. Can you see the headline and the contact button without scrolling?",
+        "Send a request through the form with the name “test” and see where it lands: in your inbox and in the “Website” module in Zafirok.",
+        "Tap the phone number. Does it start a call?",
+        "Ask someone outside the business to tell you in ten seconds what you sell. If they can't, rewrite the headline.",
+        "Add the address to your Google Business Profile, Facebook, Instagram and your email signature."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "site-public-telefon",
+      "alt": "The North Cooling site on a phone, with the headline, three advantages and the “Book an appointment” form",
+      "caption": "Check the phone version too: the headline and the form come first."
+    },
+    {
+      "type": "h2",
+      "text": "When is it better to hire a web designer?"
+    },
+    {
+      "type": "p",
+      "text": "A site you build yourself is enough for a small business whose services can be explained in a few sentences. Hire someone if you need a design made only for you, customer accounts with documents or links to internal software, or if you know you will never find time to write. Ask in writing what you get, who owns the domain and what the second year costs."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I build the website on my phone?",
+      "answer": "You can edit the text from a phone, in the browser. For the first version a computer is easier: you see the whole page and can move sections around."
+    },
+    {
+      "question": "Do I need a registered company to have a website?",
+      "answer": "For a site that presents your services, you can tick “I don't have a company yet” when you sign up. Selling online is different: the shop asks for the seller's details before it can be published."
+    },
+    {
+      "question": "What if I no longer want the site?",
+      "answer": "Take it down from the editor: “More actions”, then “Take offline”. Your text stays in the editor and you can publish it again."
+    },
+    {
+      "question": "Can I add an online store later?",
+      "answer": "Yes, on the same site. You turn it on in the editor under “Plugins”, and it starts at $1 a month, depending on how many products you show."
+    }
+  ],
+  "action": {
+    "title": "Start with the first page",
+    "text": "Sign up, say what your business does and see a first version. You pay only after you publish it and the 3 free days have passed.",
+    "label": "Create the site"
+  }
+}

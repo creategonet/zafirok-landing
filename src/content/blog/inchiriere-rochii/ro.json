@@ -1,0 +1,344 @@
+{
+  "slug": "site-inchiriere-rochii",
+  "title": "Închiriere de rochii: site cu mărimi, zile libere și probă",
+  "seoTitle": "Închiriere rochii: site cu mărimi și calendar · Zafirok",
+  "description": "Cum pui pe site rochii de ocazie și de mireasă de închiriat: mărimi, preț pe eveniment, zile de curățare, probă și garanție, pe exemplul unei nunți.",
+  "excerpt": "Mărimi, preț pe eveniment, zile libere, probă și garanție: cum arăți 20 sau 100 de rochii pe site, fără să promiți aceeași rochie la două nunți.",
+  "summary": [
+    "Arată la fiecare rochie poza, mărimile, prețul pentru trei zile, garanția și zilele libere.",
+    "Rochiile unicat se pun separat, cu mărimea în nume. Un model în mai multe mărimi poate fi trecut ca o singură rochie, cu mai multe bucăți.",
+    "Pentru o nuntă de sâmbătă, rochia pleacă vineri, se întoarce duminică și e liberă din nou miercuri, după două zile de pregătire.",
+    "Proba se stabilește prin mesaj sau la telefon, fiindcă în calendar sunt numai zile, fără ore."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Pe un site de închiriere de rochii, de ocazie sau de mireasă, clienta trebuie să vadă poze clare, mărimile pe care le ai, prețul pentru tot evenimentul și zilele în care rochia e liberă. Proba o cere printr-un mesaj, iar mărimea finală o alegeți împreună, în salon."
+    },
+    {
+      "type": "p",
+      "text": "Cel mai greu e cu zilele. Rochia pleacă din salon cu o zi înainte de nuntă, iar după nuntă mai stă la curățătorie. Articolul arată cum socotești zilele, cum treci mărimile și ce scrii despre pete și rupturi, fie că ții 20 de rochii acasă, fie că ai 100 în salon."
+    },
+    {
+      "type": "image",
+      "name": "rochii-desk",
+      "alt": "Pagină cu rochii de mireasă de închiriat: trei rochii cu mărimi, preț pentru 3 zile și câte sunt libere, butonul „Alege perioada” și categorii",
+      "caption": "Salonul Voal este o demonstrație. Rochiile, prețurile și numele din capturi sunt inventate."
+    },
+    {
+      "type": "h2",
+      "text": "Ce vrea să afle clienta înainte să te sune"
+    },
+    {
+      "type": "p",
+      "text": "Vrea să știe dacă rochia e liberă la data ei, dacă îi vine și cât o costă cu totul. O pagină completă vezi pe [demo-rochii.2-site.com](https://demo-rochii.2-site.com), un site demonstrativ unde poți încerca o rezervare. Pe pagina rochiei pune:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Poze** din față, din spate și de aproape, la material.",
+        "**Mărimile** pe care le ai acum și cât se poate ajusta rochia.",
+        "**Prețul pe eveniment**, de exemplu 1.200 de lei pentru trei zile, și cât costă o zi în plus.",
+        "**Garanția** și când o dai înapoi.",
+        "**Ce se adaugă**: voal, jupon, ajustare, curățare, livrare."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "rochii-produs",
+      "alt": "Pagina unei rochii de seară verzi: mărimi 36-42, 1.200 MDL pentru 3 zile, 200 MDL ziua în plus, garanție 1.000 MDL și calendarul lunii ianuarie cu 12-14 alese",
+      "caption": "Zilele de luni sunt hașurate, fiindcă lunea salonul nu predă rochii."
+    },
+    {
+      "type": "h2",
+      "text": "Mărimile: bucăți ale aceleiași rochii sau rochii separate?"
+    },
+    {
+      "type": "p",
+      "text": "Pune fiecare mărime separat dacă vrei ca fiecare clientă să vadă pe site zilele libere ale mărimii ei. În celelalte cazuri ajunge o singură rochie cu mai multe bucăți. Ține cont că pe site clienta alege rochia și cantitatea, dar **nu poate alege bucata**, deci nici mărimea."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce compari",
+        "O rochie cu mai multe bucăți",
+        "O rochie pentru fiecare mărime"
+      ],
+      "rows": [
+        [
+          "Ce vede clienta",
+          "„3 din 4 libere”, fără să știe care mărimi",
+          "zilele libere ale unei mărimi, de exemplu 38"
+        ],
+        [
+          "Cine alege mărimea",
+          "tu, la probă sau la confirmare",
+          "ea, când rezervă"
+        ],
+        [
+          "Potrivit pentru",
+          "modele care se probează oricum, domnișoare de onoare",
+          "rochii unicat, rezervări de la distanță"
+        ],
+        [
+          "30 de modele în 3 mărimi",
+          "30 de produse, 3 $ pe lună",
+          "90 de produse, 4 $ pe lună"
+        ]
+      ],
+      "caption": "Prețurile sunt numai pentru închirieri; site-ul se plătește separat."
+    },
+    {
+      "type": "p",
+      "text": "La prima variantă, scrie mărimile în nume sau la „Caracteristici” și confirmă tu fiecare cerere: calendarul poate arăta liber numai pentru că a rămas mărimea 42. Înainte să confirmi, deschide rezervarea și verifică bucata; o poți schimba de acolo."
+    },
+    {
+      "type": "h2",
+      "text": "Câte zile e ocupată rochia pentru o nuntă de sâmbătă"
+    },
+    {
+      "type": "p",
+      "text": "Cinci zile: trei la clientă și două pentru curățare și verificare. În exemplul din tabel, nunta e sâmbătă, 5 iunie 2027, iar rochia de seară costă 1.200 de lei pentru trei zile. Rochiile de mireasă din exemplele Zafirok au trei zile de pregătire, deci una dintre ele ar fi liberă joi."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ziua",
+        "Unde e rochia",
+        "În calendar"
+      ],
+      "rows": [
+        [
+          "Vineri, 4 iunie",
+          "pleacă, gata călcată",
+          "ziua 1 de închiriere"
+        ],
+        [
+          "Sâmbătă, 5 iunie",
+          "la nuntă",
+          "ziua 2"
+        ],
+        [
+          "Duminică, 6 iunie",
+          "se întoarce",
+          "ziua 3"
+        ],
+        [
+          "Luni și marți",
+          "la curățătorie și la croitoreasă",
+          "pregătire, nu se poate rezerva"
+        ],
+        [
+          "Miercuri, 9 iunie",
+          "pe umeraș",
+          "liberă din nou"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă salonul e închis duminica și deschis lunea, rochia vine luni, clienta plătește patru zile (1.200 + 200 = 1.400 de lei), iar rochia e liberă abia joi. Pentru ziua în care nu lucrezi poți să nu iei bani: la o rezervare scrisă de tine, scade suma la „Reducere”."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: cât plătește clienta pentru nunta de sâmbătă",
+      "rows": [
+        [
+          "Rochia, 3 zile",
+          "1.200 de lei"
+        ],
+        [
+          "Ajustare pe corp",
+          "400 de lei"
+        ],
+        [
+          "Curățare după eveniment",
+          "350 de lei"
+        ],
+        [
+          "Șal din voal",
+          "120 de lei"
+        ]
+      ],
+      "total": [
+        "Total, fără garanție",
+        "2.070 de lei"
+      ],
+      "text": "Garanția de 1.000 de lei se ia separat, la predare. Cum îți calculezi prețul vezi în articolul despre [prețul pe zi la închiriere](blog:pret-pe-zi-inchiriere)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pui în Zafirok rochiile de închiriat și zilele libere"
+    },
+    {
+      "type": "p",
+      "text": "Rochiile stau în modulul „Închirieri”, pentru care ai nevoie de Pachetul Standard. Dacă îți ajunge site-ul, fără program, pornește de la șablonul „Voal”: câmpurile sunt aceleași, însă rochiile de exemplu se pot rezerva din prima clipă, deci șterge-le întâi. Capturile de mai jos sunt din contul unei firme de scule."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Alege „Rochii”",
+          "text": "Înscrie-te din [linkul pentru rochii](https://factory.zafirok.com/setup?type=other&modules=rentals&rentals=dresses&lang=ro), bifează „Rochii” și „Site demonstrativ nou”, apoi apasă „Pregătește”. Încearcă și câteva rezervări cu cele șapte rochii de exemplu. Când ești gata, apasă „Folosește pe bune” și „Le șterg”. Prețurile pornesc în lei moldovenești: cu o firmă din România, schimbă moneda la „Setări”, „Afacerea”, înainte de prima rezervare."
+        },
+        {
+          "title": "Adaugă rochia și prețul pe eveniment",
+          "text": "La „Inventar”, apasă „Adaugă rochie”. Urcă până la 8 poze și scrie câte bucăți ai. La preț alege „Primele zile la un loc”: 1.200 de lei pentru 3 zile, 200 de lei pentru fiecare zi în plus. Completează „Garanție”. Voalul, juponul și ajustarea le scrii întâi la „Accesorii”, cu „Adaugă accesoriu”, apoi le bifezi la rochie."
+        },
+        {
+          "title": "Dă fiecărei bucăți mărimea ei",
+          "text": "Deschide rochia din inventar. La „Bucăți”, scrie mărimea la „Nume” și codul de pe etichetă la „Serie”. Când o rochie se rupe, treci bucata „În reparație” și site-ul n-o mai oferă.",
+          "image": {
+            "name": "produs-bucati",
+            "alt": "Pagina unui produs din inventar, cu lista „Bucăți”: patru bucăți cu serie, trei „În lucru” și una „În reparație”, lângă calendarul lunii",
+            "caption": "Aici e un rotopercutor cu bucățile 1-4. La rochii, în locul cifrelor scrii 36, 38, 40."
+          }
+        },
+        {
+          "title": "Potrivește zilele cu programul salonului",
+          "text": "Deschide „Setări”, „Zile”. Tipul „Rochii” vine cu 2 zile la „Pregătire după fiecare închiriere”, cu lunea oprită, cu cel mult 14 zile de închiriere și cu rezervări făcute cu cel puțin o zi și cel mult 540 de zile înainte. Valorile rămân și după ce ștergi exemplele. Aprinde lunea dacă lucrezi și stinge zilele în care nu predai. Când o rochie cere mai mult timp, scrie zilele ei la „Detalii”, „Pregătire după”: rochiile de mireasă din exemple au 3.",
+          "image": {
+            "name": "setari-zile",
+            "alt": "Fereastra „Zile”: luni-sâmbătă pornite, duminica oprită, durata de la 1 la 60 de zile, rezervare cu până la 180 de zile înainte și pregătire 0",
+            "caption": "La firma de scule pregătirea e 0 și lunea e pornită. La rochii găsești 2, iar zilele de după fiecare închiriere se blochează singure."
+          }
+        },
+        {
+          "title": "Blochează zilele pentru probă sau ședință foto",
+          "text": "Când rochia merge la o ședință foto sau o ții pentru o probă, apasă o zi liberă din „Calendar”, apoi „Blochează bucata”. Alege zilele, scrie motivul și apasă „Blochează”.",
+          "image": {
+            "name": "inchirieri-blocheaza",
+            "alt": "Fereastra „Blochează bucata” pentru o betonieră, cu zilele 5-7 ianuarie alese și motivele „Reparație” și „Folosire proprie”",
+            "caption": "Motivul îl poți scrie și cu vorbele tale, de exemplu „Probă, Ana”."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum stabilești proba rochiei"
+    },
+    {
+      "type": "p",
+      "text": "Proba o stabiliți prin mesaj sau la telefon, fiindcă rezervarea nu are ore. Clienta scrie la „Mesaj” când trimite rezervarea sau folosește [formularul de contact](blog:formular-de-contact), unde îi ceri și data evenimentului."
+    },
+    {
+      "type": "image",
+      "name": "rezervare-pas",
+      "alt": "Pasul „Datele tale” cu nume, telefon, email, „Mesaj (opțional)”, plată în numerar sau transfer, garanție și bifa pentru condițiile de închiriere",
+      "caption": "Același pas, la o firmă de scule. La rochii, clienta scrie în mesaj mărimea și ziua în care ar veni la probă."
+    },
+    {
+      "type": "p",
+      "text": "O cerere de pe site ține zilele ocupate 48 de ore, dacă nu schimbi tu termenul. Răspunde până atunci, de exemplu așa:"
+    },
+    {
+      "type": "template",
+      "title": "Răspuns la cererea unei cliente",
+      "text": "Bună ziua, [nume]! Rochia [numele rochiei] este liberă pentru [data evenimentului].\nVă aștept la probă [ziua, ora], pe [strada și numărul]. Durează cam [număr] de minute.\nAduceți pantofii cu care veți purta rochia, ca să însemnăm lungimea.\nDacă rochia vi se potrivește, confirm rezervarea de la [data ridicării] până la [data returului]. Costă [suma], iar garanția de [suma] o lăsați la ridicare și o primiți înapoi după ce verificăm rochia.\n[Numele tău, telefon]"
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii despre pete, rupturi și garanție"
+    },
+    {
+      "type": "p",
+      "text": "Scrie dinainte ce intră în curățarea obișnuită și ce se plătește separat. Textul îl pui la „Setări”, „Condiții”, iar clienta nu poate trimite rezervarea până nu-l acceptă."
+    },
+    {
+      "type": "template",
+      "title": "Condiții de închiriere pentru rochii, de completat",
+      "text": "1. Prețul e pentru [3] zile. Ziua ridicării și ziua returului se numără.\n2. Mărimea se alege la probă, cu cel puțin [3] zile înainte de ridicare.\n3. Garanția scrisă la fiecare rochie se dă la ridicare și se întoarce în [număr de zile] după verificare.\n4. Rochia nu se spală, nu se calcă și nu se modifică acasă.\n5. Petele obișnuite intră în curățare. Pentru arsuri, vopsea și rupturi se plătește reparația, după deviz, cel mult [sumă].\n6. O zi de întârziere costă cât ziua în plus scrisă la rochie. Anunțați-ne imediat, pentru că rochia poate fi promisă altcuiva.\n7. Anulare: [regula stabilită cu juristul]."
+    },
+    {
+      "type": "p",
+      "text": "Atenție la punctul 7. Legea îi permite clientei să renunțe în 14 zile la multe contracte făcute la distanță, iar închirierea de rochii nu e numită printre excepții (Moldova: [Codul civil](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro), art. 1065; România și UE: [Directiva 2011/83](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927), art. 16; verificat la 1 ianuarie 2027). Dacă ai cliente din UE cu acest drept, site-ul are nevoie din iunie 2026 și de o funcție de retragere în doi pași (art. 11a), pe care site-urile Zafirok nu o au încă. Întreabă un jurist înainte să primești rezervări. Modelul de contract și fișa de predare sunt în articolul despre [contract și garanție](blog:contract-si-garantie-inchiriere)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum faci poze la fel pentru toate rochiile"
+    },
+    {
+      "type": "p",
+      "text": "Folosește același perete și aceeași lumină și ține manechinul în același loc pentru toate rochiile. Altfel, clienta compară fundalurile."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Calcă rochia și prinde-o pe manechin la mărimea ei.",
+        "Pozează la lumina zilei, lângă fereastră, fără bliț.",
+        "Fă patru cadre: față, spate, lateral și un detaliu de material.",
+        "Pune prima poza din față, cu rochia întreagă, până la tiv."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă un site pentru închiriere de rochii"
+    },
+    {
+      "type": "p",
+      "text": "Un site cu 40 de rochii și două limbi costă 60 $ pe an, plus domeniul. Se numără rochiile arătate pe site, fără bucăți și accesorii."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: 40 de rochii, site în română și rusă",
+      "rows": [
+        [
+          "Site-ul",
+          "12 $"
+        ],
+        [
+          "Închirieri, 26-50 de produse: 3 $ × 12 luni",
+          "36 $"
+        ],
+        [
+          "A doua limbă: 1 $ × 12 luni",
+          "12 $"
+        ]
+      ],
+      "total": [
+        "Pe an, fără domeniu",
+        "60 $"
+      ],
+      "text": "Dacă vrei să lucrezi la rezervări și în programul firmei, se adaugă Pachetul Standard: 9 $ × 12 = 108 $, deci 168 $ pe an. În el intră un administrator, iar fiecare angajat costă încă 3 $ pe lună. Prețuri Zafirok la 1 ianuarie 2027."
+    },
+    {
+      "type": "note",
+      "title": "Ce nu face calendarul",
+      "text": "Orele probelor le ții în agenda ta, iar mesajul dinaintea ridicării îl trimiți tu. Preț de weekend nu există. Cu cardul se plătește toată închirierea, o singură dată; avansul și garanția nu se pot lua așa."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot urca toate rochiile dintr-un tabel?",
+      "answer": "Da, cu „Importă” din „Inventar”, dacă firma are și site. Tabelul are coloane pentru prețul pe zi și pentru prețurile de la 3, 7 și 14 zile, pe care le trece ca reduceri. Prețul la un loc pentru primele trei zile îl pui după import, la fiecare rochie."
+    },
+    {
+      "question": "Cum închiriez aceeași rochie la cinci domnișoare de onoare?",
+      "answer": "Pune modelul ca o singură rochie cu mai multe bucăți. Clienta alege cantitatea 5, dacă sunt cinci libere, iar mărimile le scrie în mesaj. Tu dai fiecărei fete mărimea potrivită."
+    },
+    {
+      "question": "Mă găsesc clientele în Google?",
+      "answer": "Te pot găsi numai după ce legi un domeniu al tău, pentru că adresele de pe 2-site.com nu apar în Google. Fiecare rochie are pagina ei, așa că scrie în nume ce este: rochie de seară, lungă, verde, 38."
+    },
+    {
+      "question": "Pot vinde o rochie după ce am închiriat-o de câteva ori?",
+      "answer": "Da, dar nu din calendar. Ascunde rochia cu „Ascunde de pe site” și vinde-o separat, din magazin sau direct în salon."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codul civil al Republicii Moldova, art. 1065",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Directiva 2011/83/UE, art. 11a și 16",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Încearcă o rezervare, ca o clientă",
+    "text": "Alegi „Rochii”, primești șapte exemple cu prețuri și calendar și faci o rezervare de probă. Exemplele le ștergi când ai pozele tale.",
+    "label": "Începe cu rochiile"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "slug": "landing-page-for-ads",
+  "title": "Landing page for Facebook and Google ads: what to check",
+  "seoTitle": "Landing page for Facebook and Google ads · Zafirok",
+  "description": "12 checks to make before you pay for ads, tagged links that show where requests come from, and how to work out what one customer costs.",
+  "excerpt": "The page repeats the offer in the ad and asks for one thing. Here are 12 checks, the links to paste into your ads and the math that tells you if they pay off.",
+  "summary": [
+    "The page says **the same thing as the ad**: same offer, same price, same photo.",
+    "One ad, one page, one action: a request or a call.",
+    "Put three labels in the link and your statistics show the visits and requests that ads brought.",
+    "Divide what you spent by the number of customers, and judge the ads by that."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A landing page for ads has to keep the promise the ad made. Someone tapped on “AC installed in one day, from $490”, so they should see the installation, the day and the price at the top, with the form or phone number right below. Send them to a general page about the company and they leave, and you have paid for the click."
+    },
+    {
+      "type": "p",
+      "text": "Before you turn the ad on, go through the 12 checks below and use a link with labels. A few days later your website statistics show how many visits and requests the ads brought, and you can work out what one customer cost you."
+    },
+    {
+      "type": "image",
+      "name": "landing-public-telefon",
+      "alt": "The North Cooling Install landing page on a phone: the headline “Your air conditioner installed in one day”, the price from $490, three check marks and the form “Pick your installation day”",
+      "caption": "The offer, the price and the form are all on the first screen of the phone. The company and prices are an example."
+    },
+    {
+      "type": "h2",
+      "text": "How should the landing page match the ad?"
+    },
+    {
+      "type": "p",
+      "text": "Take the headline, the price and the photo from the ad and put them on the first screen almost unchanged. People should see within a couple of seconds that they are in the right place."
+    },
+    {
+      "type": "table",
+      "head": [
+        "The ad says",
+        "A page that matches",
+        "A page that loses them"
+      ],
+      "rows": [
+        [
+          "AC installed in one day, from $490",
+          "A headline about one-day installation, the same price, a form with three fields",
+          "The company homepage, with six services and “Welcome”"
+        ],
+        [
+          "Beginner Spanish, new group in February",
+          "The timetable, the price, the last day to enroll, the button “Save my place”",
+          "A list of every course, with that group nowhere in sight"
+        ],
+        [
+          "Sofa beds delivered in 10 days",
+          "Three sofa beds with prices, the delivery time at the top",
+          "The whole catalog, with delivery explained at the very end"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you have two offers, make two pages. In Zafirok they can sit on the same site with the “Pages” option and give each ad its own address. When that is worth it, and what it costs, is in [landing page vs website](blog:landing-page-sau-site)."
+    },
+    {
+      "type": "h2",
+      "text": "12 things to check on a landing page before you pay for ads"
+    },
+    {
+      "type": "p",
+      "text": "Check them on your own phone, on mobile data. It takes about ten minutes. If one of them fails, hold the ad back a day."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**The headline** repeats the offer in the ad, in nearly the same words.",
+        "**The price** is the same, with the same conditions.",
+        "**The photo** is the one in the ad, or from the same shoot.",
+        "**The area you serve** is near the top. People outside it will leave before they call.",
+        "**One action**, repeated: a request or a call. Links to Facebook and Instagram come off the page, footer included.",
+        "**The first screen on a phone** shows the headline, the price and the start of the form.",
+        "**Speed.** Put the address into [PageSpeed Insights](https://pagespeed.web.dev/) and fix the heaviest item, which is usually the photos.",
+        "**The button** is not covered by a pop-up or a chat window.",
+        "**The phone number** is right, and someone answers it while the ad is running.",
+        "**A test request** reached you. The steps are in [the contact form guide](blog:formular-de-contact).",
+        "**Who you are** is clear: company name, address or area, a link to the privacy policy.",
+        "**The link in the ad** leads to your own domain and carries the three labels below."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For number 9, the button in the header can start the call itself. Click it in the editor and choose “Call a phone number”. On a phone screen the header button usually moves into the three-line menu, so give the same action to a button on the page itself. On a site in several languages, keep either the number or “Call now” in the text, because a button with both is not translated."
+    },
+    {
+      "type": "image",
+      "name": "buton-telefon",
+      "alt": "The “Edit button” window: the text “Call (202) 555-0111”, the action “Call a phone number” selected and the “Phone number” field",
+      "caption": "Put the number in the button text as well. People on a computer will dial it by hand."
+    },
+    {
+      "type": "h2",
+      "text": "Which link do you put in the ad to see where requests come from?"
+    },
+    {
+      "type": "p",
+      "text": "Use the page address followed by three labels: where the person comes from, what kind of link it is and the name of the campaign. [Google calls them](https://support.google.com/analytics/answer/10917952) utm_source, utm_medium and utm_campaign. Write them in lowercase, without spaces, and always the same way."
+    },
+    {
+      "type": "template",
+      "title": "Links to copy",
+      "text": "Change the address and the campaign name, and leave the rest. If the ad leads to a page other than the home page, put that page's full address before the question mark.\n\nFacebook ad:\nhttps://[your-address]/?utm_source=facebook&utm_medium=paid&utm_campaign=[ac-february]\n\nInstagram ad:\nhttps://[your-address]/?utm_source=instagram&utm_medium=paid&utm_campaign=[ac-february]\n\nGoogle ad:\nhttps://[your-address]/?utm_source=google&utm_medium=cpc&utm_campaign=[ac-february]\n\nOrdinary post, not paid:\nhttps://[your-address]/?utm_source=facebook&utm_medium=social&utm_campaign=[ac-february]"
+    },
+    {
+      "type": "p",
+      "text": "Paste the whole link into the website address field of the ad, then open it once to make sure it works. Never put a customer's name, phone or email in a link."
+    },
+    {
+      "type": "h3",
+      "text": "Where to read the result in Zafirok"
+    },
+    {
+      "type": "p",
+      "text": "In the editor press “More actions”, then “Statistics”, and scroll down to the tables. Each one answers a different question:"
+    },
+    {
+      "type": "image",
+      "name": "statistici-surse",
+      "alt": "Statistics tables: “Where visitors come from” with Google, Facebook and Instagram, “Channels” with “Paid ads”, “Pages”, “Devices” and “Campaigns”",
+      "caption": "The figures are for demonstration. Look for the “Paid ads” row: 17 visits and one request."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**“Channels”, the “Paid ads” row**: visits and requests from all your ads together. Without utm_medium=paid in the link, Facebook ads are counted under “Social networks” along with your ordinary posts.",
+        "**“Where visitors come from”**: visits and requests from Facebook, Instagram or Google, paid and unpaid together.",
+        "**“Campaigns”**: how many visits each campaign brought. Requests are not shown here.",
+        "**“Pages”**: visits and requests for each page. If every ad has its own page, this is the fairest place to compare them."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What does one request, and one customer, cost you?"
+    },
+    {
+      "type": "p",
+      "text": "Divide what you spent by requests and calls, then by customers. Cost per click tells you little until you know how many of those people paid you for a job."
+    },
+    {
+      "type": "sum",
+      "title": "Two weeks of ads for AC installation (an example, figures made up)",
+      "rows": [
+        [
+          "Money spent",
+          "$600"
+        ],
+        [
+          "Clicks, from the ad account",
+          "200, so $3 a click"
+        ],
+        [
+          "Visits, from the website statistics",
+          "170"
+        ],
+        [
+          "Requests and calls",
+          "7 + 5 = 12"
+        ],
+        [
+          "Cost per lead",
+          "$600 ÷ 12 = $50"
+        ],
+        [
+          "Jobs done",
+          "4"
+        ]
+      ],
+      "total": [
+        "Cost per customer",
+        "$600 ÷ 4 = $150"
+      ],
+      "text": "If a job leaves you $260 after materials and labor, then after advertising you keep $260 − $150 = $110."
+    },
+    {
+      "type": "p",
+      "text": "The same math works backwards and tells you what you can afford per click. Here 200 clicks brought 4 customers, which is 2%. If you are willing to spend at most $200 on a customer, a click can cost up to $200 × 2% = $4. These figures move from month to month, so redo the math with your own."
+    },
+    {
+      "type": "p",
+      "text": "There are usually fewer visits than clicks, because some people close the page before it loads. If the gap is large, start with speed."
+    },
+    {
+      "type": "h2",
+      "text": "What do Google and Facebook expect from the landing page?"
+    },
+    {
+      "type": "p",
+      "text": "Both look at the page as well as the ad. Google says the page [should deliver what the ad offered](https://support.google.com/google-ads/answer/6167130), and counts [landing page experience](https://support.google.com/google-ads/answer/6167118) as one of the three parts of Quality Score in search campaigns. An ad can be [rejected](https://support.google.com/adspolicy/answer/6368661) if the page does not open, if the address shown leads to a different domain, or if the phone number in the ad does not work."
+    },
+    {
+      "type": "p",
+      "text": "Meta says its review [may cover the page an ad leads to](https://transparency.meta.com/policies/ad-standards/), and that weaker ads can perform worse even when they break no rules (Google and Meta rules checked on January 1, 2027). So publish the page before you submit the ad, and connect [a domain of your own](blog:domeniu-site) so people see your company name in it. The address you get when you publish, which ends in 2-site.com, does not appear in Google's unpaid results either."
+    },
+    {
+      "type": "note",
+      "title": "What a Zafirok site cannot do",
+      "text": "The editor has no place for a Meta Pixel or the Google Ads tag. Facebook and Google do not learn who sent a request, so they cannot look for similar people by themselves. You count the results, from the statistics and your call log. If you need campaigns that learn from requests, you need a site that accepts their code."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I send ads to my Facebook page instead of a website?",
+      "answer": "You can, but you give up a first screen made for the offer and a form with your own questions. A Facebook page is good for people who want to check your work and reviews."
+    },
+    {
+      "question": "How much should I spend at first?",
+      "answer": "An amount you can afford to lose that still brings enough people to see something. At $3 a click, $300 buys about 100 clicks. If none of them sends a request, stop and change the offer or the page."
+    },
+    {
+      "question": "Should I pause the ads at night?",
+      "answer": "If you want calls, yes, because nobody is there to answer. If you want form requests, let them run and say in the confirmation message that you will call in the morning."
+    },
+    {
+      "question": "What do I do with the page when the offer ends?",
+      "answer": "Say that the offer is closed, or replace it with the new one and press “Publish”. A page with an old price brings annoyed callers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Analytics: UTM parameters",
+      "url": "https://support.google.com/analytics/answer/10917952"
+    },
+    {
+      "title": "Google Ads: the page should deliver what the ad offers",
+      "url": "https://support.google.com/google-ads/answer/6167130"
+    },
+    {
+      "title": "Google Ads: Quality Score",
+      "url": "https://support.google.com/google-ads/answer/6167118"
+    },
+    {
+      "title": "Google Ads: destination requirements",
+      "url": "https://support.google.com/adspolicy/answer/6368661"
+    },
+    {
+      "title": "Meta: advertising standards",
+      "url": "https://transparency.meta.com/policies/ad-standards/"
+    }
+  ],
+  "action": {
+    "title": "Make the page before the ad",
+    "text": "Pick a template with a form on the first screen, write your offer and publish. The first 3 days are free, which is plenty for all 12 checks.",
+    "label": "Create the page"
+  }
+}

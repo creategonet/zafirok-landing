@@ -1,0 +1,330 @@
+{
+  "slug": "build-a-website-with-ai",
+  "title": "Build a website with AI: what to tell it and what to fix after",
+  "seoTitle": "Build a website with AI: what to tell it, what to fix · Zafirok",
+  "description": "How to describe your business so the AI writes useful text, ten things to check by hand before you publish, and what ChatGPT or Claude leaves to you.",
+  "excerpt": "AI writes the first draft of your website and you bring the facts. Here is a description formula, requests you can copy, and ten things to check by hand.",
+  "summary": [
+    "AI writes the first draft. Prices, warranties and photos come **only from you**.",
+    "A good description has five answers: **what you do, for whom, where, what sets you apart, what the visitor should do**.",
+    "Once the site is generated, check ten things by hand, starting with the numbers.",
+    "Zafirok gives you 5 generations and 30 assistant requests a day. The site costs **$12 a year**."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Building a website with AI starts with your business, described in four to six sentences full of facts. You then choose your services and get a first version of the page. After that you correct what the AI cannot know: prices, timing, warranty, numbers and photos."
+    },
+    {
+      "type": "p",
+      "text": "The result depends mostly on the description. “Quality painting services” gives you sentences that would suit anyone. “We paint homes in Tacoma, and most three-bedroom interiors take four days” gives you a page about your company."
+    },
+    {
+      "type": "image",
+      "name": "asistent-ai-cerere",
+      "alt": "The editor with the North Cooling page on the left and the “AI assistant” panel on the right, with a request to shorten the first title and mention Saturdays",
+      "caption": "You type what you want changed and keep the page in view. The company is an example, and its page was started from a template."
+    },
+    {
+      "type": "h2",
+      "text": "What is an AI website builder good at, and where does it go wrong?"
+    },
+    {
+      "type": "p",
+      "text": "AI is good at form: the order of the page, headlines, clean sentences. It goes wrong on facts, because it fills the gaps with whatever sounds likely."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Give it to the AI",
+        "Keep it for yourself"
+      ],
+      "rows": [
+        [
+          "The first draft, so you do not start from a blank page",
+          "Prices and what they include"
+        ],
+        [
+          "Shortening a long text",
+          "Timing and warranty"
+        ],
+        [
+          "The order of the sections",
+          "Numbers: years, jobs, customers"
+        ],
+        [
+          "Ideas for the questions section",
+          "Customer reviews"
+        ],
+        [
+          "Several versions of a headline",
+          "Anything about law, contracts or terms"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI itself warns that ChatGPT [can be wrong and still sound confident](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth), with made-up dates, quotes or sources. It advises you to treat an answer as a first draft (checked on January 1, 2027)."
+    },
+    {
+      "type": "h2",
+      "text": "What should you tell the AI about your business?"
+    },
+    {
+      "type": "p",
+      "text": "Give it five answers, in this order: what you do, for whom, where, what sets you apart, and what the visitor should do. Put a fact in each one and leave the praise out."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Weak:** “Professional painters with quality service at great prices.”",
+        "**Good:** “We paint houses and apartments, inside and out, in Tacoma and Lakewood. We move and cover the furniture, and most three-bedroom interiors take four days. Interiors start at $3 per square foot of floor. We are a crew of five, working since 2015, with a 3-year warranty on peeling. We want people to send photos of the rooms and their preferred week.”"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The second version gives the AI what it needs for a headline, the benefits, a few lines about you and the warranty. The figures are made up for the example, so put in your own. In Zafirok the AI is told not to invent prices, reviews or warranty terms, and the first version has no price section. You add that yourself with “+”, then “Pricing”."
+    },
+    {
+      "type": "template",
+      "title": "Business description for AI",
+      "text": "We do [what exactly] for [kind of customers] in [town, area].\nWe have been working since [year] and there are [number] of us.\n[What sets you apart: a fact someone can check].\nPrices start at [amount] / we give the price [when].\nA typical job takes [how long]. Warranty: [how long and on what].\nWe do not do [what people often ask for and you turn down].\nWe want the visitor to [call / leave a number / book]."
+    },
+    {
+      "type": "p",
+      "text": "The “we do not do” line tells the AI which services not to suggest. Leave your phone and email out, because the description goes to the AI. They belong in the editor, under “More actions”, then “Details”."
+    },
+    {
+      "type": "h2",
+      "text": "How do you build a website with AI, step by step?"
+    },
+    {
+      "type": "p",
+      "text": "In Zafirok there are two steps before the editor: the description and the services. Sign-up and the rest of the way, domain included, are in our guide on [creating a website for your business](blog:creare-site)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Paste the description",
+          "text": "In the Website module press “Create the website”. The “What does your business do?” box takes 1,000 characters. Below it, choose the main language and press “Continue”.",
+          "image": {
+            "name": "site-nou-pas1-descriere",
+            "alt": "The “What does your business do?” box with a 343-character description: AC installation in Arlington, a team of 6, since 2016, 2-year warranty",
+            "caption": "Four sentences, all with facts: what, where, how many people, since when, which warranty."
+          }
+        },
+        {
+          "title": "Give your consent",
+          "text": "Read “Consent to AI” and press “I agree”. If you would rather not, press “Start from a template” and nothing goes to the AI."
+        },
+        {
+          "title": "Choose your services",
+          "text": "Under “What services do you offer?” tick the suggestions or write your own with “Add a service”. There is room for 12. Keep only what you really do, because each one gets a description on the site.",
+          "image": {
+            "name": "site-nou-pas2",
+            "alt": "Step 2, “What services do you offer?”, with 6 chosen of 12: installation, cleaning, refrigerant recharge, repair, removal and help choosing a unit",
+            "caption": "Keep the names short: a service name becomes a heading on the page."
+          }
+        },
+        {
+          "title": "Generate and choose a look",
+          "text": "Press “Generate the site”. The first version has a first screen with a form, benefits, services, a few lines about the company, three steps, a guarantee and the contact details. In “Choose your site’s look” press “Keep the current look”, or take “Design only” from a template so that your text stays. “Whole template” brings its own sample text."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You get five generations a day, and each one makes a new site. A company has room for three, drafts included. If you do not like the first version, rewrite the description, delete the draft that did not work, and then generate again."
+    },
+    {
+      "type": "h2",
+      "text": "How do you ask the assistant for a change?"
+    },
+    {
+      "type": "p",
+      "text": "Name the place, the change and what to leave alone. In the editor press “AI assistant”, type the request and press “Send”. If you do not like the result, press “Undo”."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Instead of",
+        "Write"
+      ],
+      "rows": [
+        [
+          "“Make it better”",
+          "“Cut every description in What we offer to one sentence. Keep the numbers.”"
+        ],
+        [
+          "“Another headline”",
+          "“Write a headline of seven words at most, with the town and the four days.”"
+        ],
+        [
+          "“Add questions”",
+          "“Add a FAQ section about preparation, timing, payment and warranty.”"
+        ],
+        [
+          "“Too salesy”",
+          "“Remove the words premium, top-rated and solutions from the whole page.”"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The assistant changes text, the order of sections, icons and colors, and takes up to 30 requests a day. You change prices, link addresses, the map and videos yourself. It does not make photos either."
+    },
+    {
+      "type": "h2",
+      "text": "What should you check by hand before publishing?"
+    },
+    {
+      "type": "p",
+      "text": "Check everything a customer could hold you to. Read the page out loud and stop at every number and every promise."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Prices.** Are they yours, and is it clear what they include?",
+        "**Warranty.** Is it clear how long it lasts and what it covers?",
+        "**Timing.** “Within 24 hours” stays only if that is how you work.",
+        "**Numbers.** Years, jobs, customers. Delete any you have no record of.",
+        "**Services.** Take out what you do not do.",
+        "**Area.** Only the towns you really travel to.",
+        "**Reviews and brands.** Real customers only, with their permission, and only brands you work with.",
+        "**Big words.** “The best”, “leading”, “100% guaranteed”.",
+        "**Phone, email, hours.** Call from another phone and send a test request.",
+        "**Photos.** Replace them with your own, taken on the job."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "text-editat",
+      "alt": "The headline “What installation costs” being rewritten on the page, with the prices $650, $750 and $950 below it",
+      "caption": "Type the prices yourself: click the number and change it in place."
+    },
+    {
+      "type": "p",
+      "text": "Google asks for the same thing. AI content is allowed, but [a person should check](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) the facts, titles and descriptions (checked on January 1, 2027). For good examples, section by section, see [how to make a landing page](blog:creare-landing-page)."
+    },
+    {
+      "type": "h2",
+      "text": "Building a website with ChatGPT or Claude: what is left to you?"
+    },
+    {
+      "type": "p",
+      "text": "Both can make a page from a description and give you a link to it. The difference is in what comes next: the domain, the customer requests and the changes every month."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Code you host yourself",
+        "ChatGPT Sites",
+        "Zafirok"
+      ],
+      "rows": [
+        [
+          "What you need",
+          "Hosting and some technical skill",
+          "Plus, Pro, Business or Enterprise. Not on Free or Go",
+          "An account"
+        ],
+        [
+          "Hosting",
+          "At the price of the host you choose",
+          "Free on Plus and Pro through January 31, 2027, no price given for later",
+          "$12 a year, editor included"
+        ],
+        [
+          "Your own domain",
+          "You connect it at the host",
+          "You connect it with DNS records, where the option is available",
+          "You connect it under “Domain”"
+        ],
+        [
+          "The form",
+          "You wire it to your email",
+          "You ask for it, then check that it keeps the requests",
+          "Already on the page, requests arrive by email and in the Website module"
+        ],
+        [
+          "Changing a price",
+          "In the code or with a new prompt",
+          "Ask in the chat, then deploy again",
+          "Click the price, type, publish again"
+        ],
+        [
+          "Freedom",
+          "The most",
+          "A lot, small apps included",
+          "Ready-made sections and templates"
+        ]
+      ],
+      "caption": "ChatGPT Sites according to OpenAI's help page, checked on January 1, 2027."
+    },
+    {
+      "type": "p",
+      "text": "Plans and domains are explained in [OpenAI's page on ChatGPT Sites](https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites). Claude [gives the page a link](https://support.claude.com/en/articles/9547008-share-artifacts) that anyone can open, and its help page says nothing about your own domain (checked on January 1, 2027). Both work well for a calculator or a prototype. For a business website, ask yourself who will fix it a year from now."
+    },
+    {
+      "type": "h2",
+      "text": "What data goes to the AI?"
+    },
+    {
+      "type": "p",
+      "text": "When the site is generated, OpenAI receives the name, your activity, your services and their descriptions. The phone, email, address and social networks from your site details, and your visitors' requests, are never sent. When you publish, the site's text goes too, with the footer and the opening hours, so it can be translated. If the site has one language, nothing is translated. That is what the consent box and the editor tell you on screen."
+    },
+    {
+      "type": "image",
+      "name": "site-nou-acord-ai",
+      "alt": "The “Consent to AI” box explaining what is sent to OpenAI, with the “I agree” button and the “Start from a template” option",
+      "caption": "Read it before you press. The option below the line works without AI."
+    },
+    {
+      "type": "p",
+      "text": "The assistant in the editor asks for its own consent the first time you open it. It sends your request, the last 10 messages and the text of the page with its header and footer, without photos. You can withdraw the first consent in “More actions” with “Withdraw the AI consent”, and the second from the three dots in the assistant panel."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can AI build the whole website for me?",
+      "answer": "It can make the first version. It does not know what you charge, what warranty you give or what your work looks like, and you are the one who answers for what the page says."
+    },
+    {
+      "question": "Which language should I write the description in?",
+      "answer": "The one your site will use. The main language can be English, Romanian or Russian. You turn on other languages later in the editor, at $1 a month each, and the text is translated when you publish."
+    },
+    {
+      "question": "Can a website written by AI show up on Google?",
+      "answer": "It can, if the text helps someone and the site is on your own domain. The address Zafirok gives you when you publish, ending in 2-site.com, does not appear on Google. Even on your own domain, the position is up to Google."
+    },
+    {
+      "question": "Will the AI make photos or a logo?",
+      "answer": "Not in Zafirok. You upload your own photos, up to 30 MB each, and your own logo. A few phone photos from a job are enough to start."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI: Does ChatGPT tell the truth?",
+      "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    },
+    {
+      "title": "OpenAI: Creating and using ChatGPT Sites",
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites"
+    },
+    {
+      "title": "Claude: Share artifacts",
+      "url": "https://support.claude.com/en/articles/9547008-share-artifacts"
+    },
+    {
+      "title": "Google: using generative AI content",
+      "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+    }
+  ],
+  "action": {
+    "title": "Write five lines about your business",
+    "text": "Paste them under “What does your business do?” and look at the first version of the page. You can keep it as a draft at no cost.",
+    "label": "Start the website"
+  }
+}

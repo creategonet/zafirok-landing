@@ -1,0 +1,269 @@
+{
+  "slug": "how-to-set-rental-rates",
+  "title": "How to set a daily rental rate: a worked example",
+  "seoTitle": "How to price rental equipment: a worked example · Zafirok",
+  "description": "How to price rental equipment, worked out on a $360 tool: the minimum per day, the price for 3, 7 and 14 days, the deposit and a worksheet for your figures.",
+  "excerpt": "Add up what the tool costs you on a day it is rented, then your time at handover and your profit. Here is the whole calculation, for a tool and for a dress, with a worksheet.",
+  "summary": [
+    "The minimum for one day is the wear and yearly expenses for each rented day, plus the cost of one handover.",
+    "In the example, a $360 tool has a one-day minimum of **$21.50** and rents for $28 a day.",
+    "The handover costs the same for one day or two weeks, which is why longer rentals can be cheaper per day.",
+    "If the discount from 14 days is too big, two weeks cost less than 13 days."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "You set a daily rental rate from the bottom up. Add wear, repairs and expenses, divide them by the days the item is actually with a customer, and add your time at handover. That is your minimum. Put your profit on top, then compare the result with three companies nearby."
+    },
+    {
+      "type": "p",
+      "text": "In the example below, a rotary hammer bought for $360 has a minimum of $21.50 for one day and goes on the site at $28. The figures are made up to show the method, and there is a worksheet for your own at the end. Sales tax and income tax are left out, so ask your accountant about those."
+    },
+    {
+      "type": "image",
+      "name": "produs-chirie-telefon",
+      "alt": "Rental page of a rotary hammer on a phone: $28 for 1 day, $25.20 from 3 days, $22.40 from 7 days, $19.60 from 14 days and a $150 deposit",
+      "caption": "How customers see the rate for each rental length, at an example company."
+    },
+    {
+      "type": "h2",
+      "text": "What goes into an equipment rental rate?"
+    },
+    {
+      "type": "p",
+      "text": "Three kinds of cost: wear over the tool's whole life, yearly expenses, and the handover at each rental. Each is divided differently, so keep them apart."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Wear:** the purchase price, minus what you sell it for at the end, divided by all the days it will be rented.",
+        "**Yearly expenses:** repairs, small parts and the tool's share of storage, ads and the website, divided by the days rented in a year.",
+        "**Handover:** the minutes you spend fetching it, showing it, taking it back and checking it. You spend that time once per rental, however long it lasts."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Count only the days the item is rented. Dividing by 365 gives you a rate that is too low, because nobody pays for the days it sits on the shelf."
+    },
+    {
+      "type": "h2",
+      "text": "What is the lowest day rate for a $360 tool?"
+    },
+    {
+      "type": "p",
+      "text": "For a one-day rental, $21.50. That assumes the tool lasts 3 years, is out 80 days a year and is worth nothing at the end. An hour of your work is counted at $30."
+    },
+    {
+      "type": "sum",
+      "title": "Example: the minimum for one day",
+      "rows": [
+        [
+          "Wear: $360 ÷ (3 years × 80 days)",
+          "$1.50"
+        ],
+        [
+          "Repairs: $80 a year ÷ 80",
+          "$1.00"
+        ],
+        [
+          "Brushes, grease, small parts: $80 a year ÷ 80",
+          "$1.00"
+        ],
+        [
+          "Storage, ads, website: $240 a year ÷ 80",
+          "$3.00"
+        ],
+        [
+          "Handover and return: 30 minutes",
+          "$15.00"
+        ]
+      ],
+      "total": [
+        "Minimum for one day",
+        "$21.50"
+      ],
+      "text": "With a 30% profit on top: $21.50 × 1.3 = $27.95, rounded to $28."
+    },
+    {
+      "type": "p",
+      "text": "Look at the handover row: for a small tool, your time costs more than the tool. The number of rented days matters too. At 40 days a year, wear goes from $1.50 to $3 and yearly expenses from $5 to $10 ($400 ÷ 40). With the handover, the minimum comes to $28, so a $28 rate leaves you nothing. Start with a cautious number of days and redo the calculation after a few months."
+    },
+    {
+      "type": "h2",
+      "text": "What do you charge for 3, 7 and 14 days?"
+    },
+    {
+      "type": "p",
+      "text": "Less per day, because you do the handover only once. The same $15 is spread over more and more days, and you can pass part of the difference on to the customer."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Length",
+        "Your cost",
+        "Discount",
+        "Customer pays",
+        "You keep"
+      ],
+      "rows": [
+        [
+          "1 day",
+          "$21.50",
+          "0%",
+          "$28.00",
+          "$6.50"
+        ],
+        [
+          "3 days",
+          "$34.50",
+          "10%",
+          "$75.60",
+          "$41.10"
+        ],
+        [
+          "7 days",
+          "$60.50",
+          "20%",
+          "$156.80",
+          "$96.30"
+        ],
+        [
+          "14 days",
+          "$106.00",
+          "25%",
+          "$294.00",
+          "$188.00"
+        ]
+      ],
+      "caption": "Example. Your cost is $6.50 a day plus $15 for the handover. What you keep is before tax."
+    },
+    {
+      "type": "note",
+      "title": "Check the day before each discount",
+      "text": "In the screenshot above, the discount from 14 days is 30%. Thirteen days at 20% off cost $291.20 and fourteen at 30% off cost $274.40, so the customer pays $16.80 less for one day more. At 25% the total keeps rising, to $294. After steps of 10% and 20%, go no higher than 25%."
+    },
+    {
+      "type": "h2",
+      "text": "How do you enter discounts by length on the site?"
+    },
+    {
+      "type": "p",
+      "text": "You enter them once, for all your items: open “Discounts” and press “Edit” in the “For longer rentals” box. The step a customer reaches applies to every day of the rental, including extras charged per day. Extras charged once keep their own price."
+    },
+    {
+      "type": "image",
+      "name": "reduceri",
+      "alt": "The Discounts tab: steps of 10% from 3 days, 20% from 7 and 30% from 14, two coupons and three clients with a permanent discount",
+      "caption": "The steps are at the top left. Coupons and clients with a discount are listed separately."
+    },
+    {
+      "type": "p",
+      "text": "If one item needs its own discounts, open its window and choose “Only here” under “Discount for longer rentals”. In the site editor, you type the steps under “Discounts”, “For more days”, and for a single item you turn on “Its own discounts for more days” in its window. To set everything up from scratch, follow the [guide to building a rental website](blog:site-inchirieri). To decide what to charge as an extra, see the [article on tools and equipment](blog:site-inchiriere-scule-utilaje)."
+    },
+    {
+      "type": "h2",
+      "text": "What changes if you rent out dresses?"
+    },
+    {
+      "type": "p",
+      "text": "You count per rental instead of per day. A dress usually goes out for one event and then to the cleaner, so two or three days cost you the same."
+    },
+    {
+      "type": "sum",
+      "title": "Example: a $300 evening dress",
+      "rows": [
+        [
+          "Wear: ($300 - $20 resale) ÷ 14 rentals",
+          "$20"
+        ],
+        [
+          "Cleaning after each customer",
+          "$25"
+        ],
+        [
+          "Small repairs",
+          "$5"
+        ],
+        [
+          "Fitting, handover, return: an hour and a half",
+          "$45"
+        ],
+        [
+          "Share of the shop and ads",
+          "$15"
+        ]
+      ],
+      "total": [
+        "Minimum per rental",
+        "$110"
+      ],
+      "text": "With a 30% profit it comes to $143. On the site you could ask $145 for the first 3 days."
+    },
+    {
+      "type": "image",
+      "name": "rochii-produs",
+      "alt": "Page of an emerald evening gown: one price for 3 days, a price for each extra day, discounts from 5 and 7 days, a deposit and the calendar",
+      "caption": "One price for the first 3 days and another for each extra day. The amounts in this demo shop are in Moldovan lei (MDL)."
+    },
+    {
+      "type": "p",
+      "text": "In Zafirok this is called “First days together”, and in the site editor “For several days”. You enter the amount, how many days it covers and the price of each extra day. With cars, count the time between customers as well: washing and inspection are part of the handover, like the 30 minutes for the tool."
+    },
+    {
+      "type": "h2",
+      "text": "How much deposit should you ask for?"
+    },
+    {
+      "type": "p",
+      "text": "Enough to cover the usual trouble: the most common repair and a return two days late. For the rotary hammer, $90 for the repair and 2 × $28 for the late days make $146, rounded to $150."
+    },
+    {
+      "type": "p",
+      "text": "A deposit won't cover a tool that never comes back. For that you have the customer's ID, the contract and, for expensive items, insurance. You enter the amount in the item's window, under “Deposit”, and the site shows it separately from the total."
+    },
+    {
+      "type": "h2",
+      "text": "How do your rates compare with local ones?"
+    },
+    {
+      "type": "p",
+      "text": "Pick three companies in your area and compare like with like: same size, same rental length, same things included. Write down the price for a day, the price for 7 days, the deposit, what is in the case and the delivery charge."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**You are below them:** check whether you forgot a cost, usually your own time. If nothing is missing, you have room to raise the rate.",
+        "**You are close:** keep your rate and say clearly what it includes.",
+        "**Your minimum is above their price:** don't go below it. Look for ways to rent the item more days a year, buy it used, or leave that item to others."
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Your rental rate worksheet",
+      "text": "A. Purchase price: [$]\nB. What you sell it for at the end: [$]\nC. Years you keep it: [years]\nD. Days rented per year: [days]\nE. Repairs, parts, storage, ads, per year: [$]\nF. Handover and return, per rental: [$]\n\nCost per day = (A - B) ÷ (C × D) + E ÷ D = [$]\nMinimum for N days = cost per day × N + F = [$]\nPrice for one day = (cost per day + F) × 1.3 = [$]\nDeposit = the usual repair + the price of 2 days = [$]\n\nCompany 1: [price per day, for 7 days, deposit]\nCompany 2: [price per day, for 7 days, deposit]\nCompany 3: [price per day, for 7 days, deposit]"
+    }
+  ],
+  "questions": [
+    {
+      "question": "How do I guess the number of rented days when I'm just starting?",
+      "answer": "Think of an ordinary week. Two rented days a week over 35 weeks is 70 days a year. Use that or less, and redo the calculation after three months with your real bookings."
+    },
+    {
+      "question": "Can I charge more on weekends or in summer?",
+      "answer": "Zafirok has no separate weekend or seasonal rates. You can change an item's price when the season starts and put it back when it ends."
+    },
+    {
+      "question": "What do I charge for drill bits, discs and delivery?",
+      "answer": "Price them separately from the tool. For consumables, take what you paid and add your time for restocking. For delivery, count fuel and hours on the road, twice if you both drop off and collect."
+    },
+    {
+      "question": "Should I show the price or write “price on request”?",
+      "answer": "Show it. The calendar and the booking need a price to work out the total, and someone comparing three companies will have nothing to go on at the one without figures."
+    }
+  ],
+  "action": {
+    "title": "Put your rates on a site",
+    "text": "You enter the day rate, the deposit and the discounts once. The site works out the total for each customer.",
+    "label": "Create the rental site"
+  }
+}

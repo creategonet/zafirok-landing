@@ -1,0 +1,323 @@
+{
+  "slug": "acte-necesare-magazin-online",
+  "title": "Ce acte îți trebuie pentru un magazin online în Moldova și România",
+  "seoTitle": "Acte necesare: magazin online în Moldova și România · Zafirok",
+  "description": "Ce înregistrezi înainte de prima vânzare, cât costă la stat, ce date pui pe site și unde le completezi. Moldova și România, cu link la fiecare lege.",
+  "excerpt": "Înregistrarea, notificarea de comerț, datele de pe site și patru pagini scrise. Ai lista pentru Moldova și pentru România, cu taxe, articole de lege și locul din magazin unde completezi datele.",
+  "summary": [
+    "**Moldova**: întreprinzător individual (364 de lei) sau SRL (1.149 de lei), apoi notificarea de comerț la primărie (100 de lei).",
+    "**România**: PFA, întreprindere individuală sau SRL, înregistrate la registrul comerțului înainte de prima vânzare.",
+    "**Pe site**: numele firmei, codul fiscal, adresa, telefonul, emailul și paginile de termeni, confidențialitate, livrare și retur.",
+    "În ambele țări te înregistrezi înainte să vinzi produse. Dacă ai patentă de meșteșugar, în Moldova, întreabă întâi la Serviciul Fiscal."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Actele necesare pentru un magazin online sunt de trei feluri: înregistrarea ta ca firmă sau întreprinzător, notificarea de comerț (în Moldova) și textele pe care cumpărătorul le citește pe site. Acolo scrii cine vinde, cum livrezi, cum se face returul și ce faci cu datele lui."
+    },
+    {
+      "type": "p",
+      "text": "În Moldova, taxele de stat sunt 464 de lei ca întreprinzător individual sau 1.249 de lei ca SRL. În România, un SRL nou are nevoie de cel puțin 500 de lei românești capital social, iar taxele și lista de acte le dă registrul comerțului. Informațiile sunt verificate la 1 ianuarie 2027, cu link către lege sau autoritate lângă fiecare."
+    },
+    {
+      "type": "h2",
+      "text": "Acte necesare pentru un magazin online: Moldova și România alăturate"
+    },
+    {
+      "type": "p",
+      "text": "Pașii seamănă în ambele țări: te înregistrezi, apoi pui pe site datele și paginile cerute. Diferă instituția, codul activității și câteva obligații noi din România."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce îți trebuie",
+        "Moldova",
+        "România"
+      ],
+      "rows": [
+        [
+          "Forma de înregistrare",
+          "Întreprinzător individual (ÎI) sau SRL, la ASP",
+          "PFA, întreprindere individuală sau SRL, la registrul comerțului"
+        ],
+        [
+          "Notificarea de comerț",
+          "Da, la primărie, 100 de lei",
+          "Întreabă la primărie, mai ales dacă ai și punct de ridicare"
+        ],
+        [
+          "Codul activității",
+          "47.91, comerț prin internet",
+          "Se alege după marfă; 47.91 are acum alt înțeles"
+        ],
+        [
+          "Datele vânzătorului pe site",
+          "Denumire, IDNO, adresă, telefon, email, cod TVA",
+          "Denumire, sediu, telefon, email, număr de înregistrare, cod fiscal"
+        ],
+        [
+          "Dreptul de a renunța",
+          "14 zile",
+          "14 zile, cu o funcție de retragere pe site"
+        ],
+        [
+          "Garanția legală",
+          "O mențiune pe site",
+          "Mențiunea și notificarea europeană"
+        ]
+      ],
+      "caption": "Pe scurt, la 1 ianuarie 2027. Detaliile și sursele sunt mai jos."
+    },
+    {
+      "type": "h2",
+      "text": "Poți deschide un magazin online fără firmă?"
+    },
+    {
+      "type": "p",
+      "text": "Nu, dacă vinzi produse. În ambele țări vânzarea începe după ce te-ai înregistrat, iar formele mai simple au limite."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Moldova, regula de bază**: comerțul pornește după notificarea depusă de o persoană înregistrată ([Legea 231/2010, art. 14](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro)).",
+        "**Moldova, statutul de freelancer**: e pentru servicii. Ministerul scrie că nu te poți înregistra dacă vrei să vinzi produse, fie ele handmade sau în dropshipping ([freelance.mded.gov.md](https://freelance.mded.gov.md/)).",
+        "**Moldova, patenta**: nu mai acoperă comerțul obișnuit cu amănuntul ([Legea 93/1998](https://www.legis.md/cautare/getResults?doc_id=156694&lang=ro)). Au rămas câteva meșteșuguri. Dacă faci tu produsele, întreabă la Serviciul Fiscal dacă le poți vinde și pe site.",
+        "**România**: activitatea se înregistrează înainte de a începe. Fără autorizare, amenda e de la 2.000 la 15.000 de lei românești, iar bunurile folosite se confiscă ([ANAF Iași, 23 noiembrie 2026](https://static.anaf.ro/static/10/Iasi/material_informativ_23-11-2026.pdf))."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce acte depui în Moldova, pas cu pas"
+    },
+    {
+      "type": "p",
+      "text": "Ai trei lucruri de rezolvat: înregistrarea la Agenția Servicii Publice, notificarea la primărie și o discuție cu contabilul despre bonuri."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Te înregistrezi la ASP",
+          "text": "Pentru [întreprinzător individual](https://www.asp.gov.md/ro/servicii/persoane-juridice/inregistrare-afacere/211-3-ii) depui cererea, formularul despre beneficiarul efectiv și dovada plății: 364 de lei, în 24 de ore. Pentru [SRL](https://www.asp.gov.md/ro/servicii/persoane-juridice/inregistrare-afacere/211-1) depui cererea, decizia de constituire, statutul, informația despre beneficiarul efectiv, declarația că nu ai condamnări nestinse pentru evaziune fiscală și buletinele: 1.149 de lei, în 24 de ore. SRL-ul se poate depune și online, cu semnătură electronică."
+        },
+        {
+          "title": "Depui notificarea de comerț",
+          "text": "O depui online sau la ghișeul primăriei. Dacă vinzi numai pe internet, scrii localitatea sediului sau a domiciliului, fără suprafață comercială. Plătești 100 de lei și prezinți dovada în 3 zile lucrătoare de la înștiințare. Poți vinde din ziua în care primești înștiințarea de recepționare ([Legea 231/2010, art. 14 și 15](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro))."
+        },
+        {
+          "title": "Lămurești bonul fiscal",
+          "text": "Cumpărătorul trebuie să primească un bon sau alt document care arată că a cumpărat ([Legea 105/2003, art. 9](https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro)). Întreabă contabilul, înainte de prima comandă, ce îi dai la fiecare fel de plată: cardul pe site, MIA, transferul, numerarul la predare. Dacă banii îi ia curierul, întreabă și firma de curierat cine emite bonul și cere răspunsul în scris. Contabilul poate porni de la [întrebările Serviciului Fiscal despre casa de marcat](https://www.sfs.md/ro/intrebare-baza-de-date-generalizare/408)."
+        }
+      ]
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: taxele de stat pentru un magazin nou în Moldova",
+      "rows": [
+        [
+          "Înregistrarea ca întreprinzător individual, în 24 de ore",
+          "364 de lei"
+        ],
+        [
+          "Notificarea de comerț",
+          "100 de lei"
+        ]
+      ],
+      "total": [
+        "Total",
+        "464 de lei"
+      ],
+      "text": "Ca SRL: 1.149 + 100 = 1.249 de lei. Contabilul, marfa și site-ul se plătesc separat. Costurile magazinului sunt în [cât costă un magazin online](blog:cat-costa-un-magazin-online)."
+    },
+    {
+      "type": "h2",
+      "text": "Ce faci în România, pe lângă înregistrare"
+    },
+    {
+      "type": "p",
+      "text": "Alegi codul CAEN, înregistrezi PFA-ul, întreprinderea individuală sau SRL-ul la registrul comerțului (onrc.ro) și pregătești facturarea. Lista de acte o iei de la registru, pentru că depinde de formă și de sediu."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Capitalul**: un SRL nou are nevoie de cel puțin 500 de lei ([Legea 239/2025, art. VI](https://static.anaf.ro/static/10/Anaf/legislatie/L_239_2025.pdf)).",
+        "**Codul CAEN** se alege după marfă: 47.71 pentru haine, 47.55 pentru mobilă, 47.75 pentru cosmetice. Sfatul vechi cu „4791” nu mai e bun, fiindcă 47.91 înseamnă acum intermediere ([Regulamentul 2023/137](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32023R0137)).",
+        "**e-Factura**: facturile către persoane fizice se trimit și ele în sistem, în 5 zile lucrătoare. Pentru bonul fiscal există o excepție ([ANAF Brașov](https://static.anaf.ro/static/10/Brasov/Brasov/facturare_electronica_89.pdf)). Contabilul îți spune ce emiți tu.",
+        "**Funcția de retragere**: din 19 iunie 2026, pentru produsele la care cumpărătorul poate renunța în 14 zile, site-ul arată „Retrageți-vă din contract aici”, apoi „Confirmați retragerea”, iar cumpărătorul primește confirmarea cu data și ora ([OUG 18/2026, art. 11^1](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF)).",
+        "**Garanția**: din 27 septembrie 2026, notificarea europeană despre garanția legală se afișează în culori, fără modificări ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm)). Zafirok nu o adaugă singur; pui tu imaginea oficială pe o pagină a site-ului."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce date trebuie să se vadă pe site"
+    },
+    {
+      "type": "p",
+      "text": "Înainte de a apăsa butonul de comandă, cumpărătorul află cine vinde, cât plătește în total și cum dă produsul înapoi. Pentru Moldova, lista arată așa:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Vânzătorul**: denumirea completă, IDNO, adresa juridică, telefonul, emailul și codul TVA, dacă ai ([Legea 284/2004, art. 12](https://www.legis.md/cautare/getResults?doc_id=150486&lang=ro)). Informația se dă în română; altă limbă se poate adăuga.",
+        "**Autoritatea**: telefonul și site-ul Inspectoratului care apără consumatorii (aceeași lege). Le găsești pe [consumator.gov.md](https://consumator.gov.md/ro/contacte).",
+        "**Prețul total**, cu taxe și livrare, termenul de livrare și felurile de plată ([Codul civil, art. 1015 și 1017](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro)).",
+        "**Dreptul de 14 zile**: condițiile, cine plătește returul, când dreptul nu se aplică și formularul standard de renunțare (art. 1015). Dacă nu îl informezi, cumpărătorul are încă 12 luni (art. 1061).",
+        "**Butonul final** spune că urmează plata, de exemplu „Comandă cu obligație de plată”. Altfel, cumpărătorul nu e obligat să plătească (art. 1017).",
+        "**La fiecare produs**: producătorul, cu adresa și emailul lui, o poză și avertismentele de siguranță în română. Dacă producătorul e din altă țară, adaugi și persoana care răspunde de produs în Moldova ([Legea 196/2025, art. 18](https://www.legis.md/cautare/getResults?doc_id=150669&lang=ro)).",
+        "**Datele personale**: cine le primește, de ce și cât le păstrezi. În Moldova, [Legea 195/2024](https://datepersonale.md/despre-legea-nr-195-2024/) se aplică din 23 august 2026; în România se aplică GDPR."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "În România pui pe site și numărul din registrul comerțului, lângă codul fiscal ([Legea 365/2002, art. 5](https://www.dataprotection.ro/servlet/ViewDocument?id=453))."
+    },
+    {
+      "type": "h2",
+      "text": "Unde completezi datele în magazin"
+    },
+    {
+      "type": "p",
+      "text": "Le completezi într-o singură fereastră: „Mai multe acțiuni”, apoi „Paginile legale”. Capturile arată magazinul unui atelier de ceramică inventat, Lut și Foc. Dacă nu ai pornit încă magazinul, vezi întâi [cum faci un magazin online](blog:creare-magazin-online)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Scrii cine vinde",
+          "text": "La „Datele operatorului site-ului” completezi numele, emailul și adresa. Cu magazinul pornit, site-ul nu se publică fără ele.",
+          "image": {
+            "name": "pagini-legale-magazin",
+            "alt": "Fereastra „Paginile legale” cu numele, emailul și adresa operatorului completate pentru firma Lut și Foc SRL",
+            "caption": "Firma și adresa sunt un exemplu. Scrie denumirea exact ca în actul de înregistrare."
+          }
+        },
+        {
+          "title": "Adaugi IDNO, telefonul și codul TVA",
+          "text": "Pentru ele nu există câmpuri separate. Apeși „Adaugă o secțiune”, tot la „Termeni și condiții”, și lipești textul-model de mai jos."
+        },
+        {
+          "title": "Citești „Livrare” și „Retur”",
+          "text": "Costul livrării, pragul de la care e gratuită, termenul și felurile de plată vin din setările magazinului. Ce lipsește adaugi cu „Adaugă textul tău”.",
+          "image": {
+            "name": "livrare-retur-pagini",
+            "alt": "Fila „Livrare” din „Paginile legale”, cu costul de 60 MDL, livrare gratuită de la 1.000 MDL și termenul de 1-3 zile lucrătoare",
+            "caption": "Textele cu lacăt se completează singure din setări. Sub ele adaugi ce e special la tine."
+          }
+        },
+        {
+          "title": "Faci o comandă ca un client",
+          "text": "După publicare, pune un produs în coș și mergi până la ultimul ecran. Acolo trebuie să vezi prețul total, linkurile spre termeni, livrare și retur, bifa de acord și butonul „Comandă cu obligație de plată”.",
+          "image": {
+            "name": "finalizare",
+            "alt": "Ecranul „Finalizează comanda” cu livrarea, plata, totalul de 880 MDL, bifa pentru termeni și butonul „Comandă cu obligație de plată”",
+            "caption": "Totalul, condițiile și butonul stau în aceeași fereastră. Cumpărătoarea e inventată."
+          }
+        }
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Secțiunea „Despre vânzător”, pentru Moldova",
+      "text": "Vânzător: [denumirea completă și forma juridică]\nIDNO: [numărul]\nCod TVA: [numărul sau „nu suntem plătitori de TVA”]\nAdresa juridică: [strada, numărul, localitatea, codul poștal]\nTelefon: [+373 ...], [zilele și orele în care răspunzi]\nE-mail: [adresa]\nReclamații: ne scrii la adresa de mai sus, cu numărul comenzii.\nAutoritatea pentru protecția consumatorilor: Inspectoratul de Stat pentru Supravegherea Produselor Nealimentare și Protecția Consumatorilor, tel. 022-515-151, 022-501-981, consumator.gov.md"
+    },
+    {
+      "type": "note",
+      "title": "Confirmarea comenzii",
+      "text": "Legea din Moldova cere ca cel târziu la livrare cumpărătorul să aibă confirmarea pe email sau pe hârtie (Codul civil, art. 1017). Magazinul trimite singur un email cu produsele, suma și datele firmei, dar la plata la livrare sau prin transfer câmpul „E-mail” este opțional. Cui nu l-a completat îi pui în colet o confirmare tipărită."
+    },
+    {
+      "type": "h2",
+      "text": "Lista de verificat înainte de prima vânzare"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Ai documentul de înregistrare și știi codul activității.",
+        "În Moldova: ai înștiințarea de la primărie și ai plătit cei 100 de lei.",
+        "Contabilul ți-a spus ce document dai la card, la transfer și la numerar.",
+        "Denumirea, codul fiscal și contactele se văd pe site, iar cele patru pagini le-ai citit tu, de la cap la coadă.",
+        "Fiecare produs are producătorul, poza și avertismentele lui.",
+        "Ai făcut o comandă de probă și ai primit emailul.",
+        "În România: ai vorbit cu un jurist despre funcția de retragere și ai afișat notificarea despre garanție."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Ce nu face programul în locul tău",
+      "text": "Zafirok nu verifică actele firmei și nu are azi funcția de retragere în doi pași, cerută în România acolo unde cumpărătorul are cele 14 zile. Pagina „Retur” îi spune cumpărătorului să-ți scrie. Dacă vinzi consumatorilor din România, lămurește cu un jurist cum acoperi cerința înainte de a publica."
+    },
+    {
+      "type": "p",
+      "text": "Codul civil al Moldovei are o versiune nouă din 23 ianuarie 2027, dar articolele despre vânzarea la distanță (1013-1065) rămân la fel. Regulile sunt explicate aici pe scurt; pentru cazul tău, întreabă un jurist și un contabil."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Am deja un magazin fizic. Mai depun o notificare pentru site?",
+      "answer": "În Moldova, numai dacă vânzarea online devine activitatea ta principală. Cât timp e o completare la magazinul notificat, nu se notifică separat (Legea 231/2010, anexa 5, poziția 32)."
+    },
+    {
+      "question": "Ce acte cere banca pentru plata cu cardul pe site?",
+      "answer": "maib cere un extras din Registrul de stat nu mai vechi de 6 luni, buletinul administratorului și buletinele beneficiarilor cu peste 25% din capital. Banca se uită și la site: descrierea produselor, termenii și bifa de acord înainte de plată."
+    },
+    {
+      "question": "Mai pun pe site linkul către platforma europeană SOL?",
+      "answer": "Nu. Platforma s-a închis la 20 iulie 2025, prin Regulamentul (UE) 2024/3228. Dacă ai preluat un text vechi de termeni, scoate linkul de acolo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Legea 231/2010 cu privire la comerțul interior, Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro"
+    },
+    {
+      "title": "Codul civil al Republicii Moldova, art. 1013-1065",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Legea 284/2004 privind serviciile societății informaționale, Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150486&lang=ro"
+    },
+    {
+      "title": "ASP: înregistrarea unui SRL",
+      "url": "https://www.asp.gov.md/ro/servicii/persoane-juridice/inregistrare-afacere/211-1"
+    },
+    {
+      "title": "ASP: înregistrarea unui întreprinzător individual",
+      "url": "https://www.asp.gov.md/ro/servicii/persoane-juridice/inregistrare-afacere/211-3-ii"
+    },
+    {
+      "title": "Legea 105/2003 privind protecția consumatorilor, Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro"
+    },
+    {
+      "title": "Serviciul Fiscal de Stat: întrebări despre casa de marcat",
+      "url": "https://www.sfs.md/ro/intrebare-baza-de-date-generalizare/408"
+    },
+    {
+      "title": "OUG 18/2026, România (Senat)",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    },
+    {
+      "title": "Your Europe: notificarea despre garanția legală (în engleză)",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm"
+    },
+    {
+      "title": "Legea 365/2002 privind comerțul electronic, România",
+      "url": "https://www.dataprotection.ro/servlet/ViewDocument?id=453"
+    },
+    {
+      "title": "maib: plăți online, documente cerute",
+      "url": "https://www.maib.md/en/persoane-juridice/e-commerce/e-commerce"
+    },
+    {
+      "title": "Regulamentul (UE) 2024/3228, închiderea platformei SOL",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32024R3228"
+    }
+  ],
+  "action": {
+    "title": "Pregătește magazinul cât aștepți actele",
+    "text": "Pui produsele și scrii paginile pe o ciornă, care nu costă nimic, și publici când ai înregistrarea. Site-ul e 12 $ pe an, magazinul de la 1 $ pe lună, cu 3 zile gratuite după prima publicare.",
+    "label": "Începe magazinul"
+  }
+}

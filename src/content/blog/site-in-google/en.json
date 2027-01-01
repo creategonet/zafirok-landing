@@ -1,0 +1,309 @@
+{
+  "slug": "website-not-showing-up-on-google",
+  "title": "Why your website is not showing up on Google, and the fix",
+  "seoTitle": "Website not showing up on Google? Causes and fixes · Zafirok",
+  "description": "Check in a minute whether Google has your site, add it to Search Console, write a title that gets read, and see why a 2-site.com address stays hidden.",
+  "excerpt": "Search Google for site:yourbusiness.com and you will know which problem you have. Then work down the list: domain, Search Console, title, service pages and your profile on the map.",
+  "summary": [
+    "Search for **site:yourbusiness.com**. No results most likely means Google does not have the site. Results mean the pages need work.",
+    "The site needs its own domain. Addresses ending in 2-site.com are kept out of Google.",
+    "Add the site to Search Console, submit sitemap.xml and request indexing. A crawl takes a few days to a few weeks.",
+    "Put the service and the town in the title, and give each service its own page."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "If your website is not showing up on Google, search for site:yourbusiness.com first, with no space after the colon. If nothing comes back, Google most likely does not have the site. It may be too new, it may sit on the address you got when you published, which is kept out of search, or something may be blocking it. If pages do come back, Google has the site and finds other pages a better match for what people type."
+    },
+    {
+      "type": "p",
+      "text": "You fix the first case with your own domain and Search Console, Google's free tool for site owners. You fix the second with words: the service and the town in the title, a page for each service, and the same business details everywhere. Nobody can promise you first place, and [Google says so itself](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)."
+    },
+    {
+      "type": "h2",
+      "text": "Why is my website not showing up on Google? Match the sign to the cause"
+    },
+    {
+      "type": "p",
+      "text": "Find what you see on the left. The right column is the first thing to do about it."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you see",
+        "Likely cause",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "site: shows nothing and the site is a few days old",
+          "Google has not reached it yet",
+          "Search Console, request indexing, then wait"
+        ],
+        [
+          "site: shows nothing and the address ends in 2-site.com",
+          "The address you get when you publish is kept out of search",
+          "Connect your own domain"
+        ],
+        [
+          "Pages come up, but not for your service",
+          "No page clearly names the service and the town",
+          "A better title and a page for the service"
+        ],
+        [
+          "People find you by name, but not on the map",
+          "You have no Business Profile on Google",
+          "Create one and verify it"
+        ],
+        [
+          "Google shows an old or odd title",
+          "It has not revisited the page, or it picked other text",
+          "Write a clear title, publish, wait"
+        ],
+        [
+          "The site was there and disappeared",
+          "Site taken offline, domain expired, page deleted",
+          "Open it on someone else's phone and check the domain"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The site: list [can be incomplete](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site), Google warns. For a firm answer about one page, use Search Console."
+    },
+    {
+      "type": "h2",
+      "text": "Put the site on your own domain"
+    },
+    {
+      "type": "p",
+      "text": "A site made in Zafirok can appear on Google only on a domain of your own, such as yourbusiness.com. The address you get when you publish, the one ending in 2-site.com, is closed to search. It is there for showing a first version around before the domain is ready."
+    },
+    {
+      "type": "image",
+      "name": "domeniu",
+      "alt": "The “Custom domain” page with “Buy a domain” at the top and the “Your domain” box below",
+      "caption": "In the editor: “More actions”, then “Domain”. The business shown in this article's pictures is an example."
+    },
+    {
+      "type": "p",
+      "text": "Our article about [the domain for your site](blog:domeniu-site) covers choosing a name and the records you add. Once it is connected, the site builds its own map for Google (sitemap.xml), switches to https and lets search robots in."
+    },
+    {
+      "type": "h2",
+      "text": "How to add your website to Google Search Console"
+    },
+    {
+      "type": "p",
+      "text": "Prove the domain is yours with one DNS record, submit the sitemap and ask Google to index the home page. It costs nothing and needs a Google account."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Add the domain",
+          "text": "Open search.google.com/search-console, choose the “Domain” property type and type yourbusiness.com, without https:// or www."
+        },
+        {
+          "title": "Copy the verification text",
+          "text": "Google gives you a line of text for a DNS record of the type TXT."
+        },
+        {
+          "title": "Paste it at your domain company",
+          "text": "Add a TXT record with the name @ or left blank. For a domain from crelto.com, do this in your account there. Leave the A and CNAME records alone, because they keep the site running. It [can take two or three days](https://support.google.com/webmasters/answer/9008080) to be seen. Keep the record after you are verified."
+        },
+        {
+          "title": "Submit the sitemap",
+          "text": "Under “Sitemaps”, paste https://yourbusiness.com/sitemap.xml and press “Submit”."
+        },
+        {
+          "title": "Request indexing",
+          "text": "Paste a page address into the box at the top. If you read “URL is not on Google”, press [“Request indexing”](https://support.google.com/webmasters/answer/9012289). Do it for the home page and your main services."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Asking again every day does not speed it up. Google says a crawl takes [a few days to a few weeks](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl), and it does not promise to show the page."
+    },
+    {
+      "type": "h2",
+      "text": "How to write the title and description Google shows"
+    },
+    {
+      "type": "p",
+      "text": "In the title, put the service, then the town, then your name. In the description, put the starting price, what it covers and what to do next. In Zafirok both boxes are in the editor, under “More actions”, then “How it looks in Google”."
+    },
+    {
+      "type": "image",
+      "name": "google-titlu",
+      "alt": "The “How it looks in Google” window with a preview, a 56-character “Title in Google” and a 128-character “Description in Google”",
+      "caption": "The preview at the top shows how the page may look in search. The picture has the address you get when you publish, while Google shows only your own domain. A box you leave empty is filled from the text on the page."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Title now",
+        "What people can't tell",
+        "Better title"
+      ],
+      "rows": [
+        [
+          "Home",
+          "Anything",
+          "AC Installation in One Day, Arlington VA | North Cooling"
+        ],
+        [
+          "Clean House Ltd, quality you can trust",
+          "What you do and where",
+          "Sofa Cleaning at Home in Leeds, From £60 | Clean House"
+        ],
+        [
+          "Barber, barbers, barbershop, haircuts",
+          "Where it is and how to book",
+          "Men's Haircuts in Cork, Book a Time | Studio 9"
+        ]
+      ],
+      "caption": "Made-up businesses, as examples."
+    },
+    {
+      "type": "template",
+      "title": "Fill in the gaps",
+      "text": "Title: [Service] in [town], [what sets you apart] | [Business name]\n\nDescription: [Service] from [price], [what is included]. [What the customer sends or picks] and [what they find out]. [When you reply]."
+    },
+    {
+      "type": "p",
+      "text": "Aim for 60 characters in the title and 160 in the description, so less gets cut off on a phone. Google sets no fixed limit. It [trims the title to fit the screen](https://developers.google.com/search/docs/appearance/title-link) and sometimes picks a different one."
+    },
+    {
+      "type": "h2",
+      "text": "Give each service its own page"
+    },
+    {
+      "type": "p",
+      "text": "Someone who searches for “AC repair” wants a page about repair, with a price and a waiting time. When every service sits in one list on the home page, none of them gets a full answer."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**The heading** is the service, in the words customers use when they ask for it.",
+        "**The first lines** give the price, how long it takes and the area you cover.",
+        "**Further down** go what is included, what costs extra, photos of your own work and three or four questions with answers."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In Zafirok, turn on “Pages” under “Plugins” ($1 a month), press “New page”, then choose “Ready-made page” and “A service’s page”. The sections are laid out for you and you write the text."
+    },
+    {
+      "type": "p",
+      "text": "If you travel to customers in several towns, there is also “Search promotion”, which adds a page for each service in each place. The pages and the visits cost nothing. You pay for the requests that come from them, at a price you see before you start."
+    },
+    {
+      "type": "image",
+      "name": "promovare-cautare",
+      "alt": "The “Search promotion” page with a list of services, a list of places and the “Start the promotion” button",
+      "caption": "Tick only what you really do. The line at the top is a reminder that Google shows these pages only on your own domain."
+    },
+    {
+      "type": "note",
+      "title": "Leave out towns you don't serve",
+      "text": "Google's spam policies, linked at the end, cover pages made for different cities that all lead to the same place, and piles of near-identical pages. Keep the places you actually drive to."
+    },
+    {
+      "type": "h2",
+      "text": "How to get on Google Maps as well"
+    },
+    {
+      "type": "p",
+      "text": "Create a Google Business Profile. It is free and meant for businesses that meet customers in person, at their own place or at the customer's. An online-only shop [is not eligible](https://support.google.com/business/answer/3038177)."
+    },
+    {
+      "type": "p",
+      "text": "Use the name on your sign, with no “cheap” or town name added. Keep the name, address and phone number identical on the site, in the profile and on social media. A new profile [can take up to 30 days](https://support.google.com/business/answer/3039617) to appear. The order on the map depends on [relevance, distance and how well known you are](https://support.google.com/business/answer/7091), and it is not for sale."
+    },
+    {
+      "type": "h2",
+      "text": "How long does it take to show up on Google?"
+    },
+    {
+      "type": "p",
+      "text": "Google says some changes show within hours and others [take several months](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). Give a page a few weeks before you judge it. If you change the title every day, you won't know what helped."
+    },
+    {
+      "type": "p",
+      "text": "Look in two places. Search Console shows the words you appeared for. In Zafirok, “Statistics” shows how many visitors came from Google and how many of them sent a request."
+    },
+    {
+      "type": "image",
+      "name": "statistici-surse",
+      "alt": "Site statistics, “Where visitors come from”: Google with 41 visits and 2 requests, then Facebook, Direct, Instagram and TikTok",
+      "caption": "Example figures. Of the 41 visits from Google, 24 came from search and 17 from paid ads, as the “Channels” block shows."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Do I have to pay to appear on Google?",
+      "answer": "Not for the normal results. Google says it never takes money to include a site or move it up. You pay for ads, and those are labeled."
+    },
+    {
+      "question": "How many words does a page need?",
+      "answer": "Google says there is no right number. Write what people need to decide: price, time, area, what is included and what is not."
+    },
+    {
+      "question": "Do links from other websites help?",
+      "answer": "Real ones do: a supplier lists you as a partner, a customer writes about the job. Don't buy link packages. Google's rules count them as spam."
+    },
+    {
+      "question": "Is a Facebook page enough?",
+      "answer": "People may find it when they search for your name. To be found for a service, you need pages about that service on a site of your own."
+    },
+    {
+      "question": "Where do I paste the Search Console code in Zafirok?",
+      "answer": "There is no box for it, and you don't need one. The TXT record described above does the same job at your domain company."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google: SEO starter guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google: do you need an SEO?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+    },
+    {
+      "title": "Google: the site: search operator",
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site"
+    },
+    {
+      "title": "Search Console: verify your domain",
+      "url": "https://support.google.com/webmasters/answer/9008080"
+    },
+    {
+      "title": "Search Console: submit a sitemap",
+      "url": "https://support.google.com/webmasters/answer/7451001"
+    },
+    {
+      "title": "Search Console: URL Inspection",
+      "url": "https://support.google.com/webmasters/answer/9012289"
+    },
+    {
+      "title": "Google: title links in search results",
+      "url": "https://developers.google.com/search/docs/appearance/title-link"
+    },
+    {
+      "title": "Google: spam policies",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "title": "Google Business Profile: how local ranking works",
+      "url": "https://support.google.com/business/answer/7091"
+    }
+  ],
+  "action": {
+    "title": "Start with a site you can move to your own domain",
+    "text": "Build it, publish it and write the Google title from the same editor. The first 3 days after publishing are free, then the site costs $12 a year.",
+    "label": "Create your site"
+  }
+}

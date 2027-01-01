@@ -1,0 +1,315 @@
+{
+  "slug": "online-store-orders-and-shipping",
+  "title": "How to ship online orders: confirmation, packing and stock",
+  "seoTitle": "How to ship online orders, step by step · Zafirok",
+  "description": "What to do the day an order arrives: check, confirm, pack, ship, close. How to price shipping, set a free shipping amount and handle stock and returns.",
+  "excerpt": "Check the item, contact the buyer, confirm, pack, ship, then mark the order delivered and paid. Includes two messages to copy and the math for shipping prices and free shipping.",
+  "summary": [
+    "The routine: check the shelf, contact the buyer, confirm, pack, ship, close.",
+    "Stock drops when the order is placed and comes back only if you cancel it.",
+    "Buyers get an automatic email when they order, if they left an address. You tell them about shipping.",
+    "Free shipping starts at: average order + (shipping cost ÷ your margin). About $78 in our example."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Shipping online orders is a short routine: check that you have the item, contact the buyer to settle the address, confirm the order, pack it and hand it to the carrier. Once it arrives, mark it delivered and paid. Get in touch the same day, while the purchase is still fresh in the buyer's mind."
+    },
+    {
+      "type": "p",
+      "text": "The steps below follow the screens of a Zafirok shop, with two messages you can copy. After that comes the money side of shipping: what to charge, when to offer it free, and what to do about addresses that cost more to reach."
+    },
+    {
+      "type": "image",
+      "name": "comenzi",
+      "alt": "The “Orders” tab of the Clay & Fire shop with four orders marked New, Confirmed and Delivered, two of them paid",
+      "caption": "Four orders in a made-up shop. The buttons above the list count the orders in each status."
+    },
+    {
+      "type": "h2",
+      "text": "How do you find out about a new order?"
+    },
+    {
+      "type": "p",
+      "text": "In three places: the “Orders” tab of your shop, your business email, and a notification in the Zafirok app for administrators. The email has the products, the total, and the buyer's name, phone, address and note."
+    },
+    {
+      "type": "p",
+      "text": "Check where those emails go before the first order. In the “Orders” tab press “See the addresses” and enter up to five. With an empty list, orders go to the site's contact address. A card order is announced only after the payment is confirmed."
+    },
+    {
+      "type": "h2",
+      "text": "How do you ship an online order, step by step?"
+    },
+    {
+      "type": "p",
+      "text": "Start on the day the order arrives and follow these six steps. Packing comes fourth, once you have checked the shelf, talked to the buyer and confirmed the order."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Open the order and find the item",
+          "text": "Look at the shelf as well as the screen. Is the item there, undamaged, in the right size and color? Read the note too. This buyer asks for a call before delivery.",
+          "image": {
+            "name": "comanda-deschisa",
+            "alt": "Order no. 4 open: two mugs and a set of candle holders, total $90.00, the buyer's details and the buttons “Confirm”, “Cancel order” and “Mark as paid”",
+            "caption": "The name, phone and address are invented. After “Confirm” you also get “Mark as delivered”."
+          }
+        },
+        {
+          "title": "Contact the buyer",
+          "text": "Call, or write if your buyers prefer that. Agree on the item, the address, the day and the total. A two-minute call can save you a parcel sent for nothing."
+        },
+        {
+          "title": "Press “Confirm”",
+          "text": "The order moves to “Confirmed”, so you can see who you've already spoken to. The buyer gets no message at this step."
+        },
+        {
+          "title": "Pack it",
+          "text": "Put in the product, the receipt or invoice your accountant asks for, and a note with the order number. Shake the box gently. If something moves, add paper. The shop does not print packing slips, so use the order email as your checklist."
+        },
+        {
+          "title": "Hand it over and tell the buyer",
+          "text": "Buy the label in your carrier's account, using the address from the order. Then send the buyer the tracking number and the expected day."
+        },
+        {
+          "title": "Close the order",
+          "text": "Press “Mark as delivered” when it has arrived and “Mark as paid” when you have the money. They are separate because cash and bank transfers arrive on their own schedule. Card orders are marked as paid automatically."
+        }
+      ]
+    },
+    {
+      "type": "template",
+      "title": "First message to the buyer",
+      "text": "Hi [name], this is [your name] from [shop]. Thank you for order no. [number].\nYou ordered [product, size, color]. Is that right?\nI'm sending it to [address]. Is anything missing, such as an apartment number or a gate code?\nIt leaves on [day] and should arrive by [day].\nThe total is [amount], shipping included.\nYou can reach me at [phone]."
+    },
+    {
+      "type": "template",
+      "title": "Message when the parcel leaves",
+      "text": "Hi [name], order no. [number] left today with [carrier].\nTracking number: [number]\nExpected on: [day]\nStill to pay on delivery: [amount, or nothing]\nIf your plans change, call me at [phone]."
+    },
+    {
+      "type": "h2",
+      "text": "What does the shop tell the buyer, and what is left to you?"
+    },
+    {
+      "type": "p",
+      "text": "The shop sends one email, and only to buyers who left an address. It says the order was received or, for cards, that the payment went through. It sends nothing when you confirm, ship, deliver or cancel."
+    },
+    {
+      "type": "image",
+      "name": "comanda-primita",
+      "alt": "The “Order received” window with order no. 4, a total of $90.00 and a line saying the shop may contact the buyer by phone",
+      "caption": "What the buyer sees right after ordering."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Status",
+        "What happens to stock",
+        "Your job"
+      ],
+      "rows": [
+        [
+          "New",
+          "Already lower, the items are held for this buyer",
+          "Get in touch"
+        ],
+        [
+          "Confirmed",
+          "No change",
+          "Pack, ship, send the tracking number"
+        ],
+        [
+          "Delivered",
+          "No change",
+          "Check that the money arrived"
+        ],
+        [
+          "Cancelled",
+          "The items go back into stock",
+          "Tell the buyer, and refund if they paid"
+        ]
+      ],
+      "caption": "The same rule applies to cash, bank transfer and card."
+    },
+    {
+      "type": "p",
+      "text": "This is why an order forgotten under “New” costs you sales. The buyer has moved on, the item counts as sold and nobody else can buy it. After seven days the shop warns you that the stock is still held. Cancel orders that get no answer, but be sure first, because a canceled order can't be reopened."
+    },
+    {
+      "type": "h2",
+      "text": "How much should you charge for shipping?"
+    },
+    {
+      "type": "p",
+      "text": "The average of what you pay the carrier. A Zafirok shop has one flat delivery price for every address and weight, so take last month's parcels, or quotes for your usual box, and work out the average."
+    },
+    {
+      "type": "sum",
+      "title": "Example: 20 parcels a month",
+      "rows": [
+        [
+          "14 parcels nearby × $6.50",
+          "$91"
+        ],
+        [
+          "6 parcels farther away × $11.50",
+          "$69"
+        ],
+        [
+          "Total paid to the carrier",
+          "$160"
+        ]
+      ],
+      "total": [
+        "Average, $160 ÷ 20",
+        "$8"
+      ],
+      "text": "The rates are invented. Use your own and check again when the carrier changes its prices."
+    },
+    {
+      "type": "p",
+      "text": "Enter the amount under “Shop”, in the “Delivery” tab, as “Delivery cost”. Below it you can add a delivery time such as “2-5 business days”. Leave some slack for busy weeks."
+    },
+    {
+      "type": "image",
+      "name": "magazin-livrare",
+      "alt": "The “Delivery” tab with courier delivery at 8 USD, free delivery from 100 USD, local pickup turned on and a delivery time of 2-5 business days",
+      "caption": "Courier delivery and local pickup have separate switches."
+    },
+    {
+      "type": "h2",
+      "text": "At what amount should shipping be free?"
+    },
+    {
+      "type": "p",
+      "text": "At the amount where the profit on the extra items covers the shipping. Divide the shipping cost by your margin, meaning the share of the price you keep after paying for the goods, and add that to your average order."
+    },
+    {
+      "type": "sum",
+      "title": "Example: average order $60, you keep 45% of the price",
+      "rows": [
+        [
+          "Shipping you will pay",
+          "$8"
+        ],
+        [
+          "Extra sales that cover it, $8 ÷ 0.45",
+          "about $18"
+        ],
+        [
+          "Break-even amount, $60 + $18",
+          "$78"
+        ]
+      ],
+      "total": [
+        "Set it a little higher",
+        "$85"
+      ],
+      "text": "A buyer who goes from $60 to $85 brings you $25 × 0.45 = $11.25. Take off $8 for shipping and $3.25 is left. With free shipping from $65 you would earn $2.25 more, pay $8, and lose $5.75 on every parcel."
+    },
+    {
+      "type": "p",
+      "text": "There is a catch. People who already spent more than $85 stop paying for shipping, and that cost moves to you. Watch your orders for a month and raise the amount if there are many of them. In the basket, buyers see how much more they need for free delivery."
+    },
+    {
+      "type": "h2",
+      "text": "How do you manage without shipping zones or labels?"
+    },
+    {
+      "type": "p",
+      "text": "Write your limits on the site and agree on the rest before you ship. A Zafirok shop has no prices by region or weight, prints no labels and does not track parcels."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Distant addresses.** On the “Delivery” page, say where the listed price applies. For anywhere else, agree on the cost before you press “Confirm”.",
+        "**Heavy items.** Build the difference into the product's price, or sell it for pickup only and say so in the description.",
+        "**Pickup.** There is no field for the address. Add the street and opening hours to the same page: “More actions”, “Legal pages”, “Delivery”, “Add your text”.",
+        "**Other countries.** One flat price rarely covers them, and customs rules apply. Ask those buyers to write to you first."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What if you can't ship on time?"
+    },
+    {
+      "type": "p",
+      "text": "Tell the buyer before the promised day and offer a refund. In the US this is a rule. The [FTC's guide](https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule) says you ship when you promised, or within 30 days if you gave no date. If you can't, you ask for consent to the delay, and a buyer who says no gets the money back. Checked on January 1, 2027."
+    },
+    {
+      "type": "h2",
+      "text": "How do you handle a return?"
+    },
+    {
+      "type": "p",
+      "text": "Tell the buyer where to send the item, check it when it arrives, then refund. Whether you have to accept it depends on the country. In the UK, online buyers [have 14 days after delivery](https://www.gov.uk/accepting-returns-and-giving-refunds) to tell you they are canceling, and another 14 to send the item back. In the US, write your own return policy and ask a lawyer what your state requires."
+    },
+    {
+      "type": "image",
+      "name": "retur-pagina",
+      "alt": "The “Legal pages” window on the “Returns” tab, with texts about the right of withdrawal, how to return an item and the refund",
+      "caption": "The locked text is the same on every site. Under each part, add your return address and who pays for the return."
+    },
+    {
+      "type": "p",
+      "text": "Read the ready text on that page carefully. It speaks of 14 days for consumers where distance-selling rules apply, so add your own terms if you sell in the US."
+    },
+    {
+      "type": "p",
+      "text": "A delivered order can't be canceled in the shop. Note the return yourself and raise the stock by hand if the item can be sold again. Card refunds are made in your Stripe account, as described in [accepting card payments](blog:plata-cu-cardul)."
+    },
+    {
+      "type": "note",
+      "title": "If you sell to consumers in the EU",
+      "text": "Buyers there have [14 days to withdraw](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm) as well. Since June 19, 2026, where buyers have this right, the site also needs [a withdrawal function in two steps](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673). The Zafirok shop has a Returns page but not that function yet. Ask a lawyer how to cover it before you sell there."
+    },
+    {
+      "type": "p",
+      "text": "For the wording of your delivery and returns pages, with texts to fill in, see [terms, shipping and returns](blog:termeni-livrare-retur)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I change an order after it has been placed?",
+      "answer": "Not in the shop. For a small change, write down what you agreed and send the buyer the new total. For a big one, cancel the order and ask for a new one."
+    },
+    {
+      "question": "The buyer doesn't answer. Should I ship anyway?",
+      "answer": "If they have paid, ship to the address on the order and tell them in writing. If they are paying on delivery, try twice at different times and say you will hold the order until tomorrow."
+    },
+    {
+      "question": "Do orders go into my accounting or inventory software?",
+      "answer": "No. Shop orders stay in the site editor and in your email. They do not pass into the Zafirok CRM or warehouse and cannot be exported, so you enter them in your records yourself."
+    },
+    {
+      "question": "How long does the shop keep buyers' details?",
+      "answer": "Personal details are deleted 180 days after the last change, and the order without them is kept for 25 months. Keep your tax records separately."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FTC: Mail, Internet, or Telephone Order Merchandise Rule",
+      "url": "https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule"
+    },
+    {
+      "title": "GOV.UK: accepting returns and giving refunds",
+      "url": "https://www.gov.uk/accepting-returns-and-giving-refunds"
+    },
+    {
+      "title": "Your Europe: selling online in the EU",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm"
+    },
+    {
+      "title": "Directive (EU) 2023/2673: withdrawal function on the site",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673"
+    }
+  ],
+  "action": {
+    "title": "Set up delivery before the first order",
+    "text": "Enter your price, free delivery amount and delivery time. Then order something yourself to see what the buyer sees.",
+    "label": "Open the shop"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "slug": "poze-si-descrieri-de-produse",
+  "title": "Poze și descrieri de produse pentru magazin online",
+  "seoTitle": "Poze și descrieri de produse pentru magazin online · Zafirok",
+  "description": "Cinci cadre făcute cu telefonul la fereastră, un model de descriere de produs de copiat și un exemplu completat. Plus regula pentru prețul tăiat.",
+  "excerpt": "Ce poze faci cu telefonul, cum scrii descrierea unui produs și cum îi dai un nume pe care oamenii îl caută. Cu un model de copiat și unul completat.",
+  "summary": [
+    "**Poze**: lângă fereastră, pe un singur fundal, aceleași cinci cadre la fiecare produs.",
+    "**Descriere**: ce e și pentru cine, apoi măsuri, material, conținutul cutiei, îngrijire.",
+    "**Nume**: cuvântul pe care îl caută omul, plus materialul și mărimea.",
+    "**Preț tăiat**: în Moldova e cel mai mic preț al tău din ultimele 30 de zile."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "O descriere de produs pentru magazin online spune din primul rând ce vinzi și pentru cine, apoi dă măsurile, materialul, conținutul cutiei și îngrijirea. Pozele arată restul: cum e produsul întreg, cât e de mare și cum se folosește."
+    },
+    {
+      "type": "p",
+      "text": "Îți trebuie un telefon, o fereastră și un model de text pe care îl completezi la fiecare produs. Modelul e în articol, cu un exemplu scris pentru un set de boluri, iar după el vezi unde pui textul și pozele în magazin."
+    },
+    {
+      "type": "image",
+      "name": "vitrina-desk",
+      "alt": "Pagina magazinului Lut și Foc: vază, set de boluri și cană fotografiate pe același fundal bej, cu lumina din aceeași parte",
+      "caption": "Același fundal și aceeași lumină la toate produsele. Atelierul de ceramică din capturi e inventat."
+    },
+    {
+      "type": "h2",
+      "text": "Cum faci poze de produse cu telefonul"
+    },
+    {
+      "type": "p",
+      "text": "Pui produsul lângă o fereastră, pe un fundal simplu, și faci aceleași cinci cadre de fiecare dată. Când pozele seamănă între ele, magazinul pare îngrijit chiar dacă le-ai făcut acasă."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Alege o fereastră fără soare direct și stinge becurile. Lumina galbenă amestecată cu cea de zi schimbă culorile.",
+        "Pune sub produs un carton mare, mat, și curbează-l în sus în spatele lui, ca să nu se vadă marginea mesei.",
+        "Ține o coală albă în partea umbrită. Coala reflectă lumina și umbra devine mai slabă.",
+        "Șterge lentila telefonului și produsul. Praful se vede mai tare în poză decât cu ochiul liber.",
+        "Ține telefonul la înălțimea produsului, la un pas distanță, fără zoom. Atinge produsul pe ecran, ca să iasă clar.",
+        "Lasă spațiu în jur. Magazinul poate tăia marginile."
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cadrul",
+        "Ce arăți",
+        "Întrebarea la care răspunde"
+      ],
+      "rows": [
+        [
+          "1. Întreg",
+          "Produsul singur, din față",
+          "Ce e?"
+        ],
+        [
+          "2. Detaliu",
+          "Textura, cusătura, închizătoarea",
+          "Cum e făcut?"
+        ],
+        [
+          "3. Mărime",
+          "În mână sau lângă un obiect cunoscut",
+          "Cât e de mare?"
+        ],
+        [
+          "4. În folosire",
+          "Bolul cu supă, geanta pe umăr",
+          "Cum arată la mine?"
+        ],
+        [
+          "5. Ambalaj",
+          "Cutia și tot ce vine în ea",
+          "Ce primesc?"
+        ]
+      ],
+      "caption": "Primul cadru devine coperta din catalog."
+    },
+    {
+      "type": "p",
+      "text": "Când corectezi poza în telefon, oprește-te înainte ca produsul să arate altfel decât pe masă. Cine primește altă nuanță îl trimite înapoi, iar la o cumpărătură pe internet are [14 zile să renunțe](blog:termeni-livrare-retur)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum scrii descrierea unui produs"
+    },
+    {
+      "type": "p",
+      "text": "Scrii primul rând ca și cum ai răspunde la telefon, apoi treci datele produsului pe rânduri scurte. Laudele le poți scoate fără să pierzi nimic."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cum era",
+        "Cum e mai bine"
+      ],
+      "rows": [
+        [
+          "Boluri de calitate superioară pentru orice bucătărie",
+          "Set de 2 boluri adânci, pentru supă și pentru salată"
+        ],
+        [
+          "Dimensiuni generoase",
+          "24 cm și 16 cm lățime"
+        ],
+        [
+          "Ușor de întreținut",
+          "Se spală în mașina de spălat vase; nu se pun pe flacără"
+        ],
+        [
+          "Livrare rapidă",
+          "Pleacă din atelier în 2 zile lucrătoare"
+        ]
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Model de descriere",
+      "text": "[Ce este], [pentru cine sau pentru ce].\n\nMărime: [lățime x înălțime], [greutate], [cât încape]\nMaterial: [din ce e făcut, cum e finisat]\nÎn cutie: [câte bucăți, ce accesorii]\nÎngrijire: [cum se spală, ce nu se face]\nDe știut: [o limită sau o diferență față de poză]\nLivrare: pleacă în [... zile lucrătoare]\nProducător: [numele, adresa, emailul]"
+    },
+    {
+      "type": "template",
+      "title": "Exemplu completat",
+      "text": "Set de 2 boluri adânci de ceramică, unul pentru supă și unul pentru salata de pe masă.\n\nMărime: 24 x 9 cm și 16 x 7 cm, 1,4 kg împreună\nMaterial: gresie ceramică, glazură lucioasă la interior, margine neglazurată\nÎn cutie: două boluri, învelite separat în carton\nÎngrijire: merg în mașina de spălat vase și în microunde; nu se pun pe flacără\nDe știut: sunt făcute la roată, așa că mărimea poate diferi cu 2-3 mm\nLivrare: pleacă în 2 zile lucrătoare\nProducător: Lut și Foc SRL, str. Meșterilor 12, Chișinău, contact@lutsifoc.example"
+    },
+    {
+      "type": "p",
+      "text": "Rândul „Producător” nu e de umplutură. În Moldova, oferta online a fiecărui produs trebuie să arate numele, adresa și emailul producătorului, o poză și avertismentele de siguranță în română ([Legea 196/2025, art. 18](https://www.legis.md/cautare/getResults?doc_id=150669&lang=ro)). În Uniunea Europeană, același lucru îl cere [Regulamentul 2023/988, art. 19](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32023R0988). Dacă producătorul e din afara Moldovei, respectiv din afara UE, scrii și numele, adresa și emailul persoanei care răspunde acolo de produs."
+    },
+    {
+      "type": "h2",
+      "text": "Ce nume dai produsului"
+    },
+    {
+      "type": "p",
+      "text": "Începi cu obiectul, așa cum îl caută oamenii, apoi adaugi materialul și mărimea. Numele de colecție vine la urmă."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "„Aurora” devine „Set de 2 boluri adânci, Aurora”.",
+        "„Model 14B” devine „Geantă de umăr din piele, neagră”.",
+        "„Lumânare premium” devine „Lumânare din ceară de soia, lavandă, 200 g”."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Căutarea din magazin citește numele, descrierea și codul, cu sau fără diacritice. Pe domeniul tău, numele devine și titlul paginii pentru Google, iar primele 160 de caractere din descriere devin descrierea paginii. Google o poate arăta sub titlu sau poate alege alt fragment din pagină. Pe adresa 2-site.com, magazinul nu apare în Google; cum schimbi asta scrie în [cum apare un site în Google](blog:site-in-google)."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pui produsul în magazin"
+    },
+    {
+      "type": "p",
+      "text": "Deschizi „Magazin” din „Mai multe acțiuni”, mergi la „Produse” și apeși „Adaugă un produs”. Numele are loc pentru 120 de caractere, descrierea pentru 1.500."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Lipești textul și adaugi pozele",
+          "text": "Încap 8 poze, iar prima e coperta. Le muți cu săgețile de sub ele. Lângă poze poți pune un videoclip: pornește singur, fără sunet, și se reia.",
+          "image": {
+            "name": "produs-nou",
+            "alt": "Fereastra „Produs nou” cu numele „Carafă pentru apă, 1,2 l”, prețul de 520 MDL, descrierea și două poze, prima marcată „Copertă”",
+            "caption": "Descrierea de aici e scurtă. I-ar mai trebui înălțimea, greutatea și cum se spală."
+          }
+        },
+        {
+          "title": "Dai fiecărei culori poza ei",
+          "text": "La „Opțiuni” adaugi mărimi și culori, iar în „Variante” fiecare combinație are preț, cod, poză și stoc. Dacă lași prețul gol, varianta costă cât produsul.",
+          "image": {
+            "name": "produs-optiuni",
+            "alt": "Tabelul „Variante” pentru o cană cu 2 mărimi și 3 culori: 190 și 230 MDL, coduri, stoc și „Fără poză” la toate cele 6 variante",
+            "caption": "La toate variantele scrie „Fără poză”. Captura următoare arată ce vede cumpărătorul din cauza asta."
+          }
+        },
+        {
+          "title": "Verifici ca un cumpărător",
+          "text": "După publicare, alege fiecare culoare și uită-te la poză. Dacă nu se schimbă, varianta nu are poza ei.",
+          "image": {
+            "name": "produs-public-desk",
+            "alt": "Pagina produsului „Cană cu toartă lată”: e aleasă culoarea „Verde salvie”, dar poza arată cana crem",
+            "caption": "E aleasă culoarea verde, dar poza a rămas cea cu cana crem."
+          }
+        },
+        {
+          "title": "Alegi aceeași formă pentru toate",
+          "text": "În fila „Aspect” hotărăști dacă pozele sunt orizontale, pătrate sau verticale. „Umple cadrul” poate tăia marginile; „Întreagă” arată toată poza.",
+          "image": {
+            "name": "aspect-poze-titlu",
+            "alt": "Setările „Forma pozelor” (Orizontală, Pătrată, Verticală) și „Încadrarea pozelor” (Întreagă, Umple cadrul) din fila „Aspect”",
+            "caption": "Dacă lângă produs e puțin spațiu, alege „Întreagă”."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Când poți tăia prețul vechi"
+    },
+    {
+      "type": "p",
+      "text": "Atunci când chiar ai vândut cu prețul acela. În Moldova, prețul tăiat este cel mai mic preț din magazinul tău în ultimele 30 de zile, iar actele care îl dovedesc se păstrează 3 ani ([Legea 231/2010, art. 3 și 21^13](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro)). România are aceeași regulă de 30 de zile, din [Directiva 98/6/CE, art. 6a](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:01998L0006-20220528)."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: ce preț tai pe 5 februarie",
+      "rows": [
+        [
+          "Prețul obișnuit al setului",
+          "540 de lei"
+        ],
+        [
+          "Prețul de la promoția din 11-20 ianuarie",
+          "480 de lei"
+        ],
+        [
+          "Prețul nou, din 5 februarie",
+          "450 de lei"
+        ]
+      ],
+      "total": [
+        "Reducerea pe care o poți anunța",
+        "30 de lei (6%)"
+      ],
+      "text": "În ultimele 30 de zile, cel mai mic preț a fost 480, deci pe acela îl scrii la „Preț vechi”. Dacă ai tăia 540, ai anunța o reducere de 90 de lei, adică 17%, și ar fi falsă."
+    },
+    {
+      "type": "p",
+      "text": "Câmpul „Preț vechi” primește orice sumă mai mare decât prețul. Programul nu știe cu cât ai vândut luna trecută, așa că notează-ți singur datele și prețurile."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Câte poze pun la un produs?",
+      "answer": "Cinci cadre bune sunt suficiente la cele mai multe produse. În Zafirok încap la fiecare produs cel mult 8 poze, de până la 30 MB fiecare, și un videoclip."
+    },
+    {
+      "question": "Pot folosi pozele furnizorului?",
+      "answer": "Numai cu acordul lui, cerut în scris. Chiar și atunci, adaugă o poză făcută de tine cu produsul în mână: pe cele ale furnizorului le au și alte magazine."
+    },
+    {
+      "question": "Cum vând la metru sau la kilogram?",
+      "answer": "Câmp pentru unitatea de măsură nu există, iar cantitatea se numără în bucăți întregi. Scrie unitatea în nume, de exemplu „Stofă de in, 1 metru”, și repet-o în primul rând al descrierii."
+    },
+    {
+      "question": "Scriu descrierea și în rusă?",
+      "answer": "O scrii o singură dată, în limba principală a site-ului. Dacă adaugi o limbă, pentru 1 $ pe lună, numele și descrierile se traduc automat la publicare. Traducerea nu se corectează de mână, așa că scrie propoziții scurte."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Legea 196/2025, Moldova: ce arată oferta online a unui produs",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150669&lang=ro"
+    },
+    {
+      "title": "Legea 231/2010 cu privire la comerțul interior, Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro"
+    },
+    {
+      "title": "Regulamentul (UE) 2023/988 privind siguranța produselor",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:32023R0988"
+    },
+    {
+      "title": "Directiva 98/6/CE privind indicarea prețurilor, versiunea consolidată",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:01998L0006-20220528"
+    }
+  ],
+  "action": {
+    "title": "Încearcă cu trei produse",
+    "text": "Fă pozele lângă fereastră, copiază modelul de descriere și vezi cum arată în magazin. Cât lucrezi la ciornă, nu plătești. Site-ul costă 12 $ pe an, iar magazinul cu cel mult 5 produse, 1 $ pe lună, după 3 zile gratuite.",
+    "label": "Adaugă primele produse"
+  }
+}

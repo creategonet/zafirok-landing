@@ -1,0 +1,345 @@
+{
+  "slug": "site-de-inchirieri-cu-rezervari",
+  "title": "Site de închirieri cu calendar și rezervări: cum îl faci",
+  "seoTitle": "Site de închirieri cu calendar și rezervări · Zafirok",
+  "description": "Site de închirieri pas cu pas: ce scrii la fiecare produs, cum alege clientul zilele, cum confirmi rezervarea, cât costă pe an și ce nu face sistemul.",
+  "excerpt": "Clientul vede prețul pe zi și zilele libere, alege perioada și trimite rezervarea. Vezi pașii, de la primul produs până la predare, și costul pe un an.",
+  "summary": [
+    "La fiecare produs scrii prețul pe zi, garanția și câte bucăți ai. Clientul vede singur zilele libere.",
+    "O rezervare trece prin trei butoane: „Confirmă”, „Predă”, „Primește înapoi”.",
+    "Prima și ultima zi se numără amândouă: de pe 10 până pe 12 martie sunt 3 zile.",
+    "Cu 6-25 de produse, site-ul și închirierile costă **36 $ pe an**, dacă lucrezi din editorul site-ului. Domeniul se plătește separat."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Ca să faci un site de închirieri cu calendar, pui pe el lucrurile pe care le dai în chirie, fiecare cu poze, preț pe zi, garanție și număr de bucăți. Clientul alege zilele libere și trimite rezervarea, iar tu o confirmi. Merge pentru tot ce se dă pe zile întregi: scule, utilaje, mașini, rochii, corturi, mobilier pentru petreceri."
+    },
+    {
+      "type": "p",
+      "text": "Pentru camere închiriate pe noapte sau săli închiriate cu ora caută alt program: calendarul acesta numără zile, iar o cazare de două nopți ar ieși trei zile. Capturile sunt din Zafirok, iar firma Șantier Pro e dată ca exemplu."
+    },
+    {
+      "type": "image",
+      "name": "produs-chirie-desk",
+      "alt": "Pagina unui rotopercutor de închiriat: 220 MDL pe zi, prețuri mai mici de la 3, 7 și 14 zile, garanție 1.500 MDL și calendarul cu 11-13 ianuarie alese",
+      "caption": "Ce vede clientul înainte să te sune: prețul după numărul de zile, garanția și zilele libere."
+    },
+    {
+      "type": "h2",
+      "text": "Ce trebuie să afle clientul fără să te sune?"
+    },
+    {
+      "type": "p",
+      "text": "Cât costă, dacă e liber, ce garanție lasă și ce mai poate lua pe lângă. Sunt întrebările pe care le auzi la telefon, iar pe site răspunsurile stau chiar pe pagina produsului."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce te întreabă omul",
+        "Unde răspunde site-ul"
+      ],
+      "rows": [
+        [
+          "„Cât e pe zi? Dar pe o săptămână?”",
+          "Prețul pe zi și prețurile de la 3, 7 sau 14 zile"
+        ],
+        [
+          "„E liber sâmbătă?”",
+          "Calendarul produsului: „Liber”, „Puține libere”, „Ocupat”, „Fără predare”"
+        ],
+        [
+          "„Ce garanție las?”",
+          "Suma garanției, scrisă separat de total"
+        ],
+        [
+          "„Mi-l aduceți? Are și burghie?”",
+          "Accesoriile și livrarea, pe care le bifează la rezervare"
+        ],
+        [
+          "„Ce act iau cu mine?”",
+          "Condițiile de închiriere, pe care le acceptă înainte să trimită"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum pornești site-ul de închirieri?"
+    },
+    {
+      "type": "p",
+      "text": "Sunt trei căi, după contul pe care îl ai, și toate duc la același calendar. Diferă prețul: din editorul site-ului plătești site-ul și închirierile, iar pentru modulul din Zafirok îți trebuie și pachetul Standard."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Nu ai cont și vrei să ții evidența în Zafirok, împreună cu angajații:** îți faci contul de pe [pagina pentru închirieri](https://factory.zafirok.com/setup?type=other&modules=rentals&lang=ro) și scrii numele firmei. După perioada gratuită ai nevoie de pachetul Standard.",
+        "**Ai cont de administrator și pachetul Standard:** mergi la „Setări”, „Sistem”, „Modulele companiei”, pornești „Închirieri” și apeși „Salvează modificările”.",
+        "**Vrei numai site-ul cu rezervări:** îl faci după [ghidul pentru site-ul firmei](blog:creare-site), apoi apeși în editor „Mai multe acțiuni”, „Pluginuri” și pornești „Închirieri”. Dacă ai deja un site, mergi direct în editor."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Spui ce închiriezi",
+          "text": "Instrumentele, utilajele, automobilele și rochiile vin fiecare cu 7 produse de exemplu, cu tot cu prețuri. Lași „Site demonstrativ nou” și apeși „Pregătește”. Pentru corturi, biciclete sau mobilier alegi „Alt tip” și „Site nou”, iar lista pornește goală.",
+          "image": {
+            "name": "inchirieri-ce",
+            "alt": "Ecranul „Ce închiriezi?” cu Instrumente de construcții, Utilaje grele, Automobile, Rochii și Alt tip, alegerea site-ului și butonul „Pregătește”",
+            "caption": "Exemplele cu care pornești depind de ce alegi aici. Le poți șterge mai târziu."
+          }
+        },
+        {
+          "title": "Te obișnuiești cu rezervările de probă",
+          "text": "Confirmi una, predai scula, apoi o primești înapoi. În demonstrație nu pleacă niciun mesaj și nu se ia niciun ban.",
+          "image": {
+            "name": "inchirieri-demonstratie",
+            "alt": "Pagina Închirieri în demonstrație, cu banda „Demonstrație: nimeni nu plătește și nu primește mesaje”, butonul „Folosește pe bune” și două rezervări de confirmat",
+            "caption": "Cât timp vezi banda aceasta, nimic nu e real."
+          }
+        },
+        {
+          "title": "Apeși „Folosește pe bune”",
+          "text": "Rezervările de probă se șterg, iar produsele de exemplu le păstrezi sau le ștergi. Îți apare prețul pe lună, cu butonul „Încep gratuit”. Dacă ai păstrat exemplele, uită-te apoi la „Reduceri”: cupoanele de probă și clienții de probă cu reducere rămân acolo până îi ștergi tu."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Dacă pornești din editorul site-ului",
+      "text": "Aici nu ai demonstrație. La instrumente, utilaje, automobile și rochii primești 7 exemple pe care clienții le pot rezerva, deci alege imediat „Le păstrez” sau „Șterge conținutul demo”. Pe un site publicat apar pe loc, iar dacă mai ai și alte modificări nepublicate, abia după ce apeși „Publică”. La „Alt tip” lista pornește goală."
+    },
+    {
+      "type": "h2",
+      "text": "Cum adaugi un produs cu preț pe zi și garanție?"
+    },
+    {
+      "type": "p",
+      "text": "La „Inventar” apeși „Adaugă instrument” (sau utilaj, mașină, rochie), pui pozele și completezi o singură fereastră. Produsul apare pe site imediat ce apeși „Salvează”."
+    },
+    {
+      "type": "image",
+      "name": "produs-inchiriat",
+      "alt": "Fereastra unui rotopercutor: poze, nume, categorie, preț 220 pe zi, garanție 1.500, reduceri de 10, 20 și 30% și patru accesorii bifate",
+      "caption": "Un produs de exemplu, completat până la capăt."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Preț:** pe zi sau „Primele zile la un loc”. O rochie poate costa 1.200 de lei pentru primele 3 zile și 200 de lei pentru fiecare zi în plus.",
+        "**Garanție:** apare pe site, dar nu intră în total. O iei la predare și o dai înapoi când se întoarce lucrul.",
+        "**Reducere pentru mai multe zile:** în captură e 10% de la 3 zile, 20% de la 7 și 30% de la 14. Reducerea se aplică la toată perioada, cu tot cu primele zile.",
+        "**Câte bucăți ai:** trei rotopercutoare identice se trec ca un produs cu trei bucăți. Numărul îl scrii când adaugi produsul, iar mai târziu îl schimbi pe pagina lui, la „Bucăți”.",
+        "**Accesorii:** burghie, prelungitor, livrare. Bifezi ce se poate lua împreună cu produsul."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Cum se numesc în editorul site-ului",
+      "text": "Acolo butonul e „Adaugă un instrument”, „Primele zile la un loc” se numește „Pe mai multe zile”, iar reducerea numai pentru un produs o pornești cu „Reduceri proprii pentru mai multe zile”. Numărul de bucăți îl schimbi tot în fereastra produsului, la „Bucăți”."
+    },
+    {
+      "type": "p",
+      "text": "La început, prețurile sunt în lei moldovenești. Dacă lucrezi în altă monedă, schimb-o la „Setări”, „Afacerea”, imediat după „Folosește pe bune”. Cât există rezervări, chiar și de probă, moneda nu se poate schimba. Cifrele rămân aceleași, așa că 220 de lei devin 220 de euro: verifică și prețurile de exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Cum se numără zilele și cât plătește clientul?"
+    },
+    {
+      "type": "p",
+      "text": "Se numără zile întregi, inclusiv prima și ultima. De pe 10 până pe 12 martie sunt 3 zile, chiar dacă omul ia scula la prânz și o aduce dimineața."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: un rotopercutor pentru 3 zile",
+      "rows": [
+        [
+          "3 zile × 220 de lei",
+          "660 de lei"
+        ],
+        [
+          "Reducere de la 3 zile, 10%",
+          "-66 de lei"
+        ],
+        [
+          "Set de burghie SDS, o dată",
+          "70 de lei"
+        ]
+      ],
+      "total": [
+        "Plătește clientul",
+        "664 de lei"
+      ],
+      "text": "Reducerea se aplică la sculă și la accesoriile plătite pe zi. Burghiele se plătesc o dată, așa că rămân la prețul lor. Garanția de 1.500 de lei se ia separat."
+    },
+    {
+      "type": "p",
+      "text": "Dacă duminica ai închis, scoți ziua aceasta la „Setări”, „Zile”. Scula poate rămâne la client și duminica, dar el nu poate alege să o ia sau să o aducă atunci."
+    },
+    {
+      "type": "h2",
+      "text": "Cum rezervă clientul?"
+    },
+    {
+      "type": "p",
+      "text": "Alege zilele, lasă numele și telefonul și trimite. Nu-i trebuie cont."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Deschide produsul și apasă în calendar pe prima și pe ultima zi.",
+        "Alege cantitatea și accesoriile, apoi apasă „Rezervă”.",
+        "Vede totalul și garanția, apasă „Continuă” și își scrie datele.",
+        "Alege cum plătește, acceptă condițiile și apasă „Trimite rezervarea”."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "rezervare-pas",
+      "alt": "Pasul „Datele tale” cu numele, telefonul, mesajul „Vin la 9:00”, plata la preluare, garanția de 1.500 MDL și butonul „Trimite rezervarea”",
+      "caption": "Ultimul pas. Totalul de 664 MDL e cel din calculul de mai sus."
+    },
+    {
+      "type": "p",
+      "text": "Clientul primește pe loc numărul rezervării. Dacă a lăsat și emailul, îi vine câte un mesaj când confirmi sau anulezi. SMS-uri nu se trimit, așa că pe ceilalți îi suni tu."
+    },
+    {
+      "type": "h2",
+      "text": "Ce faci când vine o rezervare?"
+    },
+    {
+      "type": "p",
+      "text": "O găsești la „Rezervări”, în lista „Noi”. Ai 48 de ore să răspunzi, iar până atunci zilele îi sunt păstrate clientului. Apoi cererea expiră și zilele se eliberează. Termenul îl poți mări la „Setări”, „Rezervări de pe site”."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Confirmă**, după ce verifici că bucata e întreagă și la locul ei.",
+        "**Predă**, când clientul pleacă cu lucrul. Tot atunci apeși „Am luat garanția”, ca să știe și colegii.",
+        "**Primește înapoi**, după ce te uiți în ce stare a venit. Dai garanția înapoi și notezi și asta."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "rezervare-deschisa",
+      "alt": "Rezervarea 7, confirmată, pentru un fierăstrău circular pe 5 zile: total 970 MDL, garanție 1.200 MDL și butoanele „Marchează plătită”, „Am luat garanția” și „Predă”",
+      "caption": "O rezervare confirmată. Următorul pas e butonul „Predă”."
+    },
+    {
+      "type": "p",
+      "text": "Când cineva rezervă la telefon, apeși „Rezervare nouă” și alegi zilele în locul lui. Treci aici toate rezervările, altfel site-ul arată liber un lucru pe care l-ai promis deja."
+    },
+    {
+      "type": "h2",
+      "text": "De ce nu ajunge aceeași bucată la doi clienți?"
+    },
+    {
+      "type": "p",
+      "text": "Fiecare bucată are rândul ei în calendar, iar o zi luată nu se mai poate alege. Dacă doi oameni trimit aproape deodată rezervarea pentru ultima bucată, trece numai una."
+    },
+    {
+      "type": "image",
+      "name": "inchirieri-calendar",
+      "alt": "Calendarul pe două săptămâni: rotopercutorul cu patru bucăți, dintre care una în reparație, și o betonieră cu trei zile blocate pentru reparație",
+      "caption": "Un rând înseamnă o bucată. Cea aflată în reparație nu se oferă pe site."
+    },
+    {
+      "type": "p",
+      "text": "Când se strică o bucată, apeși pe o zi liberă din rândul ei, alegi „Blochează bucata”, apoi zilele și motivul. Celelalte se pot rezerva mai departe. Timpul pentru curățare îl treci la „Setări”, „Zile”, în câmpul „Pregătire după fiecare închiriere”."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă un site de închirieri pe an?"
+    },
+    {
+      "type": "p",
+      "text": "Site-ul costă 12 $ pe an, iar închirierile se plătesc pe lună, după câte produse arăți: 1 $ până la 5 produse, 2 $ până la 25, 3 $ până la 50, 4 $ până la 100. Bucățile și accesoriile nu se numără."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: 20 de produse, primul an",
+      "rows": [
+        [
+          "Site-ul",
+          "12 $"
+        ],
+        [
+          "Închirierile, 12 luni × 2 $",
+          "24 $"
+        ]
+      ],
+      "total": [
+        "Dacă lucrezi din editorul site-ului",
+        "36 $"
+      ],
+      "text": "Modulul din Zafirok cere și pachetul Standard: 12 × 9 $ = 108 $, adică 144 $ pe an cu tot cu site. În pachet intră un administrator, iar fiecare angajat, cu drepturile lui, costă încă 3 $ pe lună. Domeniul se cumpără separat."
+    },
+    {
+      "type": "p",
+      "text": "Primele 3 zile după prima publicare sunt gratuite. Apoi plătești site-ul pe un an, iar închirierile abia după ce apeși „Activează”. Fără activare, rezervările vin în continuare, dar produsele și prețurile nu le mai poți schimba."
+    },
+    {
+      "type": "note",
+      "title": "Ca să te găsească lumea în Google",
+      "text": "Adresa pe care o primești se termină în 2-site.com și Google nu o arată. Îți trebuie un domeniu al tău, pe care îl legi din „Mai multe acțiuni”, „Domeniu”. Pe domeniul tău, fiecare produs are o pagină pe care Google o poate găsi."
+    },
+    {
+      "type": "h2",
+      "text": "Ce nu face sistemul de rezervări?"
+    },
+    {
+      "type": "p",
+      "text": "E făcut pentru zile întregi și pentru predarea din mână în mână. Nu are:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "ore, jumătăți de zi, nopți, prețuri de weekend sau de sezon;",
+        "contract completat automat și semnătură pe ecran;",
+        "garanție sau avans încasate cu cardul, nici bani întorși automat;",
+        "SMS-uri sau mesaje care să-i amintească clientului de predare;",
+        "legătură cu Airbnb, Booking sau Google Calendar;",
+        "funcția de retragere din contract, în doi pași, cerută în UE din 19 iunie 2026 pe site-urile unde o persoană fizică încheie un contract din care are dreptul să se retragă ([OUG 18/2026](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF), verificat la 1 ianuarie 2027). La închirierea de automobile pe o perioadă stabilită acest drept nu există ([Directiva 2011/83](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927), art. 16), dar sculele și rochiile nu sunt numite printre excepții. Dacă ai clienți în România, întreabă juristul ce ți se aplică."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Dacă vrei și să vinzi, vezi [cum creezi un magazin online](blog:creare-magazin-online). Textele, pozele și datele firmei le pregătești după ghidul pentru site-ul firmei, de la începutul articolului."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot vedea cum arată înainte să-mi fac cont?",
+      "answer": "Da. [Site-ul demonstrativ de scule](https://demo-instrumente.2-site.com) se deschide fără cont și poți trimite o rezervare de probă. Nimic din ce faci acolo nu e real."
+    },
+    {
+      "question": "Poate plăti clientul chiria cu cardul, pe site?",
+      "answer": "Da, dacă îți legi contul de plăți: maib pentru firmele din Moldova, Stripe pentru cele din România. Fiecare costă 1 $ pe lună, iar comisionul pentru plăți e separat. Garanția nu se poate lua cu cardul, o iei la predare."
+    },
+    {
+      "question": "Ce se întâmplă dacă clientul se răzgândește?",
+      "answer": "Poate anula singur înainte de prima zi, dacă nu a plătit, și zilele se eliberează. O rezervare plătită o anulezi tu și tot tu întorci banii."
+    },
+    {
+      "question": "Pot ține evidența închirierilor fără site?",
+      "answer": "Da, în Zafirok. Alegi „Fără site, deocamdată” și scrii rezervările pe măsură ce sună clienții. Plătești pachetul Standard și închirierile, după numărul de produse."
+    }
+  ],
+  "sources": [
+    {
+      "title": "OUG 18/2026 (funcția de retragere din contract)",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    },
+    {
+      "title": "Directiva 2011/83/UE, art. 11a și 16 (retragerea din contract și excepțiile)",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Încearcă întâi demonstrația",
+    "text": "Alegi ce închiriezi și faci câteva rezervări de probă pe 7 produse deja completate. Când te-ai hotărât, apeși „Folosește pe bune”.",
+    "label": "Creează site-ul de închirieri"
+  }
+}

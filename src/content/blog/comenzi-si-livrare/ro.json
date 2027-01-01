@@ -1,0 +1,299 @@
+{
+  "slug": "comenzi-si-livrare-magazin-online",
+  "title": "A venit o comandă online: livrare, confirmare și stoc",
+  "seoTitle": "Livrare magazin online: ce faci când vine o comandă · Zafirok",
+  "description": "Ce faci când vine o comandă: suni, confirmi, împachetezi, trimiți. Ce preț pui la livrare, de la ce sumă o faci gratuită și cum ții stocul și retururile.",
+  "excerpt": "Suni clientul, confirmi comanda, predai coletul curierului și o marchezi livrată. Găsești aici ce spui la telefon, calculul pentru livrarea gratuită și cum se mișcă stocul.",
+  "summary": [
+    "Ordinea zilei: suni, confirmi, împachetezi, predai, marchezi livrată și plătită.",
+    "Stocul scade când vine comanda și revine numai dacă o anulezi.",
+    "Clientul primește email la comandă, dacă a lăsat adresa. Despre trimitere îl anunți tu.",
+    "Pragul pentru livrare gratuită: coșul obișnuit + (costul livrării ÷ marja ta). În exemplu, 850 de lei."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Când vine o comandă în magazinul online, suni clientul, verifici adresa, confirmi comanda, împachetezi și predai coletul curierului. După livrare, o marchezi livrată și plătită. Cel mai bine suni în aceeași zi, cât clientul are încă în minte ce a comandat."
+    },
+    {
+      "type": "p",
+      "text": "Pașii sunt arătați în magazinul Zafirok, cu un text de telefon pe care îl poți copia. A doua parte e despre livrare: ce preț pui, de la ce sumă o faci gratuită și cum te descurci cu localitățile mai scumpe."
+    },
+    {
+      "type": "image",
+      "name": "comenzi",
+      "alt": "Fila „Comenzi” a magazinului Lut și Foc: patru comenzi cu stările Nouă, Confirmată și Livrată și cu plata marcată la două dintre ele",
+      "caption": "Patru comenzi dintr-un magazin inventat ca exemplu. Butoanele de sus arată câte sunt în fiecare stare."
+    },
+    {
+      "type": "h2",
+      "text": "De unde afli că a venit o comandă?"
+    },
+    {
+      "type": "p",
+      "text": "Din trei locuri: fila „Comenzi” din magazin, emailul firmei și notificarea din aplicația Zafirok, pe care o primesc administratorii. Emailul are tot ce îți trebuie: produsele, suma, numele, telefonul, adresa și nota clientului."
+    },
+    {
+      "type": "p",
+      "text": "Verifică adresa de email înainte de prima comandă. În fila „Comenzi” apeși „Vezi adresele” și treci până la cinci. Dacă lista e goală, comanda pleacă la emailul de contact al site-ului. O comandă cu cardul ți se anunță numai după ce plata e confirmată."
+    },
+    {
+      "type": "h2",
+      "text": "Ce faci în ziua primei comenzi?"
+    },
+    {
+      "type": "p",
+      "text": "Șase lucruri, în ordinea aceasta. Primele două le faci înainte să atingi cutia."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Deschizi comanda și verifici produsele",
+          "text": "Te uiți la raft, nu numai la ecran. Produsul există, e întreg și are mărimea sau culoarea cerută? Citește și nota: aici clienta roagă să fie sunată înainte de livrare.",
+          "image": {
+            "name": "comanda-deschisa",
+            "alt": "Comanda nr. 4 deschisă: două căni și un set de suporturi, total 880 MDL, datele cumpărătoarei și butoanele „Confirmă”, „Anulează comanda”, „Marchează ca plătită”",
+            "caption": "Numele, telefonul și adresa sunt inventate. După „Confirmă” apare butonul „Marchează ca livrată”."
+          }
+        },
+        {
+          "title": "Suni clientul",
+          "text": "Confirmi produsul, adresa, ziua și suma. Două minute la telefon te scapă de un colet plimbat degeaba. Dacă nu răspunde, încearcă la altă oră și lasă un mesaj."
+        },
+        {
+          "title": "Apeși „Confirmă”",
+          "text": "Comanda trece la „Confirmate”, iar tu știi cu cine ai vorbit deja. Clientul nu primește mesaj la acest pas."
+        },
+        {
+          "title": "Împachetezi",
+          "text": "Pui în cutie produsul, documentul de vânzare stabilit cu contabilul și un bilet cu numărul comenzii. Scutur-o ușor. Dacă se mișcă ceva, mai adaugi hârtie. Magazinul nu tipărește o listă pentru colet, dar poți folosi emailul comenzii."
+        },
+        {
+          "title": "Predai coletul și scrii clientului",
+          "text": "Eticheta o faci în contul curierului, cu datele din comandă. Trimite apoi clientului numărul coletului, ziua și suma de plată."
+        },
+        {
+          "title": "Închizi comanda",
+          "text": "Când a ajuns, apeși „Marchează ca livrată”. Când ai banii, apeși „Marchează ca plătită”. Sunt separate fiindcă plata la livrare vine de la curier mai târziu. Plata cu cardul se marchează singură."
+        }
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Ce spui la telefon",
+      "text": "Bună ziua, sunt [numele] de la [magazinul].\nAți comandat astăzi [produsul, mărimea, culoarea]. Este corect?\nÎl trimit la [adresa]. Cine va fi acasă să îl primească?\nCurierul ajunge [ziua], între [ora] și [ora].\nTotalul este [suma], cu livrarea inclusă, și plătiți [la livrare / prin transfer].\nVă trimit numărul coletului după ce pleacă. Mulțumesc!"
+    },
+    {
+      "type": "template",
+      "title": "Ce scrii când pleacă coletul",
+      "text": "Bună ziua! Comanda nr. [numărul] a plecat astăzi cu [curierul].\nNumărul coletului: [numărul].\nAjunge [ziua]. De plată la primire: [suma].\nDacă se schimbă ceva, sunați-mă la [telefonul]."
+    },
+    {
+      "type": "h2",
+      "text": "Ce află clientul automat și ce îi spui tu?"
+    },
+    {
+      "type": "p",
+      "text": "Dacă și-a lăsat adresa de email, magazinul îi scrie automat că a primit comanda sau, la plata cu cardul, că plata a reușit. Când confirmi, trimiți, livrezi sau anulezi, nu îi mai scrie nimic."
+    },
+    {
+      "type": "image",
+      "name": "comanda-primita",
+      "alt": "Fereastra „Comandă primită” cu numărul 4, totalul de 880 MDL și textul că magazinul poate suna la numărul lăsat",
+      "caption": "Asta vede cumpărătorul imediat după ce a trimis comanda."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Starea",
+        "Ce se întâmplă cu stocul",
+        "Ce faci tu"
+      ],
+      "rows": [
+        [
+          "Nouă",
+          "A scăzut deja, produsele sunt ținute pentru client",
+          "Suni"
+        ],
+        [
+          "Confirmată",
+          "Rămâne scăzut",
+          "Împachetezi și trimiți numărul coletului"
+        ],
+        [
+          "Livrată",
+          "Rămâne scăzut",
+          "Verifici dacă au intrat banii"
+        ],
+        [
+          "Anulată",
+          "Produsele se întorc în stoc",
+          "Anunți clientul și returnezi banii, dacă a plătit"
+        ]
+      ],
+      "caption": "Regula e aceeași pentru plata la livrare, transfer și card."
+    },
+    {
+      "type": "p",
+      "text": "De aici vine o greșeală frecventă: comanda uitată la „Nouă”. Clientul s-a răzgândit, dar produsul figurează ca vândut și nimeni altcineva nu îl poate cumpăra. După șapte zile, magazinul te avertizează că stocul e încă ținut. Anulează comenzile fără răspuns, dar gândește-te bine: o comandă anulată nu mai poate fi redeschisă."
+    },
+    {
+      "type": "h2",
+      "text": "Ce preț pui la livrare în magazinul online?"
+    },
+    {
+      "type": "p",
+      "text": "Media sumelor pe care le plătești curierului. În Zafirok, costul livrării este unul singur, pentru orice localitate și orice greutate, deci ia ultimele colete sau tariful curierului și fă media."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: 20 de colete pe lună",
+      "rows": [
+        [
+          "12 colete în oraș × 50 de lei",
+          "600 de lei"
+        ],
+        [
+          "8 colete în alte localități × 75 de lei",
+          "600 de lei"
+        ],
+        [
+          "Total plătit curierului",
+          "1.200 de lei"
+        ]
+      ],
+      "total": [
+        "Media pe colet, 1.200 ÷ 20",
+        "60 de lei"
+      ],
+      "text": "Tarifele sunt inventate. Cere-le pe ale tale și refă calculul când se schimbă."
+    },
+    {
+      "type": "p",
+      "text": "Suma o scrii în „Magazin”, fila „Livrare”, la „Costul livrării”. Mai jos pui termenul, de exemplu „1-3 zile lucrătoare”. Socotește-l după zilele cele mai aglomerate."
+    },
+    {
+      "type": "image",
+      "name": "magazin-livrare",
+      "alt": "Fila „Livrare”: livrare prin curier la 60 MDL, gratuită de la 1000 MDL, ridicare personală pornită și termenul de 1-3 zile lucrătoare",
+      "caption": "Livrarea prin curier și ridicarea personală se pornesc separat."
+    },
+    {
+      "type": "h2",
+      "text": "De la ce sumă faci livrarea gratuită?"
+    },
+    {
+      "type": "p",
+      "text": "De la suma la care câștigul din produsele adăugate acoperă curierul. Împarte costul livrării la marja ta, adică la partea din preț care îți rămâne după ce plătești marfa, și adună rezultatul la coșul obișnuit."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: coș obișnuit de 700 de lei, îți rămân 40% din preț",
+      "rows": [
+        [
+          "Livrarea plătită de tine",
+          "60 de lei"
+        ],
+        [
+          "Vânzări în plus care o acoperă, 60 ÷ 0,40",
+          "150 de lei"
+        ],
+        [
+          "Pragul la care nu pierzi, 700 + 150",
+          "850 de lei"
+        ]
+      ],
+      "total": [
+        "Prag rotunjit în sus",
+        "900 de lei"
+      ],
+      "text": "Cine trece de la 700 la 900 de lei îți aduce 200 × 0,40 = 80 de lei. Scazi livrarea și rămân 20. Cu un prag de 750 ai câștiga 20 și ai plăti 60, deci ai pierde 40 la fiecare colet."
+    },
+    {
+      "type": "p",
+      "text": "Calculul are o parte neplăcută. Cei care oricum cumpărau de peste 900 de lei nu mai plătesc livrarea, iar costul trece la tine. Uită-te o lună la comenzi și ridică pragul dacă sunt mulți. Clientul vede în coș cât mai are până la livrarea gratuită."
+    },
+    {
+      "type": "h2",
+      "text": "Cum te descurci fără zone și fără legătură cu curierul?"
+    },
+    {
+      "type": "p",
+      "text": "Scrii limita pe site și vorbești cu clientul înainte să trimiți. Magazinul Zafirok nu are prețuri pe localități, nu face etichete și nu urmărește coletul."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Localități scumpe.** Scrie în pagina „Livrare” până unde trimiți la prețul afișat. Pentru restul, stabilești costul la telefon, înainte să apeși „Confirmă”.",
+        "**Produse grele.** Dacă un singur produs costă mult la transport, pune diferența în prețul lui sau vinde-l numai cu ridicare personală și spune asta în descriere.",
+        "**Ridicare personală.** Nu există un câmp pentru adresă. Scrie strada și programul tot în pagina „Livrare”: „Mai multe acțiuni”, „Paginile legale”, fila „Livrare”, „Adaugă textul tău”.",
+        "**Ramburs.** Întreabă curierul, în scris, când îți virează banii, cât reține și cine dă bonul clientului. Arată răspunsul contabilului."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce faci când clientul vrea să returneze produsul?"
+    },
+    {
+      "type": "p",
+      "text": "Îi spui unde trimite produsul, îl verifici la primire și returnezi banii. În Moldova, la vânzarea la distanță, consumatorul se poate retrage în 14 zile de la primire, fără să explice de ce, iar banii îi dai înapoi tot în cel mult 14 zile ([Codul civil](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro), art. 1053, 1060 și 1063). Poți aștepta produsul sau dovada că a fost trimis. Verificat la 1 ianuarie 2027. Pentru excepții întreabă un jurist."
+    },
+    {
+      "type": "image",
+      "name": "retur-pagina",
+      "alt": "Fereastra „Paginile legale”, fila „Retur”, cu textele despre dreptul de retragere, returnarea produsului și banii înapoi",
+      "caption": "Textul cu lacăt e al platformei. Sub fiecare parte adaugi adresa de retur și cine plătește drumul înapoi."
+    },
+    {
+      "type": "p",
+      "text": "O comandă marcată livrată nu se mai poate anula. Notează returul la tine și, dacă produsul se mai poate vinde, mărește-i stocul de mână. Banii de pe card îi trimiți înapoi din portalul maib sau din contul Stripe, cum scrie în [articolul despre plata cu cardul](blog:plata-cu-cardul)."
+    },
+    {
+      "type": "note",
+      "title": "Dacă vinzi consumatorilor din România sau din UE",
+      "text": "Termenul general e tot de 14 zile, scrie [portalul Your Europe](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_ro.htm). În plus, din 19 iunie 2026, acolo unde clientul are dreptul să se retragă, site-ul trebuie să aibă o [funcție de retragere în doi pași](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF). Magazinul Zafirok are pagina „Retur”, dar nu are încă această funcție. Întreabă un jurist cum o acoperi înainte să vinzi acolo."
+    },
+    {
+      "type": "p",
+      "text": "Textele pentru paginile de livrare și retur, gata de completat, sunt în [termeni, livrare și retur](blog:termeni-livrare-retur)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot schimba produsele dintr-o comandă deja venită?",
+      "answer": "Nu din magazin. Dacă diferența e mică, notează ce ați vorbit și trimite clientului totalul nou în scris. Dacă s-a schimbat mult, anulează comanda și roagă-l să facă alta."
+    },
+    {
+      "question": "Clientul nu răspunde la telefon. Trimit coletul?",
+      "answer": "Dacă plătește în numerar la livrare, nu. Încearcă de două ori, la ore diferite, apoi scrie-i că păstrezi comanda până mâine. Dacă a plătit deja, trimite-i coletul la adresa din comandă și anunță-l în scris."
+    },
+    {
+      "question": "Comenzile intră singure în gestiunea firmei?",
+      "answer": "Nu. Comenzile din magazin rămân în editorul site-ului și în email. Nu trec în CRM sau în depozit și nu se descarcă într-un fișier, deci le treci tu în evidență."
+    },
+    {
+      "question": "Cât timp rămân datele clientului în magazin?",
+      "answer": "Datele personale se șterg după 180 de zile de la ultima schimbare, iar comanda fără ele rămâne 25 de luni. Actele pentru contabilitate le păstrezi separat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codul civil al Republicii Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Your Europe: vânzarea la distanță în UE",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_ro.htm"
+    },
+    {
+      "title": "OUG 18/2026, România: funcția de retragere pe site",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    }
+  ],
+  "action": {
+    "title": "Pune livrarea în ordine înainte de prima comandă",
+    "text": "Scrie prețul, pragul și termenul, apoi comandă chiar tu un produs, ca să vezi ce primește clientul.",
+    "label": "Deschide magazinul"
+  }
+}

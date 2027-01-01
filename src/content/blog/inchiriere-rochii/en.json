@@ -1,0 +1,344 @@
+{
+  "slug": "dress-rental-website",
+  "title": "Dress rental website: sizes, free dates and fittings",
+  "seoTitle": "Dress rental website: sizes, dates, fittings · Zafirok",
+  "description": "How to set up a dress rental website: show sizes, charge per event, block cleaning days, book fittings by message and handle deposits and damage.",
+  "excerpt": "Give every dress its photos, sizes, a price per event and its free dates. See how to rent out 20 or 100 dresses online without promising the same one twice.",
+  "summary": [
+    "Show photos, sizes, the price for the whole event, the deposit and the free dates of every dress.",
+    "List one-of-a-kind dresses separately, with the size in the name. A style you own in several sizes can be one dress with several units.",
+    "A Saturday wedding takes a dress off the rail for five days: three with the customer and two for cleaning.",
+    "Arrange fittings by message or phone. The calendar works in whole days, with no hourly slots."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "On a dress rental website, each dress needs its own page with photos, the sizes you have, one price for the whole event and the dates when it is free. Fittings can be arranged by message, and the final size is settled in front of the mirror."
+    },
+    {
+      "type": "p",
+      "text": "The dates take the most care. A dress leaves the day before the wedding and then spends time at the cleaner's. Further down you will find a Saturday wedding worked out day by day, two ways to list sizes, and rental terms for stains and tears that you can adapt. The advice fits a shop with 100 dresses as well as one person starting a dress rental business at home with 20."
+    },
+    {
+      "type": "image",
+      "name": "rochii-desk",
+      "alt": "“Dresses for hire” page with three wedding dresses, their sizes, prices for 3 days and how many are available, plus a “Choose your dates” button",
+      "caption": "Voal is a demonstration shop with invented dresses. It uses European sizes and prices in Moldovan lei (MDL). You set your own."
+    },
+    {
+      "type": "h2",
+      "text": "What should each dress page show?"
+    },
+    {
+      "type": "p",
+      "text": "Show everything a customer would otherwise have to ask you. You can try a booking on the [demonstration site](https://demo-rochii.2-site.com/en), where nothing is real."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Photos** of the front, the back and the fabric up close.",
+        "**Sizes** you have now, and how far the dress can be altered.",
+        "**A price per event**, such as three days together, and the price of an extra day.",
+        "**The deposit** and when you return it.",
+        "**Extras**: veil, petticoat, alteration, steaming, cleaning."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "rochii-produs",
+      "alt": "Page of an emerald evening gown: sizes 36 to 42, MDL 1,200 for 3 days, MDL 200 per extra day, deposit MDL 1,000, with 12 to 14 January selected",
+      "caption": "Mondays are striped because this shop does not hand over dresses that day."
+    },
+    {
+      "type": "h2",
+      "text": "Should sizes be units of one dress, or separate dresses?"
+    },
+    {
+      "type": "p",
+      "text": "List each size separately if customers need to see free dates for their own size. On the site they pick a dress and a quantity, but **they cannot pick a unit**, so with one shared listing you assign the size."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What changes",
+        "One dress, sizes as units",
+        "A separate dress for each size"
+      ],
+      "rows": [
+        [
+          "What the customer sees",
+          "“3 of 4 available”, but not which sizes",
+          "the free dates for a size 8"
+        ],
+        [
+          "Who sets the size",
+          "you, at the fitting or when you confirm",
+          "the customer, when booking"
+        ],
+        [
+          "Best for",
+          "styles people try on anyway, bridesmaid dresses",
+          "one-of-a-kind dresses, customers from other cities"
+        ],
+        [
+          "60 styles in 2 sizes",
+          "60 items, $4 a month",
+          "120 items, $5 a month"
+        ]
+      ],
+      "caption": "Prices are for rentals on the site. The site itself is paid separately."
+    },
+    {
+      "type": "p",
+      "text": "With shared listings, confirm bookings yourself. The calendar may show a free date when only a size 14 is left. Open the booking first and check which unit it holds. You can swap it there."
+    },
+    {
+      "type": "h2",
+      "text": "How many days does a Saturday wedding take?"
+    },
+    {
+      "type": "p",
+      "text": "Five days, for a gown rented from Friday to Sunday and then cleaned for two days. The sample wedding dresses in Zafirok have three cleaning days, so one of those would be free on Thursday. Here is how the five days look for a wedding on Saturday, June 5, 2027."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Day",
+        "Where the dress is",
+        "In the calendar"
+      ],
+      "rows": [
+        [
+          "Friday, June 4",
+          "picked up, steamed, in its bag",
+          "rental day 1"
+        ],
+        [
+          "Saturday, June 5",
+          "at the wedding",
+          "rental day 2"
+        ],
+        [
+          "Sunday, June 6",
+          "returned",
+          "rental day 3"
+        ],
+        [
+          "Monday and Tuesday",
+          "cleaning and repairs",
+          "preparation, cannot be booked"
+        ],
+        [
+          "Wednesday, June 9",
+          "back on the rail",
+          "free again"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "So each dress can cover one wedding per weekend. If you are closed on Sunday but open on Monday, the dress comes back on Monday, the customer pays for a fourth day, and it is free again on Thursday."
+    },
+    {
+      "type": "sum",
+      "title": "Example: what the customer pays for one event, in dollars",
+      "rows": [
+        [
+          "Evening gown, 3 days",
+          "$140"
+        ],
+        [
+          "Alteration",
+          "$45"
+        ],
+        [
+          "Steaming at pickup",
+          "$15"
+        ],
+        [
+          "Clutch bag",
+          "$12"
+        ]
+      ],
+      "total": [
+        "Total, without the deposit",
+        "$212"
+      ],
+      "text": "A $100 deposit is taken separately at pickup. An extra day at $25 would make the gown $165. To work out your own price, see [how to set a daily rate](blog:pret-pe-zi-inchiriere)."
+    },
+    {
+      "type": "h2",
+      "text": "How do you set up dress rentals in Zafirok?"
+    },
+    {
+      "type": "p",
+      "text": "You work in “Rentals”, a module that needs the Standard Package. If you only want the website, start from “Voal”, a dress rental website template. The fields are the same, but on that site customers can really book the sample dresses, so delete those first. The pictures below come from a tool rental account."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Choose “Dresses” and set your currency",
+          "text": "Sign up through the [dress rental link](https://factory.zafirok.com/setup?type=other&modules=rentals&rentals=dresses&lang=en), pick “Dresses” and “New demo website”, then press “Set it up”. Try a few bookings with the seven sample dresses. Once you know your way around, press “Use it for real”, then “Delete them”. Next open “Settings”, “Business” and choose your currency. Prices start in Moldovan lei, and the currency locks once there is a booking."
+        },
+        {
+          "title": "Add a dress and its event price",
+          "text": "Under “Inventory”, press “Add dress”. Upload up to 8 photos and enter how many you have. For the price, choose “First days together”: 140 for 3 days, 25 for each extra day. Fill in the deposit. Create the veil, the petticoat and alterations under “Extras” with “Add extra”, then select them on the dress."
+        },
+        {
+          "title": "Name each unit after its size",
+          "text": "Open the dress in the inventory. Under “Units”, put the size in “Name” and your tag number in “Serial number”. If a dress is torn, mark it “In repair” and nobody can book it.",
+          "image": {
+            "name": "produs-bucati",
+            "alt": "Inventory page of an item with a “Units” list of four, each with a serial number, three “In use” and one “In repair”, next to a month calendar",
+            "caption": "This is a rotary hammer with units 1 to 4. For a dress, the names would be 4, 6, 8 and 10."
+          }
+        },
+        {
+          "title": "Check your days and cleaning time",
+          "text": "In “Settings”, open “Days”. An account set up for “Dresses” starts with 2 days under “Preparation after each rental”, Monday switched off, rentals of up to 14 days and bookings made from 1 to 540 days ahead. These settings stay when you delete the samples. Switch Monday on if you work then, and switch off the days you are closed. If a dress needs longer, enter its own number under “Details”, “Preparation after”. The sample wedding dresses have 3.",
+          "image": {
+            "name": "setari-zile",
+            "alt": "“Days” window with Monday to Saturday on and Sunday off, rentals from 1 to 60 days, booking up to 180 days ahead and preparation set to 0",
+            "caption": "This tool rental shop has 0 days of preparation and works on Mondays. With 2, the two days after every return close by themselves."
+          }
+        },
+        {
+          "title": "Block dates by hand",
+          "text": "If you need a dress for a photo shoot or a fitting, press a free day in “Calendar”, choose “Block the unit”, select the dates, type a reason and press “Block”.",
+          "image": {
+            "name": "inchirieri-blocheaza",
+            "alt": "“Block the unit” window for a concrete mixer, with January 5 to 7 selected and the reasons “Repair” and “Own use”",
+            "caption": "You can type your own reason, for example “Fitting, Anna”."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How do customers book a fitting?"
+    },
+    {
+      "type": "p",
+      "text": "By message, because the rental calendar has no hourly appointments. A customer can write in the “Message” field when sending a booking, or use your [contact form](blog:formular-de-contact), where you also ask for the event date and size."
+    },
+    {
+      "type": "image",
+      "name": "rezervare-pas",
+      "alt": "“Your details” step with name, phone, email, “Message (optional)”, cash or bank transfer, the deposit and a box for the rental conditions",
+      "caption": "The same step at a tool rental shop. For dresses, the message holds the size and a good day for the fitting."
+    },
+    {
+      "type": "p",
+      "text": "A request holds the dates for 48 hours unless you change that limit. Reply within that time with something like this:"
+    },
+    {
+      "type": "template",
+      "title": "Reply to a dress request",
+      "text": "Hi [name],\nThe [dress name] is free for [event date].\nCan you come for a fitting on [day, time] at [address]? It takes about [number] minutes.\nPlease bring the shoes you plan to wear, so we can mark the length.\nIf it fits, I will confirm your booking from [pickup date] to [return date]. The price is [amount]. The [amount] deposit is paid at pickup and returned after we check the dress.\n[Your name, phone]"
+    },
+    {
+      "type": "h2",
+      "text": "What should the terms say about stains, tears and the deposit?"
+    },
+    {
+      "type": "p",
+      "text": "Separate ordinary cleaning from damage before anyone books. Put the text in “Settings”, “Terms”. The customer checks a box to accept it before sending the booking."
+    },
+    {
+      "type": "template",
+      "title": "Dress rental terms, fill in the gaps",
+      "text": "1. The price covers [3] days. Pickup day and return day both count.\n2. The size is chosen at a fitting, at least [3] days before pickup.\n3. The deposit shown for each dress is paid at pickup and returned within [number] days after we check the dress.\n4. Please do not wash, iron or alter the dress at home.\n5. Our cleaning covers ordinary stains. For burns, paint and tears, you pay the repair estimate, up to [amount].\n6. Each late day costs the extra-day price shown for the dress. If you are delayed, call us at once, because another customer may be waiting for the dress.\n7. Cancellation: [the rule agreed with your lawyer]."
+    },
+    {
+      "type": "p",
+      "text": "Take rule 7 to a lawyer. In the EU, consumers can usually withdraw from a contract made online within 14 days, and dress rental is not named among the exceptions in [Directive 2011/83](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927), article 16. Where they have this right, the site has also needed a two-step withdrawal function since June 2026 (article 11a), and Zafirok sites do not have it yet. UK [official guidance](https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales) does not name dress rental among its exceptions either. Both sources were checked on January 1, 2027. There is a full agreement and a handover sheet in our article on [rental agreements and deposits](blog:contract-si-garantie-inchiriere)."
+    },
+    {
+      "type": "h2",
+      "text": "How do you photograph dresses so they match?"
+    },
+    {
+      "type": "p",
+      "text": "Shoot every dress against the same wall, in the same light, with the mannequin on the same spot. Otherwise people notice the wallpaper first."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Steam the dress and pin it to fit the mannequin.",
+        "Work in daylight near a window, without flash.",
+        "Take four pictures: front, back, side and a close-up of the fabric.",
+        "Put the front view first, with the whole hem in the frame."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What does a dress rental website cost per year?"
+    },
+    {
+      "type": "p",
+      "text": "For 60 dresses with card payment, it comes to $72 a year, plus your domain and the card provider's fees. Only dresses shown on the site count. Units and extras do not."
+    },
+    {
+      "type": "sum",
+      "title": "Example: 60 dresses, one language, card payment",
+      "rows": [
+        [
+          "The site",
+          "$12"
+        ],
+        [
+          "Rentals, 51 to 100 items: $4 × 12 months",
+          "$48"
+        ],
+        [
+          "Card payment: $1 × 12 months",
+          "$12"
+        ]
+      ],
+      "total": [
+        "Per year, without a domain",
+        "$72"
+      ],
+      "text": "To manage bookings in the Zafirok program as well, add the Standard Package: $9 × 12 = $108, or $180 a year in total. It includes one administrator, and each employee adds $3 a month. Zafirok prices on January 1, 2027."
+    },
+    {
+      "type": "note",
+      "title": "Limits to plan around",
+      "text": "The calendar has no hourly slots for fittings and no separate weekend price. A card payment covers the whole rental at once, so a deposit or a part payment cannot be taken by card. No reminder goes out before pickup."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Does this work as a costume rental website?",
+      "answer": "Yes. Choose “Something else” when asked what you rent out and add costumes the same way, with sizes as units or as separate items. List every part of the set in the description, such as hat, belt and gloves, and go through it when the costume comes back."
+    },
+    {
+      "question": "Can I upload all my dresses from a spreadsheet?",
+      "answer": "Yes, with “Import” under “Inventory”, once your company has a site. The table has columns for the price per day and for the prices from 3, 7 and 14 days, which are saved as discounts. Set the single price for the first three days afterwards, dress by dress."
+    },
+    {
+      "question": "Can five bridesmaids rent the same style?",
+      "answer": "Yes, if it is one dress with at least five free units. The customer chooses a quantity of 5 and writes the sizes in the message. You assign the right unit to each person."
+    },
+    {
+      "question": "Will my dresses show up on Google?",
+      "answer": "They can, once the site has your own domain. The starting address, which ends in 2-site.com, is not listed. Each dress has its own page, so give it a plain name such as “Long green satin evening gown, size 8”."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Directive 2011/83/EU, articles 11a and 16",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011L0083-20260927"
+    },
+    {
+      "title": "Business Companion, Consumer contracts: distance sales",
+      "url": "https://www.businesscompanion.info/en/quick-guides/distance-sales/consumer-contracts-distance-sales"
+    }
+  ],
+  "action": {
+    "title": "Try it with seven sample dresses",
+    "text": "Create an account, choose “Dresses” and book a Saturday wedding in the demo. Add your own dresses when the photos are ready.",
+    "label": "Start with dresses"
+  }
+}

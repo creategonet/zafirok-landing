@@ -7,12 +7,14 @@ import { Logo } from "./Logo";
 import { IconMenu, IconX } from "./icons";
 import { ThemeButton } from "./ThemeButton";
 import { rememberLanguage, useLanguage } from "./LanguageProvider";
+import { blogCopy } from "@/lib/blog/copy";
 import { homeCopy } from "@/lib/home-copy";
-import { languageNames, languages, localizedPath, pathWithoutLanguage } from "@/lib/i18n";
+import { languageNames, languages, localizedPath, pathWithoutLanguage, type Language } from "@/lib/i18n";
 
 const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
-export function Navbar() {
+/** `paths`: adresele paginii în fiecare limbă, când diferă (articolele au adresa în limba lor). */
+export function Navbar({ paths }: { paths?: Record<Language, string> }) {
   const { language, t, href } = useLanguage();
   const page = pathWithoutLanguage(usePathname());
   const [open, setOpen] = useState(false);
@@ -21,6 +23,7 @@ export function Navbar() {
     { href: "/#domenii", label: c.fields },
     { href: "/#module", label: c.modules },
     { href: "/#preturi", label: c.prices },
+    { href: "/blog", label: blogCopy[language].nav },
     { href: "/contact", label: c.contact },
   ];
 
@@ -38,7 +41,7 @@ export function Navbar() {
       {languages.map((code) => (
         <a
           key={code}
-          href={localizedPath(page, code)}
+          href={paths?.[code] ?? localizedPath(page, code)}
           hrefLang={code}
           lang={code}
           aria-label={languageNames[code]}
@@ -58,15 +61,15 @@ export function Navbar() {
         <Link href={href("/")} aria-label={t("Zafirok, pagina principală")} className={`shrink-0 rounded ${FOCUS}`}>
           <Logo />
         </Link>
-        <nav className="hidden items-center gap-7 md:flex" aria-label={t("Meniu principal")}>
+        <nav className="hidden items-center gap-6 lg:flex xl:gap-7" aria-label={t("Meniu principal")}>
           {links.map((link) => (
             <Link key={link.href} href={href(link.href)} className={`rounded py-2 font-bold text-ink transition-colors hover:text-accent ${FOCUS}`}>
               {link.label}
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-2 md:gap-4">
-          <div className="hidden items-center gap-1 md:flex">
+        <div className="flex items-center gap-1 min-[360px]:gap-2 lg:gap-4">
+          <div className="hidden items-center gap-1 lg:flex">
             {languageLinks("h-9 min-w-9 px-2")}
             <ThemeButton className={`size-10 justify-center ${FOCUS}`} />
           </div>
@@ -78,14 +81,14 @@ export function Navbar() {
             onClick={() => setOpen((value) => !value)}
             aria-expanded={open}
             aria-label={open ? t("Închide meniul") : t("Deschide meniul")}
-            className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-xl text-ink md:hidden ${FOCUS}`}
+            className={`flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-xl text-ink lg:hidden ${FOCUS}`}
           >
             {open ? <IconX className="size-6" /> : <IconMenu className="size-6" />}
           </button>
         </div>
       </div>
       {open ? (
-        <nav aria-label={t("Meniu mobil")} className="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-line px-5 pt-2 pb-4 md:hidden">
+        <nav aria-label={t("Meniu mobil")} className="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-line px-5 pt-2 pb-4 lg:hidden">
           <ul>
             {links.map((link) => (
               <li key={link.href}>

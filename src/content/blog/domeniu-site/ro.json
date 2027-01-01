@@ -1,0 +1,398 @@
+{
+  "slug": "domeniu-pentru-site",
+  "title": "Domeniu pentru site: cum alegi numele și cum îl legi",
+  "seoTitle": "Domeniu pentru site: cum îl alegi și cum îl legi · Zafirok",
+  "description": "Ce extensie alegi, cum verifici un nume, cât costă pe an un domeniu .md sau .ro și ce două înregistrări DNS scrii ca să-ți deschidă site-ul.",
+  "excerpt": "Un domeniu bun se înțelege spus o singură dată la telefon. Vezi cum îl alegi, cât costă pe an și cum îl legi de site, cu poze ale paginilor pe care le deschizi.",
+  "summary": [
+    "Alegi **.md** pentru clienți din Moldova, **.ro** pentru România și **.com** dacă vinzi în mai multe țări.",
+    "Un .md costă 450 de lei pe an la nic.md, un .ro costă 12 euro + TVA la RoTLD.",
+    "Un .com cumpărat pe crelto.com se leagă singur de site-ul din Zafirok. Un .md sau un .ro nu se vinde acolo: îl iei de la registru și scrii două înregistrări DNS.",
+    "Treci domeniul pe firma ta și pe emailul tău, apoi îl prelungești în fiecare an."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un domeniu pentru site e adresa pe care o scrie omul ca să ajungă la tine, de exemplu firma-ta.md. Alege un nume scurt, care se înțelege spus o dată la telefon, cu extensia țării în care ai clienții: .md în Moldova, .ro în România, .com dacă vinzi în mai multe țări. Se plătește pe an."
+    },
+    {
+      "type": "p",
+      "text": "De site îl legi în două feluri. Un .com, .net sau .shop îl poți cumpăra pe crelto.com și se leagă singur. Un .md sau un .ro nu se vinde acolo: îl iei de la registrul țării și scrii două înregistrări DNS, la fel ca pentru orice domeniu pe care îl ai deja. De aici durează de la câteva minute la câteva ore până când site-ul se deschide la adresa ta."
+    },
+    {
+      "type": "h2",
+      "text": "De ce îți trebuie un domeniu al tău"
+    },
+    {
+      "type": "p",
+      "text": "Fără domeniu propriu, un site făcut în Zafirok nu apare în Google. Adresa primită la publicare, care se termină în 2-site.com, o folosești cât lucrezi: îi arăți cuiva site-ul, încerci formularul."
+    },
+    {
+      "type": "p",
+      "text": "Mai e un motiv. Adresa ajunge pe mașină, pe cărțile de vizită și pe facturi. Dacă domeniul e pe numele tău, poți face mâine alt site, cu alt program sau cu un studio, iar ce ai tipărit rămâne bun."
+    },
+    {
+      "type": "h2",
+      "text": "Ce extensie alegi: .md, .ro, .com sau .eu"
+    },
+    {
+      "type": "p",
+      "text": "Dacă ai clienți într-o singură țară, ia extensia acelei țări. [Google spune](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) că extensia contează numai când vrei oamenii dintr-o anumită țară, și nici atunci prea mult, iar cuvintele puse în numele domeniului nu au aproape niciun efect. Deci nu plăti în plus pentru o adresă ca montaj-aer-conditionat-ieftin."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Extensia",
+        "Când o alegi",
+        "Cine o poate lua",
+        "Prețul oficial pe an"
+      ],
+      "rows": [
+        [
+          ".md",
+          "Clienții sunt în Moldova",
+          "Orice persoană sau firmă, din orice țară",
+          "450 de lei"
+        ],
+        [
+          ".ro",
+          "Clienții sunt în România",
+          "Orice persoană sau firmă, din orice țară",
+          "12 euro + TVA"
+        ],
+        [
+          ".com",
+          "Vinzi în mai multe țări",
+          "Oricine, printr-un vânzător de domenii",
+          "Diferă de la un vânzător la altul"
+        ],
+        [
+          ".eu",
+          "Vinzi în Uniunea Europeană",
+          "Cetățeni ai UE, oriunde locuiesc, plus rezidenți și firme din UE",
+          "Diferă de la un vânzător la altul"
+        ]
+      ],
+      "caption": "Verificat la 1 ianuarie 2027. La .eu intră și Islanda, Liechtenstein și Norvegia."
+    },
+    {
+      "type": "p",
+      "text": "Datele vin de la registrele oficiale: [nic.md](https://nic.md/ro/faq/), [RoTLD](https://www.rotld.ro/prices/) și [EURid](https://eurid.eu/en/knowledge-centre/rules-for-eu-domains/). Alți vânzători pot cere alt preț. Uită-te mereu la prețul de prelungire, cel pe care îl plătești din al doilea an."
+    },
+    {
+      "type": "h2",
+      "text": "Cum alegi un nume bun de domeniu"
+    },
+    {
+      "type": "p",
+      "text": "Un nume bun trece proba telefonului: îl spui o dată, iar omul îl scrie corect fără să te întrebe nimic. Ia trei variante și trece-le pe toate prin lista asta."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Dictează-l** cuiva din afara firmei și roagă-l să ți-l trimită în scris. Dacă a greșit, vor greși și clienții.",
+        "**Unul sau două cuvinte.** Registrul .md primește de la 2 la 63 de caractere: litere latine, cifre și cratimă, fără diacritice.",
+        "**Fără cratimă**, dacă se poate. „Clima, minus, nord” se dictează greu.",
+        "**Fără litere cu două variante**: c și k, i și y, ș și sh.",
+        "**Fără preț, stradă sau model** în nume. Te muți, mărești prețul, iar adresa rămâne.",
+        "**Caută-l** pe Google, Facebook și Instagram. Dacă îl folosește altcineva cu aceeași meserie, alege altul. Un domeniu înregistrat nu îți dă drepturi asupra mărcii, scrie în [regulile RoTLD](https://www.rotld.ro/reguli-de-inregistrare/)."
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Varianta",
+        "Ce arată proba telefonului"
+      ],
+      "rows": [
+        [
+          "climanord.md",
+          "Două cuvinte scurte, care se scriu cum se aud"
+        ],
+        [
+          "klimanord.md",
+          "„Cu c sau cu k?”"
+        ],
+        [
+          "clima-nord-montaj-chisinau.md",
+          "Trei cratime de dictat și un oraș din care poate ieși firma"
+        ],
+        [
+          "montajieftin.md",
+          "Ce faci cu adresa când mărești prețurile?"
+        ]
+      ],
+      "caption": "Exemplu pentru o firmă inventată, Clima Nord."
+    },
+    {
+      "type": "p",
+      "text": "Înainte de plată, citește numele literă cu literă. [Regulile nic.md](https://nic.md/img/legal/Reguli_inregistrare_nume_subdomen_md.pdf) spun că numele nu se mai schimbă după înregistrare, iar banii nu se returnează."
+    },
+    {
+      "type": "h2",
+      "text": "Cum cumperi un domeniu care se leagă singur de site"
+    },
+    {
+      "type": "p",
+      "text": "Apeși „Cumpără un domeniu” în Zafirok, îl alegi și îl plătești pe crelto.com, iar legătura se face fără să scrii vreo înregistrare. Ai nevoie acolo de un cont separat de cel din Zafirok."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Apeși „Cumpără un domeniu”",
+          "text": "Butonul e în modulul „Site”, lângă fiecare site fără domeniu, și în fereastra de după publicare. Îl folosește administratorul firmei, din browser, nu din aplicația de telefon. Se deschide crelto.com într-o filă nouă.",
+          "image": {
+            "name": "modul-site-publicat-lista",
+            "alt": "Lista „Site-urile firmei” cu două site-uri publicate, fiecare cu butoanele „Editează” și „Cumpără un domeniu”",
+            "caption": "Firma și site-urile din poze sunt un exemplu."
+          }
+        },
+        {
+          "title": "Cauți numele și vezi prețul",
+          "text": "Prețul pe an apare înainte de plată și depinde de extensie. La 1 ianuarie 2027 găsești acolo .com, .net, .org, .shop, .store și altele. Extensiile .md, .ro și .eu nu se vând acolo: pentru ele urmezi pașii din secțiunea următoare."
+        },
+        {
+          "title": "Scrii datele adevărate ale titularului",
+          "text": "Nume, email, telefon, țară și adresă. Verifică încă o dată numele domeniului: după înregistrare nu se mai anulează și nu se rambursează."
+        },
+        {
+          "title": "Deschizi emailul de confirmare",
+          "text": "După cumpărare poți primi un email în care confirmi adresa. Îl trimite registrarul, firma prin care se înregistrează domeniul, sau partenerul ei, deci la expeditor poate să nu scrie Crelto. Caută-l și în spam și confirmă în 15 zile, altfel [domeniul poate fi suspendat](https://www.icann.org/resources/pages/registration-data-accuracy-obligations-gdpr-2021-06-14-en)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum legi un domeniu pe care îl ai deja"
+    },
+    {
+      "type": "p",
+      "text": "Scrii domeniul în Zafirok, primești două înregistrări DNS și le pui la firma de unde l-ai cumpărat. Ține la îndemână contul de la acea firmă."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Deschizi pagina domeniului",
+          "text": "În fereastra de după publicare apeși „Am domeniul în altă parte”. Mai târziu intri din editor: „Mai multe acțiuni”, apoi „Domeniu”.",
+          "image": {
+            "name": "publicat",
+            "alt": "Fereastra „Site-ul e publicat”, cu adresa site-ului, „Cumpără un domeniu” și „Am domeniul în altă parte”",
+            "caption": "Jos, lângă „Deschide site-ul”, e linkul pentru un domeniu cumpărat în altă parte."
+          }
+        },
+        {
+          "title": "Scrii domeniul",
+          "text": "La „Domeniul tău” îl scrii fără https://, de exemplu brutaria.md, și apeși „Leagă domeniul”.",
+          "image": {
+            "name": "domeniu",
+            "alt": "Pagina „Domeniu propriu” cu butonul „Cumpără un domeniu”, câmpul „Domeniul tău” și butonul „Leagă domeniul”",
+            "caption": "Pe aceeași pagină faci oricare dintre cele două: sus cumperi, mai jos legi."
+          }
+        },
+        {
+          "title": "Copiezi cele două înregistrări",
+          "text": "Apare tabelul „Înregistrările DNS”. Lângă fiecare valoare e un buton de copiere.",
+          "image": {
+            "name": "domeniu-inregistrari",
+            "alt": "Starea „Așteptăm înregistrările DNS”, butonul „Verifică acum” și tabelul cu rândurile A și CNAME",
+            "caption": "Valorile din poză sunt un exemplu. Le copiezi pe cele din pagina ta."
+          }
+        },
+        {
+          "title": "Le scrii la firma domeniului",
+          "text": "Intri în contul de acolo și cauți „DNS” sau „Zona DNS”. Adaugi cele două rânduri. Dacă domeniul are deja alte înregistrări A, le ștergi. Dacă vezi numai câmpuri pentru servere de nume (NS), citește partea de sub tabel."
+        },
+        {
+          "title": "Te întorci și apeși „Verifică acum”",
+          "text": "Conexiunea securizată (https) pornește singură. Când citești „Domeniul funcționează”, site-ul se deschide la adresa ta."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Tip",
+        "Nume",
+        "Valoare",
+        "Ce face"
+      ],
+      "rows": [
+        [
+          "A",
+          "@",
+          "Adresa din cifre, arătată în pagina ta",
+          "firma-ta.md deschide site-ul"
+        ],
+        [
+          "CNAME",
+          "www",
+          "Adresa ta care se termină în 2-site.com",
+          "www.firma-ta.md deschide același site"
+        ]
+      ],
+      "caption": "@ înseamnă domeniul însuși. Unele firme cer câmpul gol sau domeniul scris întreg."
+    },
+    {
+      "type": "note",
+      "title": "Ai deja email pe domeniu?",
+      "text": "Lasă înregistrările MX cum sunt, ele țin emailul. Zafirok nu le cere și nu le atinge. Căsuțe de email pe domeniu nu facem: pentru o adresă ca nume@firma-ta.md iei serviciul de la un furnizor de email."
+    },
+    {
+      "type": "h3",
+      "text": "Dacă domeniul e luat direct de la nic.md sau RoTLD"
+    },
+    {
+      "type": "p",
+      "text": "Află înainte de plată unde vei scrie rândurile A și CNAME. La înregistrarea unui .md, [ghidul nic.md](https://nic.md/img/ghid_nic_md_ro.pdf) cere numele a două servere (NS), pe care le dă o firmă de găzduire. Cele două rânduri se scriu în tabelul DNS de la firma aceea sau la un serviciu de DNS. Întreabă așa: „Primesc un tabel DNS în care pot adăuga eu o înregistrare A și una CNAME?” Serverele le schimbi apoi [din contul tău de pe nic.md](https://nic.md/ro/faq/), iar la .ro [din „Administrare On-Line”](https://www.rotld.ro/faq-general-questions/), pe rotld.ro. Nic.md scrie că o schimbare se răspândește în cel mult 6 ore, RoTLD vorbește de cel mult 24."
+    },
+    {
+      "type": "h2",
+      "text": "Ce înseamnă „Așteptăm înregistrările DNS”"
+    },
+    {
+      "type": "p",
+      "text": "Programul nu vede încă cele două rânduri la domeniul tău. Verifică singur la câteva minute, timp de trei zile. Apoi se oprește, iar după ce îndrepți ceva apeși tu „Verifică acum”."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce scrie în pagină",
+        "Ce faci"
+      ],
+      "rows": [
+        [
+          "Nu am găsit încă înregistrările domeniului.",
+          "Aștepți câteva ore. Dacă mesajul rămâne, vezi dacă ai salvat rândurile și dacă le-ai scris la firma potrivită."
+        ],
+        [
+          "Domeniul are mai multe înregistrări A.",
+          "Păstrezi una, cea din tabel. Pe celelalte le ștergi."
+        ],
+        [
+          "Lipsește înregistrarea CNAME pentru www.",
+          "O adaugi. Fără ea, adresa cu www nu se deschide."
+        ],
+        [
+          "Domeniul se conectează",
+          "Nimic. Durează de obicei 1-3 minute."
+        ]
+      ],
+      "caption": "Dacă folosești Cloudflare, lasă înregistrările pe „DNS only” până când domeniul merge."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă un domeniu și ce se întâmplă dacă uiți să-l plătești"
+    },
+    {
+      "type": "p",
+      "text": "Domeniul se plătește în fiecare an, separat de site. Uite un exemplu pe trei ani, cu prețul registrului .md și cu un site de o pagină în Zafirok."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: site cu domeniu .md, pe trei ani",
+      "rows": [
+        [
+          "Domeniul .md, 450 de lei × 3",
+          "1.350 de lei"
+        ],
+        [
+          "Site-ul, 12 $ × 3",
+          "36 $"
+        ]
+      ],
+      "total": [
+        "Total pe trei ani",
+        "1.350 de lei și 36 $"
+      ],
+      "text": "Calcul cu prețurile de la 1 ianuarie 2027, fără alte opțiuni pornite."
+    },
+    {
+      "type": "p",
+      "text": "Celelalte cheltuieli, de la texte la funcții în plus, sunt în articolul [cât costă un site](blog:cat-costa-un-site)."
+    },
+    {
+      "type": "p",
+      "text": "Dacă uiți de un .md, ai 30 de zile după expirare. În primele 5 domeniul mai merge, în următoarele 25 e oprit. Apoi îl poate înregistra oricine, la fel ca pe un nume nou. Registrul te anunță cu 30 de zile înainte de expirare și scrie [pe emailul administrativ și pe cel de facturare](https://nic.md/img/legal/Reguli_inregistrare_nume_subdomen_md.pdf). Domeniile luate de pe crelto.com se prelungesc din contul de acolo."
+    },
+    {
+      "type": "h2",
+      "text": "Pe numele cui treci domeniul"
+    },
+    {
+      "type": "p",
+      "text": "Pe firma ta și pe un email pe care îl citești, chiar dacă site-ul îl face altcineva. La .md, datele domeniului se schimbă numai cu confirmare de pe emailul administrativ, scrie în [ghidul nic.md](https://nic.md/img/ghid_nic_md_ro.pdf). Deci emailul acela trebuie să fie al tău."
+    },
+    {
+      "type": "template",
+      "title": "Mesaj pentru cine îți ține acum domeniul",
+      "text": "Bună ziua,\n\nVă rog să treceți domeniul [firma-ta.md] pe firma [numele firmei], cu emailul [emailul tău] la contactul administrativ și la facturare.\n\nVă rog să-mi scrieți și:\n- la ce firmă e înregistrat domeniul;\n- când expiră;\n- unde se schimbă înregistrările DNS.\n\nMulțumesc,\n[numele tău, telefonul]"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot lega un subdomeniu, ca magazin.firma-ta.md?",
+      "answer": "Da. Îl scrii la fel, la „Domeniul tău”. În locul celor două rânduri apare unul singur, de tip CNAME."
+    },
+    {
+      "question": "Pot pune două domenii pe același site?",
+      "answer": "Un site din Zafirok are un singur domeniu. Pe al doilea îl poți trimite spre primul din contul firmei unde l-ai cumpărat, dacă oferă redirecționare."
+    },
+    {
+      "question": "Ce se întâmplă cu adresa de pe 2-site.com?",
+      "answer": "Rămâne și duce vizitatorii la domeniul tău. Linkurile pe care le-ai trimis deja merg mai departe."
+    },
+    {
+      "question": "Când apare site-ul în Google după ce leg domeniul?",
+      "answer": "Google scrie că ajunge la o pagină în [câteva zile sau câteva săptămâni](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) și nu promite că o va arăta. Din Search Console poți trimite o cerere de indexare."
+    },
+    {
+      "question": "Pot muta mai târziu domeniul pe alt site?",
+      "answer": "Da. Apeși „Scoate domeniul”, apoi schimbi înregistrările la firma domeniului. Pe cele vechi le ștergi tu, Zafirok nu are acces acolo."
+    }
+  ],
+  "sources": [
+    {
+      "title": "nic.md: întrebări frecvente despre domeniile .md",
+      "url": "https://nic.md/ro/faq/"
+    },
+    {
+      "title": "nic.md: regulile de înregistrare (PDF)",
+      "url": "https://nic.md/img/legal/Reguli_inregistrare_nume_subdomen_md.pdf"
+    },
+    {
+      "title": "nic.md: ghid practic (PDF)",
+      "url": "https://nic.md/img/ghid_nic_md_ro.pdf"
+    },
+    {
+      "title": "RoTLD: prețurile domeniilor .ro",
+      "url": "https://www.rotld.ro/prices/"
+    },
+    {
+      "title": "RoTLD: reguli de înregistrare",
+      "url": "https://www.rotld.ro/reguli-de-inregistrare/"
+    },
+    {
+      "title": "RoTLD: întrebări generale",
+      "url": "https://www.rotld.ro/faq-general-questions/"
+    },
+    {
+      "title": "EURid: cine poate înregistra un .eu",
+      "url": "https://eurid.eu/en/knowledge-centre/rules-for-eu-domains/"
+    },
+    {
+      "title": "Google: ghidul SEO pentru începători",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google: cererea de indexare",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl"
+    }
+  ],
+  "action": {
+    "title": "Întâi site-ul, apoi domeniul",
+    "text": "Faci prima variantă, o publici pe adresa primită și legi domeniul când îți place ce vezi. Primele 3 zile după publicare sunt gratuite.",
+    "label": "Creează site-ul"
+  }
+}

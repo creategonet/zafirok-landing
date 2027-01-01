@@ -1,0 +1,332 @@
+{
+  "slug": "termeni-si-conditii-magazin-online",
+  "title": "Termeni, livrare și retur: textele unui magazin online",
+  "seoTitle": "Termeni și condiții magazin online: modele de text · Zafirok",
+  "description": "Ce scrii la livrare, retur și termeni, cu modele de copiat, termenul de 14 zile, cine plătește returul și în cât timp dai banii înapoi.",
+  "excerpt": "Modele scurte pentru livrare și retur, gata de completat, cu regulile din Moldova și Uniunea Europeană lângă ele: 14 zile, cine plătește returul și când se întorc banii.",
+  "summary": [
+    "La **livrare** scrii cât costă, în câte zile ajunge, unde livrezi și ce face cumpărătorul dacă a primit ceva spart.",
+    "La **retur** dai cel puțin 14 zile de la primire. Banii îi întorci în cel mult 14 zile de la anunț, cu livrarea standard inclusă.",
+    "**Cine plătește trimiterea înapoi** trebuie spus înainte de comandă. Dacă nu scrii, plătești tu.",
+    "În Zafirok, textele de bază sunt deja pe site. Tu le citești și adaugi regulile tale."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Cumpărătorul vrea să știe trei lucruri înainte să comande: cum ajunge produsul la el, cum îl dă înapoi și în ce condiții cumpără. Pui câte o pagină pentru fiecare. Termenii și condițiile unui magazin online pot fi scurți, cât timp răspund cu cifre, adrese și zile."
+    },
+    {
+      "type": "p",
+      "text": "Copiază de aici modelele pentru livrare și retur și completează locurile goale. Lângă ele sunt regulile din Moldova și din Uniunea Europeană, verificate la 1 ianuarie 2027. Înainte să publici, arată-i unui jurist textele finale."
+    },
+    {
+      "type": "h2",
+      "text": "Ce trebuie să afle cumpărătorul din fiecare pagină"
+    },
+    {
+      "type": "p",
+      "text": "Fiecare pagină are câteva întrebări ale ei. Dacă un prieten care nu-ți cunoaște magazinul găsește răspunsurile într-un minut, textul e bun."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Pagina",
+        "Întrebările cumpărătorului",
+        "Ce scrii"
+      ],
+      "rows": [
+        [
+          "Livrare",
+          "Cât costă? Când ajunge? Livrați la mine? Ce fac dacă a venit spart?",
+          "Prețul, zilele, zonele, pașii la primire"
+        ],
+        [
+          "Retur",
+          "În câte zile mă pot răzgândi? Unde trimit? Cine plătește? Când primesc banii?",
+          "Termenul, adresa, costul, data banilor"
+        ],
+        [
+          "Termeni și condiții",
+          "Cine vinde? Când e comanda acceptată? Cui mă plâng?",
+          "Datele firmei, confirmarea, reclamațiile"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "name": "pagina-livrare-publica",
+      "alt": "Pagina „Livrare” pe site-ul Lut și Foc: curier 60 MDL, livrare gratuită de la 1.000 MDL, termen 1-3 zile lucrătoare, plată și contacte",
+      "caption": "Pagina de livrare așa cum o vede cumpărătorul. Atelierul de ceramică și sumele din capturi sunt un exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Politica de livrare: ce scrii, cu model"
+    },
+    {
+      "type": "p",
+      "text": "Scrii prețul, termenul, zonele și ce se întâmplă la ușă. Primele două le completezi în setările magazinului și ajung singure în pagină; restul îl adaugi tu."
+    },
+    {
+      "type": "image",
+      "name": "magazin-livrare",
+      "alt": "Fila „Livrare” din magazin: costul livrării 60 MDL, livrare gratuită de la 1000 MDL, ridicare personală și termen de 1-3 zile lucrătoare",
+      "caption": "„Magazin”, fila „Livrare”. Apeși „Salvează”, apoi publici, iar cifrele apar în pagina „Livrare”."
+    },
+    {
+      "type": "p",
+      "text": "Pune termenul pe care îl poți ține și într-o săptămână aglomerată. În Moldova, dacă nu ați stabilit altceva, predai bunul în cel mult 30 de zile ([Codul civil, art. 1158](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro)). Cât timp coletul e la curierul ales de tine, paguba e a ta: riscul trece la cumpărător abia când primește coletul (art. 1159)."
+    },
+    {
+      "type": "template",
+      "title": "Model: politica de livrare",
+      "text": "UNDE LIVRĂM\nLivrăm în [toată Moldova / orașele ...]. Nu livrăm în [...].\n\nCÂND PLEACĂ COMANDA\nComenzile confirmate până la ora [14:00], de luni până vineri, pleacă [în aceeași zi]. Celelalte pleacă în următoarea zi lucrătoare.\n\nCURIERUL\nCurierul te sună înainte. Dacă nu te găsește, [revine a doua zi / lasă coletul la punctul ...].\n\nRIDICARE PERSONALĂ\nDe la [adresa], [zilele și orele], după ce îți scriem că e gata.\n\nLA PRIMIRE\nUită-te la colet în fața curierului. Dacă ceva lipsește sau e spart, fă o poză și scrie-ne la [email sau telefon], cu numărul comenzii. Îți trimitem alt produs sau îți dăm banii înapoi, pe cheltuiala noastră."
+    },
+    {
+      "type": "h2",
+      "text": "Politica de retur: ce cere legea"
+    },
+    {
+      "type": "p",
+      "text": "Un consumator care a cumpărat online se poate răzgândi în 14 zile de la primire, fără explicații, iar tu îi dai banii înapoi. Regula e aceeași în Moldova și în România, unde se aplică directiva europeană."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Regula",
+        "Moldova, Codul civil",
+        "Directiva 2011/83/UE"
+      ],
+      "rows": [
+        [
+          "14 zile de la primirea bunurilor",
+          "art. 1060",
+          "art. 9"
+        ],
+        [
+          "Cumpărătorul te anunță clar, fără să dea un motiv",
+          "art. 1053",
+          "art. 11"
+        ],
+        [
+          "Tu returnezi banii în 14 zile de la anunț, inclusiv livrarea standard",
+          "art. 1057, 1063",
+          "art. 13"
+        ],
+        [
+          "Poți aștepta produsul sau dovada trimiterii",
+          "art. 1063",
+          "art. 13"
+        ],
+        [
+          "El trimite produsul în 14 zile de la anunț",
+          "art. 1064",
+          "art. 14"
+        ],
+        [
+          "El plătește trimiterea înapoi, dacă i-ai spus înainte",
+          "art. 1064",
+          "art. 14"
+        ],
+        [
+          "Dacă nu l-ai informat, termenul crește cu 12 luni",
+          "art. 1061",
+          "art. 10"
+        ]
+      ],
+      "caption": "Textele întregi: [Codul civil al Moldovei](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro) și [directiva, versiunea consolidată](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927)."
+    },
+    {
+      "type": "p",
+      "text": "Simpla trimitere înapoi a coletului nu e de ajuns în Moldova: cumpărătorul trebuie să spună clar că renunță. De aceea pune pe pagină o adresă de email și mesajul-model de mai jos. Legea îți cere să-i dai și formularul standard de renunțare, din [anexa 6 la Legea 1125/2002](https://www.legis.md/cautare/getResults?doc_id=150208&lang=ro). Cumpărătorul alege: formularul sau orice mesaj clar (Codul civil, art. 1015 și 1062)."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: cât dai înapoi",
+      "rows": [
+        [
+          "Produsele din comandă",
+          "820 de lei"
+        ],
+        [
+          "Livrarea standard, plătită de cumpărător",
+          "60 de lei"
+        ]
+      ],
+      "total": [
+        "Îi dai înapoi",
+        "880 de lei"
+      ],
+      "text": "Te anunță pe 10 februarie, deci banii ajung la el cel târziu pe 24 februarie. Dacă ar fi ales o livrare rapidă de 150 de lei, i-ai da tot 880: diferența de 90 de lei nu se returnează."
+    },
+    {
+      "type": "h3",
+      "text": "Ce produse nu se pot returna"
+    },
+    {
+      "type": "p",
+      "text": "Legea scoate din regulă câteva feluri de produse. Scrie pe pagină numai excepțiile care se potrivesc cu marfa ta (Codul civil, art. 1065; directiva, art. 16):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "cele făcute la comandă sau personalizate, de exemplu o cană cu un nume pe ea;",
+        "cele care se strică repede, cum sunt florile sau prăjiturile;",
+        "cele sigilate din motive de igienă, dacă sigiliul a fost rupt;",
+        "discurile și programele sigilate, după ce au fost deschise."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "O simplă reducere de preț nu e o excepție. Produsele la ofertă se returnează la fel ca celelalte."
+    },
+    {
+      "type": "template",
+      "title": "Model: politica de retur",
+      "text": "CÂT TIMP AI\nAi 14 zile de la primirea coletului ca să renunți la cumpărătură. Nu trebuie să ne spui de ce.\nNu primim înapoi: [produsele făcute la comandă], [...].\n\nCE FACI\n1. Scrie-ne la [email] sau la [telefon]: numele, numărul comenzii și ce returnezi.\n2. Îți confirmăm în [o zi lucrătoare].\n3. Trimite produsul în cel mult 14 zile de la mesaj, la: [numele, adresa, telefonul].\nPoți scoate produsul din cutie și îl poți verifica, așa cum ai face într-un magazin.\n\nCINE PLĂTEȘTE TRIMITEREA\n[O plătești tu / O plătim noi.] Dacă am greșit produsul sau a venit cu defect, plătim noi.\n\nBANII\nÎți dăm înapoi prețul și livrarea standard în cel mult 14 zile de la mesajul tău, la fel cum ai plătit. Dacă ai plătit în numerar, spune-ne dacă vrei banii prin transfer. Putem aștepta până primim produsul sau dovada că l-ai trimis.\n\nPRODUS CU DEFECT\nAi garanția legală de conformitate: [2 ani de la livrare]. Scrie-ne și trimite o poză."
+    },
+    {
+      "type": "p",
+      "text": "Perioada garanției o completezi după marfă. În Moldova, vânzătorul răspunde 2 ani de la livrare, iar pentru produsele care nu sunt de folosință îndelungată legea scrie 30 de zile de la vânzare ([Legea 105/2003, art. 23](https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro)). În Uniunea Europeană sunt cel puțin 2 ani ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm))."
+    },
+    {
+      "type": "template",
+      "title": "Model: mesajul cumpărătorului",
+      "text": "Către [firma, emailul, adresa]\nRenunț la cumpărarea produselor: [...]\nNumărul comenzii: [...]\nComandate la: [data] / Primite la: [data]\nNumele: [...]\nAdresa: [...]\nData: [...]"
+    },
+    {
+      "type": "h2",
+      "text": "Ce adaugi la termenii și condițiile magazinului online"
+    },
+    {
+      "type": "p",
+      "text": "Adaugi ce ține de firma ta, fiindcă textul de bază spune deja că operatorul magazinului răspunde de produse și că mesajul automat confirmă numai primirea comenzii. Îți rămân patru lucruri:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cine ești**: denumirea, codul fiscal, adresa juridică, telefonul. Lista completă și textul sunt în [actele pentru un magazin online](blog:acte-magazin-online).",
+        "**Când e comanda acceptată**: „Te sunăm în [2 ore], în zilele lucrătoare, și confirmăm comanda.”",
+        "**Ce faci când un produs s-a terminat**: îl anunți pe cumpărător, îi propui altul sau îi dai banii înapoi.",
+        "**Reclamațiile**: unde scrie omul și ce urmează. În Moldova, reclamația despre un produs cu defect se rezolvă în cel mult 14 zile calendaristice din ziua în care te-a anunțat și ți-a predat produsul ([Legea 105/2003, art. 9](https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro))."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Unde pui textele în magazin"
+    },
+    {
+      "type": "p",
+      "text": "În editor apeși „Mai multe acțiuni”, apoi „Paginile legale”. Sus sunt patru file: „Termeni și condiții”, „Politica de confidențialitate”, „Livrare” și „Retur”."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Citește ce e deja scris",
+          "text": "La „Livrare” și „Retur”, textele cu lacăt sunt la fel pe toate site-urile și nu se modifică. Ele spun regula generală, fără adresa ta și fără cine plătește returul."
+        },
+        {
+          "title": "Apasă „Adaugă textul tău”",
+          "text": "Butonul e sub fiecare parte a textului, așa că împarți modelul: termenul la „Dreptul de retragere”, pașii la „Cum returnezi un produs”, banii la „Banii înapoi”. Încap 3.000 de caractere în fiecare loc.",
+          "image": {
+            "name": "retur-pagina",
+            "alt": "Fila „Retur” din „Paginile legale”, cu „Dreptul de retragere”, „Cum returnezi un produs”, „Banii înapoi” și câte un buton „Adaugă textul tău”",
+            "caption": "Modificările se salvează singure și apar pe site după publicare."
+          }
+        },
+        {
+          "title": "Pune ce nu are loc acolo",
+          "text": "Mesajul-model al cumpărătorului îl pui într-o secțiune separată: apasă „Adaugă o secțiune”, în josul filei „Retur”."
+        },
+        {
+          "title": "Publică și fă o comandă de probă",
+          "text": "La ultimul pas, cumpărătorul bifează că a citit termenii, livrarea și returul. Deschide fiecare link de acolo și vezi dacă textele se potrivesc între ele.",
+          "image": {
+            "name": "finalizare",
+            "alt": "Ecranul „Finalizează comanda”: total 880 MDL, bifa „Am citit și accept” cu linkuri spre Termeni și condiții, Livrare și Retur",
+            "caption": "Bifa și linkurile le pune programul. Cumpărătoarea e inventată."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Greșeli care te costă"
+    },
+    {
+      "type": "p",
+      "text": "Cele mai multe vin din texte luate de la alt magazin. Ajungi să promiți ce poate firma aceea, cu termenele și curierul ei."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**„Produsele vândute nu se returnează.”** În Moldova, o astfel de clauză nu are nicio valoare (Codul civil, art. 1052). Nici în Uniunea Europeană consumatorul nu e obligat s-o respecte (directiva, art. 25).",
+        "**„Returnăm numai în ambalajul nedeschis.”** Cumpărătorul are voie să deschidă și să verifice produsul. Poți scădea numai valoarea pierdută printr-o folosire care trece de verificare.",
+        "**„Banii se întorc în 30 de zile”** sau numai sub formă de voucher. Ai 14 zile, iar banii se întorc pe aceeași cale, dacă omul nu acceptă altceva.",
+        "**Trei termene diferite**: 1-3 zile la livrare, 5 zile pe prima pagină și „cât mai repede” la telefon. Alege unul."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Dacă vinzi în România sau în altă țară din UE",
+      "text": "Din 19 iunie 2026, pentru produsele la care cumpărătorul are dreptul de 14 zile, site-ul trebuie să aibă și o funcție de retragere în doi pași, cu confirmare (directiva, art. 11a; în România, [OUG 18/2026](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF)). Zafirok nu o are acum; pagina „Retur” cere un mesaj către firmă. Discută cu un jurist cum acoperi cerința. Din 27 septembrie 2026 afișezi și notificarea europeană despre garanția legală, în culori și nemodificată ([Your Europe](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm)); pui tu imaginea oficială pe o pagină, magazinul nu o adaugă singur."
+    },
+    {
+      "type": "p",
+      "text": "Juristului du-i textul deja completat, cu adresele, zilele și excepțiile tale. Îl verifică mai repede decât dacă pornește de la modelul gol."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Cumpărătorul poate returna numai o parte din comandă?",
+      "answer": "În Moldova, legea îi dă dreptul să renunțe numai la comanda întreagă, dacă nu v-ați înțeles altfel (Codul civil, art. 1060, alin. (4)). Pentru Uniunea Europeană, Comisia scrie că directiva nu prevede expres un retur parțial, dar nici nu vă oprește să vă înțelegeți asupra lui ([orientări, punctul 5.5.1](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:52021XC1229%2804%29)). Dacă accepți returul unui singur produs, scrie asta pe pagină."
+    },
+    {
+      "question": "Cele 14 zile sunt valabile și pentru firme?",
+      "answer": "Nu. Dreptul acesta îl au consumatorii, adică persoanele care cumpără pentru uz personal. Cu o firmă stabilești returul prin contract."
+    },
+    {
+      "question": "Pot da mai mult de 14 zile?",
+      "answer": "Da. 14 zile sunt minimul. Dacă dai 30, scrie clar de când se numără și cine plătește trimiterea, apoi respectă termenul pentru toți."
+    },
+    {
+      "question": "Se schimbă pagina de livrare dacă schimb prețul în magazin?",
+      "answer": "Da, partea făcută din setări se schimbă după ce publici din nou. Textul adăugat de tine rămâne neschimbat, așa că nu scrie în el prețul livrării."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codul civil al Republicii Moldova, art. 1052-1065 și 1158-1159",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Legea 105/2003 privind protecția consumatorilor, Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150997&lang=ro"
+    },
+    {
+      "title": "Legea 1125/2002, anexa 6: formularul standard de renunțare, Moldova",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=150208&lang=ro"
+    },
+    {
+      "title": "Directiva 2011/83/UE privind drepturile consumatorilor, versiunea consolidată",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927"
+    },
+    {
+      "title": "Comisia Europeană: orientări despre Directiva 2011/83/UE",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:52021XC1229%2804%29"
+    },
+    {
+      "title": "OUG 18/2026, România (Senat)",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    },
+    {
+      "title": "Your Europe: notificarea despre garanția legală (în engleză)",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm"
+    }
+  ],
+  "action": {
+    "title": "Completează paginile pe o ciornă",
+    "text": "Pornești un site cu magazin, scrii livrarea și returul și vezi cum arată. Ciorna nu costă nimic; după prima publicare ai 3 zile gratuite.",
+    "label": "Începe magazinul"
+  }
+}

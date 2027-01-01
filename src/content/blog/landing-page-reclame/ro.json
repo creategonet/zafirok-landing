@@ -1,0 +1,254 @@
+{
+  "slug": "landing-page-pentru-reclame",
+  "title": "Landing page pentru reclame Facebook și Google: ce verifici",
+  "seoTitle": "Landing page pentru reclame Facebook și Google · Zafirok",
+  "description": "12 puncte de verificat înainte să plătești reclama, linkuri gata făcute ca să vezi de unde vin cererile și calculul costului pe client.",
+  "excerpt": "Pagina repetă oferta din reclamă și cere un singur lucru. Ai aici 12 verificări, linkurile de pus în anunț și calculul care îți spune dacă reclama merită.",
+  "summary": [
+    "Pagina spune **același lucru ca reclama**: aceeași ofertă, același preț, aceeași poză.",
+    "O reclamă, o pagină, o singură acțiune: cerere sau apel.",
+    "Pui în link trei etichete și vezi în statistică vizitele și cererile venite din reclame.",
+    "Împarți banii cheltuiți la numărul de clienți. Atunci știi dacă reclama merită."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un landing page pentru reclame trebuie să arate exact ce a promis anunțul. Omul a apăsat pe „montaj într-o zi, de la 2.900 de lei”, deci vede sus montajul, ziua și prețul, iar dedesubt formularul sau telefonul. Dacă nimerește pe o pagină generală despre firmă, închide și banii pentru click s-au dus."
+    },
+    {
+      "type": "p",
+      "text": "Înainte să pornești reclama, treci prin cele 12 puncte de mai jos și pui în anunț un link cu etichete. Peste câteva zile, statistica site-ului îți arată câte intrări și câte cereri au adus reclamele, iar tu calculezi cât te-a costat un client."
+    },
+    {
+      "type": "image",
+      "name": "landing-public-telefon",
+      "alt": "Landing page-ul Clima Nord Montaj pe telefon: titlul „Aer condiționat montat într-o singură zi”, prețul de la 2.900 lei, trei bife și formularul „Alege ziua montajului”",
+      "caption": "Oferta, prețul și formularul se văd pe primul ecran al telefonului. Firma și prețurile sunt un exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Cum repeți pe pagină oferta din reclamă"
+    },
+    {
+      "type": "p",
+      "text": "Iei titlul, prețul și poza din reclamă și le pui pe primul ecran al paginii, aproape neschimbate. Omul își dă seama în două secunde că a ajuns unde trebuie."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Reclama spune",
+        "Pagina potrivită",
+        "Pagina nepotrivită"
+      ],
+      "rows": [
+        [
+          "Aer condiționat montat într-o zi, de la 2.900 de lei",
+          "Titlu cu montajul într-o zi, același preț, formular cu trei câmpuri",
+          "Pagina firmei, cu șase servicii și „Bine ați venit”"
+        ],
+        [
+          "Curs de engleză pentru începători, grupă nouă din februarie",
+          "Programul grupei, prețul, ultima zi de înscriere, butonul „Mă înscriu”",
+          "Lista tuturor cursurilor, fără grupa din reclamă"
+        ],
+        [
+          "Canapele extensibile, livrare în 10 zile",
+          "Trei canapele cu preț și termenul de livrare scris sus",
+          "Catalogul întreg, cu termenul ascuns la sfârșit"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Două oferte înseamnă două pagini. În Zafirok le faci pe același site, cu opțiunea „Pagini”, și pui în fiecare reclamă adresa paginii ei. Când merită asta și cât costă scrie în [landing page sau site cu mai multe pagini](blog:landing-page-sau-site)."
+    },
+    {
+      "type": "h2",
+      "text": "12 puncte de verificat înainte să plătești reclama"
+    },
+    {
+      "type": "p",
+      "text": "Le verifici pe telefonul tău, pe internet mobil, în zece minute. Dacă unul nu e în regulă, amâni reclama cu o zi."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Titlul** repetă oferta din reclamă, aproape cu aceleași cuvinte.",
+        "**Prețul** e același și are aceleași condiții.",
+        "**Poza** e cea din reclamă sau una din aceeași serie.",
+        "**Zona** în care lucrezi e scrisă sus. Cine e din alt oraș pleacă înainte să te sune.",
+        "**O singură acțiune**, repetată: cerere sau apel. Scoate din pagină linkurile spre Facebook și Instagram, inclusiv pe cele din subsol.",
+        "**Primul ecran de telefon** arată titlul, prețul și începutul formularului.",
+        "**Viteza.** Pui adresa în [PageSpeed Insights](https://pagespeed.web.dev/) și repari ce o încetinește, de obicei pozele prea mari.",
+        "**Butonul** se poate apăsa. Nu îl acoperă nicio fereastră și niciun chat.",
+        "**Telefonul** din pagină e cel bun și răspunde cineva în orele în care rulează reclama.",
+        "**Cererea de probă** a ajuns la tine. Pașii sunt în [articolul despre formular](blog:formular-de-contact).",
+        "**Cine ești** se vede: numele firmei, adresa sau zona, linkul spre confidențialitate.",
+        "**Linkul din anunț** duce pe domeniul tău și are cele trei etichete de mai jos."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pentru punctul 9, butonul din antet poate porni direct apelul. Apeși pe el în editor și alegi „Sună la telefon”. Pe un ecran de telefon butonul din antet intră de obicei în meniul cu trei linii, așa că pune aceeași acțiune și pe un buton din pagină. Pe un site în mai multe limbi, lasă în text numai numărul sau numai „Sună acum”: un buton care le are pe amândouă rămâne netradus."
+    },
+    {
+      "type": "image",
+      "name": "buton-telefon",
+      "alt": "Fereastra „Editează butonul” din editor: textul „Sună: 060 000 011”, acțiunea „Sună la telefon” aleasă și câmpul „Numărul de telefon”",
+      "caption": "Scrie numărul și în textul butonului. Cine vede pagina pe calculator îl formează de mână."
+    },
+    {
+      "type": "h2",
+      "text": "Ce link pui în reclamă ca să vezi de unde vin cererile"
+    },
+    {
+      "type": "p",
+      "text": "Pui adresa paginii urmată de trei etichete: de unde vine omul, ce fel de link e și cum se cheamă campania. [Google le numește](https://support.google.com/analytics/answer/10917952) utm_source, utm_medium și utm_campaign. Le scrii cu litere mici, fără spații și fără diacritice, mereu la fel."
+    },
+    {
+      "type": "template",
+      "title": "Linkuri de copiat",
+      "text": "Înlocuiește adresa și numele campaniei, restul rămâne. Dacă reclama duce la altă pagină decât cea principală, pune adresa ei întreagă înainte de semnul întrebării.\n\nReclamă pe Facebook:\nhttps://[adresa-ta]/?utm_source=facebook&utm_medium=paid&utm_campaign=[montaj-februarie]\n\nReclamă pe Instagram:\nhttps://[adresa-ta]/?utm_source=instagram&utm_medium=paid&utm_campaign=[montaj-februarie]\n\nReclamă în Google:\nhttps://[adresa-ta]/?utm_source=google&utm_medium=cpc&utm_campaign=[montaj-februarie]\n\nPostare obișnuită, neplătită:\nhttps://[adresa-ta]/?utm_source=facebook&utm_medium=social&utm_campaign=[montaj-februarie]"
+    },
+    {
+      "type": "p",
+      "text": "Linkul întreg îl lipești în câmpul cu adresa site-ului din anunț, apoi îl deschizi o dată ca să vezi că merge. Nu pune în el nume, telefoane sau emailuri ale clienților."
+    },
+    {
+      "type": "h3",
+      "text": "Unde vezi rezultatul în Zafirok"
+    },
+    {
+      "type": "p",
+      "text": "În editor apeși „Mai multe acțiuni”, apoi „Statistici”, și cobori la tabele. Fiecare răspunde la altă întrebare:"
+    },
+    {
+      "type": "image",
+      "name": "statistici-surse",
+      "alt": "Tabelele din statistică: „De unde vin vizitatorii” cu Google, Facebook și Instagram, „Canale” cu „Reclame plătite”, „Pagini”, „Dispozitive” și „Campanii”",
+      "caption": "Cifrele sunt de probă. Caută rândul „Reclame plătite”: 17 intrări și o cerere."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**„Canale”, rândul „Reclame plătite”**: câte intrări și câte cereri au adus toate reclamele. Fără utm_medium=paid în link, reclamele de pe Facebook se amestecă la „Rețele sociale” cu postările tale.",
+        "**„De unde vin vizitatorii”**: intrări și cereri de pe Facebook, Instagram sau Google, plătite și neplătite la un loc.",
+        "**„Campanii”**: câte intrări a adus fiecare campanie. Cererile nu apar aici.",
+        "**„Pagini”**: intrări și cereri pe fiecare pagină. Dacă fiecare reclamă are pagina ei, aici le compari corect."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cât te costă o cerere și un client din reclamă"
+    },
+    {
+      "type": "p",
+      "text": "Împarți banii cheltuiți la cereri și apeluri, apoi la clienți. Costul unui click îți spune prea puțin: contează câți oameni au ajuns să-ți plătească o lucrare."
+    },
+    {
+      "type": "sum",
+      "title": "Două săptămâni de reclamă la montaj (exemplu cu cifre inventate)",
+      "rows": [
+        [
+          "Bani cheltuiți",
+          "1.500 de lei"
+        ],
+        [
+          "Clickuri, din contul de reclame",
+          "250, adică 6 lei clickul"
+        ],
+        [
+          "Intrări, din statistica site-ului",
+          "215"
+        ],
+        [
+          "Cereri și apeluri",
+          "6 + 4 = 10"
+        ],
+        [
+          "Costul unui contact",
+          "1.500 : 10 = 150 de lei"
+        ],
+        [
+          "Lucrări făcute",
+          "4"
+        ]
+      ],
+      "total": [
+        "Costul unui client",
+        "1.500 : 4 = 375 de lei"
+      ],
+      "text": "Dacă dintr-un montaj îți rămân 900 de lei după materiale și muncă, după reclamă rămân 900 − 375 = 525 de lei."
+    },
+    {
+      "type": "p",
+      "text": "Calculul merge și invers, ca să afli cât îți permiți pe un click. Din 250 de clickuri au ieșit 4 clienți, adică 1,6 la sută. Dacă dai cel mult 500 de lei pentru un client, un click poate costa până la 500 × 1,6% = 8 lei. Cifrele astea se schimbă de la o lună la alta, deci refă calculul cu ale tale."
+    },
+    {
+      "type": "p",
+      "text": "Intrările sunt de obicei mai puține decât clickurile, fiindcă unii oameni închid înainte să se încarce pagina. Dacă diferența e mare, începe cu viteza."
+    },
+    {
+      "type": "h2",
+      "text": "Ce cer Google și Facebook de la un landing page"
+    },
+    {
+      "type": "p",
+      "text": "Pe lângă anunț, amândouă se uită și la pagină. Google spune că pagina [trebuie să ofere ce a promis anunțul](https://support.google.com/google-ads/answer/6167130) și pune [experiența pe pagină](https://support.google.com/google-ads/answer/6167118) printre cele trei părți ale scorului de calitate din campaniile de căutare. Un anunț poate fi [refuzat](https://support.google.com/adspolicy/answer/6368661) dacă pagina nu se deschide, dacă adresa afișată duce la alt domeniu sau dacă telefonul din anunț nu e bun."
+    },
+    {
+      "type": "p",
+      "text": "Meta scrie că la verificarea unei reclame [se poate uita și la pagina spre care duce](https://transparency.meta.com/policies/ad-standards/), iar reclamele slabe pot merge mai prost chiar dacă nu încalcă o regulă (regulile Google și Meta, verificate la 1 ianuarie 2027). Publică pagina înainte să trimiți anunțul la verificare și folosește [un domeniu al tău](blog:domeniu-site), ca omul să vadă în anunț numele firmei. Adresa primită la publicare, terminată în 2-site.com, nu apare nici în rezultatele neplătite din Google."
+    },
+    {
+      "type": "note",
+      "title": "Ce nu poți face cu un site Zafirok",
+      "text": "Editorul nu are un câmp pentru Meta Pixel sau pentru codul Google Ads. Facebook și Google nu află cine a trimis o cerere, așa că nu pot căuta singure oameni asemănători. Numeri tu rezultatele, din statistică și din telefon. Dacă vrei campanii care învață din cereri, ai nevoie de un site în care se poate pune codul lor."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot trimite reclama pe pagina de Facebook în loc de site?",
+      "answer": "Poți. Pierzi însă primul ecran făcut pentru ofertă și formularul cu întrebările tale. Pagina de Facebook e bună ca să arate lucrări și recenzii celor care vor să verifice cine ești."
+    },
+    {
+      "question": "Câți bani pun la început?",
+      "answer": "O sumă pe care o poți pierde fără să te doară și care aduce destui vizitatori ca să vezi ceva. La 6 lei clickul, 600 de lei înseamnă 100 de clickuri. Dacă nu vine nicio cerere din ele, oprești și schimbi oferta sau pagina."
+    },
+    {
+      "question": "Opresc reclama noaptea?",
+      "answer": "Dacă vrei apeluri, da, pentru că nu răspunde nimeni. Dacă vrei cereri prin formular, poate rula, iar în mesajul de confirmare scrii că suni dimineața."
+    },
+    {
+      "question": "Las pagina pe internet după ce se termină oferta?",
+      "answer": "Scrie că oferta s-a încheiat sau pune-o pe cea nouă și apasă „Publică”. O pagină cu preț expirat aduce telefoane supărate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Analytics: parametrii UTM",
+      "url": "https://support.google.com/analytics/answer/10917952"
+    },
+    {
+      "title": "Google Ads: pagina trebuie să ofere ce promite anunțul",
+      "url": "https://support.google.com/google-ads/answer/6167130"
+    },
+    {
+      "title": "Google Ads: scorul de calitate",
+      "url": "https://support.google.com/google-ads/answer/6167118"
+    },
+    {
+      "title": "Google Ads: cerințe pentru destinația reclamei",
+      "url": "https://support.google.com/adspolicy/answer/6368661"
+    },
+    {
+      "title": "Meta: standardele pentru reclame",
+      "url": "https://transparency.meta.com/policies/ad-standards/"
+    }
+  ],
+  "action": {
+    "title": "Fă pagina înaintea reclamei",
+    "text": "Alegi un șablon cu formular pe primul ecran, scrii oferta și publici. Primele 3 zile sunt gratuite, destul cât să treci prin toate cele 12 puncte.",
+    "label": "Creează pagina"
+  }
+}

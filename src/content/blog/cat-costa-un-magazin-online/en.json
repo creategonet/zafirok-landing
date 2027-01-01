@@ -1,0 +1,340 @@
+{
+  "slug": "online-store-cost",
+  "title": "How much does an online store cost? Launch and monthly costs",
+  "seoTitle": "How much does an online store cost to start and run? · Zafirok",
+  "description": "Official platform prices read on January 1, 2027, worked examples for 20, 150 and 700 products, and the costs that arrive with every order.",
+  "excerpt": "Build it yourself and an online store can cost from a few dozen dollars a year. Have one custom-built and it runs into thousands. See what you pay once, every month and on every order.",
+  "summary": [
+    "A store you build yourself costs from a few dollars to about $30 a month on the platforms below.",
+    "A custom-built store is a one-time $2,000 to $20,000 or more, by Shopify's own estimate.",
+    "On Zafirok, 20 products cost $36 a year, 150 products $72 and 700 products $96.",
+    "At 30 orders a month, packaging, postage and card fees cost far more than the software."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "An online store costs from a few dozen dollars to a few hundred dollars a year if you build it yourself on a platform. A custom-built one costs $2,000 to $20,000 or more, according to [Shopify's cost guide](https://www.shopify.com/blog/ecommerce-website-cost) from December 2026. After launch you keep paying for the software, the domain, card fees, packaging and postage."
+    },
+    {
+      "type": "p",
+      "text": "On Zafirok, a store with 20 products costs $36 for the first year, or $48 with card payments. Below are the official prices of other platforms, three worked examples, and the costs people only notice after the first order. Every price was read on the company's own page on January 1, 2027."
+    },
+    {
+      "type": "image",
+      "name": "magazin-pret",
+      "alt": "The “Turn on the online shop?” window: $2 a month, the first 3 days free, and price steps from 5 to 6,400 products",
+      "caption": "What the shop costs on Zafirok, by the number of products shown on the site."
+    },
+    {
+      "type": "h2",
+      "text": "What do you pay once, and what do you keep paying?"
+    },
+    {
+      "type": "p",
+      "text": "You pay once for the launch: registration, photos, perhaps a designer. You keep paying for the platform and the domain, and every order adds packaging, postage and a card fee. When you ask for a quote, ask for two numbers: the launch and the second year."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cost",
+        "How often",
+        "Rough amount"
+      ],
+      "rows": [
+        [
+          "Custom build by a developer or agency",
+          "Once",
+          "$2,000 to $20,000 or more"
+        ],
+        [
+          "Photos and descriptions",
+          "Once, then with each new product",
+          "Your time, or a photographer"
+        ],
+        [
+          "Platform",
+          "Monthly or yearly",
+          "See the next table"
+        ],
+        [
+          "Domain",
+          "Yearly",
+          "Typically [$10 to $20](https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/), more for a sought-after name"
+        ],
+        [
+          "Card fee",
+          "On every payment",
+          "2.9% plus $0.30 with [Stripe in the US](https://stripe.com/payments/pricing)"
+        ],
+        [
+          "Packaging, postage, returns",
+          "On every order",
+          "Ask your carrier for a quote"
+        ]
+      ],
+      "caption": "The domain range comes from WP Engine's guide, updated December 10, 2026, and the build range from Shopify's. Both companies sell to site owners, so treat the figures as estimates and check the renewal price before you buy a name."
+    },
+    {
+      "type": "h2",
+      "text": "What do online store builders cost?"
+    },
+    {
+      "type": "p",
+      "text": "Between a few dollars and about $30 a month for the entry plans below, with WooCommerce hosting as the exception. Three details change the real figure: how many products fit, whether the price needs a full year up front, and whether the platform takes a share of each sale."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Platform and plan",
+        "Official price",
+        "Worth knowing"
+      ],
+      "rows": [
+        [
+          "Shopify Basic",
+          "[$29 a month](https://www.shopify.com/blog/ecommerce-website-cost) billed yearly in the US",
+          "Visitors in the euro area see [€19, or €27 month to month](https://www.shopify.com/pricing). Extra 2% per sale if you do not use Shopify Payments"
+        ],
+        [
+          "[Squarespace](https://www.squarespace.com/pricing) Basic",
+          "$12 a month billed yearly, $19 monthly",
+          "2% fee on store sales"
+        ],
+        [
+          "Squarespace Core",
+          "$17 a month billed yearly, $27 monthly",
+          "No store fee"
+        ],
+        [
+          "[Webador](https://www.webador.com/pricing) Pro",
+          "€5 a month in year one (offer until January 31, 2027), then €10",
+          "Up to 10 products, billed yearly"
+        ],
+        [
+          "[WooCommerce](https://woocommerce.com/pricing/)",
+          "Plugin $0",
+          "Its own page puts hosting at $25 to $350 a month for most stores, and updates are your job"
+        ],
+        [
+          "[Wix](https://www.wix.com/plans)",
+          "Shown for your country",
+          "Taking payments starts with the Core plan, not Light"
+        ],
+        [
+          "Zafirok, up to 25 products",
+          "$12 a year plus $2 a month",
+          "Card payments add $1 a month"
+        ]
+      ],
+      "caption": "Prices read on January 1, 2027. Tax may be added depending on where you are."
+    },
+    {
+      "type": "p",
+      "text": "A higher price usually buys more features, and you may need some of them in the first month. If you want sales tax worked out at checkout, discount codes or printed shipping labels, check who offers them before you compare totals. Zafirok does not."
+    },
+    {
+      "type": "h2",
+      "text": "What does a store cost on Zafirok?"
+    },
+    {
+      "type": "p",
+      "text": "You pay $12 a year for the site and a monthly amount for the shop, set by how many products are on show. A T-shirt in six colors counts as one product, and hidden products do not count. Zafirok takes no share of your sales."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Example",
+        "Shop, per month",
+        "Site and shop, per year",
+        "With card payments",
+        "With cards and a second language"
+      ],
+      "rows": [
+        [
+          "20 products",
+          "$2",
+          "$36",
+          "$48",
+          "$60"
+        ],
+        [
+          "150 products",
+          "$5",
+          "$72",
+          "$84",
+          "$96"
+        ],
+        [
+          "700 products",
+          "$7",
+          "$96",
+          "$108",
+          "$120"
+        ]
+      ],
+      "caption": "How it adds up: $12 plus 12 months of the shop, then $12 a year each for cards and a language. Domain not included."
+    },
+    {
+      "type": "p",
+      "text": "The first 3 days after publishing are free. After that, the shop, cards and languages are charged only if the administrator presses “Activate” on each one. The button sits in the Website module under the name of the site, with the price written on it."
+    },
+    {
+      "type": "image",
+      "name": "site-activeaza-magazin",
+      "alt": "The Clay & Fire site card: free until January 4, then $12.00 a year, with an “Activate, $2.00 a month” button for a shop with 8 products",
+      "caption": "The site and the shop are two separate lines. Clay & Fire is a made-up example."
+    },
+    {
+      "type": "p",
+      "text": "To see which price step you are on, open “Shop” in the editor and look above the product list. With the 26th product on show, the price becomes $3 a month. Hide what is out of season and you drop back a step."
+    },
+    {
+      "type": "image",
+      "name": "magazin-produse",
+      "alt": "The “Products” tab with 8 products and the line “With 8 products on the site, the shop costs $2 a month.”",
+      "caption": "The price is above the list, so you know it before you publish."
+    },
+    {
+      "type": "h2",
+      "text": "Which costs show up after the first order?"
+    },
+    {
+      "type": "p",
+      "text": "Packaging, postage you absorb, card fees and returns. In a small store they quickly pass the price of the software. Here is an invented month; swap in your own numbers."
+    },
+    {
+      "type": "sum",
+      "title": "Example: 30 orders a month, $45 each, all paid by card",
+      "rows": [
+        [
+          "Zafirok with 20 products and card payments",
+          "$4.00"
+        ],
+        [
+          "Domain at $15 a year",
+          "$1.25"
+        ],
+        [
+          "Packaging, 30 boxes × $1.20",
+          "$36.00"
+        ],
+        [
+          "Stripe fees, 30 payments at 2.9% + $0.30",
+          "$48.15"
+        ],
+        [
+          "Free shipping you cover, 5 parcels × $8",
+          "$40.00"
+        ],
+        [
+          "Return postage you cover, 2 × $8",
+          "$16.00"
+        ]
+      ],
+      "total": [
+        "Total for the month",
+        "$145.40"
+      ],
+      "text": "That is $4.85 per order, and only about 18 cents of it is software and domain. The fee is Stripe's standard rate for US cards on January 1, 2027. Cards from abroad cost more."
+    },
+    {
+      "type": "p",
+      "text": "Then there is your time. Photos, descriptions and messages to buyers never show up on an invoice. For one week, write down how long an order takes from the notification to the taped box, and you will know which part is worth paying someone for."
+    },
+    {
+      "type": "h2",
+      "text": "When is a custom store worth the money?"
+    },
+    {
+      "type": "p",
+      "text": "When a standard platform cannot handle the way you sell: trade prices for some customers, stock shared with your accounting software, products built from dozens of options. It also makes sense when sales are steady and your time is worth more than the developer's bill."
+    },
+    {
+      "type": "p",
+      "text": "Ask for five answers in writing. How many products will they load? Who pays for hosting? What does the second year cost? Whose name is on the domain? What does a change cost after handover?"
+    },
+    {
+      "type": "h2",
+      "text": "How do you start with very little money?"
+    },
+    {
+      "type": "p",
+      "text": "Start with 10 to 20 products, one language and one way to pay. You find out whether people buy before you pay for the rest."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Pick the items people already ask about and photograph them by a window, on a plain background.",
+        "Open the store with the steps in [how to create an online store](blog:creare-magazin-online).",
+        "Send the address to past customers and to everyone who messages you for a price.",
+        "Buy a domain when you want to be found on Google. The starting address, ending in 2-site.com, is not listed there.",
+        "Let each extra wait for a reason: cards once strangers start to order, a second language once questions arrive in it."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pay for each step out of what the previous one earned. If you only need a page about your business for now, without a basket, see [what a website costs](blog:cat-costa-un-site) instead."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Can I run an online store for free?",
+      "answer": "There are free plans with limits. MerchantPro, a Romanian platform, has one for up to 50 products (checked on January 1, 2027). You still pay for a domain, packaging and card fees."
+    },
+    {
+      "question": "Is a yearly plan better than a monthly one?",
+      "answer": "It is cheaper per month, but you pay for the whole year at once. If you are not sure the store will last, pay monthly for the first three months and switch when it earns."
+    },
+    {
+      "question": "Do I get the card fee back when I refund a buyer?",
+      "answer": "Not with Stripe. The refund itself costs nothing extra, but the original fee stays with Stripe, so include it in your estimate for returns."
+    },
+    {
+      "question": "Can I pause a Zafirok store?",
+      "answer": "Yes. Turn it off under “Plugins” and its monthly charge stops. The site stays at $12 a year and your products wait in the editor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shopify: how much an ecommerce website costs",
+      "url": "https://www.shopify.com/blog/ecommerce-website-cost"
+    },
+    {
+      "title": "Shopify pricing",
+      "url": "https://www.shopify.com/pricing"
+    },
+    {
+      "title": "Squarespace pricing",
+      "url": "https://www.squarespace.com/pricing"
+    },
+    {
+      "title": "Webador pricing",
+      "url": "https://www.webador.com/pricing"
+    },
+    {
+      "title": "WooCommerce pricing",
+      "url": "https://woocommerce.com/pricing/"
+    },
+    {
+      "title": "Wix plans",
+      "url": "https://www.wix.com/plans"
+    },
+    {
+      "title": "MerchantPro plans (in Romanian)",
+      "url": "https://www.merchantpro.ro/abonamente"
+    },
+    {
+      "title": "Stripe pricing, United States",
+      "url": "https://stripe.com/payments/pricing"
+    },
+    {
+      "title": "WP Engine: small business website cost",
+      "url": "https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/"
+    }
+  ],
+  "action": {
+    "title": "Try it with your own products",
+    "text": "Add a few products and open the preview. A draft costs nothing, and the monthly price is shown above the product list.",
+    "label": "Start the store"
+  }
+}

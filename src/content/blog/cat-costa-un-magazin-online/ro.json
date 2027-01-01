@@ -1,0 +1,363 @@
+{
+  "slug": "cat-costa-un-magazin-online",
+  "title": "Cât costă un magazin online: preț de pornire și cost pe lună",
+  "seoTitle": "Cât costă un magazin online: preț și cost pe lună · Zafirok",
+  "description": "Prețurile oficiale ale platformelor, citite la 1 ianuarie 2027, trei exemple pentru 20, 150 și 700 de produse și costurile care apar la fiecare comandă.",
+  "excerpt": "Făcut de tine, un magazin online pornește de la câteva zeci de dolari pe an. La studiourile din Moldova, prețul de pornire e între 450 și 4.000 €. Vezi ce plătești o dată, ce plătești lunar și ce apare la fiecare comandă.",
+  "summary": [
+    "La studiourile din Moldova, prețul de pornire e între 450 și 4.000 €, plătit o singură dată.",
+    "Dacă îl faci singur pe o platformă, abonamentul merge de la zero, cu limită de produse, la 1.500 de lei pe lună.",
+    "În Zafirok, 20 de produse costă 36 $ pe an, 150 de produse 72 $, 700 de produse 96 $.",
+    "La 30 de comenzi pe lună, ambalajul, curierul și comisionul de card costă mult mai mult decât programul."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Un magazin online costă de la câteva zeci de dolari pe an, dacă îl faci singur pe o platformă, iar la un studio din Moldova prețul de pornire e între 450 și 4.000 €. Se adaugă costurile care se repetă: programul, domeniul, comisionul băncii, ambalajul și curierul."
+    },
+    {
+      "type": "p",
+      "text": "În Zafirok, un magazin cu 20 de produse și plata la livrare costă 36 $ în primul an. Mai jos sunt prețurile oficiale ale altor platforme, trei exemple calculate și lista cheltuielilor care apar abia după prima comandă. Toate prețurile sunt citite pe paginile oficiale la 1 ianuarie 2027."
+    },
+    {
+      "type": "image",
+      "name": "magazin-pret",
+      "alt": "Fereastra „Pornești magazinul online?” cu prețul de 2 $ pe lună, cele 3 zile gratuite și treptele de la 5 la 6.400 de produse",
+      "caption": "Prețul magazinului în Zafirok, după câte produse sunt arătate pe site."
+    },
+    {
+      "type": "h2",
+      "text": "Ce plătești o singură dată și ce plătești mereu?"
+    },
+    {
+      "type": "p",
+      "text": "O singură dată plătești ce ține de deschidere: actele, pozele, poate un studio. Mereu plătești programul și domeniul, iar la fiecare comandă plătești ambalajul, livrarea și comisionul. O ofertă ieftină la pornire poate ieși scumpă după doi ani, deci cere de fiecare dată ambele sume."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cost",
+        "Când îl plătești",
+        "Cât, orientativ"
+      ],
+      "rows": [
+        [
+          "Magazin făcut de un studio",
+          "O dată",
+          "De la 450 la 4.000 €, în Moldova"
+        ],
+        [
+          "Notificarea de comerț, în Moldova",
+          "O dată",
+          "[100 de lei](https://www.legis.md/cautare/getResults?doc_id=154335&lang=ro)"
+        ],
+        [
+          "Conectarea plății cu cardul la maib",
+          "O dată",
+          "200 de lei"
+        ],
+        [
+          "Poze și descrieri",
+          "O dată, apoi la fiecare produs nou",
+          "Timpul tău sau un fotograf"
+        ],
+        [
+          "Platforma",
+          "Lunar sau anual",
+          "Vezi tabelul următor"
+        ],
+        [
+          "Domeniul .md sau .ro",
+          "Anual",
+          "[450 de lei](https://nic.md/ro/) pentru .md, [12 € plus TVA](https://www.rotld.ro/prices/) pentru .ro"
+        ],
+        [
+          "Comisionul de card",
+          "La fiecare plată",
+          "De la 1,9% la 3% plus 1 leu, la [maib](https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce). În România, la [Stripe](https://stripe.com/en-ro/payments/pricing), de la 1,5% plus 1 leu românesc"
+        ],
+        [
+          "Ambalaj, curier, retururi",
+          "La fiecare comandă",
+          "Cere prețul de la curierul tău"
+        ]
+      ],
+      "caption": "Prețul de studio: cel mai mic și cel mai mare preț de pornire publicat de 14 studiouri din Moldova. Mediana lor e 1.500 €."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă platformele pentru magazin online?"
+    },
+    {
+      "type": "p",
+      "text": "Abonamentele de mai jos merg de la zero la 1.500 de lei pe lună, în funcție de câte produse poți pune și de ce e inclus. WooCommerce e excepția: programul e gratuit, dar găzduirea poate ajunge la 350 $ pe lună, adică vreo 6.600 de lei. Uită-te la trei lucruri: limita de produse, dacă prețul are TVA și dacă suma scrisă mare e valabilă numai cu plata pe un an întreg."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Platforma și planul",
+        "Preț oficial",
+        "Ce trebuie știut"
+      ],
+      "rows": [
+        [
+          "[Cartum](https://cartum.md/prices/) Basic",
+          "112 lei pe lună",
+          "Numai cu plata pe un an. 1.000 de produse"
+        ],
+        [
+          "[ECOM](https://ecom.md/ro/blog/creare-site-web-moldova) Standard",
+          "1.500 de lei pe lună",
+          "Reducere de 20% la plata pe un an. Punerea în funcțiune, 20.000 de lei, e opțională"
+        ],
+        [
+          "[MerchantPro](https://www.merchantpro.ro/abonamente) Basic",
+          "0",
+          "Până la 50 de produse"
+        ],
+        [
+          "MerchantPro Premium",
+          "34,99 € pe lună, fără TVA",
+          "2.000 de produse. 29,74 € cu plata pe un an"
+        ],
+        [
+          "[Gomag](https://www.gomag.ro/preturi) Basic",
+          "7 € pe lună, fără TVA",
+          "200 de produse. Reducere de 30% la plata pe un an"
+        ],
+        [
+          "[Shopify](https://www.shopify.com/ro/pricing) Basic",
+          "139 de lei românești pe lună",
+          "99 de lei cu plata pe un an. Încă 2% din vânzări dacă nu folosești Shopify Payments"
+        ],
+        [
+          "[WooCommerce](https://woocommerce.com/pricing/)",
+          "Programul 0",
+          "Găzduirea costă, după pagina lor, 25-350 $ pe lună, iar actualizările le faci tu"
+        ],
+        [
+          "Zafirok, cel mult 25 de produse",
+          "12 $ pe an plus 2 $ pe lună",
+          "Cardul costă încă 1 $ pe lună"
+        ]
+      ],
+      "caption": "Prețuri de listă, fără oferte de început, citite la 1 ianuarie 2027."
+    },
+    {
+      "type": "p",
+      "text": "La Shopify verifică și țara. [Lista Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) are România, dar nu are Moldova, deci o firmă din Moldova plătește procentul în plus pe lângă comisionul procesatorului ales."
+    },
+    {
+      "type": "p",
+      "text": "Prețul mai mare aduce și funcții mai multe, iar unele îți pot trebui din prima lună. Dacă vrei facturi emise automat sau o legătură directă cu firma de curierat, întreabă de ele înainte să compari sumele. Zafirok nu le are."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă un magazin în Zafirok?"
+    },
+    {
+      "type": "p",
+      "text": "Plătești 12 $ pe an pentru site și o sumă pe lună pentru magazin, după numărul de produse arătate. Un produs cu șase culori se numără o singură dată, iar cele ascunse nu se numără. Zafirok nu ia comision din vânzări."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Exemplu",
+        "Magazinul, pe lună",
+        "Site + magazin, pe an",
+        "Cu plata cu cardul",
+        "Cu card și încă o limbă"
+      ],
+      "rows": [
+        [
+          "20 de produse",
+          "2 $",
+          "36 $",
+          "48 $",
+          "60 $"
+        ],
+        [
+          "150 de produse",
+          "5 $",
+          "72 $",
+          "84 $",
+          "96 $"
+        ],
+        [
+          "700 de produse",
+          "7 $",
+          "96 $",
+          "108 $",
+          "120 $"
+        ]
+      ],
+      "caption": "Calcul: 12 $ + 12 luni × prețul magazinului, apoi câte 12 $ pe an pentru card și pentru limbă. Fără domeniu."
+    },
+    {
+      "type": "p",
+      "text": "Primele 3 zile după publicare sunt gratuite. După ele, magazinul, cardul și limbile se plătesc numai dacă administratorul apasă „Activează” la fiecare. Butonul e în modulul „Site”, sub numele site-ului, cu prețul scris pe el."
+    },
+    {
+      "type": "image",
+      "name": "site-activeaza-magazin",
+      "alt": "Cardul site-ului Lut și Foc: gratuit până pe 4 ianuarie, apoi 12 USD pe an, și butonul „Activează, 2,00 USD pe lună” pentru magazinul cu 8 produse",
+      "caption": "Site-ul și magazinul sunt două rânduri separate. Lut și Foc e un magazin inventat ca exemplu."
+    },
+    {
+      "type": "p",
+      "text": "Numărul de produse îl vezi în editor, la „Magazin”, fila „Produse”, lângă prețul treptei în care ești. Dacă treci de la 25 la 26 de produse arătate, magazinul costă 3 $ pe lună. Poți ascunde un produs de sezon și te întorci la treapta de jos."
+    },
+    {
+      "type": "image",
+      "name": "magazin-produse",
+      "alt": "Fila „Produse” cu 8 produse și rândul „Cu 8 produse pe site, magazinul costă $2 pe lună.”",
+      "caption": "Prețul se vede deasupra listei, înainte să publici."
+    },
+    {
+      "type": "h2",
+      "text": "Ce costuri apar după prima comandă?"
+    },
+    {
+      "type": "p",
+      "text": "Ambalajul, livrarea pe care o oferi gratuit, comisionul de card și retururile. La un magazin mic, ele trec ușor de prețul programului. Iată o lună inventată, cu cifre pe care le înlocuiești cu ale tale."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: 30 de comenzi pe lună, câte 500 de lei",
+      "rows": [
+        [
+          "Zafirok cu 20 de produse și card, 4 $",
+          "75 de lei"
+        ],
+        [
+          "Domeniul .md, 450 de lei împărțiți la 12",
+          "38 de lei"
+        ],
+        [
+          "Ambalaj, 30 de cutii × 10 lei",
+          "300 de lei"
+        ],
+        [
+          "Comision de card, 15 plăți × 13,50 lei",
+          "203 lei"
+        ],
+        [
+          "Livrare oferită gratuit, 5 colete × 60 de lei",
+          "300 de lei"
+        ],
+        [
+          "Retururi plătite de tine, 2 × 60 de lei",
+          "120 de lei"
+        ]
+      ],
+      "total": [
+        "Total pe lună",
+        "1.036 de lei"
+      ],
+      "text": "Adică vreo 35 de lei la fiecare comandă. Programul și domeniul fac puțin peste o zecime din sumă. Cifrele sunt rotunjite la leu. Comisionul e calculat cu 2,5% plus 1 leu, pentru un card emis de altă bancă din Moldova. Cursul folosit: 18,8375 lei pentru 1 $, [BNM, 1 ianuarie 2027](https://www.bnm.md/en/official_exchange_rates?get_xml=1&date=01.01.2027)."
+    },
+    {
+      "type": "p",
+      "text": "Se adaugă timpul tău. Pozele, descrierile și telefoanele către clienți nu apar pe nicio factură, dar ocupă ore. Notează timp de o săptămână cât durează o comandă, de la mesaj până la cutia închisă, și vei ști ce merită plătit."
+    },
+    {
+      "type": "h2",
+      "text": "Când merită să plătești un studio?"
+    },
+    {
+      "type": "p",
+      "text": "Când magazinul are cerințe pe care o platformă obișnuită nu le acoperă: prețuri pentru clienți en-gros, stoc comun cu programul de contabilitate, sute de produse cu caracteristici tehnice. Merită și când vinzi deja bine, iar timpul tău costă mai mult decât factura."
+    },
+    {
+      "type": "p",
+      "text": "Un magazin la cheie pornește la [un studio din Chișinău](https://webmaster.md/ro/) de la 450 €, iar altele cer de câteva ori mai mult pentru același nume din ofertă. Cere în scris cinci lucruri: câte produse încarcă ei, cine plătește găzduirea, cât costă al doilea an, al cui e domeniul și cât costă o schimbare după predare."
+    },
+    {
+      "type": "h2",
+      "text": "Cu ce începi dacă ai puțini bani?"
+    },
+    {
+      "type": "p",
+      "text": "Începe cu 10-20 de produse, plata la livrare și o singură limbă. Așa afli dacă se vinde înainte să plătești pentru restul."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Alegi produsele cele mai cerute și le fotografiezi la fereastră, pe un fundal simplu.",
+        "Pornești magazinul cu plata la livrare, după pașii din [ghidul de creare a unui magazin online](blog:creare-magazin-online).",
+        "Trimiți adresa clienților pe care îi ai deja și celor care te întreabă în mesaje.",
+        "Cumperi domeniul când vrei să fii găsit în Google. Adresa de început, care se termină în 2-site.com, nu apare acolo.",
+        "Adaugi cardul când clienții îl cer, iar a doua limbă când primești întrebări în ea."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Așa, fiecare cheltuială nouă vine după ce ai văzut că se vinde. Dacă vrei deocamdată numai o pagină de prezentare, fără coș, calculul e mai scurt și îl găsești în [cât costă un site](blog:cat-costa-un-site)."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot avea un magazin online fără să plătesc nimic?",
+      "answer": "Există planuri gratuite, de exemplu MerchantPro Basic, cu cel mult 50 de produse. Domeniul, ambalajul și comisionul de card le plătești oricum."
+    },
+    {
+      "question": "De ce diferă atât de mult prețurile studiourilor?",
+      "answer": "Pentru că sub același nume intră lucruri diferite. Unul montează un șablon gol, altul încarcă produsele, scrie textele și leagă programul de contabilitate. Compară listele de lucrări, apoi sumele."
+    },
+    {
+      "question": "Ce se întâmplă dacă opresc magazinul Zafirok iarna?",
+      "answer": "Îl oprești din „Pluginuri”, iar rata lui lunară nu se mai plătește. Site-ul rămâne, la 12 $ pe an, iar produsele te așteaptă în editor."
+    },
+    {
+      "question": "Comisionul de card îl pot pune în prețul produsului?",
+      "answer": "Da, prețul îl stabilești tu, la fel pentru toți clienții. O sumă separată numai pentru cei care plătesc cu cardul e altceva. Întreabă întâi banca și juristul."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cartum: prețuri",
+      "url": "https://cartum.md/prices/"
+    },
+    {
+      "title": "ECOM: prețurile platformei",
+      "url": "https://ecom.md/ro/blog/creare-site-web-moldova"
+    },
+    {
+      "title": "MerchantPro: abonamente",
+      "url": "https://www.merchantpro.ro/abonamente"
+    },
+    {
+      "title": "Gomag: prețuri",
+      "url": "https://www.gomag.ro/preturi"
+    },
+    {
+      "title": "Shopify România: prețuri",
+      "url": "https://www.shopify.com/ro/pricing"
+    },
+    {
+      "title": "WooCommerce: prețuri",
+      "url": "https://woocommerce.com/pricing/"
+    },
+    {
+      "title": "maib: comisioane pentru e-commerce",
+      "url": "https://www.maib.md/ro/persoane-juridice/e-commerce/e-commerce"
+    },
+    {
+      "title": "Registrul domeniilor .md",
+      "url": "https://nic.md/ro/"
+    },
+    {
+      "title": "RoTLD: prețul domeniului .ro",
+      "url": "https://www.rotld.ro/prices/"
+    },
+    {
+      "title": "Stripe: prețuri pentru România (în engleză)",
+      "url": "https://stripe.com/en-ro/payments/pricing"
+    }
+  ],
+  "action": {
+    "title": "Începe cu câteva produse",
+    "text": "Le pui în editor și vezi în previzualizare cum arată. Până publici nu plătești nimic, iar prețul pe lună îl vezi deasupra listei de produse.",
+    "label": "Începe magazinul"
+  }
+}

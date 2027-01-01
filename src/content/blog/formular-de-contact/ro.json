@@ -1,0 +1,299 @@
+{
+  "slug": "formular-de-contact-site",
+  "title": "Formularul de contact: câte câmpuri pui și unde ajung cererile",
+  "seoTitle": "Formular de contact pentru site: câmpuri și cereri · Zafirok",
+  "description": "Ce câmpuri pui în formularul de contact, întrebări gata scrise pentru cinci meserii, unde ajung cererile și un model pentru primul răspuns.",
+  "excerpt": "Pentru primul contact sunt de ajuns numele, telefonul și o întrebare despre lucrare. Vezi ce întrebi în meseria ta, unde ajunge cererea și cum răspunzi în aceeași zi.",
+  "summary": [
+    "Sunt de ajuns **trei câmpuri**: numele, telefonul sau emailul și o întrebare despre ce vrea clientul.",
+    "Al patrulea îl pui doar dacă răspunsul schimbă ce faci înainte să suni.",
+    "Cererea ajunge pe email, la cel mult 5 adrese, și în contul tău. Lista din „Statistici” o păstrează 30 de zile.",
+    "Înainte să dai cuiva adresa site-ului, trimiți tu o cerere de pe telefon."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Într-un formular de contact pui trei câmpuri: numele, telefonul sau emailul și o întrebare despre lucrare. Cu ele știi pe cine suni și despre ce vorbiți. Restul îl afli la telefon, fiindcă oamenilor le e mai ușor să spună decât să scrie."
+    },
+    {
+      "type": "p",
+      "text": "Cererile trimise ajung pe email și în contul site-ului tău. În Zafirok pui până la cinci adrese de email, iar lista din „Statistici” păstrează fiecare cerere 30 de zile. Urmează întrebări gata scrise pentru cinci meserii, setările pe rând și un model pentru primul răspuns."
+    },
+    {
+      "type": "image",
+      "name": "formular-setari",
+      "alt": "Fereastra „Formular de contact”, fila „Câmpuri”: numele obligatoriu, emailul ascuns, telefonul obligatoriu, iar în dreapta formularul cu trei câmpuri și butonul „Vreau montaj”",
+      "caption": "Formularul unei firme de climatizare, ca exemplu: nume, telefon și „Ce aparat ai?”. Emailul e ascuns, pentru că firma îi sună pe clienți."
+    },
+    {
+      "type": "h2",
+      "text": "Câte câmpuri pui în formularul de contact"
+    },
+    {
+      "type": "p",
+      "text": "Trei, iar al patrulea trebuie să-și merite locul. Întreabă-te: dacă aș ști răspunsul, aș face altceva înainte să sun? Dacă da, câmpul rămâne. Dacă nu, întrebi la telefon."
+    },
+    {
+      "type": "p",
+      "text": "De multe ori formularul se completează pe telefon, cu un deget, între două treburi. Fiecare rând în plus e un motiv să-l lași pe mai târziu. Uite câteva câmpuri puse la încercare:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**„Când îți convine?” rămâne**, dacă îți faci programul după răspuns. Dă-i clientului trei variante, ca să nu aibă de scris.",
+        "**Orașul sau sectorul rămâne**, dacă prețul depinde de drum. Strada și numărul le ceri când stabiliți vizita.",
+        "**„De unde ai aflat de noi?” iese.** Sursa vizitelor o vezi în statistica site-ului, fără să întrebi.",
+        "**Bugetul iese** la lucrările mici. Mai bine scrii prețul tău „de la”, chiar deasupra formularului.",
+        "**Data nașterii și datele din buletin** nu se cer niciodată la primul contact."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce întrebi, după meserie"
+    },
+    {
+      "type": "p",
+      "text": "A treia întrebare e cea pe care o pui oricum în primele secunde ale convorbirii. A patra apare doar acolo unde te ajută să pregătești răspunsul."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Meseria",
+        "A treia întrebare",
+        "A patra, dacă îți trebuie",
+        "Ce rămâne pentru telefon"
+      ],
+      "rows": [
+        [
+          "Montaj aer condiționat",
+          "Ce aparat ai?",
+          "Când îți convine montajul? (listă)",
+          "Etajul, traseul, pozele"
+        ],
+        [
+          "Clinică stomatologică",
+          "Pentru ce vrei programare? (listă: consultație, igienizare, implant)",
+          "Dimineața sau după-amiaza? (listă)",
+          "Orice ține de sănătate"
+        ],
+        [
+          "Cursuri",
+          "La ce curs te înscrii? (listă)",
+          "Ce nivel ai? (listă)",
+          "Plata și actele"
+        ],
+        [
+          "Mutări",
+          "De unde și unde te muți?",
+          "În ce zi? (dată)",
+          "Lista mobilei, liftul"
+        ],
+        [
+          "Mobilă la comandă",
+          "Ce vrei să facem?",
+          "Ai deja măsurătorile? (bifă)",
+          "Materialul, feroneria, termenul"
+        ]
+      ],
+      "caption": "În paranteză e felul răspunsului, așa cum îl alegi în editor."
+    },
+    {
+      "type": "p",
+      "text": "La clinică, lista cu trei variante îl scutește pe pacient să-și descrie problema medicală într-un formular. Despre sănătate vorbiți la cabinet."
+    },
+    {
+      "type": "h2",
+      "text": "Cum setezi formularul de pe site în Zafirok"
+    },
+    {
+      "type": "p",
+      "text": "Setările sunt într-o singură fereastră și sunt valabile pentru toate formularele site-ului. În editor apeși cele trei puncte, „Mai multe acțiuni”, apoi „Formularul de contact”."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Alege ce rămâne obligatoriu",
+          "text": "În fila „Câmpuri”, numele, emailul și mesajul pot fi „Obligatoriu”, „Opțional” sau „Ascuns”. Telefonul rămâne obligatoriu cât timp emailul nu este, fiindcă ai nevoie de unul dintre ele ca să răspunzi. A treia întrebare o pui cel mai simplu în câmpul „Mesaj”: la „Eticheta” scrii, de exemplu, „Ce aparat ai?” și alegi „Obligatoriu”."
+        },
+        {
+          "title": "Adaugă întrebarea ta",
+          "text": "De pasul acesta ai nevoie când vrei răspuns din listă sau o a patra întrebare. Apeși „Adaugă o întrebare” și alegi cu ce răspunde vizitatorul: un text scurt, o dată, un număr, o variantă din listă sau o bifă. O listă are între 2 și 16 variante. Lasă „Răspunsul e obligatoriu” oprit dacă te descurci și fără. Dacă lista ține locul mesajului, pune „Mesaj” pe „Ascuns” și rămâi la trei câmpuri.",
+          "image": {
+            "name": "formular-camp-nou",
+            "alt": "O întrebare nouă în formular: „Când îți convine montajul?”, cu răspuns din listă și variantele Mâine, Săptămâna aceasta, Săptămâna viitoare",
+            "caption": "Trei variante sunt mai ușor de atins pe telefon decât un câmp gol."
+          }
+        },
+        {
+          "title": "Scrie textul butonului și mesajul de după trimitere",
+          "text": "În fila „Texte” schimbi „Butonul”: „Vreau montaj” spune mai mult decât „Trimite”. La „Mesajul de confirmare” scrii când răspunzi. Tot aici pui, sub buton, până la patru rânduri care îl liniștesc pe client, de exemplu că nu dai numărul altcuiva.",
+          "image": {
+            "name": "formular-trimis",
+            "alt": "Formularul după trimitere, pe telefon: butonul verde „Cerere trimisă” și mesajul că firma sună azi ca să stabilească ziua și ora",
+            "caption": "Mesajul promite un telefon în aceeași zi. Scrie „azi” doar dacă suni azi."
+          }
+        },
+        {
+          "title": "Pune adresele de email",
+          "text": "Tot în „Mai multe acțiuni” deschizi „Statistici”, fila „Cereri”. La „Cererile pe email” scrii adresa și apeși „Adaugă”. Încap cinci. Dacă nu pui niciuna, cererile merg la emailul de contact al site-ului.",
+          "image": {
+            "name": "cereri-email",
+            "alt": "Caseta „Cererile pe email” cu două adrese adăugate, câmpul pentru încă una și confirmarea că a doua primește cererile de acum",
+            "caption": "Adaugă adresa ta și pe a omului care răspunde când ești pe teren. Schimbarea se aplică de la următoarea cerere."
+          }
+        },
+        {
+          "title": "Publică",
+          "text": "În fereastra formularului apeși „Gata”, apoi „Publică”. Până atunci vizitatorii văd formularul vechi."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Unde ajung cererile trimise prin formular"
+    },
+    {
+      "type": "p",
+      "text": "Aceeași cerere ajunge în mai multe locuri, fără să faci nimic. Diferă cât stă acolo și ce poți face cu ea."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Unde",
+        "Ce găsești",
+        "De reținut"
+      ],
+      "rows": [
+        [
+          "Email, până la 5 adrese",
+          "Tot ce a scris clientul, pagina și ora",
+          "Dacă ți-a lăsat emailul, răspunsul tău ajunge direct la el"
+        ],
+        [
+          "„Statistici”, fila „Cereri”",
+          "Numele, telefonul, mesajul, răspunsurile la întrebările tale, pagina și limba",
+          "Se păstrează 30 de zile"
+        ],
+        [
+          "Modulul „Site”, „Cereri de pe site”",
+          "Ultimele 100 de cereri",
+          "Fără etape și fără notițe"
+        ],
+        [
+          "„Clienți”, cu pachetul Standard (9 $ pe lună)",
+          "Un client nou în prima coloană, cu mesajul în notițe",
+          "Același telefon sau email se adaugă la clientul existent"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "name": "cereri-fila",
+      "alt": "Fila „Cereri” din statistica site-ului: adresa de email la care pleacă cererile și patru cereri cu nume, telefon, mesaj și butonul „Șterge datele”",
+      "caption": "Persoanele și numerele sunt inventate. Apeși pe telefon și suni direct din listă."
+    },
+    {
+      "type": "p",
+      "text": "Pentru câteva cereri pe săptămână îți ajung emailul și lista. Ca să afli pe loc, pornești „Notificări pe telefon” în aplicația Zafirok. Când începi să uiți pe cine ai sunat, treci cererile în „Clienți”, unde fiecare om are o etapă."
+    },
+    {
+      "type": "h2",
+      "text": "Cum răspunzi la cerere în aceeași zi"
+    },
+    {
+      "type": "p",
+      "text": "Spui din prima frază la ce cerere răspunzi, dai un preț „de la” și propui două ore. Poate că omul a scris la trei firme, așa că îl ajuți să-și amintească cine ești. Modelul merge și la telefon, și în scris:"
+    },
+    {
+      "type": "template",
+      "title": "Primul răspuns, de completat",
+      "text": "Bună ziua, [numele clientului]. Sunt [numele tău], de la [firma]. Ați lăsat azi o cerere pe site pentru [ce a scris].\n\nPrețul pornește de la [suma] și cuprinde [ce intră].\nCa să vă spun suma exactă, am nevoie de [un singur lucru: două poze, suprafața, adresa].\n\nPot ajunge [ziua, ora] sau [ziua, ora]. Care vă convine?\n\n[numele tău], [telefonul]"
+    },
+    {
+      "type": "h2",
+      "text": "Ce spune legea despre datele din formular"
+    },
+    {
+      "type": "p",
+      "text": "Ceri numai datele de care ai nevoie și spui pentru ce le ceri. Comisia Europeană rezumă regula așa: datele trebuie să fie [limitate la ce e necesar pentru scop](https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en). Comitetul European pentru Protecția Datelor dă chiar [exemplul unui formular web](https://www.edpb.europa.eu/system/files/2026-02/edpb-summary-gdpr-data-protection-design-default_en.pdf): data nașterii nu se cere obligatoriu dacă trimiți doar un bon."
+    },
+    {
+      "type": "p",
+      "text": "În România se aplică GDPR, iar în Moldova, din 23 august 2026, [Legea 195/2024](https://datepersonale.md/despre-legea-nr-195-2024/) (verificat la 1 ianuarie 2027). Amândouă cer să-i spui omului, când îi iei datele, cine ești, pentru ce le folosești, cui le dai și cât le păstrezi. Practic, faci trei lucruri:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Citești și rescrii „Politica de confidențialitate” din „Mai multe acțiuni”, „Paginile legale”. Textul primit e scris la modul general; completează-l cu ce faci tu cu datele. Linkul spre ea stă sub butonul formularului.",
+        "Dacă îți trebuie o bifă de acord, pornești „Cere acordul înainte de trimitere”. Întreabă un jurist dacă e cazul la tine.",
+        "Ștergi cererile de care nu mai ai nevoie. „Șterge datele” golește numai lista din „Statistici”: emailul și clientul din „Clienți” le ștergi separat, iar în modulul „Site” cererea rămâne scrisă."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cum verifici formularul înainte să dai adresa site-ului"
+    },
+    {
+      "type": "p",
+      "text": "Trimiți tu o cerere, de pe telefonul tău, pe internet mobil. Durează două minute și vezi tot drumul pe care îl face."
+    },
+    {
+      "type": "image",
+      "name": "formular-telefon",
+      "alt": "Formularul completat pe telefon cu nume, număr și „12 000 BTU, living de 24 m²”, cu butonul „Vreau montaj” dedesubt",
+      "caption": "Uită-te dacă toate câmpurile și butonul încap pe un ecran."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Completezi cu numele „Probă” și cu numărul tău. Tastatura acoperă butonul?",
+        "Apeși butonul și citești mesajul. Spune când suni?",
+        "Cauți emailul, inclusiv în spam. A ajuns la toate adresele puse?",
+        "Deschizi „Cereri” și apeși pe număr. Sună telefonul tău?",
+        "Apeși „Șterge datele”, ca proba să nu rămână în listă."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Când formularul merge, ocupă-te de pagina din jurul lui. Vezi [ce pui în fiecare parte a unui landing page](blog:creare-landing-page), ca vizitatorul să ajungă până la buton."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Cer telefonul sau emailul?",
+      "answer": "Telefonul, dacă stabilești lucrarea vorbind. Emailul, dacă trimiți oferte sau documente. Unul dintre ele rămâne mereu obligatoriu; pe celălalt îl poți ascunde."
+    },
+    {
+      "question": "Poate clientul să atașeze poze?",
+      "answer": "Nu, formularul primește text, date, numere, variante și bife. Cere pozele în primul răspuns, pe email sau pe WhatsApp."
+    },
+    {
+      "question": "Ce fac dacă primesc cereri false?",
+      "answer": "Deschizi fila „Anti-spam” din setările formularului și alegi o verificare vizibilă: „Calcul simplu”, „Iconița potrivită” sau „Glisează pentru confirmare”. Începe fără ea, pentru că și clienții adevărați trebuie să o treacă."
+    },
+    {
+      "question": "Primesc cererile prin SMS?",
+      "answer": "Nu. Vin pe email și, dacă pornești notificările, în aplicația Zafirok de pe iPhone sau Android."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comisia Europeană: principiile GDPR",
+      "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en"
+    },
+    {
+      "title": "Comitetul European pentru Protecția Datelor: protecția datelor din proiectare, februarie 2026 (PDF, în engleză)",
+      "url": "https://www.edpb.europa.eu/system/files/2026-02/edpb-summary-gdpr-data-protection-design-default_en.pdf"
+    },
+    {
+      "title": "datepersonale.md: despre Legea 195/2024",
+      "url": "https://datepersonale.md/despre-legea-nr-195-2024/"
+    }
+  ],
+  "action": {
+    "title": "Fă o pagină cu formularul potrivit meseriei tale",
+    "text": "Alegi un șablon, lași trei câmpuri și pui adresa ta de email. Publici când ești gata, iar primele 3 zile sunt gratuite.",
+    "label": "Creează site-ul"
+  }
+}

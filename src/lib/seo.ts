@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { blogCopy } from "./blog/copy";
 import { languages, localizedPath, type Language } from "./i18n";
 
 export const SITE_URL = "https://www.zafirok.com";
@@ -61,6 +62,12 @@ export const pages = {
         "Sales: +373 69 113 495 or +1 786 755 8289. Technical support: +373 22 011 332. Write or call us for a demo or for help with your Zafirok program.",
     },
   },
+  blog: {
+    path: "/blog",
+    ro: { title: blogCopy.ro.list.seoTitle, description: blogCopy.ro.list.description },
+    ru: { title: blogCopy.ru.list.seoTitle, description: blogCopy.ru.list.description },
+    en: { title: blogCopy.en.list.seoTitle, description: blogCopy.en.list.description },
+  },
   privacy: {
     path: "/confidentialitate",
     ro: {
@@ -108,7 +115,7 @@ export function pageAlternates(page: PageId): Record<string, string> {
   };
 }
 
-const locales: Record<Language, string> = { ro: "ro_RO", ru: "ru_RU", en: "en_US" };
+export const locales: Record<Language, string> = { ro: "ro_RO", ru: "ru_RU", en: "en_US" };
 
 export function pageMetadata(page: PageId, language: Language): Metadata {
   const { title, description } = pages[page][language];

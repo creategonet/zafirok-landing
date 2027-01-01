@@ -1,0 +1,361 @@
+{
+  "slug": "site-cu-abonament-sau-platit-o-data",
+  "title": "Site cu abonament sau plătit o dată: ce rămâne al tău",
+  "seoTitle": "Site cu abonament sau plătit o dată: ce rămâne al tău",
+  "description": "Site în chirie sau plătit o dată: ce rămâne al tău când oprești plata, cât costă să pleci și din ce an iese mai ieftin. Cu întrebări pentru furnizor.",
+  "excerpt": "Textele, pozele și domeniul pot rămâne ale tale în ambele variante. Vezi ce se pierde când oprești plata, cât costă să pleci și din ce an iese mai ieftină plata unică.",
+  "summary": [
+    "Textele, pozele și domeniul rămân ale tale în ambele variante, **dacă domeniul e pe numele firmei tale**.",
+    "La abonament, construcția site-ului rămâne de obicei la furnizor. La plata unică o iei cu tine dacă scrie în contract.",
+    "În exemplele noastre, plata unică iese mai ieftină din anul al șaptelea la un furnizor și după șapte plăți lunare la altul.",
+    "Întreabă înainte să semnezi: ce iau cu mine, cât costă și ce se întâmplă dacă întârzii cu plata."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Textele, pozele și domeniul rămân ale tale și la un site cu abonament, și la unul plătit o dată, cu condiția ca domeniul să fie înregistrat pe firma ta. Diferența e la construcție, adică la designul și fișierele site-ului. La plata unică le iei cu tine dacă scrie în contract, iar la abonament rămân de obicei la furnizor."
+    },
+    {
+      "type": "p",
+      "text": "Cât despre bani, abonamentul cere puțin la început și continuă cât ține site-ul. În primul exemplu de mai jos, plata unică iese mai ieftină abia din anul al șaptelea. În al doilea, după șapte plăți lunare. Refă calculul cu cifrele din oferta ta."
+    },
+    {
+      "type": "h2",
+      "text": "Ce rămâne al tău când se termină plata"
+    },
+    {
+      "type": "p",
+      "text": "Un site are cinci părți, iar fiecare poate avea alt proprietar. Ia-le pe rând și întreabă de fiecare."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Partea",
+        "Site plătit o dată",
+        "Site cu abonament"
+      ],
+      "rows": [
+        [
+          "Domeniul",
+          "Al tău, dacă e pe firma ta",
+          "La fel. Verifică și contul din care se reînnoiește"
+        ],
+        [
+          "Textele și pozele",
+          "Ale tale, dacă le-ai făcut tu sau ai plătit pentru ele",
+          "La fel, dar copiază-le înainte să oprești plata"
+        ],
+        [
+          "Cererile clienților",
+          "În emailul tău sau în panoul site-ului",
+          "Salvează-le înainte, fiindcă poți pierde accesul la cont"
+        ],
+        [
+          "Designul și fișierele",
+          "Le primești dacă scrie în contract",
+          "Rămân de obicei la furnizor"
+        ],
+        [
+          "Găzduirea",
+          "O alegi și o plătești tu",
+          "Intră în abonament și se termină odată cu el"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "name": "modul-site-publicat",
+      "alt": "Modulul „Site” din Zafirok: caseta cu prețul de 12,00 USD pe an, două site-uri publicate și lista „Cereri de pe site”",
+      "caption": "În Zafirok, cererile și prețul pe an stau în modulul „Site”, lângă lista site-urilor. Firma și oamenii din captură sunt inventați."
+    },
+    {
+      "type": "p",
+      "text": "Începe cu domeniul. Dacă e al tău, poți pune alt site la aceeași adresă, iar cartea de vizită și linkurile trimise clienților rămân bune. Pentru domeniile internaționale, ca .com, [regulile ICANN](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en) îți dau dreptul să-l muți la alt registrar, iar codul de transfer trebuie să-l primești în cel mult cinci zile de la cerere. Sunt și excepții, de pildă în primele 60 de zile de la înregistrare."
+    },
+    {
+      "type": "image",
+      "name": "domeniu-inregistrari",
+      "alt": "Pagina „Domeniu propriu” din Zafirok, cu domeniul climanord.example, două înregistrări DNS și butonul „Scoate domeniul”",
+      "caption": "Un domeniu cumpărat în altă parte se leagă prin două înregistrări și se dezleagă din „Scoate domeniul”. Numele și adresele din captură sunt exemple."
+    },
+    {
+      "type": "h2",
+      "text": "Cât costă să pleci cu site-ul"
+    },
+    {
+      "type": "p",
+      "text": "De la nimic până la 1.500 de euro, iar uneori nu se poate deloc. Iată ce scriu patru furnizori pe paginile lor."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Furnizorul",
+        "Ce poți lua",
+        "Când oprești plata"
+      ],
+      "rows": [
+        [
+          "[Contactus](https://contactus.md/ro/website/), abonament pe an",
+          "Textele, pozele, domeniul. Site-ul întreg, mutat la altă găzduire: 300, 700 sau 1.500 de euro, după pachet",
+          "Pagina nu spune. Întreabă"
+        ],
+        [
+          "[SiteHub](https://sitehub.md/ro/preturi/), abonament pentru magazin",
+          "Site-ul e al tău după 24 de luni plătite. Mai devreme îl poți răscumpăra",
+          "După 14 zile de întârziere se suspendă. Datele se păstrează 60 de zile"
+        ],
+        [
+          "[Tilda](https://tilda.cc/pricing/)",
+          "Codul paginilor, în planul Business",
+          "Site-ul nu mai e publicat. Datele se păstrează 6 luni"
+        ],
+        [
+          "[Wix](https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere)",
+          "Site-ul nu se poate muta pe alt server",
+          "[Rămâne online](https://support.wix.com/en/article/canceling-a-wix-premium-plan) la o adresă Wix, cu reclame Wix"
+        ]
+      ],
+      "caption": "Verificat la 1 ianuarie 2027 pe paginile furnizorilor. Contractul tău poate avea alte condiții."
+    },
+    {
+      "type": "h2",
+      "text": "Din ce an iese mai ieftină plata unică"
+    },
+    {
+      "type": "p",
+      "text": "Împarte prețul plătit o dată la diferența dintre abonamentul pe un an și găzduirea pe un an. Rezultatul e numărul de ani după care sumele sunt egale."
+    },
+    {
+      "type": "p",
+      "text": "Un exemplu cu prețuri publicate: 10.240 de lei plătiți o dată, mediana pe care am calculat-o în [articolul despre costul unui site](blog:cat-costa-un-site), plus [aproximativ 700 de lei pe an](https://primeweb.md/) pentru găzduire. De cealaltă parte, abonamentul Contactus Business, 2.350 de lei pe an cu găzduirea inclusă. Domeniul se plătește la fel în ambele, așa că l-am lăsat afară."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ai plătit în total după",
+        "O dată, plus găzduirea",
+        "Abonament"
+      ],
+      "rows": [
+        [
+          "1 an",
+          "10.940 de lei",
+          "2.350 de lei"
+        ],
+        [
+          "3 ani",
+          "12.340 de lei",
+          "7.050 de lei"
+        ],
+        [
+          "6 ani",
+          "14.440 de lei",
+          "14.100 de lei"
+        ],
+        [
+          "7 ani",
+          "15.140 de lei",
+          "16.450 de lei"
+        ]
+      ],
+      "caption": "Calculul nostru: 10.240 : (2.350 − 700) = 6,2 ani. Prețurile sunt din 1 ianuarie 2027, păstrate neschimbate."
+    },
+    {
+      "type": "p",
+      "text": "La abonamentul pentru magazin de la SiteHub, momentul acesta vine mult mai repede. Plătit o dată, magazinul costă 13.000 de lei, iar cu aceeași găzduire de 700 de lei ajungi la 13.700 în primul an. Cu abonament dai 5.000 de lei avans și 1.390 pe lună, deci după șapte plăți lunare ai plătit 14.730 de lei, iar perioada minimă e de 12 luni. În abonament intră însă și până la 2 ore de modificări pe lună. Dacă știi că nu le folosești, plata unică ți se potrivește mai bine."
+    },
+    {
+      "type": "p",
+      "text": "Mai adaugă un rând: prețul plecării. Trei ani de Contactus Business înseamnă 7.050 de lei, dar dacă vrei să muți site-ul întreg, cei 700 de euro adaugă aproximativ 13.985 de lei, la [cursul BNM din 1 ianuarie 2027](https://www.bnm.md/en/official_exchange_rates?get_xml=1&date=01.01.2027) (19,979 lei pentru un euro)."
+    },
+    {
+      "type": "h2",
+      "text": "Site în rate sau site în chirie"
+    },
+    {
+      "type": "p",
+      "text": "La rate, plățile au un sfârșit, iar după ultima site-ul e al tău. La chirie, plătești cât vrei să fie pornit. Ambele se numesc uneori „abonament”, așa că întreabă direct: după câte plăți devine site-ul proprietatea mea și unde scrie asta?"
+    },
+    {
+      "type": "h2",
+      "text": "Site-ul cu abonament din Zafirok: întrebări și răspunsuri"
+    },
+    {
+      "type": "p",
+      "text": "Zafirok e un abonament: 12 $ pe an pentru site, plus opțiunile pe care le activezi. Site-ul funcționează numai pe platformă, deci la plecare iei conținutul și domeniul, nu și construcția."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Întrebarea",
+        "Răspunsul"
+      ],
+      "rows": [
+        [
+          "Al cui e domeniul?",
+          "Al tău. Dacă îl cumperi pe crelto.com, ține de contul de acolo cu care l-ai plătit și tot acolo îl reînnoiești"
+        ],
+        [
+          "Pot lua textele și pozele?",
+          "Da, copiindu-le. Un buton de export nu există"
+        ],
+        [
+          "Pot muta site-ul la altă găzduire?",
+          "Nu"
+        ],
+        [
+          "Ce se întâmplă dacă plata pentru anul următor nu trece?",
+          "Site-ul rămâne pornit, iar plata se încearcă din nou în fiecare zi"
+        ],
+        [
+          "Cum opresc plata?",
+          "Retragi site-ul de pe internet. Anul plătit rămâne valabil până la capăt. Cât e retras, nu plătești nici opțiunile lui, în afară de închirieri, care rămân în modulul lor"
+        ],
+        [
+          "Plătesc opțiunile fără să vreau?",
+          "Nu. După 3 zile gratuite, o opțiune se plătește numai dacă apeși „Activează”"
+        ],
+        [
+          "Unde găsesc cererile primite?",
+          "În modulul „Site” și în email"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "name": "site-activeaza-magazin",
+      "alt": "Un site cu magazin de 8 produse, gratuit până pe 4 ianuarie 2027, și butonul „Activează, 2,00 USD pe lună”",
+      "caption": "O opțiune neactivată: scrie până când e gratuită și cât costă dacă o activezi."
+    },
+    {
+      "type": "h2",
+      "text": "Cum oprești site-ul fără să pierzi ce ai scris"
+    },
+    {
+      "type": "p",
+      "text": "Îl retragi de pe internet, nu îl ștergi. Textele rămân în editor și îl poți publica din nou mai târziu."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Salvează ce vrei să păstrezi",
+          "text": "Copiază textele paginilor într-un document și verifică dacă ai pozele originale. Trece cererile care te interesează într-un tabel al tău."
+        },
+        {
+          "title": "Deschide „Mai multe acțiuni”",
+          "text": "În modulul „Site” apasă „Editează”, apoi cele trei puncte de lângă „Publică”. Alege „Retrage de pe internet”, scris cu roșu spre capătul meniului.",
+          "image": {
+            "name": "retrage-meniu",
+            "alt": "Meniul cu trei puncte din editor, cu „Retrage de pe internet” și „Șterge site-ul” scrise cu roșu la capăt",
+            "caption": "„Retrage de pe internet” și „Șterge site-ul” sunt amândouă cu roșu, spre capătul meniului. Citește rândul înainte să apeși."
+          }
+        },
+        {
+          "title": "Confirmă cu „Retrage site-ul”",
+          "text": "Vizitatorii nu mai găsesc site-ul la adresa lui. Ca să-l pornești din nou, apeși „Publică”.",
+          "image": {
+            "name": "retrage",
+            "alt": "Fereastra „Retragi site-ul de pe internet?” cu butoanele „Renunță” și „Retrage site-ul”",
+            "caption": "Fereastra spune și ce se păstrează: textele rămân în editor."
+          }
+        },
+        {
+          "title": "Hotărăște ce faci cu domeniul",
+          "text": "Domeniul are plata lui. Reînnoiește-l dacă vrei să pui alt site la aceeași adresă."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Ștergerea e definitivă",
+      "text": "„Șterge site-ul” scoate site-ul din cont. Folosește-l numai după ce ai copiat tot."
+    },
+    {
+      "type": "h2",
+      "text": "Ce lipsește de obicei dintr-un site gratuit"
+    },
+    {
+      "type": "p",
+      "text": "Domeniul propriu, în primul rând. [Webador](https://www.webador.com/pricing) scrie în tabelul lui că planul gratuit nu include domeniu propriu, adresă de email, site fără reclame, statistici sau magazin. La Wix, site-ul fără abonament stă la o adresă Wix, cu reclamele lor."
+    },
+    {
+      "type": "p",
+      "text": "La Zafirok, ciorna nu costă nimic, iar primele 3 zile de la prima publicare sunt gratuite. Adresa care se termină în 2-site.com merge pentru linkuri trimise direct, dar nu apare în Google. De ce contează asta vezi în [De ce nu apare site-ul tău în Google](blog:site-in-google)."
+    },
+    {
+      "type": "h2",
+      "text": "Când alegi un site cu abonament și când unul plătit o dată"
+    },
+    {
+      "type": "p",
+      "text": "Gândește-te cine va lucra la site în următorii trei ani și ce vrei să păstrezi la sfârșit."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Plata unică** ți se potrivește dacă ai nevoie de ceva făcut anume pentru firma ta, vrei fișierele site-ului și ai pe cineva care îl întreține.",
+        "**Abonamentul cu studio** e bun dacă vrei ca altcineva să facă modificările și le ceri aproape în fiecare lună.",
+        "**O platformă** merge dacă ai un site obișnuit, îl schimbi singur și accepți că la plecare îl construiești din nou în altă parte."
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Mesaj pentru furnizor, înainte să semnezi",
+      "text": "Bună ziua,\n\nÎnainte să semnăm contractul pentru site-ul firmei [numele firmei], vă rog să-mi răspundeți în scris:\n\n1. Pe ce firmă se înregistrează domeniul și cine are acces la contul lui?\n2. După câte plăți devine site-ul al meu? Dacă nu devine, ce pot lua la plecare?\n3. Cât costă să mut site-ul la altă găzduire și în ce formă îl primesc?\n4. Care e perioada minimă și cu câte zile înainte anunț că mă opresc?\n5. Ce se întâmplă cu site-ul dacă întârzii cu plata? Cât timp păstrați datele?\n6. Cum primesc lista cererilor de la clienți?\n7. Prețul e același în al doilea an?\n\nMulțumesc,\n[numele], [telefon]"
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot trece de la abonament la un site al meu fără să schimb adresa?",
+      "answer": "Da, dacă domeniul e al tău. Pregătești site-ul nou, apoi schimbi înregistrările DNS ale domeniului. Păstrează aceleași adrese de pagini unde se poate, ca linkurile vechi să meargă. Despre legare citești în [Domeniu pentru site](blog:domeniu-site)."
+    },
+    {
+      "question": "Ce fac dacă studioul a înregistrat domeniul pe numele lui?",
+      "answer": "Cere-i în scris să-l treacă pe firma ta și să-ți dea acces la cont. Fă-o cât încă lucrați împreună, nu în ziua în care pleci."
+    },
+    {
+      "question": "Abonamentul se reînnoiește singur?",
+      "answer": "La Zafirok, da: anul se ia din „Soldul contului”, iar ce lipsește de pe cardul salvat. La alți furnizori caută în condiții cuvintele „reînnoire automată” și termenul de anunț."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Contactus, site cu abonament anual",
+      "url": "https://contactus.md/ro/website/"
+    },
+    {
+      "title": "SiteHub, prețuri și condițiile abonamentului",
+      "url": "https://sitehub.md/ro/preturi/"
+    },
+    {
+      "title": "Tilda, prețuri și ce se întâmplă după expirare",
+      "url": "https://tilda.cc/pricing/"
+    },
+    {
+      "title": "Wix, mutarea site-ului în altă parte",
+      "url": "https://support.wix.com/en/article/exporting-or-embedding-your-wix-site-elsewhere"
+    },
+    {
+      "title": "Wix, oprirea unui plan plătit",
+      "url": "https://support.wix.com/en/article/canceling-a-wix-premium-plan"
+    },
+    {
+      "title": "Webador, comparația planurilor",
+      "url": "https://www.webador.com/pricing"
+    },
+    {
+      "title": "ICANN, drepturile celui care are un domeniu",
+      "url": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en"
+    },
+    {
+      "title": "PrimeWeb, costul găzduirii",
+      "url": "https://primeweb.md/"
+    }
+  ],
+  "action": {
+    "title": "Încearcă înainte să te abonezi",
+    "text": "Creezi site-ul, îl vezi și îl publici. Primele 3 zile după publicare sunt gratuite, iar cardul nu ți se cere la început.",
+    "label": "Creează site-ul"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "slug": "product-photos-and-descriptions",
+  "title": "Product photos and descriptions for your online store",
+  "seoTitle": "How to write product descriptions and take photos · Zafirok",
+  "description": "Five phone photos by a window, a product description template to copy, a filled-in example, and the rules for crossing out an old price.",
+  "excerpt": "How to photograph products with a phone and how to write product descriptions that answer a buyer's questions. Includes a template, a finished example and naming tips.",
+  "summary": [
+    "**Photos**: one window, one background, the same five shots for every product.",
+    "**Description**: what it is and who it's for, then size, material, what's in the box and care.",
+    "**Name**: start with the word people type into a search box.",
+    "**Old price**: only cross out a price you really charged."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Good product descriptions open by saying what the item is and who it's for. After that come the facts a buyer would ask about: size, material, what's in the box, how to care for it. Photos handle the rest: the whole item, a close detail, its size in a hand, the item in use, and the packaging."
+    },
+    {
+      "type": "p",
+      "text": "You can do all of it with a phone and a window. Below are the five shots, a product description template to copy, and the same template filled in for a set of bowls. After that you'll see where each piece goes in your store."
+    },
+    {
+      "type": "image",
+      "name": "vitrina-desk",
+      "alt": "The Clay & Fire shop page: a vase, a set of bowls and a mug on the same beige background with the same light",
+      "caption": "One background and one light for every product. The pottery studio in the screenshots is made up."
+    },
+    {
+      "type": "h2",
+      "text": "Product photography with a phone"
+    },
+    {
+      "type": "p",
+      "text": "Put the product by a window, on a plain background, and take the same five shots every time. Repeating them is what makes a catalog look like one store."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Shot",
+        "What to show",
+        "The question it answers"
+      ],
+      "rows": [
+        [
+          "1. Whole",
+          "The product alone, from the front",
+          "What is it?"
+        ],
+        [
+          "2. Detail",
+          "Texture, stitching, a clasp",
+          "How is it made?"
+        ],
+        [
+          "3. Scale",
+          "In a hand, or next to something familiar",
+          "How big is it?"
+        ],
+        [
+          "4. In use",
+          "Soup in the bowl, the bag on a shoulder",
+          "What will it look like at home?"
+        ],
+        [
+          "5. Packaging",
+          "The box and everything in it",
+          "What will I receive?"
+        ]
+      ],
+      "caption": "Shot 1 becomes the cover in your catalog."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Pick a window without direct sun and switch the lamps off. Mixed light shifts colors.",
+        "Stand a large sheet of matte poster board behind the product and curve it forward underneath, so the table edge disappears.",
+        "Prop a sheet of white paper on the dark side. It softens the shadow.",
+        "Wipe the lens and the product.",
+        "Hold the phone level with the product, step back instead of zooming, and tap the product to focus.",
+        "Leave space around the product. The store may crop the edges."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Go easy on editing. Brightening a little is fine; changing the shade isn't, because the buyer will compare the photo with what comes out of the box. A wrong color is a [return](blog:termeni-livrare-retur) you could have avoided."
+    },
+    {
+      "type": "h2",
+      "text": "How to write product descriptions"
+    },
+    {
+      "type": "p",
+      "text": "Write the first line as if someone had just asked you “What is that?” Then list the facts, one per line. Cut any claim that would fit every product in your store."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Before",
+        "After"
+      ],
+      "rows": [
+        [
+          "Premium quality bowls for every kitchen",
+          "Set of 2 deep bowls, one for soup and one for salad"
+        ],
+        [
+          "Generously sized",
+          "9.5 in and 6.3 in across"
+        ],
+        [
+          "Easy care",
+          "Dishwasher safe; not for open flames"
+        ],
+        [
+          "Fast shipping",
+          "Leaves the studio in 2 business days"
+        ]
+      ]
+    },
+    {
+      "type": "template",
+      "title": "Product description template",
+      "text": "[What it is], [who or what it's for].\n\nSize: [width x height], [weight], [capacity]\nMaterial: [what it's made of, how it's finished]\nIn the box: [how many pieces, what else]\nCare: [how to clean it, what to avoid]\nGood to know: [one limit, or one difference from the photo]\nShipping: leaves in [... business days]\nMade by: [name, address, email]"
+    },
+    {
+      "type": "template",
+      "title": "The same template, filled in",
+      "text": "Set of 2 deep stoneware bowls: the large one holds salad for the table, the small one is right for soup or oatmeal.\n\nSize: 9.5 x 3.5 in and 6.3 x 2.8 in, 3.1 lb together\nMaterial: stoneware, glossy glaze inside, bare clay rim\nIn the box: two bowls, each wrapped in cardboard\nCare: dishwasher and microwave safe; not for open flames\nGood to know: thrown on a wheel, so sizes can vary by about 1/8 in\nShipping: leaves in 2 business days\nMade by: Clay & Fire LLC, 214 Kiln Street, Portland, OR 97205, hello@clayfire.example"
+    },
+    {
+      "type": "p",
+      "text": "The “Made by” line matters more if you sell to the EU. There, an online offer has to show the manufacturer's name, postal address and email, a picture of the product, and any safety warnings. If the manufacturer is outside the EU, you also show the name, postal address and email of the person responsible for the product in the EU ([Regulation (EU) 2023/988, article 19](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988))."
+    },
+    {
+      "type": "h2",
+      "text": "What should you call the product?"
+    },
+    {
+      "type": "p",
+      "text": "Lead with the object, then add material, color or size. If you have a collection name, put it last."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "“Aurora” becomes “Set of 2 deep bowls, Aurora”.",
+        "“Model 14B” becomes “Black leather shoulder bag”.",
+        "“Signature candle” becomes “Soy wax candle, lavender, 7 oz”."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The search box in your store reads the name, the description and the SKU. On your own domain the name also becomes the page title Google can show, and the first 160 characters of the description become the page description. Google may show it under the title or pick another part of the page. A shop on a 2-site.com address doesn't appear in Google; [how a site gets into Google](blog:site-in-google) explains what it takes."
+    },
+    {
+      "type": "h2",
+      "text": "Where to put photos and text in your store"
+    },
+    {
+      "type": "p",
+      "text": "In the editor, open “More actions”, then “Shop”, then the “Products” tab, and press “Add a product”. The name can run to 120 characters and the description to 1,500."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Paste the text and add photos",
+          "text": "You can add up to 8 photos. The first is the cover, and the arrows change the order. The box beside them takes one video, which plays by itself without sound, in a loop.",
+          "image": {
+            "name": "produs-nou",
+            "alt": "The “New product” window with “Water jug, 40 oz”, a price of 52 USD, a short description and two photos, the first marked “Cover”",
+            "caption": "This description is still missing the height, the weight and how to wash it."
+          }
+        },
+        {
+          "title": "Give each color its own photo",
+          "text": "Add sizes and colors under “Options”. Every combination then gets a row under “Variants”, with its own price, SKU, photo and stock. Leave the price empty and the variant costs the same as the product.",
+          "image": {
+            "name": "produs-optiuni",
+            "alt": "The “Variants” table for a mug with 2 sizes and 3 colors: $19 and $23, SKUs, stock, and “No photo” in all six rows",
+            "caption": "Every row here says “No photo”. The next screenshot shows what that does."
+          }
+        },
+        {
+          "title": "Check it as a buyer",
+          "text": "Publish, then press every color. If the picture doesn't change, go back and choose a photo for that variant.",
+          "image": {
+            "name": "produs-public-desk",
+            "alt": "The “Wide handle mug” page with “Sage green” selected while the photo shows a cream mug",
+            "caption": "Sage green is selected, but the photo still shows the cream mug."
+          }
+        },
+        {
+          "title": "Use one shape for all photos",
+          "text": "In the “Appearance” tab, choose landscape, square or portrait. “Fill the frame” may crop the edges; “Whole” shows the full photo.",
+          "image": {
+            "name": "aspect-poze-titlu",
+            "alt": "“Photo shape” and “Photo framing” settings in the “Appearance” tab, with “Portrait” and “Fill the frame” selected",
+            "caption": "If you shot too close, pick “Whole”."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When can you cross out an old price?"
+    },
+    {
+      "type": "p",
+      "text": "Only when you really sold at that price. In the US, FTC guidance says the former price should be one you offered to the public, regularly and for a reasonably long time ([16 CFR 233.1](https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xml/CFR-2024-title16-vol1-part233.xml)). In the EU, the price you compare with is your lowest one from at least the last 30 days ([Directive 98/6/EC, article 6a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528))."
+    },
+    {
+      "type": "sum",
+      "title": "Example: the EU rule on a May 1 sale",
+      "rows": [
+        [
+          "Usual price of the set",
+          "$54"
+        ],
+        [
+          "Price during the April 10-15 offer",
+          "$48"
+        ],
+        [
+          "New price from May 1",
+          "$45"
+        ]
+      ],
+      "total": [
+        "Discount you can announce",
+        "$3 (6%)"
+      ],
+      "text": "The lowest price in the 30 days before was $48, so that is the one to cross out. Crossing out $54 would claim $9, or 17%."
+    },
+    {
+      "type": "p",
+      "text": "The “Old price” box accepts any amount above the price. The program can't tell what you charged last month, so keep a note of your dates and prices."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many photos does a product need?",
+      "answer": "Five good ones cover most products. Zafirok takes up to 8 photos of up to 30 MB each, plus one video."
+    },
+    {
+      "question": "Can I use the supplier's photos?",
+      "answer": "Only if the supplier agrees in writing. Add at least one of your own, with the product in your hand, because other stores have the same supplier pictures."
+    },
+    {
+      "question": "How long should a description be?",
+      "answer": "Long enough to answer the questions people email you about. The filled-in example above is about 520 characters; the limit is 1,500."
+    },
+    {
+      "question": "How do I sell by the yard or by the pound?",
+      "answer": "There is no field for a unit, and quantities are whole pieces. Put the unit in the name, such as “Linen fabric, 1 yard”, and repeat it in the first line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FTC Guides Against Deceptive Pricing, 16 CFR part 233",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xml/CFR-2024-title16-vol1-part233.xml"
+    },
+    {
+      "title": "Directive 98/6/EC on price indication, consolidated",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528"
+    },
+    {
+      "title": "Regulation (EU) 2023/988 on general product safety",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R0988"
+    }
+  ],
+  "action": {
+    "title": "Try it with three products",
+    "text": "Shoot them by the window, fill in the template and look at the result in a store of your own. A draft costs nothing. The site is $12 a year and a shop with up to 5 products is $1 a month, after 3 free days.",
+    "label": "Add your first products"
+  }
+}

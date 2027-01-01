@@ -1,0 +1,309 @@
+{
+  "slug": "site-ul-nu-apare-in-google",
+  "title": "De ce nu apare site-ul tău în Google și ce faci",
+  "seoTitle": "Site-ul meu nu apare în Google: cauze și soluții · Zafirok",
+  "description": "Cum verifici dacă Google are site-ul tău, cum îl adaugi în Search Console, ce titlu scrii și de ce adresa terminată în 2-site.com nu apare în căutare.",
+  "excerpt": "Scrie în Google site:firma-ta.md și afli într-un minut unde e problema. De acolo mergi pe rând: domeniu, Search Console, titlu, pagini pe servicii și profilul de pe hartă.",
+  "summary": [
+    "Cauți **site:firma-ta.md**. Dacă nu iese nimic, cel mai probabil Google nu are site-ul. Dacă iese, trebuie lucrat la pagini.",
+    "Site-ul are nevoie de domeniul lui. Adresa care se termină în 2-site.com nu apare în Google.",
+    "Îl adaugi în Search Console, trimiți sitemap.xml și ceri indexarea. Google ajunge la pagină în câteva zile sau săptămâni.",
+    "Scrii serviciul și orașul în titlu și faci câte o pagină pentru fiecare serviciu."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Când site-ul tău nu apare în Google, caută întâi site:firma-ta.md, fără spațiu după două puncte. Dacă nu iese nimic, cel mai probabil Google nu are site-ul: e prea nou, stă pe adresa primită la publicare, ținută în afara căutării, sau ceva îl blochează. Dacă ies pagini, Google îl are, dar găsește alte site-uri mai potrivite pentru ce caută omul."
+    },
+    {
+      "type": "p",
+      "text": "Primul caz îl rezolvi cu un domeniu al tău și cu Search Console, instrumentul Google pentru cei care au un site. Al doilea ține de texte și de ce se numește optimizare SEO: serviciul și orașul în titlu, o pagină pentru fiecare serviciu, date corecte ale firmei. Primul loc nu ți-l poate promite nimeni, scrie chiar [Google](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)."
+    },
+    {
+      "type": "h2",
+      "text": "De ce nu apare site-ul meu în Google: cauze și primul pas"
+    },
+    {
+      "type": "p",
+      "text": "Găsește în stânga ce vezi tu. În dreapta e primul lucru de făcut."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce vezi",
+        "Cauza probabilă",
+        "Ce faci"
+      ],
+      "rows": [
+        [
+          "site: nu arată nimic, iar site-ul are câteva zile",
+          "Google nu a ajuns încă la el",
+          "Search Console, cerere de indexare, apoi aștepți"
+        ],
+        [
+          "site: nu arată nimic, iar adresa se termină în 2-site.com",
+          "Adresa primită la publicare nu se arată în căutare",
+          "Legi domeniul tău"
+        ],
+        [
+          "Ies pagini, dar după serviciu nu te găsești",
+          "Nicio pagină nu spune clar serviciul și orașul",
+          "Titlu nou și o pagină pe serviciu"
+        ],
+        [
+          "Te găsești după nume, dar nu și pe hartă",
+          "Nu ai profil de firmă pe Google",
+          "Faci profilul și îl confirmi"
+        ],
+        [
+          "Google arată un titlu vechi sau ciudat",
+          "Nu a recitit pagina sau a ales alt text",
+          "Scrii un titlu clar, publici, aștepți"
+        ],
+        [
+          "Site-ul apărea și a dispărut",
+          "Site retras, domeniu expirat, pagină ștearsă",
+          "Îl deschizi de pe alt telefon și verifici domeniul"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Lista după site: [poate fi incompletă](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site), spune Google. Pentru un răspuns sigur despre o pagină folosești Search Console."
+    },
+    {
+      "type": "h2",
+      "text": "Ai nevoie de un domeniu al tău"
+    },
+    {
+      "type": "p",
+      "text": "Un site făcut în Zafirok poate apărea în Google numai pe domeniul tău, de exemplu firma-ta.md. Adresa primită la publicare, cea cu 2-site.com, e închisă pentru căutare. O păstrezi pentru probe și pentru oamenii cărora le trimiți linkul direct."
+    },
+    {
+      "type": "image",
+      "name": "domeniu",
+      "alt": "Pagina „Domeniu propriu” cu „Cumpără un domeniu” sus și câmpul „Domeniul tău” mai jos",
+      "caption": "În editor: „Mai multe acțiuni”, apoi „Domeniu”. Firma din pozele acestui articol este un exemplu."
+    },
+    {
+      "type": "p",
+      "text": "Cum alegi numele și ce scrii la firma domeniului găsești în articolul despre [domeniul pentru site](blog:domeniu-site). După legare, site-ul își face singur harta pentru Google, sitemap.xml, trece pe https și lasă roboții de căutare să intre."
+    },
+    {
+      "type": "h2",
+      "text": "Cum adaugi site-ul în Google Search Console"
+    },
+    {
+      "type": "p",
+      "text": "Dovedești cu o înregistrare DNS că domeniul e al tău, trimiți harta site-ului și ceri indexarea primei pagini. Search Console nu costă nimic, ai nevoie numai de un cont Google."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Adaugi domeniul",
+          "text": "Deschizi search.google.com/search-console, alegi proprietatea de tip „Domain” și scrii firma-ta.md, fără https:// și fără www."
+        },
+        {
+          "title": "Copiezi textul de verificare",
+          "text": "Google îți dă un text pentru o înregistrare DNS de tip TXT."
+        },
+        {
+          "title": "Îl pui la firma domeniului",
+          "text": "Adaugi un rând TXT, cu numele @ sau gol, și lipești textul. La un domeniu luat de pe crelto.com faci asta în contul de acolo. Rândurile A și CNAME, care țin site-ul, rămân cum sunt. Uneori [durează două-trei zile](https://support.google.com/webmasters/answer/9008080) până se vede. Nu-l șterge nici după ce ai trecut verificarea."
+        },
+        {
+          "title": "Trimiți harta site-ului",
+          "text": "În raportul despre sitemapuri scrii https://firma-ta.md/sitemap.xml la [„Adaugă un sitemap nou”](https://support.google.com/webmasters/answer/7451001?hl=ro) și apeși „Trimite”."
+        },
+        {
+          "title": "Ceri indexarea",
+          "text": "Lipești adresa paginii în câmpul de sus. Dacă vezi că nu e pe Google, apeși butonul pentru [cererea de indexare](https://support.google.com/webmasters/answer/9012289), „Request indexing”. Faci asta pentru prima pagină și pentru serviciile principale."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Cererea repetată nu grăbește nimic. Google scrie că ajunge la pagină în [câteva zile sau câteva săptămâni](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) și nu promite că o va arăta."
+    },
+    {
+      "type": "h2",
+      "text": "Optimizare SEO în pagină: titlul și descrierea din Google"
+    },
+    {
+      "type": "p",
+      "text": "În titlu pui serviciul, apoi orașul, apoi numele firmei. În descriere pui prețul de pornire, ce include și ce face omul mai departe. În Zafirok le scrii din editor: „Mai multe acțiuni”, apoi „Cum apare în Google”."
+    },
+    {
+      "type": "image",
+      "name": "google-titlu",
+      "alt": "Fereastra „Cum apare în Google”: previzualizare, câmpul „Titlul din Google” cu 55 de caractere și „Descrierea din Google” cu 128",
+      "caption": "Sus vezi cum poate arăta pagina în căutare. În poză e adresa primită la publicare, iar în Google apare numai domeniul tău. Un câmp lăsat gol se completează singur din textele paginii."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Titlul de acum",
+        "Ce nu află omul",
+        "Titlul mai bun"
+      ],
+      "rows": [
+        [
+          "Acasă",
+          "Nimic",
+          "Montaj aer condiționat într-o zi, Chișinău | Clima Nord"
+        ],
+        [
+          "Casa Curată SRL, calitate garantată",
+          "Ce faceți și unde",
+          "Curățare canapele la domiciliu în Bălți | Casa Curată"
+        ],
+        [
+          "Frizerie, coafor, frizer, tuns, tunsori",
+          "Unde e și cum se programează",
+          "Frizerie bărbați în Cluj, cu programare | Atelier 9"
+        ]
+      ],
+      "caption": "Exemple cu firme inventate."
+    },
+    {
+      "type": "template",
+      "title": "Formulă de completat",
+      "text": "Titlu: [serviciul] în [orașul], [ce te deosebește] | [firma]\n\nDescriere: [Serviciul] de la [prețul], cu [ce include]. [Ce trimite sau alege clientul] și [ce află]. [Când răspunzi]."
+    },
+    {
+      "type": "p",
+      "text": "Scrie cel mult 60 de caractere la titlu și 160 la descriere, ca textul să fie tăiat cât mai puțin pe telefon. Google nu are o limită fixă, [scurtează după ecran](https://developers.google.com/search/docs/appearance/title-link) și poate alege singur alt titlu."
+    },
+    {
+      "type": "h2",
+      "text": "De ce fiecare serviciu are nevoie de pagina lui"
+    },
+    {
+      "type": "p",
+      "text": "Cine caută „reparație aer condiționat” vrea o pagină despre reparație, cu preț și durată. Dacă toate serviciile stau într-o listă pe prima pagină, pentru niciunul nu ai un răspuns întreg."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Titlul paginii** e chiar serviciul, cu cuvintele pe care le spune clientul la telefon.",
+        "**Primele rânduri** spun cât costă, cât durează și unde mergi.",
+        "**Mai jos** pui ce e inclus, ce se plătește separat, poze de la lucrările tale și trei-patru întrebări cu răspuns."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "În Zafirok pornești „Pagini” din „Pluginuri” (1 $ pe lună), apeși „Pagină nouă”, apoi alegi „Pagină gata făcută” și „Pagina unui serviciu”. Secțiunile sunt deja la locul lor, textele le scrii tu."
+    },
+    {
+      "type": "p",
+      "text": "Dacă mergi la clienți în mai multe localități, există și „Promovare în căutare”, care face câte o pagină pentru fiecare serviciu în fiecare localitate. Paginile și vizitele nu costă nimic. Plătești cererile venite din ele, la un preț pe care îl vezi înainte să pornești."
+    },
+    {
+      "type": "image",
+      "name": "promovare-cautare",
+      "alt": "Pagina „Promovare în căutare” cu lista de servicii, lista de localități și butonul „Pornește promovarea”",
+      "caption": "Bifezi ce faci cu adevărat. Mesajul de sus amintește că și aceste pagini apar în Google numai pe domeniul tău."
+    },
+    {
+      "type": "note",
+      "title": "Nu bifa orașe în care nu mergi",
+      "text": "Google tratează ca spam [paginile făcute pentru orașe diferite](https://developers.google.com/search/docs/essentials/spam-policies) care duc oamenii în același loc și grămezile de pagini aproape identice. Alege localitățile unde chiar ajungi."
+    },
+    {
+      "type": "h2",
+      "text": "Cum apari și pe harta Google"
+    },
+    {
+      "type": "p",
+      "text": "Îți faci un profil de firmă pe Google. Nu costă nimic și e pentru firme care se întâlnesc cu clienții, la sediu sau la ei acasă. Un magazin numai online [nu primește profil](https://support.google.com/business/answer/3038177)."
+    },
+    {
+      "type": "p",
+      "text": "Scrii numele firmei exact ca pe fațadă, fără „ieftin” sau numele orașului adăugat de tine. Numele, adresa și telefonul trebuie să fie aceleași pe site, în profil și pe Facebook. Un profil nou poate avea nevoie de [până la 30 de zile](https://support.google.com/business/answer/3039617) ca să apară. Ordinea de pe hartă ține de [potrivire, distanță și cât de cunoscută e firma](https://support.google.com/business/answer/7091) și nu se cumpără."
+    },
+    {
+      "type": "h2",
+      "text": "După cât timp vezi rezultatul"
+    },
+    {
+      "type": "p",
+      "text": "Google spune că unele schimbări se văd în câteva ore, iar altele [în câteva luni](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). Lasă câteva săptămâni să treacă, apoi judecă. Dacă schimbi titlul în fiecare zi, nu mai știi ce a ajutat."
+    },
+    {
+      "type": "p",
+      "text": "Urmărește două locuri. Search Console arată cuvintele după care ai apărut. În Zafirok, la „Statistici”, vezi câți vizitatori au venit de pe Google și câți au trimis o cerere."
+    },
+    {
+      "type": "image",
+      "name": "statistici-surse",
+      "alt": "Statisticile site-ului, „De unde vin vizitatorii”: Google cu 41 de vizite și 2 cereri, apoi Facebook, Instagram, direct și TikTok",
+      "caption": "Cifre de exemplu. Cele 41 de vizite de pe Google înseamnă 24 din căutare și 17 din reclame plătite, cum se vede la „Canale”."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Trebuie să plătesc ca să apar în Google?",
+      "answer": "Nu pentru rezultatele obișnuite. Google scrie că nu primește bani ca să includă sau să urce un site. Se plătesc reclamele, care sunt marcate separat."
+    },
+    {
+      "question": "Câte cuvinte trebuie să aibă o pagină?",
+      "answer": "Google spune că nu există un număr potrivit. Scrie cât îi trebuie omului ca să se decidă: preț, durată, zonă, ce include, ce nu include."
+    },
+    {
+      "question": "Mă ajută linkurile de pe alte site-uri?",
+      "answer": "Da, când sunt firești: un furnizor te trece la parteneri, un client scrie despre lucrare. Nu cumpăra pachete de linkuri, intră la spam în regulile Google."
+    },
+    {
+      "question": "Apar în Google dacă am numai pagină de Facebook?",
+      "answer": "Pagina de Facebook poate ieși la căutarea după numele firmei. Pentru căutările după serviciu ai nevoie de pagini despre acel serviciu, pe un site al tău."
+    },
+    {
+      "question": "Pot pune codul Search Console în site-ul din Zafirok?",
+      "answer": "Nu există câmp pentru cod. Nici nu-ți trebuie: verificarea prin DNS, descrisă mai sus, se face la firma domeniului."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google: ghidul SEO pentru începători",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "title": "Google: ai nevoie de un specialist SEO?",
+      "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+    },
+    {
+      "title": "Google: căutarea cu site:",
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site"
+    },
+    {
+      "title": "Search Console: confirmarea domeniului",
+      "url": "https://support.google.com/webmasters/answer/9008080"
+    },
+    {
+      "title": "Search Console: trimiterea sitemapului",
+      "url": "https://support.google.com/webmasters/answer/7451001"
+    },
+    {
+      "title": "Search Console: verificarea unei adrese",
+      "url": "https://support.google.com/webmasters/answer/9012289"
+    },
+    {
+      "title": "Google: titlul din rezultate",
+      "url": "https://developers.google.com/search/docs/appearance/title-link"
+    },
+    {
+      "title": "Google: regulile despre spam",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+    },
+    {
+      "title": "Profilul firmei: cum se stabilește ordinea pe hartă",
+      "url": "https://support.google.com/business/answer/7091"
+    }
+  ],
+  "action": {
+    "title": "Începe cu un site pe domeniul tău",
+    "text": "Îl faci, îl publici și îi scrii titlul pentru Google din editor. Primele 3 zile după publicare sunt gratuite, apoi site-ul costă 12 $ pe an.",
+    "label": "Creează site-ul"
+  }
+}

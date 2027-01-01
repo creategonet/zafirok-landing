@@ -1,0 +1,319 @@
+{
+  "slug": "small-business-website-pages",
+  "title": "Small business website: which pages you need and what to write",
+  "seoTitle": "Small business website pages: which ones and what to write",
+  "description": "What to write on five small business website pages and what to leave out, with examples for a remodeler, a dentist and a bookkeeper.",
+  "excerpt": "A small business website answers five customer questions, one per page. See what to write on each, examples for three trades and an “About us” text to fill in.",
+  "summary": [
+    "Five pages are enough: **Home, Services and prices, Our work, About us, Contact**.",
+    "Each page answers one question a customer has, with numbers and facts.",
+    "Describe a project in four lines: what it was like before, what you did, how long it took, what it cost.",
+    "In Zafirok, a site with pages and a portfolio costs **$36 for the first year**, plus the domain."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A small business website needs five pages: Home, Services and prices, Our work, About us and Contact. Each one answers a question your customer has: what do you do, what will it cost me, can you prove it, who are you, how do I reach you."
+    },
+    {
+      "type": "p",
+      "text": "On every page, write things people can check: prices, timing, finished jobs, names. If you sell only one or two services, all five answers fit on a single page, and you can split them up later."
+    },
+    {
+      "type": "image",
+      "name": "site-public-desk",
+      "alt": "The North Cooling home page: a menu with Services, Prices, What's included, Questions and Contact, the headline “Air conditioning installed cleanly, the same day” and a form",
+      "caption": "The company is an example. The menu tells you at once which questions the site answers."
+    },
+    {
+      "type": "h2",
+      "text": "What pages should a small business website have?"
+    },
+    {
+      "type": "p",
+      "text": "The five pages in the table cover almost any small service business. Make them in this order and publish when the first three are ready."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Page",
+        "The customer's question",
+        "What goes in",
+        "What to leave out"
+      ],
+      "rows": [
+        [
+          "Home",
+          "What do you do, and is it for me?",
+          "The offer, the town, a “from” price, a button",
+          "“Welcome to our website”"
+        ],
+        [
+          "Services and prices",
+          "What will it cost me?",
+          "What is included, how long it takes, where prices start",
+          "“Call for pricing” with no explanation"
+        ],
+        [
+          "Our work",
+          "Can you prove it?",
+          "Three to six jobs with photos and numbers",
+          "Stock photos"
+        ],
+        [
+          "About us",
+          "Who will show up?",
+          "Names, faces, years, what you guarantee",
+          "Mission, vision and values"
+        ],
+        [
+          "Contact",
+          "How do I reach you?",
+          "Phone, address, hours, a short form",
+          "Three phone numbers and no hint of who answers"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to write on each page: examples for three trades"
+    },
+    {
+      "type": "p",
+      "text": "The same outline gives a remodeler, a dentist and a bookkeeper very different texts. The businesses and figures below are made up, but the sentences are yours to borrow."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Page",
+        "Remodeling contractor",
+        "Dental practice",
+        "Bookkeeper"
+      ],
+      "rows": [
+        [
+          "Home",
+          "“Bathrooms remodeled in four to six weeks, in Columbus, OH”",
+          "“Family dentistry in Boise, with appointments this week”",
+          "“Monthly books for companies with up to 20 employees”"
+        ],
+        [
+          "Services",
+          "“Full bathroom, 40 to 60 sq ft: from $14,000, labor and basic materials”",
+          "“New patient exam with X-rays and a written plan: $120, 50 minutes”",
+          "“Up to 100 transactions a month: $300, reports by the 10th”"
+        ],
+        [
+          "Our work",
+          "The bathroom before and after, shot from the same spot",
+          "The rooms, the equipment, how a visit goes",
+          "A client's story without the name: what it was, what changed"
+        ],
+        [
+          "About us",
+          "The crew lead and who comes to the house",
+          "The dentists, their training and their days",
+          "Who keeps your books and who picks up the phone"
+        ],
+        [
+          "Contact",
+          "“Send two photos and the room size”",
+          "“Pick a day and we call you about the time”",
+          "“Tell us your business type and number of employees”"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Home"
+    },
+    {
+      "type": "p",
+      "text": "The home page has a headline, two lines of explanation, a button and a short preview of each of the other pages. Someone who reads only the headline should know what you do and where."
+    },
+    {
+      "type": "h3",
+      "text": "Services and prices"
+    },
+    {
+      "type": "p",
+      "text": "Write five things about each service: who it is for, what is included, how long it takes, where the price starts and what costs extra. If people search for a service by name, such as “dental implants”, give it a page of its own."
+    },
+    {
+      "type": "h3",
+      "text": "Our work"
+    },
+    {
+      "type": "p",
+      "text": "Three well-described jobs tell a customer more than thirty photos without a word. Write four lines for each:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**What it was like before:** “A 1984 bathroom with old pipes and a tub nobody used.”",
+        "**What you did:** “We replaced the pipes, put in a walk-in shower and made room for a linen closet.”",
+        "**How long it took:** “Five weeks, one of them waiting for tile.”",
+        "**What it cost:** “Between $16,000 and $18,000, materials included.”"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A price range says enough without embarrassing the customer. Ask before you show photos of someone's home. A dental practice should get written consent before it uses any patient photo."
+    },
+    {
+      "type": "h3",
+      "text": "About us"
+    },
+    {
+      "type": "p",
+      "text": "People want to know who will walk into their house or look after their books. Write names and facts, and let customers use the word “professional” in their reviews."
+    },
+    {
+      "type": "template",
+      "title": "Text for your “About us” page",
+      "text": "We are [company name] and we have done [what] in [town, area] since [year].\nThe company is run by [name], who [what they did before, for how many years].\n[Name or role] will come to you, usually with a team of [number].\nSo far we have finished [number] [jobs], the latest in [month, place].\nWe work with [tools, brands, software] and hold [license, insurance, certificate] no. [number].\nWe guarantee [what exactly] for [period], in writing.\nWe do not take on [what you turn down], and we tell you so right away.\n\n[A photo of the team at work]"
+    },
+    {
+      "type": "h3",
+      "text": "Contact"
+    },
+    {
+      "type": "p",
+      "text": "Give the phone number, the address or service area, your real hours and a form with three fields. Add a line on what happens next: “We call you back the same day, before 7 PM.”"
+    },
+    {
+      "type": "h2",
+      "text": "When is one page enough for a small business?"
+    },
+    {
+      "type": "p",
+      "text": "One page is enough when customers come with a single need and can learn everything by scrolling. Here is a whole site of that kind."
+    },
+    {
+      "type": "image",
+      "name": "site-public-intreg",
+      "alt": "A one-page site from top to bottom: form, numbers, six services, three prices, what installation includes, guarantee, questions and contact details",
+      "caption": "It says what the company does, what it costs and how to call. The finished jobs and the people are missing."
+    },
+    {
+      "type": "p",
+      "text": "The page leaves two questions open: can you prove it, and who will show up? So the next pages to add are “Our work” and “About us”. For more signs that you have outgrown one page, see [landing page or website](blog:landing-page-sau-site)."
+    },
+    {
+      "type": "h2",
+      "text": "How do you add pages and a portfolio in Zafirok?"
+    },
+    {
+      "type": "p",
+      "text": "Turn on “Pages” and “Portfolio” in the editor, choose the kind of page and rewrite the sample texts. If you do not have a site yet, start with [creating a website for your business](blog:creare-site)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Turn on the options",
+          "text": "Open “More actions” (the three dots), then “Plugins”. Turn on “Pages”, confirm with “Add, 3 days free”, do the same for “Portfolio” and press “Done”.",
+          "image": {
+            "name": "pluginuri",
+            "alt": "The “Plugins” window with Pages, Portfolio and Blog, each priced “+$1 a month, first 3 days free”",
+            "caption": "The price is next to each one. “Pages” costs the same for one page or ten."
+          }
+        },
+        {
+          "title": "Add a page",
+          "text": "In the pages bar press “New page” and type a name. From the list of page types, choose “Ready-made page”: it has “About us”, “A service's page”, “Prices”, “Our work” and “Contact”, with the sections already in place. The other types, like “About” in the picture, start with a single block. Once you choose, the page opens, ready to rewrite.",
+          "image": {
+            "name": "pagina-noua",
+            "alt": "The “New page” window with six templates for the About page, among them “Our story”, “Mission and values” and “Page with a cover”",
+            "caption": "The template texts are general. Replace them with your names and numbers."
+          }
+        },
+        {
+          "title": "Add a project",
+          "text": "In the same bar open “Projects” and press “Add project”. Type the name, upload the photos, write the description, choose how it looks once open and press “Add the project”. There is room for 40 photos and videos.",
+          "image": {
+            "name": "portofoliu",
+            "alt": "The “New project” window: “Three-bedroom apartment in Arlington”, three photos, a description of the installation and three ways to show it",
+            "caption": "The description says what was done and how fast. It still needs what it was like before and what it cost."
+          }
+        },
+        {
+          "title": "Put the menu in order",
+          "text": "A new page is added to the menu automatically. In “Site menu” change the order so that prices and contact are easy to see. Five or six links are easy to take in, and the rest can go into a “Submenu”.",
+          "image": {
+            "name": "pagini-meniu",
+            "alt": "The “Pages” window with About us, Services and Contact, each with its own address, and the site menu above it running onto two lines",
+            "caption": "The menu behind the window has eight links and has spilled onto a second line. Time to hide a few."
+          }
+        },
+        {
+          "title": "Publish",
+          "text": "First delete what came with the template and is not yours: brands, reviews, numbers, photos. Then press “Publish” and open every page on your phone. The address of a published page stays the same even if you rename it, so choose the name carefully the first time."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How much does a five-page website cost?"
+    },
+    {
+      "type": "p",
+      "text": "If you build it yourself in Zafirok, it costs $36 for the first year, with pages and portfolio on for all twelve months. The domain is paid separately, and its price depends on the ending."
+    },
+    {
+      "type": "sum",
+      "title": "The first year",
+      "rows": [
+        [
+          "The site",
+          "$12 a year"
+        ],
+        [
+          "“Pages”",
+          "$1 × 12 months = $12"
+        ],
+        [
+          "“Portfolio”",
+          "$1 × 12 months = $12"
+        ]
+      ],
+      "total": [
+        "Total, without the domain",
+        "$36"
+      ],
+      "text": "The 3 free days at the start are not deducted here. Without “Portfolio”, with your jobs shown as plain cards in the “Works” section, it comes to $24."
+    },
+    {
+      "type": "p",
+      "text": "When the free days end, press “Activate” on each option you keep. Until then nothing is charged for it: visitors still see it, but you can no longer edit it."
+    },
+    {
+      "type": "note",
+      "title": "About the domain",
+      "text": "The address Zafirok gives you ends in 2-site.com and does not appear on Google. Connect [your own domain](blog:domeniu-site) before you print the address on business cards."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Does a small business website need a blog?",
+      "answer": "Only if you will keep writing. One article a month that answers a customer question is useful. A blog whose last post is three years old makes people wonder whether you are still open."
+    },
+    {
+      "question": "What do I show under “Our work” if I am just starting?",
+      "answer": "A job you did for yourself or a friend, as long as you say so. Or the stages of one job, in photos. Never show work that is not yours."
+    },
+    {
+      "question": "Should I make a page for every town I serve?",
+      "answer": "Only if you have something different to say about it: another address, other hours, jobs you did there. Otherwise list the towns on the contact page."
+    },
+    {
+      "question": "Who can change the texts?",
+      "answer": "In Zafirok, the company administrator, right on the page. After each change, press “Publish” again."
+    }
+  ],
+  "action": {
+    "title": "Start with the first page",
+    "text": "Write what you do and where, look at the page, then add your work and “About us” one at a time. A draft costs nothing until you publish.",
+    "label": "Create your website"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "slug": "contract-si-garantie-la-inchiriere",
+  "title": "Contract și garanție la închiriere: ce scrii ca să nu pierzi",
+  "seoTitle": "Contract de închiriere și garanție: model și fișă · Zafirok",
+  "description": "Ce treci în contractul de închiriere pentru scule, utilaje sau mașini, cât oprești din garanție, un model de clauze și o fișă de predare de copiat.",
+  "excerpt": "În contract treci seria, starea, zilele, garanția și ce se întâmplă la întârziere sau la o pagubă. Ai aici un model de clauze, fișa de predare și un calcul al garanției.",
+  "summary": [
+    "În contract intră: cine ia, ce ia (cu serie și stare), zilele, prețul, garanția, întârzierea, paguba și pierderea.",
+    "Codul civil nu spune câtă garanție să ceri și când s-o dai înapoi. Scrii tu suma și termenul, în contract și pe site.",
+    "Pozele de la predare și de la întoarcere, împreună cu fișa semnată, arată cine plătește o pagubă.",
+    "Exemplu: din 1.200 de lei garanție, după 2 zile de întârziere și o reparație, clientul primește înapoi **590 de lei**."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Într-un contract de închiriere scrii cine ia bunul, în ce stare e, câte zile îl ține, ce garanție lasă și cine plătește dacă se întoarce cu cablul tăiat. Când toate sunt scrise și semnate înainte ca scula să plece, la sfârșit ai de făcut un calcul, fără ceartă."
+    },
+    {
+      "type": "p",
+      "text": "Găsești aici lista lucrurilor de stabilit, un model de clauze și o fișă de predare, bune pentru scule, utilaje, mașini, rochii sau corturi. Vezi apoi cum notezi garanția în rezervare. Modelele sunt un punct de plecare: arată-le unui jurist înainte să le folosești."
+    },
+    {
+      "type": "image",
+      "name": "produs-chirie-desk",
+      "alt": "Pagina unui rotopercutor de închiriat: 198 MDL pe zi pentru 3 zile, garanție de 1.500 MDL care se returnează și calendarul cu 11-13 ianuarie alese",
+      "caption": "Garanția se vede lângă preț, înainte de rezervare. Firma Șantier Pro, clienții și sumele din capturi sunt date ca exemplu."
+    },
+    {
+      "type": "h2",
+      "text": "Ce stabilești înainte să predai bunul"
+    },
+    {
+      "type": "p",
+      "text": "Stabilești cele șase lucruri din tabel, pe care altfel le hotărăște legea. Coloana din dreapta arată ce spune Codul civil când contractul tace (verificat la 1 ianuarie 2027)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce stabilești",
+        "Ce scrii",
+        "Dacă nu scrii nimic"
+      ],
+      "rows": [
+        [
+          "Când se plătește",
+          "„la predare”",
+          "Moldova: chiria se poate plăti la sfârșit (art. 1262). România: dacă nu există un obicei al locului, o închiriere de cel mult o lună se plătește înainte (art. 1797)"
+        ],
+        [
+          "Întârzierea",
+          "prețul fiecărei zile în plus",
+          "Moldova: poți cere chiria pentru toată întârzierea, plus paguba pe care chiria n-o acoperă (art. 1286)"
+        ],
+        [
+          "Uzura",
+          "ce e uzură și ce e stricăciune",
+          "Moldova: clientul nu plătește uzura normală (art. 1265). România: clientul nu răspunde de ce s-a stricat din cauza vechimii (art. 1821)"
+        ],
+        [
+          "Paguba",
+          "reparația după deviz, cel mult până la o sumă scrisă",
+          "Moldova: clientul plătește cât a scăzut valoarea bunului (art. 1284). România: clientul răspunde, dacă nu dovedește că paguba a fost întâmplătoare (art. 1822)"
+        ],
+        [
+          "Alt utilizator",
+          "numai cu acordul tău scris",
+          "E nevoie oricum de acordul tău (Moldova, art. 1270; România, art. 1805)"
+        ],
+        [
+          "Garanția",
+          "suma, motivele, termenul",
+          "La închiriere, niciunul dintre coduri nu fixează suma sau termenul"
+        ]
+      ],
+      "caption": "Codul civil al Republicii Moldova și Codul civil al României. Cel românesc a fost citit pe codulcivil.ro, care nu e o pagină oficială; roagă juristul să verifice dacă s-a modificat ceva."
+    },
+    {
+      "type": "h2",
+      "text": "Ai nevoie de fiecare dată de un contract de închiriere scris?"
+    },
+    {
+      "type": "p",
+      "text": "Da, scrie-l de fiecare dată. În Moldova, contractul dintre o firmă și un client se încheie în scris ([Codul civil](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro), art. 321). Fără act scris, înțelegerea rămâne valabilă, dar la judecată nu mai poți aduce martori ca s-o dovedești (art. 322)."
+    },
+    {
+      "type": "p",
+      "text": "În România, Codul civil presupune că bunul a fost predat în stare bună până se dovedește altceva ([art. 1821](https://www.codulcivil.ro/art-1821-restituirea-bunului/)), iar clientul răspunde de ce se strică atunci când bunul e la el ([art. 1822](https://www.codulcivil.ro/art-1822-raspunderea-locatarului-pentru-bunul-inchiriat/)). O zgârietură veche, netrecută nicăieri, poate ajunge pe nota lui. Fișa de predare vă apără pe amândoi."
+    },
+    {
+      "type": "template",
+      "title": "Model de contract de închiriere, cu clauze de completat",
+      "text": "CONTRACT DE ÎNCHIRIERE nr. [nr.] din [data]\n\n1. Părțile. [Firma, codul fiscal, adresa, telefonul], proprietar, și [numele, actul de identitate, adresa, telefonul], client.\n2. Bunul. [Denumire, model, serie], cu [accesorii]. Starea lui e în fișa de predare, care face parte din contract.\n3. Perioada. Din [data, ora] până în [data, ora]. Ziua predării și ziua întoarcerii se numără. Prelungirea se cere înainte de ultima zi și e valabilă după acordul nostru scris.\n4. Prețul. [Sumă] pe zi, în total [sumă], plătit [la predare].\n5. Garanția. [Sumă], dată la predare [în numerar / prin transfer]. Se întoarce în [număr de zile] după verificare. Din ea oprim numai zilele în plus, piesele lipsă, curățarea, la prețul de [sumă], și pagubele de la punctul 8, cu un calcul scris.\n6. Folosirea. Numai pentru [lucrări, material, loc]. Bunul nu se dă altcuiva fără acordul nostru scris.\n7. Întârzierea. Fiecare zi în plus costă [prețul pe o zi].\n8. Paguba. Uzura normală nu se plătește. Pentru o pagubă din vina sa, clientul plătește [reparația după deviz], cel mult [sumă].\n9. Pierderea sau furtul. Clientul ne anunță în aceeași zi și depune plângere la poliție. Valoarea bunului la data contractului: [sumă].\n10. Defecțiunea. Clientul oprește lucrul și sună la [telefon]. Reparația o facem noi. Zilele pierdute fără vina lui nu se plătesc.\n11. Anularea. Fără plată până la [data]. După aceea, [regula stabilită cu juristul].\n\nSemnături: [proprietar] / [client]"
+    },
+    {
+      "type": "p",
+      "text": "Pentru mașini mai adaugi vârsta șoferului, kilometrii și combustibilul. Lista întreagă e în [articolul despre rent a car](blog:site-rent-a-car)."
+    },
+    {
+      "type": "h2",
+      "text": "Cât oprești din garanție și când o dai înapoi"
+    },
+    {
+      "type": "p",
+      "text": "Oprești numai ce poți arăta: zilele în plus, piesele lipsă, curățarea, o reparație cu deviz. Restul îl dai înapoi la termenul scris în contract, împreună cu un calcul pe care clientul îl poate verifica."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: fierăstrău circular, 180 de lei pe zi, adus cu 2 zile mai târziu",
+      "rows": [
+        [
+          "Garanția primită la predare",
+          "1.200 de lei"
+        ],
+        [
+          "2 zile în plus × 180 de lei",
+          "−360 de lei"
+        ],
+        [
+          "Cablu tăiat, reparație după deviz",
+          "−250 de lei"
+        ]
+      ],
+      "total": [
+        "Înapoi la client",
+        "590 de lei"
+      ],
+      "text": "Dacă paguba e mai mare decât garanția, diferența o ceri pe baza contractului, cu aceleași poze și același deviz."
+    },
+    {
+      "type": "p",
+      "text": "Ca să afli ce garanție ceri, adună costul reparației obișnuite cu prețul a două zile de întârziere. Un exemplu calculat găsești în [ghidul despre prețul pe zi](blog:pret-pe-zi-inchiriere). O garanție exagerată alungă clienții, iar în Moldova poate fi socotită clauză abuzivă față de un consumator (art. 1078)."
+    },
+    {
+      "type": "note",
+      "title": "Nu-i spune „arvună”",
+      "text": "Arvuna confirmă contractul: dacă renunță cel care a dat-o, ea rămâne la celălalt. Garanția acoperă o eventuală pagubă, iar ce nu oprești din ea se întoarce la client. Folosește în acte cuvântul potrivit. Pentru garanția luată în numerar, întreabă contabilul cum o treci prin casă."
+    },
+    {
+      "type": "h2",
+      "text": "Ce verifici și ce pozezi la predare"
+    },
+    {
+      "type": "p",
+      "text": "Pornești scula sau mașina în fața clientului, numeri accesoriile și faci aceleași poze la plecare și la întoarcere: față, spate, serie, contor, zgârieturile vechi. Durează câteva minute, iar la o discuție ai ce arăta."
+    },
+    {
+      "type": "template",
+      "title": "Fișă de predare și primire",
+      "text": "FIȘĂ la contractul nr. [nr.]\nBunul: [denumire], seria [serie], bucata [nr.]\n\nLA PREDARE, [data, ora]\nPornit în fața clientului, funcționează: [da / nu]\nPoze făcute: [față, spate, serie, contor]\nContor sau kilometri: [cifra]\nCombustibil sau acumulator: [nivel]\nAccesorii: [listă, cu numărul de bucăți]\nDefecte vechi: [listă]\nGaranția primită: [sumă], [în numerar / prin transfer]\nSemnături: [firma] / [client]\n\nLA ÎNTOARCERE, [data, ora]\nAceleași poze: [da / nu]\nContor sau kilometri: [cifra]\nCombustibil sau acumulator: [nivel]\nAccesorii lipsă: [listă]\nDefecte noi: [listă]\nZile în plus: [nr.]\nOprit din garanție: [sumă], pentru [motiv]\nGaranția întoarsă: [sumă], [data]\nSemnături: [firma] / [client]"
+    },
+    {
+      "type": "h2",
+      "text": "Cum notezi garanția și condițiile în Zafirok"
+    },
+    {
+      "type": "p",
+      "text": "Scrii condițiile o dată, clientul le acceptă la rezervare, iar starea garanției o văd colegii care au acces la Închirieri. Banii garanției nu trec prin program: acolo rămâne scris numai dacă i-ai luat și dacă i-ai dat înapoi."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Pui condițiile pe site",
+          "text": "În „Închirieri”, la „Setări”, deschizi „Condiții” și scrii rezumatul clauzelor: actul cerut, garanția, prelungirea, întârzierea, anularea. Încap 1.800 de caractere.",
+          "image": {
+            "name": "termeni-inchiriere",
+            "alt": "Fereastra „Condiții” cu câmpul „Condițiile de închiriere” și patru reguli scurte despre buletin, garanție, prelungire și întârziere",
+            "caption": "Patru reguli, pentru început. Adaugă paguba, pierderea și anularea."
+          }
+        },
+        {
+          "title": "Clientul le acceptă la rezervare",
+          "text": "La „Datele tale” vede garanția și bifează „Am citit și accept”. Fără bifă, rezervarea nu pleacă. Contractul îl semnați tot la predare.",
+          "image": {
+            "name": "rezervare-pas",
+            "alt": "Pasul „Datele tale”: nume, telefon, mesaj, plata în numerar, garanția de 1.500 MDL și bifa „Am citit și accept: Condițiile de închiriere, Termeni și condiții”",
+            "caption": "Garanția apare încă o dată deasupra bifei."
+          }
+        },
+        {
+          "title": "La predare, notezi garanția",
+          "text": "Deschizi rezervarea, primești banii și apeși „Am luat garanția”. Numărul contractului îl scrii la „Notă pentru echipă”. Apoi apeși „Predă”.",
+          "image": {
+            "name": "rezervare-deschisa",
+            "alt": "Rezervarea 7, confirmată, pentru un fierăstrău circular pe 5 zile: total 970 MDL, garanție 1.200 MDL „De luat” și butoanele „Am luat garanția” și „Predă”",
+            "caption": "Garanția stă pe rândul ei, separat de cei 970 MDL ai închirierii."
+          }
+        },
+        {
+          "title": "La întoarcere, dai garanția înapoi",
+          "text": "Verifici bunul după fișă, dai banii și apeși „Am înapoiat garanția”, apoi „Primește înapoi”. Dacă ai oprit ceva, scrii suma și motivul în notă, fiindcă programul nu ține evidența unei garanții întoarse parțial.",
+          "image": {
+            "name": "rezervare-la-client",
+            "alt": "Rezervarea 2, „La client”, cu „Se întoarce azi”: 459 MDL plătiți, garanție 1.500 MDL „Luată” și butoanele „Am înapoiat garanția” și „Primește înapoi”",
+            "caption": "„Luată” înseamnă că banii stau la tine până se întoarce bunul."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ce faci când bunul vine stricat sau nu mai vine"
+    },
+    {
+      "type": "p",
+      "text": "Mergi de fiecare dată în aceeași ordine, cu contractul și fișa în față."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Scrii în fișă ce ai găsit, cu clientul de față, și faci pozele.",
+        "Dacă nu puteți hotărî pe loc, îi spui când va primi calculul și ce parte din garanție îi dai deja înapoi.",
+        "Ceri un deviz de la service și îl trimiți clientului, împreună cu pozele de la predare și de la întoarcere.",
+        "Oprești cât scrie în contract, dai restul înapoi la termen și păstrezi dovada.",
+        "Dacă omul nu răspunde și bunul nu s-a întors, trimiți o cerere scrisă, cu data până la care îl aștepți, apoi mergi la jurist sau la poliție."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Ce nu face programul",
+      "text": "Contractul îl completați și îl semnați separat, iar garanția nu se poate bloca pe card. Nici penalitățile nu se adaugă singure: o rezervare întârziată apare la „Întârzie”, iar zilele în plus le calculezi tu."
+    },
+    {
+      "type": "h2",
+      "text": "Ce trebuie să afle clientul înainte să rezerve pe site"
+    },
+    {
+      "type": "p",
+      "text": "Trebuie să afle cât e garanția și în ce condiții o oprești. În Moldova, asta cere Codul civil (art. 1015), iar în România regula vine din [Directiva 2011/83](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927), art. 6."
+    },
+    {
+      "type": "p",
+      "text": "Întreabă juristul și despre renunțarea în 14 zile la contractele făcute la distanță. Închirierea de mașini pe date fixe e printre excepții (art. 1065 din Codul civil al Moldovei, art. 16 din directivă), dar sculele, utilajele și rochiile nu sunt numite acolo. Unde există dreptul de renunțare, pentru clienții din România și din restul UE se mai cere pe site, din iunie 2026, o funcție de retragere în doi pași (art. 11a). Site-urile Zafirok nu o au încă."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Pot opri buletinul clientului ca garanție?",
+      "answer": "Mai bine nu. Uită-te la act, trece datele în contract și dă-l înapoi. Garanția o iei în bani, iar pentru copii după acte întreabă juristul ce reguli de date personale se aplică."
+    },
+    {
+      "question": "Pot lua garanția cu cardul, pe site?",
+      "answer": "Nu prin Zafirok. Cu cardul se plătește numai închirierea, toată odată. Garanția o iei la predare sau prin transfer și o notezi în rezervare."
+    },
+    {
+      "question": "Bifa de pe site ține loc de contract?",
+      "answer": "Ajută, dar nu te baza numai pe ea. Bifa arată că omul a acceptat regulile, însă nu spune ce serie ai predat și în ce stare era. Pentru asta ai contractul și fișa, semnate la predare."
+    },
+    {
+      "question": "Ce fac dacă închiriez unui prieten, ca persoană fizică?",
+      "answer": "În Moldova, între două persoane fizice legea cere forma scrisă când valoarea trece de 1.000 de lei. Sub această sumă, o pagină semnată și câteva poze tot vă scutesc de discuții."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codul civil al Republicii Moldova, art. 321, 322, 954, 1015, 1065, 1078, 1262-1286",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Codul civil al României, art. 1797, 1805, 1821 și 1822 (codulcivil.ro)",
+      "url": "https://www.codulcivil.ro/art-1821-restituirea-bunului/"
+    },
+    {
+      "title": "Directiva 2011/83/UE, art. 6, 11a și 16",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927"
+    }
+  ],
+  "action": {
+    "title": "Scrie condițiile o singură dată",
+    "text": "Le pui pe site lângă produse și garanție, iar clientul le citește înainte să rezerve. Poți încerca întâi cu produse de exemplu.",
+    "label": "Creează site-ul de închirieri"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "slug": "what-is-a-landing-page",
+  "title": "What is a landing page, and when one page is enough",
+  "seoTitle": "What is a landing page, and when is one page enough? · Zafirok",
+  "description": "What a landing page is, the parts it is made of, and how to choose between one page, a full website and a shop. With a complete example and a decision table.",
+  "excerpt": "A landing page has one offer and asks for one action. See a whole one, part by part, and use the table to check whether one page is enough for your business.",
+  "summary": [
+    "A landing page presents **one offer** and asks for **one action**: a call, a request or a booking.",
+    "It is enough when you sell one service and bring the visitors yourself, with ads, posts or messages.",
+    "It is not enough when people search for each of your services by name, or when you need a basket and delivery.",
+    "In Zafirok every site starts with one page, at **$12 a year**. You add more pages when you need them."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A landing page is a single web page with one offer and one thing to do. Someone arrives from an ad, a post or a message, reads for a minute and decides: call, leave a number or go. Everything on the page helps with that one decision."
+    },
+    {
+      "type": "p",
+      "text": "One page is enough when you sell one service and bring the visitors yourself. You need a website with several pages when you offer different things that people look up by name. For products with prices, a basket and delivery, you need an online store."
+    },
+    {
+      "type": "image",
+      "name": "landing-public-desk",
+      "alt": "Landing page of North Cooling Install: the headline “Your air conditioner installed in one day”, a price from $490, three check marks and the “Pick your installation day” form",
+      "caption": "The company and its prices are an example. A customer sees all they need to decide without scrolling."
+    },
+    {
+      "type": "h2",
+      "text": "Landing page vs homepage: what is the difference?"
+    },
+    {
+      "type": "p",
+      "text": "A homepage shows the whole business and sends people on to other pages. A landing page shows one offer and puts the form or the phone number right there."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Landing page",
+        "Homepage"
+      ],
+      "rows": [
+        [
+          "What it talks about",
+          "One offer: an AC unit installed in a day",
+          "The company: installation, cleaning, repairs, the team"
+        ],
+        [
+          "Where visitors come from",
+          "An ad, a post, a QR code",
+          "Google, word of mouth, your business card"
+        ],
+        [
+          "Where the menu leads",
+          "To parts of the same page, or there is no menu",
+          "To other pages of the site"
+        ],
+        [
+          "What you ask for",
+          "One action, repeated two or three times",
+          "Several: see services, see work, get in touch"
+        ],
+        [
+          "How you know it works",
+          "How many visitors in 100 left a number",
+          "How many requests a month, across all services"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What are the parts of a landing page?"
+    },
+    {
+      "type": "p",
+      "text": "A good landing page answers the customer's questions from top to bottom, in the order they come up. The example company's page has seven parts:"
+    },
+    {
+      "type": "image",
+      "name": "landing-public-intreg",
+      "alt": "The full North Cooling Install page: first screen with a form, three benefits, three prices by unit size, four steps, five questions and the contact details",
+      "caption": "One page, from the offer to the contact details. Look at the order of the parts."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Headline.** What do I get? “Your air conditioner installed in one day”, with the town above it.",
+        "**Form.** What do I do now? Name, phone and “Which unit?”. Nothing more.",
+        "**Benefits.** Why you? Done in a day, a fixed price agreed up front, and a clean room afterwards.",
+        "**Prices.** What does it cost? $490, $560 and $690 by unit size, with a list of what is included. Extras are listed too: $25 for each foot of line set beyond ten.",
+        "**Steps.** What happens after I ask? From the request to switching the unit on, in four steps.",
+        "**Questions.** What else should I know? Do you install in winter? Can I buy the unit elsewhere? What warranty do I get?",
+        "**Contact.** How do I reach you? Phone, address, hours and the same form once more."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One thing is missing from this example: proof. A real company would add two or three photos of its own installations after the prices, or reviews with the customer's name and permission."
+    },
+    {
+      "type": "h2",
+      "text": "When is a one-page website enough, and when do you need more?"
+    },
+    {
+      "type": "p",
+      "text": "Count how many different things you sell, and think about how people find you. One thing plus ads means one page. Many things, each searched for by name, mean a site with several pages."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your situation",
+        "What to choose",
+        "Why"
+      ],
+      "rows": [
+        [
+          "One service, with Facebook or Google ads",
+          "Landing page",
+          "The ad and the page say the same thing"
+        ],
+        [
+          "An offer with an end date: a course, a promotion, a holiday menu",
+          "Landing page",
+          "Publish it now, take it offline when it ends"
+        ],
+        [
+          "A new business with one to three services",
+          "One-page website",
+          "It all fits, and you can add pages later"
+        ],
+        [
+          "Five or more services with different prices",
+          "Website with pages",
+          "Each service gets its own text, price and questions"
+        ],
+        [
+          "Dental clinic, law firm, home builder",
+          "Website with pages",
+          "Customers want to see the people and the work before they call"
+        ],
+        [
+          "Products with prices and delivery",
+          "Online store",
+          "You need a basket, delivery and payment"
+        ],
+        [
+          "Tools, cars or dresses by the day",
+          "Rental website",
+          "You need a calendar with the days already taken"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The last two have guides of their own: [how to create an online store](blog:creare-magazin-online) and [how to make a rental website](blog:site-inchirieri)."
+    },
+    {
+      "type": "h2",
+      "text": "When does a single page stop being enough?"
+    },
+    {
+      "type": "p",
+      "text": "It stops working when it collects things that have nothing to do with each other. The signs are easy to spot:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The headline has become a list: “Installation, repairs, electrical work and painting”.",
+        "Callers ask about things that did not fit on the page.",
+        "You want to be found on Google for every service. One page can answer a search or two well, but not ten.",
+        "You have projects to show, each with its own story and photos.",
+        "Ads for different offers lead to the same page, and some visitors cannot find what they were promised."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What does Google expect from a landing page for ads?"
+    },
+    {
+      "type": "p",
+      "text": "Google expects the page to deliver what the ad promised. Its [landing page tips](https://support.google.com/google-ads/answer/6238826) ask for useful, original text, the same call to action as in the ad, the important facts near the top, easy contact and a page that works well on a phone."
+    },
+    {
+      "type": "p",
+      "text": "Google can also reject the ad itself. The [destination requirements](https://support.google.com/adspolicy/answer/6368661) list, among other reasons, a page that does not work, an ad address that leads to a different domain, and a page that is hard to navigate. Both Google pages were checked on January 1, 2027."
+    },
+    {
+      "type": "image",
+      "name": "landing-public-telefon",
+      "alt": "The same landing page on a phone: headline, price, three check marks and a form with name, phone and the “Book my installation” button",
+      "caption": "On a phone, the offer and the form fit on the first screen."
+    },
+    {
+      "type": "h2",
+      "text": "How do you know if a landing page works?"
+    },
+    {
+      "type": "p",
+      "text": "Divide the number of requests by the number of visitors. Then divide what you spent on ads by the requests, and by the customers. Here is an example with made-up figures:"
+    },
+    {
+      "type": "sum",
+      "title": "One month of ads for one offer (example)",
+      "rows": [
+        [
+          "Spent on ads",
+          "$300"
+        ],
+        [
+          "Visitors to the page",
+          "150"
+        ],
+        [
+          "Requests",
+          "9, or 6 in every 100 visitors"
+        ],
+        [
+          "Cost of one request",
+          "$300 ÷ 9 = $33"
+        ],
+        [
+          "Installations booked from them",
+          "3"
+        ]
+      ],
+      "total": [
+        "Cost of one customer",
+        "$300 ÷ 3 = $100"
+      ],
+      "text": "Compare the last line with what one installation leaves you after materials and wages. If that is under $100, change the offer, the page or the ad, one at a time, so you can tell which change helped."
+    },
+    {
+      "type": "h2",
+      "text": "How do you start with one page in Zafirok and add more later?"
+    },
+    {
+      "type": "p",
+      "text": "Every Zafirok site starts with a single page, so you can use it as a landing page from the first day. You pick a template close to your trade, change the text right on the page, delete the sample brands, reviews and numbers, and press “Publish”. The gallery has 83 templates, and the one for air conditioning and heating is “Polar”."
+    },
+    {
+      "type": "image",
+      "name": "landing-editor",
+      "alt": "The North Cooling Install landing page in the Zafirok editor, with the “Publish” button at the top right and “Add a check item” under the benefits",
+      "caption": "The same page in the editor. Click any text and rewrite it in place."
+    },
+    {
+      "type": "p",
+      "text": "A one-page site costs **$12 a year**, and the first 3 days after you first publish are free. When you need more pages, turn on “Pages” under “Plugins” for $1 a month, which covers up to 100 extra pages. Keep them on all year and the total is 12 + 12 = $24. Every step from sign-up to domain is in our guide on [creating a website for your business](blog:creare-site)."
+    },
+    {
+      "type": "note",
+      "title": "Limits to know about",
+      "text": "The address you get when you publish, ending in 2-site.com, does not appear on Google. For search you connect your own domain. The editor has no field for Meta Pixel or Google Analytics. Visitors, requests and taps on your phone number are in “More actions”, under “Statistics”, where “Conversion” divides requests by visitors for you."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Is a landing page the same as a one-page website?",
+      "answer": "They look alike, but the purpose differs. A one-page website introduces the company and all its services. A landing page is about one offer and asks for one action."
+    },
+    {
+      "question": "Can I have more than one landing page?",
+      "answer": "Yes. You can make a separate site for each offer, up to three per company, at $12 a year each. Or turn on “Pages”, build several pages on one site and point each ad to the right address."
+    },
+    {
+      "question": "Can a landing page show up on Google?",
+      "answer": "It can, if it sits on your own domain and answers something people search for. Nobody can guarantee a position. For an offer that lasts two weeks, rely on ads and messages to past customers, because search takes time."
+    },
+    {
+      "question": "Should I show the price?",
+      "answer": "Yes, or at least a “from” price with what it includes. If the price depends on a visit, say what it depends on and when the customer will know it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Ads Help: landing page tips",
+      "url": "https://support.google.com/google-ads/answer/6238826"
+    },
+    {
+      "title": "Google Ads policy: destination requirements",
+      "url": "https://support.google.com/adspolicy/answer/6368661"
+    }
+  ],
+  "action": {
+    "title": "Put your offer on one page",
+    "text": "Pick a template, write your offer and see the page before you pay anything. You start paying 3 days after you first publish.",
+    "label": "Start with one page"
+  }
+}

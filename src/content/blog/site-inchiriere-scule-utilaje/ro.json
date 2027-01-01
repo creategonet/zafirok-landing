@@ -1,0 +1,290 @@
+{
+  "slug": "site-inchiriere-scule-si-utilaje",
+  "title": "Închiriere de scule și utilaje: site cu preț pe zi și garanție",
+  "seoTitle": "Închiriere scule și utilaje: site cu preț pe zi · Zafirok",
+  "description": "Site pentru închiriere de scule și utilaje: ce scrii la demolator, compactor și miniexcavator, ce pui la accesorii, o descriere de copiat și un calcul.",
+  "excerpt": "Cine caută o sculă de închiriat vrea să știe cât costă pe zi, ce garanție lasă și dacă e liberă. Găsești un tabel completat pentru trei produse obișnuite și o descriere de copiat.",
+  "summary": [
+    "Fiecare sculă primește pagina ei, cu numele pe care îl caută clientul și cu mărimea.",
+    "Pe pagină stau prețul pe zi, garanția, zilele libere, ce e inclus și ce se plătește separat.",
+    "Consumabilele, livrarea și operatorul se pun ca accesorii, fiecare cu prețul lui.",
+    "Exemplu: un excavator pe 3 zile, cu operator și transport, costă **28.295 de lei**, plus garanția."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Pe un site de închiriere de scule și utilaje, fiecare sculă are nevoie de pagina ei. Acolo clientul află șase lucruri înainte să sune: cât costă pe zi, ce garanție lasă, când e liberă, ce intră în preț, ce plătește separat și cum o transportă."
+    },
+    {
+      "type": "p",
+      "text": "Începem cu textul pentru un demolator, un compactor și un miniexcavator, apoi trecem la câmpurile din Zafirok. Cum pornești închirierile și cum confirmi o rezervare găsești în [ghidul pentru site-ul de închirieri](blog:site-inchirieri). Firmele și prețurile din capturi sunt exemple."
+    },
+    {
+      "type": "image",
+      "name": "site-inchirieri-desk",
+      "alt": "Pagina „Scule de închiriat” a firmei Șantier Pro: butonul „Alege perioada”, categorii și șapte scule cu poză și preț pe zi, de la 150 la 280 MDL",
+      "caption": "Numele, poza și prețul pe zi se văd din listă. Restul stă pe pagina fiecărei scule."
+    },
+    {
+      "type": "h2",
+      "text": "De ce are nevoie fiecare sculă de pagina ei?"
+    },
+    {
+      "type": "p",
+      "text": "Fiindcă oamenii caută scula pe nume, cu orașul alături: „închiriere miniexcavator”, „închiriere placă compactoare”. O pagină comună cu titlul „Utilaje” nu răspunde la niciuna dintre aceste căutări."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Folosește cuvântul clientului și adaugă mărimea: „Placă compactoare 90 kg”, „Betonieră 160 l”.",
+        "Codul producătorului îl pui la „Caracteristici” sau la „Cod intern”. Puțini caută după el, așa că în nume n-are rost.",
+        "Scrie orașul în descriere, într-o propoziție firească: „O ridici din depozitul nostru din Bălți”.",
+        "Două mărimi cu prețuri diferite sunt două produse. Trei bucăți de același fel sunt un singur produs."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Domeniul tău",
+      "text": "Google arată aceste pagini numai dacă site-ul stă pe domeniul tău. Adresa primită la publicare, care se termină în 2-site.com, e bună pentru probe și ca s-o trimiți cuiva în mesaj. Domeniul îl legi din „Mai multe acțiuni”, „Domeniu”."
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii la un demolator, la un compactor și la un miniexcavator?"
+    },
+    {
+      "type": "p",
+      "text": "Scrii la ce folosește, cifrele după care omul alege și cum se transportă. Tabelul e un exemplu: cifrele exacte le iei din fișa producătorului, iar ce incluzi hotărăști tu."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce scrii",
+        "Ciocan demolator 15 kg",
+        "Placă compactoare 90 kg",
+        "Miniexcavator 1,8 t"
+      ],
+      "rows": [
+        [
+          "La ce e bun",
+          "Spart beton, scos șapă și gresie",
+          "Tasat pietriș și nisip sub pavaj",
+          "Șanțuri și fundații mici, în curți strâmte"
+        ],
+        [
+          "Cifrele după care se alege",
+          "Energia de lovire, greutatea, tipul de prindere",
+          "Greutatea, lățimea plăcii, motorul",
+          "Adâncimea de săpare, lățimea (trece pe poartă?), greutatea"
+        ],
+        [
+          "Inclus în preț",
+          "O daltă ascuțită, cutia",
+          "Covorașul de cauciuc pentru pavaj",
+          "Două cupe"
+        ],
+        [
+          "Plătit separat",
+          "Dalta lată, prelungitorul, livrarea",
+          "Benzina, livrarea",
+          "Operatorul, transportul, motorina"
+        ],
+        [
+          "Cum pleacă",
+          "Un om, cu portbagajul mașinii",
+          "Doi oameni, cu o dubă",
+          "Numai pe trailer"
+        ]
+      ],
+      "caption": "Exemplu completat pentru trei produse obișnuite."
+    },
+    {
+      "type": "p",
+      "text": "Rândul „Cum pleacă” se uită ușor. Clientul care află abia la depozit că placa nu-i încape în mașină a făcut drumul degeaba, iar tu ai pierdut o zi de chirie."
+    },
+    {
+      "type": "template",
+      "title": "Descriere de copiat pentru o sculă",
+      "text": "[Numele sculei și mărimea], de închiriat în [oraș].\n\nE bună pentru: [două sau trei lucrări, cu cuvintele clientului].\nNu o lua pentru: [lucrarea la care nu face față].\n\nPrimești în preț: [ce e în cutie].\nSe plătesc separat: [consumabile, combustibil, livrare].\n\nFuncționează [la priză de 230 V / pe benzină / pe acumulator].\nCântărește [kg]. O transporți cu [mașina mică / o dubă / un trailer].\n\nLa predare îți arătăm [cum se pornește, cum se schimbă dalta, unde se pune uleiul].\nO aduci [curată / cu rezervorul plin], până la ora [ora].\n\nNu știi dacă ți se potrivește? Sună la [telefon] și spune-ne ce ai de făcut."
+    },
+    {
+      "type": "h2",
+      "text": "Unde scrii prețul pe zi, garanția și bucățile?"
+    },
+    {
+      "type": "p",
+      "text": "Prețul pe zi, garanția și reducerile le scrii în fereastra produsului, din „Inventar”. Bucățile sunt pe pagina produsului, fiecare cu seria și starea ei."
+    },
+    {
+      "type": "image",
+      "name": "produs-bucati",
+      "alt": "Pagina unui rotopercutor în Inventar: 220 MDL pe zi, garanție 1.500 MDL, reduceri de la 3, 7 și 14 zile, calendar și patru bucăți cu serie, una în reparație",
+      "caption": "Seria îți spune care dintre cele patru a plecat la client."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Prețul pe zi** e cel pentru o singură zi. Pentru perioade lungi pui reduceri, de exemplu 10% de la 3 zile.",
+        "**Garanția** se vede pe site și rămâne în afara totalului. Alege o sumă pe care clientul o are la el și care te ajută dacă scula vine stricată.",
+        "**Seria** o copiezi de pe etichetă, la „Bucăți”. Dacă ți se aduce alt aparat decât cel pe care l-ai dat, vezi pe loc.",
+        "**Starea** o treci pe „În reparație” când se strică o bucată. Aceea nu mai apare ca liberă, iar celelalte se pot închiria în continuare."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Garanția se anunță dinainte",
+      "text": "În Moldova, [Codul civil](https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro), la art. 1015, cere ca un client persoană fizică să afle de garanția bănească înainte de contract. În România și în restul UE cere același lucru [Directiva 2011/83](https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927), la art. 6 (ambele verificate la 1 ianuarie 2027). Pe site, suma apare pe pagina produsului și încă o dată la ultimul pas. Când o dai înapoi și ce poți opri din ea scrii tu, în condiții."
+    },
+    {
+      "type": "h2",
+      "text": "Ce incluzi în preț și ce treci la accesorii?"
+    },
+    {
+      "type": "p",
+      "text": "În preț incluzi lucrurile fără de care scula nu merge. Excepția e combustibilul, pe care îl poți cere separat dacă scrii asta pe pagină. Ce nu e inclus pui la „Accesorii”, cu „Adaugă accesoriu”, iar clientul alege ce îi trebuie când rezervă."
+    },
+    {
+      "type": "image",
+      "name": "accesorii",
+      "alt": "Lista de accesorii: acumulator, set de burghie, discuri, prelungitor, saci pentru praf, spălarea cuvei și livrarea, cu preț pe zi sau pe rezervare și stoc",
+      "caption": "Sub nume scrie felul accesoriului. De el depinde ce se întâmplă cu stocul."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Ce dai",
+        "Ce alegi la „Fel”",
+        "Cum se plătește"
+      ],
+      "rows": [
+        [
+          "Prelungitor, baterie, set de burghie",
+          "Accesoriu, Baterie sau Set",
+          "Pe zi sau o dată; se întorc în stoc"
+        ],
+        [
+          "Discuri, saci pentru praf",
+          "Consumabil",
+          "O dată; se vând și scad din stoc"
+        ],
+        [
+          "Operator, spălare la întoarcere",
+          "Serviciu",
+          "Operatorul pe zi, spălarea o dată"
+        ],
+        [
+          "Adus și luat înapoi",
+          "Livrare",
+          "O dată; clientul scrie și adresa"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Programul nu are zone de livrare. Când prețul depinde de distanță, faci două accesorii: „Livrare în oraș” și „Livrare până la 30 km”."
+    },
+    {
+      "type": "h2",
+      "text": "Cum pui pe site un utilaj cu operator și transport?"
+    },
+    {
+      "type": "p",
+      "text": "În prețul pe zi treci numai utilajul, iar operatorul și trailerul le pui la accesorii, la alegere. Clientul vede cât costă totul împreună. Pagina din captură e dintr-un [site demonstrativ](https://demo-utilaje.2-site.com) pe care îl poți deschide."
+    },
+    {
+      "type": "image",
+      "name": "utilaje-produs",
+      "alt": "Pagina unui excavator pe șenile de 22 t: cinci prețuri după numărul de zile, garanție 20.000 MDL, calendar, caracteristici și accesoriul Operator la 1.200 MDL pe zi",
+      "caption": "Operatorul apare sub calendar, cu butonul plus. Cine are omul lui nu îl adaugă."
+    },
+    {
+      "type": "sum",
+      "title": "Exemplu: excavatorul din captură, pe 3 zile",
+      "rows": [
+        [
+          "3 zile × 7.125 de lei (preț de la 3 zile)",
+          "21.375 de lei"
+        ],
+        [
+          "Operator, 3 zile × 1.140 de lei (1.200 minus 5%)",
+          "3.420 de lei"
+        ],
+        [
+          "Transport cu trailerul, o dată",
+          "3.500 de lei"
+        ]
+      ],
+      "total": [
+        "Plătește clientul",
+        "28.295 de lei"
+      ],
+      "text": "Reducerea de 5% de la 3 zile se aplică la tot ce se plătește pe zi, deci și la operator. Transportul, dus și întors până la 50 km, e alt accesoriu de pe aceeași pagină și se plătește o dată, fără reducere. Garanția de 20.000 de lei se ia separat și se dă înapoi."
+    },
+    {
+      "type": "p",
+      "text": "Dacă utilajul pleacă numai cu omul tău, incluzi operatorul în prețul pe zi și scrii în nume: „Automacara 50 t, cu macaragiu”. La „Setări”, „Zile” poți cere ca rezervarea să fie făcută cu o zi înainte și poți lăsa o zi de pregătire după fiecare închiriere, pentru verificare și drum."
+    },
+    {
+      "type": "h2",
+      "text": "Ce scrii în condițiile de închiriere?"
+    },
+    {
+      "type": "p",
+      "text": "Scrii regulile pe care le spui oricum la depozit: actul, garanția, întârzierea, curățenia, stricăciunile. Le pui la „Setări”, „Condiții”, iar clientul le acceptă înainte să trimită rezervarea."
+    },
+    {
+      "type": "image",
+      "name": "termeni-inchiriere",
+      "alt": "Fereastra „Condiții” cu patru reguli scurte: buletinul la predare, garanția înapoiată, ziua în plus și plata pentru întârziere",
+      "caption": "Patru reguli scurte, fiecare pe rândul ei."
+    },
+    {
+      "type": "p",
+      "text": "Mai adaugă cine are voie să lucreze cu utilajul, cu cât combustibil se aduce înapoi și cine plătește o piesă ruptă. În câmp încap cel mult 1.800 de caractere. Contractul semnat la predare îl faci separat, cu un jurist."
+    },
+    {
+      "type": "h2",
+      "text": "Ce nu face site-ul Zafirok pentru închiriere de scule și utilaje?"
+    },
+    {
+      "type": "p",
+      "text": "Nu închiriază cu ora: o sculă luată pentru patru ore se plătește o zi întreagă, iar orele de motor și combustibilul le notezi tu. Garanția nu se încasează cu cardul, contractul nu se completează singur și clientul nu primește un mesaj care să-i amintească de întoarcere. Seara deschizi la „Rezervări” lista „Azi” și îi suni pe cei care întârzie. Lipsește și funcția de retragere din contract, obligatorie din 19 iunie 2026 în UE pe site-urile unde o persoană fizică încheie un contract din care are dreptul să se retragă ([OUG 18/2026](https://www.senat.ro/legis/PDF/2026/26L194OG.PDF), verificat la 1 ianuarie 2027). La închirierea de automobile pe o perioadă stabilită acest drept nu există (art. 16 din Directiva 2011/83), dar sculele nu sunt numite printre excepții. Înainte să închiriezi unor persoane fizice din România, vorbește cu un jurist."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Am 150 de scule într-un tabel. Le scriu una câte una?",
+      "answer": "Nu. În „Inventar” apeși „Importă” și alegi fișierul CSV, Excel sau ODS. Pozele le poți aduce tot atunci, într-o arhivă zip. Pentru 101-200 de produse arătate pe site, închirierile costă 5 $ pe lună."
+    },
+    {
+      "question": "Pot pune scule mici și utilaje grele pe același site?",
+      "answer": "Da, împărțite pe categorii. Un site are un singur inventar, de cel mult 500 de produse, cu aceleași zile de lucru și aceleași condiții pentru toate."
+    },
+    {
+      "question": "Ce fac dacă scula vine înapoi stricată?",
+      "answer": "Treci bucata „În reparație”, ca să nu o mai rezerve nimeni, și scrii în nota rezervării ce ai găsit. Din garanție oprești cât te costă paguba, după condițiile acceptate. Ajută mult pozele făcute la predare și la întoarcere."
+    },
+    {
+      "question": "Poate lua clientul un utilaj chiar în ziua în care îl cere?",
+      "answer": "Da, dacă îl lași tu. La instrumente e permis din start. La utilaje, programul vine setat să ceară rezervarea cu cel puțin o zi înainte. Schimbi asta la „Setări”, „Zile”."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Codul civil al Republicii Moldova, art. 1015 (informarea clientului înainte de contract)",
+      "url": "https://www.legis.md/cautare/getResults?doc_id=149719&lang=ro"
+    },
+    {
+      "title": "Directiva 2011/83/UE, art. 6 (ce afli înainte de contract), 11a și 16 (retragerea)",
+      "url": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX:02011L0083-20260927"
+    },
+    {
+      "title": "OUG 18/2026 (funcția de retragere din contract)",
+      "url": "https://www.senat.ro/legis/PDF/2026/26L194OG.PDF"
+    }
+  ],
+  "action": {
+    "title": "Pune pe site primele cinci scule",
+    "text": "Pornește de la exemplele pentru instrumente sau utilaje, pune numele, pozele și prețurile tale și vezi pagina așa cum o vede clientul.",
+    "label": "Creează site-ul de închirieri"
+  }
+}

@@ -502,3 +502,36 @@ li[data-on="ray"] > .orbit-name::after {
     animation: none !important;
   }
 }
+
+/* Textul unui articol: linkurile se văd ca linkuri, accentele ca accente. */
+.article-body :is(p, li, td, dt, dd, figcaption) a,
+.article-links a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.article-body a:hover,
+.article-links a:hover {
+  text-decoration-color: var(--color-accent);
+}
+
+.article-body a:focus-visible,
+.article-links a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.article-body strong {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+/* Titlurile din articole trec pe rândul următor la cuvinte întregi, nu la silabe. */
+main:has(.article-body) :is(h1, h2, h3, strong) {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}

@@ -1,0 +1,354 @@
+{
+  "slug": "how-to-create-an-online-store",
+  "title": "How to create an online store, from first product to first order",
+  "seoTitle": "Create an online store: first product to first order · Zafirok",
+  "description": "What to decide first, how to add products, set up shipping and payment, and test the store with a real order. With screenshots and the first-year cost.",
+  "excerpt": "You can open an online store with five products, one shipping price and a simple way to get paid. Here is every step, with screenshots, up to a test order from your own phone.",
+  "summary": [
+    "Get 5 to 10 products ready, with photos, prices and stock, plus a shipping price and your business details.",
+    "Pick a shop template, add your products, set delivery and payment, then publish.",
+    "A store with 8 products costs $12 a year for the site and $2 a month for the shop.",
+    "Before you tell anyone, place an order from your phone and see where it lands."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Five products, each with a photo and a price, are enough to create an online store. Around them you need a way to ship, a way to get paid, your business details, and software to hold it all. More products, a second language and extra payment methods can wait until the first orders are in."
+    },
+    {
+      "type": "p",
+      "text": "This guide goes all the way to a test order from your own phone. The steps are in Zafirok, and the store in the screenshots, Clay & Fire, is a pottery studio we made up as an example. Photos and descriptions take the longest, so start with those."
+    },
+    {
+      "type": "image",
+      "name": "vitrina-desk",
+      "alt": "The published Clay & Fire store: the title “All pieces”, search, filters, categories and the first products with prices",
+      "caption": "Where you end up: products with large photos, categories, search and a basket."
+    },
+    {
+      "type": "h2",
+      "text": "What should you decide before you open any software?"
+    },
+    {
+      "type": "p",
+      "text": "Answer five questions on paper first. Each answer turns into a field you have to fill in later, and the empty ones are where people get stuck."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "Start with",
+        "Add later"
+      ],
+      "rows": [
+        [
+          "What do you sell?",
+          "5 to 10 products you have on the shelf and could ship tomorrow",
+          "The rest of the list, from Excel"
+        ],
+        [
+          "How does it reach the buyer?",
+          "One flat shipping price, plus local pickup",
+          "Free shipping from a set amount"
+        ],
+        [
+          "How do you get paid?",
+          "Bank transfer, or cash on delivery for local orders",
+          "Cards, through Stripe"
+        ],
+        [
+          "Who answers the orders?",
+          "One named person, the same day",
+          "A second email address for the team"
+        ],
+        [
+          "Who is the seller?",
+          "Your business name, address and email",
+          "A card payment account"
+        ]
+      ],
+      "caption": "The middle column is enough for the first order."
+    },
+    {
+      "type": "note",
+      "title": "Rules depend on where you sell",
+      "text": "In the US, sales tax is set state by state, and the [Small Business Administration](https://www.sba.gov/counseling/grow-your-business/) suggests asking your state's Department of Revenue. In the UK, [GOV.UK lists](https://www.gov.uk/online-and-distance-selling-for-businesses) what you must tell a buyer before the order, such as your address, the full price and the delivery cost. Checked on January 1, 2027. Ask an accountant about registration before you open."
+    },
+    {
+      "type": "h2",
+      "text": "How do you set up an online store in Zafirok?"
+    },
+    {
+      "type": "p",
+      "text": "The quickest way is a template made for shops. It comes with a basket, categories and 8 example products that you replace with your own."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Sign up on zafirok.com",
+          "text": "Tick “Website” only and press “Continue”. You will not find the shop on that list, because you turn it on later, inside the site. Our guide on [how to create a website](blog:creare-site) shows the sign-up screen by screen."
+        },
+        {
+          "title": "Choose a shop template",
+          "text": "Press “Create the website”, then the link “Or start from a template with sample texts, without AI”. Enter the name and language, press “Continue”, then pick “Online shops”. **Vatră** has large photos and suits gifts, ceramics and anything handmade. **Palet** looks like a price list and was designed for building materials. Finish with “Create the site with this template”.",
+          "image": {
+            "name": "sabloane-magazin",
+            "alt": "Step 2 of 2, “Start from a template”: “Online shops” selected, with the two templates, Vatră and Palet",
+            "caption": "You can switch templates later, from “Design”."
+          }
+        },
+        {
+          "title": "Open “Shop”",
+          "text": "In the editor, press “More actions”, then “Shop”. There are five tabs: Products, Orders, Delivery, Payment and Appearance. The rest of this guide goes through them."
+        },
+        {
+          "title": "Clear the examples",
+          "text": "Products marked “Example” never appear on the public site and do not count toward the price. Open one, type in your own details and save it, and it becomes yours. Or press “Delete the examples” and start from an empty list. Check the home page too: delete or replace the brand names, sample reviews and social links that came with the template."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Already have a site in Zafirok? Keep it. Go to “More actions”, “Plugins”, turn on “Shop” and accept the price with “Add, 3 days free”. The shop gets a link in your menu, and its products appear on the home page."
+    },
+    {
+      "type": "h2",
+      "text": "How do you add the first product?"
+    },
+    {
+      "type": "p",
+      "text": "Press “Add a product” and fill in one window. Think of a buyer on the phone: the fields are the questions they would ask you."
+    },
+    {
+      "type": "image",
+      "name": "produs-nou",
+      "alt": "The “New product” window for a water jug: name, price 52 USD, description, two photos and the category “For the table”",
+      "caption": "The first photo is the cover, the one shoppers see in the list."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Name**: what it is and what size. “Water jug, 40 oz” tells people more than “The Anna jug”.",
+        "**Price**: what the buyer pays for the item. Use “Old price” only if you really sold it at that price. In the EU it has to be [your lowest price of the last 30 days](https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-pricing).",
+        "**Description**: material, measurements, color, care, what is in the box. You have 1,500 characters.",
+        "**Photos**: up to 8. Show the whole item, a close-up, and one shot next to something familiar for scale.",
+        "**Stock**: how many you have right now. The number goes down by itself with every order.",
+        "**Options**: sizes or colors. Each combination can have its own price and stock."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Quantities are whole pieces, as there is no field for pounds or yards. If you sell by length, put the unit in the name: “Cotton ribbon, 1 yd”. If your products are already in a spreadsheet, the “Import” button reads Excel and CSV files."
+    },
+    {
+      "type": "h2",
+      "text": "How do you set the shipping price?"
+    },
+    {
+      "type": "p",
+      "text": "You set one shipping price that applies to every address and, if you like, an order amount above which shipping is free. Ask your carrier what your usual box costs to a nearby address and to a far one. The price in the shop has to cover both."
+    },
+    {
+      "type": "image",
+      "name": "magazin-livrare",
+      "alt": "The “Delivery” tab: courier on, cost 8 USD, free delivery from 100 USD, local pickup on, delivery time 2-5 business days",
+      "caption": "The example store charges $8 for shipping and nothing from $100 up."
+    },
+    {
+      "type": "p",
+      "text": "Turn on “Local pickup” if people can come to you. There is no separate field for the pickup address, so add it, with your opening hours, to the text of the “Delivery” page. For “Delivery time”, promise what you can keep in your busiest week. Press “Save” here and in the “Payment” tab."
+    },
+    {
+      "type": "h2",
+      "text": "Which payment methods should you start with?"
+    },
+    {
+      "type": "p",
+      "text": "Start with one or two methods you can handle yourself. First check the currency: a new shop starts in Moldovan lei (MDL), so switch it to dollars, pounds or euros before you type prices. Changing it later keeps the numbers as they are, without converting them."
+    },
+    {
+      "type": "image",
+      "name": "magazin-plata",
+      "alt": "The “Payment” tab: currency USD, cash on delivery and bank transfer turned on, transfer details filled in",
+      "caption": "The account numbers are placeholders. Buyers see yours only after they place an order."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cash on delivery**: on from the start. It works when you deliver yourself or people pick up. If you ship by mail, ask your carrier whether it collects money, or turn this off.",
+        "**Bank transfer**: you enter your account details, and when the money arrives you press “Mark as paid” in the order.",
+        "**Card**: through Stripe, if Stripe works in your country. It costs $1 a month on top of Stripe's own fees and needs an active Stripe account."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If your buyers are far away, get card payments working before you open. A buyer who has never heard of you may not want to send a bank transfer first."
+    },
+    {
+      "type": "h2",
+      "text": "Which business details does the store need?"
+    },
+    {
+      "type": "p",
+      "text": "Your business name, address and email. They go under “More actions”, “Legal pages”, in “Site operator details”. A site with a shop cannot be published without them."
+    },
+    {
+      "type": "p",
+      "text": "The same window holds four ready-made pages: Terms and Conditions, Privacy Policy, Delivery and Returns. They are a starting point. Read each one to the end. The locked part is the same on every site, and “Add your text” below it is where you write how you work. Use “Add a section” for anything missing, such as a company or VAT number."
+    },
+    {
+      "type": "note",
+      "title": "If you sell to consumers in the EU",
+      "text": "Since June 19, 2026, [EU rules](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673) require a withdrawal function on the site itself, in two steps, for everything buyers have the right to withdraw from within 14 days. Since September 27, 2026, you also have to show the [EU notice on the legal guarantee](https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm). The Zafirok shop has a Returns page but does not have that function yet, and you have to add the notice yourself. Ask a lawyer how to cover both before you sell there. Checked on January 1, 2027."
+    },
+    {
+      "type": "h2",
+      "text": "How do you publish and place a test order?"
+    },
+    {
+      "type": "p",
+      "text": "Press “Publish”, accept the shop price with “Add, 3 days free”, then open the address on your phone and buy something from yourself. Orders cannot be sent from the preview, so the test only works on the published site."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Order from your phone",
+          "text": "Put a product in the basket, choose delivery and payment, enter your name, number and address, tick the box to accept the terms and press “Order with obligation to pay”. Add an email address too, so you see the confirmation a buyer gets.",
+          "image": {
+            "name": "finalizare-telefon",
+            "alt": "The Checkout page on a phone: name, phone, address, subtotal $59.00, delivery $8.00 and total $67.00",
+            "caption": "Buyers do not create an account. Name, phone and address are enough unless they pay by card."
+          }
+        },
+        {
+          "title": "Find the order",
+          "text": "It should be in two places: in the editor, under “Shop”, tab “Orders”, and in your inbox. No email? Press “See the addresses” in the same tab, and look in spam.",
+          "image": {
+            "name": "comenzi",
+            "alt": "The “Orders” tab with four orders, each with the buyer's name, phone, items, amount and status",
+            "caption": "Orders stay in the site editor. They do not move into the separate Orders module in Zafirok."
+          }
+        },
+        {
+          "title": "Cancel the test order",
+          "text": "Open the order and press “Cancel order”. The item goes back into stock. Otherwise it stays counted as sold."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "To be found on Google you need your own domain",
+      "text": "After publishing you get an address ending in 2-site.com. It is fine for testing and for sending in a message, but Google does not list it. When the store is ready, connect your own domain from “Domain”. You can buy a .com on crelto.com, which needs a separate account; .eu, .co.uk and .de are bought elsewhere."
+    },
+    {
+      "type": "h2",
+      "text": "What does the store cost in the first year?"
+    },
+    {
+      "type": "p",
+      "text": "The site is $12 a year, and the shop is paid monthly by the number of products shown. The first 3 days after publishing are free for both. You are charged for the shop only after you press “Activate” in the Website module."
+    },
+    {
+      "type": "sum",
+      "title": "Example: 8 products, card payments, one language",
+      "rows": [
+        [
+          "The site, one year",
+          "$12"
+        ],
+        [
+          "Shop with up to 25 products, 12 months × $2",
+          "$24"
+        ],
+        [
+          "Card payments through Stripe, 12 months × $1",
+          "$12"
+        ]
+      ],
+      "total": [
+        "Total for the year, without a domain",
+        "$48"
+      ],
+      "text": "With up to 5 products the shop is $1 a month, and the total drops to $36. The domain, packaging, postage and Stripe's fee on each payment are separate."
+    },
+    {
+      "type": "p",
+      "text": "If you do not activate the shop after the 3 days, it stays on the site and orders keep coming, but you can no longer edit the products."
+    },
+    {
+      "type": "h2",
+      "text": "What should you check before you show the store to anyone?"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Every product has its own photo, the right price and the real stock. No filler from the template is left on the site.",
+        "You counted the items by hand, at least where you have fewer than five.",
+        "Your carrier confirmed the shipping price and the delivery time.",
+        "The Delivery and Returns pages describe what you actually do.",
+        "The test order reached “Orders” and your inbox, and you canceled it afterward.",
+        "A friend bought something on their own phone without asking you a question.",
+        "You know who contacts the buyer, and how soon."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is missing from the Zafirok shop?"
+    },
+    {
+      "type": "p",
+      "text": "It has no discount codes, customer accounts, invoices, tax calculation or shipping labels. Its stock is separate from the warehouse module in Zafirok. If you need shipping rates by zone, sales tax worked out at checkout or hundreds of orders a day, choose software built for that. For the first few dozen orders a month, good photos and a quick reply matter more."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many products do I need to open a store?",
+      "answer": "There is no minimum. With 5 to 10 well-photographed products you see how an order works from start to finish and fix mistakes quickly. You can grow to 6,400 products later."
+    },
+    {
+      "question": "Can I sell in more than one currency?",
+      "answer": "No. A shop has one currency, the same in every language. Choose the one most of your buyers pay in and keep it once the prices are entered."
+    },
+    {
+      "question": "Can I move my products from Shopify or WooCommerce?",
+      "answer": "Yes, as a one-time import. Export the products to CSV there and open the file with “Import”. The column names of both are recognized, and you check the list before it goes in."
+    },
+    {
+      "question": "Can I turn the shop off and keep the site?",
+      "answer": "Yes, with the same switch under “Plugins”. The shop leaves the site at once and takes no more orders. Your products and past orders stay in the editor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Small Business Administration: sales tax and growing your business",
+      "url": "https://www.sba.gov/counseling/grow-your-business/"
+    },
+    {
+      "title": "GOV.UK: online and distance selling for businesses",
+      "url": "https://www.gov.uk/online-and-distance-selling-for-businesses"
+    },
+    {
+      "title": "Directive (EU) 2023/2673: withdrawal function on the site",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673"
+    },
+    {
+      "title": "Your Europe: EU legal guarantee notice",
+      "url": "https://europa.eu/youreurope/business/selling-in-eu/consumer-contracts-guarantees/eu-legal-guarantee-notice-and-garan-label/index_en.htm"
+    },
+    {
+      "title": "European Commission: the guarantee notice, since September 27, 2026",
+      "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en"
+    },
+    {
+      "title": "Your Europe: the earlier price in a discount",
+      "url": "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-pricing"
+    }
+  ],
+  "action": {
+    "title": "Add your first product",
+    "text": "Sign up, pick a shop template and add one product with its photo. You pay nothing while it is a draft.",
+    "label": "Create the store"
+  }
+}

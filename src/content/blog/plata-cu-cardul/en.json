@@ -1,0 +1,328 @@
+{
+  "slug": "accept-card-payments-on-website",
+  "title": "Accept card payments on your website: how to set up Stripe or maib",
+  "seoTitle": "Accept card payments on your website with Stripe · Zafirok",
+  "description": "Who can use Stripe, how to make a safe key and connect it, what each card payment costs in the US, UK and euro area, plus test orders and refunds.",
+  "excerpt": "To take cards on your website you need a business, a payment account and one key pasted into your shop. Here are the steps, the fees with examples, and how to test without real money.",
+  "summary": [
+    "Stripe lists 51 countries and regions, including the US, the UK and the whole EU. maib is for companies registered in Moldova.",
+    "A $90 order costs $2.91 in Stripe fees with a US card. A £90 order in the UK costs £1.55.",
+    "The card module on Zafirok is $1 a month, and the first 3 days are free.",
+    "Buyers pay on Stripe's or the bank's page. Your shop never sees the card number."
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Accepting card payments on your website takes a registered business, an account with a payment company, and a key that links that account to your shop. For most countries that company is Stripe. You make the key in your Stripe account, paste it into your shop, place a test order and publish."
+    },
+    {
+      "type": "p",
+      "text": "In a Zafirok shop, card payments are a module that costs $1 a month. The buyer pays on Stripe's own page and the money goes straight to your Stripe account. If your company is registered in Moldova, where Stripe is not available, you use the bank maib instead. Both are covered below."
+    },
+    {
+      "type": "image",
+      "name": "plata-carduri",
+      "alt": "The “Online card payment” section with the maib and Stripe modules, both not connected, each at $1 a month with the first 3 days free",
+      "caption": "Find it under “Shop”, in the “Payment” tab. This example shop sells in dollars, so only Stripe can be connected."
+    },
+    {
+      "type": "h2",
+      "text": "Can your business use Stripe?"
+    },
+    {
+      "type": "p",
+      "text": "Check [Stripe's country list](https://stripe.com/global) first. On January 1, 2027 it has 51 countries and regions, among them the US, Canada, Australia, the UK and every EU member state. India and Indonesia are still marked as preview, and five African countries as “Extended network”, so ask Stripe first if your business is there. What counts is where the business is registered, and the buyer can be elsewhere."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Stripe",
+        "maib"
+      ],
+      "rows": [
+        [
+          "Who it is for",
+          "Businesses in the countries on Stripe's list",
+          "Companies registered in Moldova"
+        ],
+        [
+          "Shop currency",
+          "Almost any",
+          "MDL or EUR"
+        ],
+        [
+          "What you paste into Zafirok",
+          "One key that starts with rk_live_",
+          "Project ID, Project Secret, Signature Key"
+        ],
+        [
+          "Where you refund",
+          "Your Stripe account",
+          "The maib portal"
+        ],
+        [
+          "Module price",
+          "$1 a month",
+          "$1 a month"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Have these ready before you start: an active Stripe account with your business details and bank account filled in, a shop with real products and prices, and the pages that explain delivery, returns and privacy. In the editor you find those pages under “More actions”, “Legal pages”."
+    },
+    {
+      "type": "h2",
+      "text": "How do you connect Stripe to your website?"
+    },
+    {
+      "type": "p",
+      "text": "You create a key with four permissions in Stripe and paste it into the “Payment” tab of your shop. Only the company administrator can do this."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Open the key page",
+          "text": "In the editor go to “More actions”, “Shop”, “Payment”. Press “Connect Stripe”, then “Open Stripe”. On the API keys page press “Create secret key”."
+        },
+        {
+          "title": "Say who the key is for",
+          "text": "Choose a third-party plugin, then custom permissions. Do not give full access. The shop refuses full keys, the ones that start with sk_."
+        },
+        {
+          "title": "Give it four permissions",
+          "text": "Checkout Sessions and Webhook Endpoints get Write. PaymentIntents and Charges get Read. Press “Copy” next to each code and paste it into the search box on Stripe's page.",
+          "image": {
+            "name": "plata-stripe",
+            "alt": "The open Stripe module with four numbered steps, four permissions with “Copy” buttons, and an empty “Stripe key” field",
+            "caption": "The steps stay on screen while you work in Stripe."
+          }
+        },
+        {
+          "title": "Copy the key",
+          "text": "Name it, press “Create key” and copy it right away, because Stripe shows it only once. Paste it into “Stripe key” and press “Connect”."
+        },
+        {
+          "title": "Turn it on and publish",
+          "text": "Move the switch “Card payments through Stripe”, accept the price and press “Publish”. Buyers see nothing new until you publish. After the 3 free days you pay for the module only if you press “Activate” next to it, in the Website module."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Treat the key like a password",
+      "text": "Do not send it by email or chat, and keep it out of screenshots. [Stripe says](https://docs.stripe.com/keys-best-practices) it never asks you for your secret key. If someone has seen yours, delete it in Stripe, make a new one and press “Replace key”."
+    },
+    {
+      "type": "h2",
+      "text": "How does a company in Moldova connect maib?"
+    },
+    {
+      "type": "p",
+      "text": "Apply for an online payments project at the bank, then copy details in both directions. The shop's addresses go to the bank, and the bank's keys come to the shop. Your shop has to sell in MDL or EUR. maib charges 200 lei to connect, then 1.9% to 3% plus 1 leu per payment, depending on the card (its page, January 1, 2027)."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Apply on the [maib e-commerce page](https://www.maib.md/en/persoane-juridice/e-commerce/e-commerce). It asks for a State Register extract no older than 6 months and ID documents.",
+        "In the “Payment” tab press “Connect maib”. Copy the server's IP address, Callback URL, Ok URL and Fail URL into your maib project.",
+        "Paste Project ID, Project Secret and Signature Key from the maib portal and press “Connect”.",
+        "Put the maib, Visa and Mastercard logos in the “Brands and partners” section. The bank checks [this and the legal pages](https://docs.maibmerchants.md/main/ro/integration/requirements) before it starts payments.",
+        "Move the switch “Card payments through maib” and publish."
+      ]
+    },
+    {
+      "type": "image",
+      "name": "plata-maib",
+      "alt": "The open maib module with the server's IP address, three addresses with “Copy” buttons and the empty Project ID, Project Secret and Signature Key fields",
+      "caption": "The IP address here is invented. Copy the addresses from your own window."
+    },
+    {
+      "type": "h2",
+      "text": "How do you test card payments without real money?"
+    },
+    {
+      "type": "p",
+      "text": "Connect a test key first. In Stripe it starts with rk_test_. Orders then show as paid, with the line “Test payment: no money comes.”"
+    },
+    {
+      "type": "p",
+      "text": "Pay with [Stripe's test card](https://docs.stripe.com/testing), 4242 4242 4242 4242, any future date and any three digits. The preview does not take orders, so you test on the published site. Pick a quiet hour, cancel the test order afterward so the stock comes back, and replace the key with a live one. While a test key is in place, a real buyer could see “Payment successful” and you would receive nothing."
+    },
+    {
+      "type": "h2",
+      "text": "What does the buyer see?"
+    },
+    {
+      "type": "p",
+      "text": "One more choice at checkout, “Online card payment”, which needs an email address. The buyer presses “Pay by card”, pays on the secure page and comes back to your shop, where it says “Payment successful”. A confirmation goes to their email."
+    },
+    {
+      "type": "image",
+      "name": "finalizare",
+      "alt": "The “Checkout” window with courier delivery, cash on delivery or bank transfer, the buyer's details and a total of $90.00",
+      "caption": "This example has cash on delivery and bank transfer on. The card option joins the same “Payment” list."
+    },
+    {
+      "type": "p",
+      "text": "You are notified once the payment is confirmed. If the buyer leaves without paying, the order cancels itself after about an hour and the items go back into stock."
+    },
+    {
+      "type": "h2",
+      "text": "What does each card payment cost?"
+    },
+    {
+      "type": "p",
+      "text": "A percentage plus a fixed amount, set by the country of your Stripe account and the buyer's card. These are Stripe's published rates for the [US](https://stripe.com/payments/pricing), the [UK](https://stripe.com/gb/payments/pricing) and [Ireland](https://stripe.com/ie/payments/pricing), checked on January 1, 2027. Zafirok takes nothing from the payment."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your account",
+        "Standard local card",
+        "Fee on an order of 90",
+        "Card from abroad"
+      ],
+      "rows": [
+        [
+          "United States",
+          "2.9% + $0.30",
+          "$2.91",
+          "Add 1.5%"
+        ],
+        [
+          "United Kingdom",
+          "1.5% + £0.20",
+          "£1.55",
+          "3.15% + £0.20, or 2.5% + £0.20 from the EEA"
+        ],
+        [
+          "Ireland, in euros",
+          "1.5% + €0.25",
+          "€1.60",
+          "3.15% + €0.25, or 2.5% + €0.25 from the UK"
+        ]
+      ],
+      "caption": "Premium UK and EEA cards cost 2.8% plus the fixed amount. Currency conversion adds 1% in the US and 2% in the UK and Ireland."
+    },
+    {
+      "type": "p",
+      "text": "The fixed part hurts on small orders. In the US, a $10 sale costs $0.59, which is almost 6%. Selling a set for $30 costs $1.17, or about 4%."
+    },
+    {
+      "type": "h2",
+      "text": "How do refunds work?"
+    },
+    {
+      "type": "p",
+      "text": "You refund from your Stripe account or the maib portal, because there is no refund button in the shop. Cancel the order in the shop so the stock returns, then open the payment in Stripe and choose “Refund payment”. Tell the buyer yourself, since the shop does not email them about a cancellation."
+    },
+    {
+      "type": "p",
+      "text": "According to [Stripe's refund page](https://docs.stripe.com/refunds), the original fee is not returned, and the buyer sees the money about 5 to 10 business days later. You can refund part of a payment too."
+    },
+    {
+      "type": "h2",
+      "text": "When can card payments wait?"
+    },
+    {
+      "type": "p",
+      "text": "When you have few orders and buyers who know you. Cash on delivery, payment at pickup and bank transfer come with the shop and need no application."
+    },
+    {
+      "type": "image",
+      "name": "magazin-plata",
+      "alt": "The “Payment” tab with the currency set to US Dollar, “Cash on delivery” and “Bank transfer” turned on, and the “Transfer details” box",
+      "caption": "The account numbers here are zeros. Only a buyer who chooses transfer sees yours."
+    },
+    {
+      "type": "p",
+      "text": "Add cards when orders start coming from people you have never met, when you ship far from home, or when buyers ask. To see whether the numbers work, put the fee next to your other costs in [what an online store costs](blog:cat-costa-un-magazin-online)."
+    },
+    {
+      "type": "h2",
+      "text": "What card payments on Zafirok do not do"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "No deposits or part payments. The card pays for the whole order.",
+        "No PayPal and no installments.",
+        "No card field in an ordinary contact form. It works in the shop and in the rentals module.",
+        "No sales tax or VAT calculation. Ask an accountant what you have to charge.",
+        "No withdrawal button. Since June 19, 2026, EU rules require [a withdrawal function](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673) on sites where EU consumers have a right to withdraw from the purchase, so ask a lawyer if you sell there."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "No shop yet? Start with [how to create an online store](blog:creare-magazin-online) and apply for the payment account in the meantime."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Do I need a company to accept cards?",
+      "answer": "You need to be a business that Stripe accepts in your country. The sign-up form lists the business types it takes there, so look for sole trader if you have no company."
+    },
+    {
+      "question": "Is it safe to take card payments on a small website?",
+      "answer": "The card number is typed on Stripe's page or the bank's page, so it never passes through your site. Your part is to keep the key private and give it only the four permissions listed above."
+    },
+    {
+      "question": "What happens if a buyer disputes a payment?",
+      "answer": "You answer in Stripe with proof such as the order, your messages and the delivery record. A dispute costs $15 in the US, £20 in the UK and €20 in Ireland. Stripe charges the same again if you answer it by hand, and returns that second part if you win. Keep courier receipts for a few months."
+    },
+    {
+      "question": "Can buyers use Apple Pay or Google Pay?",
+      "answer": "We cannot promise that. The shop opens Stripe's page for card payments, so tell buyers to have their card at hand."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Stripe: countries where it works",
+      "url": "https://stripe.com/global"
+    },
+    {
+      "title": "Stripe pricing, United States",
+      "url": "https://stripe.com/payments/pricing"
+    },
+    {
+      "title": "Stripe pricing, United Kingdom",
+      "url": "https://stripe.com/gb/payments/pricing"
+    },
+    {
+      "title": "Stripe pricing, Ireland",
+      "url": "https://stripe.com/ie/payments/pricing"
+    },
+    {
+      "title": "Stripe: refund and cancel payments",
+      "url": "https://docs.stripe.com/refunds"
+    },
+    {
+      "title": "Stripe: managing secret API keys",
+      "url": "https://docs.stripe.com/keys-best-practices"
+    },
+    {
+      "title": "Stripe: test cards",
+      "url": "https://docs.stripe.com/testing"
+    },
+    {
+      "title": "maib e-commerce",
+      "url": "https://www.maib.md/en/persoane-juridice/e-commerce/e-commerce"
+    },
+    {
+      "title": "maib: requirements for the business and the site (in Romanian)",
+      "url": "https://docs.maibmerchants.md/main/ro/integration/requirements"
+    },
+    {
+      "title": "Directive (EU) 2023/2673: withdrawal function on the site",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673"
+    }
+  ],
+  "action": {
+    "title": "Get the shop ready first",
+    "text": "Add your products, legal pages and business details while your payment account is being checked. There is nothing to pay until you publish.",
+    "label": "Start the shop"
+  }
+}
